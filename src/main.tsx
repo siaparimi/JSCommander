@@ -1,6 +1,7 @@
 import React, { useEffect, useMemo, useState } from 'react'
 import { createRoot } from 'react-dom/client'
-import { jobs, sources, resumeFiles, Job, Lane } from './data'
+import { jobs as rawJobs, sources, resumeFiles, Job, Lane } from './data'
+const jobs = rawJobs.filter(Boolean) as Job[]
 import './styles.css'
 
 const LANES: Lane[] = ['In Progress', 'Applied', 'Shortlisted', 'Interview Scheduled', 'Rejected', 'Closed']
