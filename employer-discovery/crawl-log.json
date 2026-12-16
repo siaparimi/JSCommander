@@ -1,0 +1,1274 @@
+{
+ "crawled_at": "2026-12-16T08:43:13+00:00",
+ "date_europe_amsterdam": "2026-12-16",
+ "note": "Per-site daily crawl record: seed 8 + 0937 batch 150. Do not recrawl these boards again on 2026-12-16.",
+ "totals": {
+  "boards_crawled_today": 158
+ },
+ "boards": [
+  {
+   "company": "Curri",
+   "ats": "ashby",
+   "slug": "Curri",
+   "status": "ok",
+   "jobs": 33,
+   "queued": 0
+  },
+  {
+   "company": "Foundational Industries",
+   "ats": "ashby",
+   "slug": "Foundational Industries",
+   "status": "ok",
+   "jobs": 36,
+   "queued": 1
+  },
+  {
+   "company": "Prime Intellect",
+   "ats": "ashby",
+   "slug": "PrimeIntellect",
+   "status": "ok",
+   "jobs": 33,
+   "queued": 0
+  },
+  {
+   "company": "The Zebra",
+   "ats": "ashby",
+   "slug": "The zebra",
+   "status": "ok",
+   "jobs": 12,
+   "queued": 1
+  },
+  {
+   "company": "Air Apps",
+   "ats": "ashby",
+   "slug": "airapps",
+   "status": "ok",
+   "jobs": 316,
+   "queued": 24
+  },
+  {
+   "company": "Aleph Alpha",
+   "ats": "ashby",
+   "slug": "alephalpha",
+   "status": "ok",
+   "jobs": 6,
+   "queued": 0
+  },
+  {
+   "company": "Almedia",
+   "ats": "ashby",
+   "slug": "almedia",
+   "status": "ok",
+   "jobs": 36,
+   "queued": 0
+  },
+  {
+   "company": "Applause",
+   "ats": "ashby",
+   "slug": "applausejobs",
+   "status": "ok",
+   "jobs": 21,
+   "queued": 3
+  },
+  {
+   "company": "Assured",
+   "ats": "ashby",
+   "slug": "assured",
+   "status": "ok",
+   "jobs": 46,
+   "queued": 1
+  },
+  {
+   "company": "Blockstream",
+   "ats": "ashby",
+   "slug": "blockstream",
+   "status": "ok",
+   "jobs": 44,
+   "queued": 2
+  },
+  {
+   "company": "Cerebras Systems",
+   "ats": "ashby",
+   "slug": "cerebras",
+   "status": "ok",
+   "jobs": 115,
+   "queued": 5
+  },
+  {
+   "company": "Cloaked",
+   "ats": "ashby",
+   "slug": "cloaked",
+   "status": "ok",
+   "jobs": 13,
+   "queued": 1
+  },
+  {
+   "company": "Constructor",
+   "ats": "ashby",
+   "slug": "constructor",
+   "status": "ok",
+   "jobs": 35,
+   "queued": 0
+  },
+  {
+   "company": "Cortea AI",
+   "ats": "ashby",
+   "slug": "cortea",
+   "status": "ok",
+   "jobs": 13,
+   "queued": 0
+  },
+  {
+   "company": "Cradle",
+   "ats": "ashby",
+   "slug": "cradlebio",
+   "status": "ok",
+   "jobs": 5,
+   "queued": 0
+  },
+  {
+   "company": "Dash0",
+   "ats": "ashby",
+   "slug": "dash0",
+   "status": "ok",
+   "jobs": 8,
+   "queued": 0
+  },
+  {
+   "company": "DataSnipper",
+   "ats": "ashby",
+   "slug": "datasnipper",
+   "status": "ok",
+   "jobs": 28,
+   "queued": 0
+  },
+  {
+   "company": "DeepL",
+   "ats": "ashby",
+   "slug": "deepl",
+   "status": "ok",
+   "jobs": 6,
+   "queued": 0
+  },
+  {
+   "company": "DriveWealth",
+   "ats": "ashby",
+   "slug": "drivewealth",
+   "status": "ok",
+   "jobs": 29,
+   "queued": 1
+  },
+  {
+   "company": "Elicit",
+   "ats": "ashby",
+   "slug": "elicit",
+   "status": "ok",
+   "jobs": 13,
+   "queued": 0
+  },
+  {
+   "company": "Ellipsis Health",
+   "ats": "ashby",
+   "slug": "ellipsis-health",
+   "status": "ok",
+   "jobs": 18,
+   "queued": 0
+  },
+  {
+   "company": "Exa",
+   "ats": "ashby",
+   "slug": "exa",
+   "status": "ok",
+   "jobs": 73,
+   "queued": 0
+  },
+  {
+   "company": "Fidamy",
+   "ats": "ashby",
+   "slug": "fidamy",
+   "status": "ok",
+   "jobs": 7,
+   "queued": 0
+  },
+  {
+   "company": "Forto",
+   "ats": "ashby",
+   "slug": "forto",
+   "status": "ok",
+   "jobs": 12,
+   "queued": 0
+  },
+  {
+   "company": "G2i",
+   "ats": "ashby",
+   "slug": "g2i",
+   "status": "ok",
+   "jobs": 9,
+   "queued": 1
+  },
+  {
+   "company": "GetYourGuide",
+   "ats": "ashby",
+   "slug": "getyourguide",
+   "status": "ok",
+   "jobs": 80,
+   "queued": 0
+  },
+  {
+   "company": "GridUnity",
+   "ats": "ashby",
+   "slug": "gridunity",
+   "status": "ok",
+   "jobs": 12,
+   "queued": 1
+  },
+  {
+   "company": "Help Scout",
+   "ats": "ashby",
+   "slug": "helpscout",
+   "status": "ok",
+   "jobs": 8,
+   "queued": 0
+  },
+  {
+   "company": "Hims & Hers",
+   "ats": "ashby",
+   "slug": "hims-and-hers",
+   "status": "ok",
+   "jobs": 140,
+   "queued": 4
+  },
+  {
+   "company": "Inductive Automation",
+   "ats": "ashby",
+   "slug": "inductive-automation-llc",
+   "status": "ok",
+   "jobs": 13,
+   "queued": 2
+  },
+  {
+   "company": "Inovalon",
+   "ats": "ashby",
+   "slug": "inovalon",
+   "status": "ok",
+   "jobs": 54,
+   "queued": 1
+  },
+  {
+   "company": "Iterable",
+   "ats": "ashby",
+   "slug": "iterable",
+   "status": "ok",
+   "jobs": 23,
+   "queued": 0
+  },
+  {
+   "company": "JUPUS",
+   "ats": "ashby",
+   "slug": "jupus",
+   "status": "ok",
+   "jobs": 12,
+   "queued": 0
+  },
+  {
+   "company": "Kira",
+   "ats": "ashby",
+   "slug": "kira",
+   "status": "ok",
+   "jobs": 16,
+   "queued": 1
+  },
+  {
+   "company": "LangChain",
+   "ats": "ashby",
+   "slug": "langchain",
+   "status": "ok",
+   "jobs": 106,
+   "queued": 0
+  },
+  {
+   "company": "Linear",
+   "ats": "ashby",
+   "slug": "linear",
+   "status": "ok",
+   "jobs": 32,
+   "queued": 0
+  },
+  {
+   "company": "Loop Earplugs",
+   "ats": "ashby",
+   "slug": "loop-earplugs",
+   "status": "ok",
+   "jobs": 13,
+   "queued": 2
+  },
+  {
+   "company": "Lunar",
+   "ats": "ashby",
+   "slug": "lunar",
+   "status": "ok",
+   "jobs": 22,
+   "queued": 0
+  },
+  {
+   "company": "Mollie",
+   "ats": "ashby",
+   "slug": "mollie",
+   "status": "ok",
+   "jobs": 44,
+   "queued": 0
+  },
+  {
+   "company": "Moss",
+   "ats": "ashby",
+   "slug": "moss",
+   "status": "ok",
+   "jobs": 30,
+   "queued": 0
+  },
+  {
+   "company": "Nous Research",
+   "ats": "ashby",
+   "slug": "nousresearch",
+   "status": "ok",
+   "jobs": 12,
+   "queued": 0
+  },
+  {
+   "company": "Nuna",
+   "ats": "ashby",
+   "slug": "nuna",
+   "status": "ok",
+   "jobs": 5,
+   "queued": 1
+  },
+  {
+   "company": "Parloa",
+   "ats": "ashby",
+   "slug": "parloa",
+   "status": "ok",
+   "jobs": 36,
+   "queued": 0
+  },
+  {
+   "company": "Pleo",
+   "ats": "ashby",
+   "slug": "pleo",
+   "status": "ok",
+   "jobs": 24,
+   "queued": 0
+  },
+  {
+   "company": "Polaroid",
+   "ats": "ashby",
+   "slug": "polaroid",
+   "status": "ok",
+   "jobs": 13,
+   "queued": 1
+  },
+  {
+   "company": "Quo",
+   "ats": "ashby",
+   "slug": "quo",
+   "status": "ok",
+   "jobs": 16,
+   "queued": 1
+  },
+  {
+   "company": "Rad AI",
+   "ats": "ashby",
+   "slug": "radai",
+   "status": "ok",
+   "jobs": 23,
+   "queued": 2
+  },
+  {
+   "company": "Rain Technologies",
+   "ats": "ashby",
+   "slug": "rain-technologies",
+   "status": "ok",
+   "jobs": 8,
+   "queued": 0
+  },
+  {
+   "company": "Ramp",
+   "ats": "ashby",
+   "slug": "ramp",
+   "status": "ok",
+   "jobs": 185,
+   "queued": 0
+  },
+  {
+   "company": "Rasa",
+   "ats": "ashby",
+   "slug": "rasa",
+   "status": "ok",
+   "jobs": 2,
+   "queued": 0
+  },
+  {
+   "company": "Reflection AI",
+   "ats": "ashby",
+   "slug": "reflectionai",
+   "status": "ok",
+   "jobs": 40,
+   "queued": 0
+  },
+  {
+   "company": "Runpod",
+   "ats": "ashby",
+   "slug": "runpod",
+   "status": "ok",
+   "jobs": 19,
+   "queued": 0
+  },
+  {
+   "company": "Sardine",
+   "ats": "ashby",
+   "slug": "sardine",
+   "status": "ok",
+   "jobs": 34,
+   "queued": 1
+  },
+  {
+   "company": "Sift Stack",
+   "ats": "ashby",
+   "slug": "siftstack",
+   "status": "ok",
+   "jobs": 18,
+   "queued": 2
+  },
+  {
+   "company": "Standard Bots",
+   "ats": "ashby",
+   "slug": "standardbots",
+   "status": "ok",
+   "jobs": 19,
+   "queued": 3
+  },
+  {
+   "company": "Titan AI",
+   "ats": "ashby",
+   "slug": "titan-ai",
+   "status": "ok",
+   "jobs": 12,
+   "queued": 2
+  },
+  {
+   "company": "Too Good To Go",
+   "ats": "ashby",
+   "slug": "toogoodtogo",
+   "status": "ok",
+   "jobs": 52,
+   "queued": 0
+  },
+  {
+   "company": "Trajectory Labs",
+   "ats": "ashby",
+   "slug": "trajectory-labs",
+   "status": "ok",
+   "jobs": 2,
+   "queued": 0
+  },
+  {
+   "company": "TRM Labs",
+   "ats": "ashby",
+   "slug": "trm-labs",
+   "status": "ok",
+   "jobs": 83,
+   "queued": 0
+  },
+  {
+   "company": "vCluster Labs",
+   "ats": "ashby",
+   "slug": "vclusterlabs",
+   "status": "ok",
+   "jobs": 40,
+   "queued": 1
+  },
+  {
+   "company": "ZEAL Network",
+   "ats": "ashby",
+   "slug": "zeal-network",
+   "status": "ok",
+   "jobs": 21,
+   "queued": 1
+  },
+  {
+   "company": "Accordion",
+   "ats": "greenhouse",
+   "slug": "accordion",
+   "status": "ok",
+   "jobs": 52,
+   "queued": 0
+  },
+  {
+   "company": "Alpega",
+   "ats": "greenhouse",
+   "slug": "alpega",
+   "status": "ok",
+   "jobs": 14,
+   "queued": 0
+  },
+  {
+   "company": "Anthropic",
+   "ats": "greenhouse",
+   "slug": "anthropic",
+   "status": "ok",
+   "jobs": 720,
+   "queued": 1
+  },
+  {
+   "company": "Apadmi",
+   "ats": "greenhouse",
+   "slug": "apadmi",
+   "status": "ok",
+   "jobs": 4,
+   "queued": 0
+  },
+  {
+   "company": "AUTO1 Group",
+   "ats": "greenhouse",
+   "slug": "auto1group",
+   "status": "ok",
+   "jobs": 499,
+   "queued": 1
+  },
+  {
+   "company": "Axiomatic AI",
+   "ats": "greenhouse",
+   "slug": "axiomaticai",
+   "status": "ok",
+   "jobs": 5,
+   "queued": 0
+  },
+  {
+   "company": "Backblaze",
+   "ats": "greenhouse",
+   "slug": "backblaze",
+   "status": "ok",
+   "jobs": 33,
+   "queued": 1
+  },
+  {
+   "company": "Care Access",
+   "ats": "greenhouse",
+   "slug": "careaccess",
+   "status": "ok",
+   "jobs": 32,
+   "queued": 2
+  },
+  {
+   "company": "CarOnSale",
+   "ats": "greenhouse",
+   "slug": "caronsale",
+   "status": "ok",
+   "jobs": 87,
+   "queued": 0
+  },
+  {
+   "company": "Caylent",
+   "ats": "greenhouse",
+   "slug": "caylent",
+   "status": "ok",
+   "jobs": 43,
+   "queued": 4
+  },
+  {
+   "company": "Celonis",
+   "ats": "greenhouse",
+   "slug": "celonis",
+   "status": "ok",
+   "jobs": 246,
+   "queued": 0
+  },
+  {
+   "company": "Cohere Health",
+   "ats": "greenhouse",
+   "slug": "coherehealth",
+   "status": "ok",
+   "jobs": 60,
+   "queued": 3
+  },
+  {
+   "company": "Contentful",
+   "ats": "greenhouse",
+   "slug": "contentful",
+   "status": "ok",
+   "jobs": 47,
+   "queued": 0
+  },
+  {
+   "company": "Corsha",
+   "ats": "greenhouse",
+   "slug": "corshainc",
+   "status": "ok",
+   "jobs": 3,
+   "queued": 1
+  },
+  {
+   "company": "Discord",
+   "ats": "greenhouse",
+   "slug": "discord",
+   "status": "ok",
+   "jobs": 26,
+   "queued": 1
+  },
+  {
+   "company": "Dorsia",
+   "ats": "greenhouse",
+   "slug": "dorsia",
+   "status": "ok",
+   "jobs": 17,
+   "queued": 0
+  },
+  {
+   "company": "Flix",
+   "ats": "greenhouse",
+   "slug": "flix",
+   "status": "ok",
+   "jobs": 181,
+   "queued": 1
+  },
+  {
+   "company": "FOLX Health",
+   "ats": "greenhouse",
+   "slug": "folxhealth",
+   "status": "ok",
+   "jobs": 7,
+   "queued": 1
+  },
+  {
+   "company": "GitLab",
+   "ats": "greenhouse",
+   "slug": "gitlab",
+   "status": "ok",
+   "jobs": 235,
+   "queued": 1
+  },
+  {
+   "company": "Gradient AI",
+   "ats": "greenhouse",
+   "slug": "gradientai",
+   "status": "ok",
+   "jobs": 4,
+   "queued": 0
+  },
+  {
+   "company": "HelloFresh",
+   "ats": "greenhouse",
+   "slug": "hellofresh",
+   "status": "ok",
+   "jobs": 345,
+   "queued": 4
+  },
+  {
+   "company": "Helsing",
+   "ats": "greenhouse",
+   "slug": "helsing",
+   "status": "ok",
+   "jobs": 159,
+   "queued": 7
+  },
+  {
+   "company": "ID.me",
+   "ats": "greenhouse",
+   "slug": "idme",
+   "status": "ok",
+   "jobs": 37,
+   "queued": 0
+  },
+  {
+   "company": "Impiricus",
+   "ats": "greenhouse",
+   "slug": "impiricus",
+   "status": "ok",
+   "jobs": 14,
+   "queued": 2
+  },
+  {
+   "company": "Kadmos",
+   "ats": "greenhouse",
+   "slug": "kadmos3",
+   "status": "ok",
+   "jobs": 2,
+   "queued": 0
+  },
+  {
+   "company": "Ketryx",
+   "ats": "greenhouse",
+   "slug": "ketryx",
+   "status": "ok",
+   "jobs": 26,
+   "queued": 2
+  },
+  {
+   "company": "KnowledgeCity",
+   "ats": "greenhouse",
+   "slug": "knowledgecity",
+   "status": "ok",
+   "jobs": 10,
+   "queued": 1
+  },
+  {
+   "company": "N26",
+   "ats": "greenhouse",
+   "slug": "n26",
+   "status": "ok",
+   "jobs": 26,
+   "queued": 0
+  },
+  {
+   "company": "Natera",
+   "ats": "greenhouse",
+   "slug": "natera",
+   "status": "ok",
+   "jobs": 200,
+   "queued": 4
+  },
+  {
+   "company": "Network Optix",
+   "ats": "greenhouse",
+   "slug": "networkoptix",
+   "status": "ok",
+   "jobs": 4,
+   "queued": 2
+  },
+  {
+   "company": "Newton Research",
+   "ats": "greenhouse",
+   "slug": "newtonresearch",
+   "status": "ok",
+   "jobs": 16,
+   "queued": 1
+  },
+  {
+   "company": "NinjaOne",
+   "ats": "greenhouse",
+   "slug": "ninjaone",
+   "status": "ok",
+   "jobs": 158,
+   "queued": 0
+  },
+  {
+   "company": "Project A",
+   "ats": "greenhouse",
+   "slug": "project_a_ventures_management_gmbh",
+   "status": "ok",
+   "jobs": 28,
+   "queued": 0
+  },
+  {
+   "company": "Prolaio",
+   "ats": "greenhouse",
+   "slug": "prolaio",
+   "status": "ok",
+   "jobs": 5,
+   "queued": 1
+  },
+  {
+   "company": "Raisin",
+   "ats": "greenhouse",
+   "slug": "raisin",
+   "status": "ok",
+   "jobs": 33,
+   "queued": 0
+  },
+  {
+   "company": "Samaya AI",
+   "ats": "greenhouse",
+   "slug": "samayaai",
+   "status": "ok",
+   "jobs": 3,
+   "queued": 0
+  },
+  {
+   "company": "ShipBob",
+   "ats": "greenhouse",
+   "slug": "shipbobinc",
+   "status": "ok",
+   "jobs": 59,
+   "queued": 0
+  },
+  {
+   "company": "Solaris",
+   "ats": "greenhouse",
+   "slug": "solarisbank",
+   "status": "ok",
+   "jobs": 13,
+   "queued": 0
+  },
+  {
+   "company": "SoundCloud",
+   "ats": "greenhouse",
+   "slug": "soundcloud71",
+   "status": "ok",
+   "jobs": 14,
+   "queued": 0
+  },
+  {
+   "company": "spektr",
+   "ats": "greenhouse",
+   "slug": "spektr",
+   "status": "ok",
+   "jobs": 12,
+   "queued": 2
+  },
+  {
+   "company": "Storyblok",
+   "ats": "greenhouse",
+   "slug": "storyblok",
+   "status": "ok",
+   "jobs": 7,
+   "queued": 1
+  },
+  {
+   "company": "SumUp",
+   "ats": "greenhouse",
+   "slug": "sumup",
+   "status": "ok",
+   "jobs": 334,
+   "queued": 0
+  },
+  {
+   "company": "System",
+   "ats": "greenhouse",
+   "slug": "system",
+   "status": "ok",
+   "jobs": 3,
+   "queued": 1
+  },
+  {
+   "company": "Talon.One (Adyen)",
+   "ats": "greenhouse",
+   "slug": "talonone (embed for=talonone seen)",
+   "status": "FAILED HTTP 404",
+   "jobs": 0,
+   "queued": 0
+  },
+  {
+   "company": "Taskrabbit",
+   "ats": "greenhouse",
+   "slug": "taskrabbit",
+   "status": "ok",
+   "jobs": 18,
+   "queued": 2
+  },
+  {
+   "company": "Trustpilot",
+   "ats": "greenhouse",
+   "slug": "trustpilot",
+   "status": "ok",
+   "jobs": 53,
+   "queued": 0
+  },
+  {
+   "company": "Twin Health",
+   "ats": "greenhouse",
+   "slug": "twinhealth",
+   "status": "ok",
+   "jobs": 35,
+   "queued": 1
+  },
+  {
+   "company": "uniQure",
+   "ats": "greenhouse",
+   "slug": "uniqurebiopharmabv",
+   "status": "ok",
+   "jobs": 31,
+   "queued": 1
+  },
+  {
+   "company": "Vay",
+   "ats": "greenhouse",
+   "slug": "vay",
+   "status": "ok",
+   "jobs": 17,
+   "queued": 0
+  },
+  {
+   "company": "Verkada",
+   "ats": "greenhouse",
+   "slug": "verkada",
+   "status": "ok",
+   "jobs": 350,
+   "queued": 6
+  },
+  {
+   "company": "VivoSense",
+   "ats": "greenhouse",
+   "slug": "vivosenseinc",
+   "status": "ok",
+   "jobs": 0,
+   "queued": 0
+  },
+  {
+   "company": "15Five",
+   "ats": "lever",
+   "slug": "15five",
+   "status": "ok",
+   "jobs": 5,
+   "queued": 0
+  },
+  {
+   "company": "SpinQuest",
+   "ats": "lever",
+   "slug": "Spinquest",
+   "status": "ok",
+   "jobs": 7,
+   "queued": 1
+  },
+  {
+   "company": "Airtm",
+   "ats": "lever",
+   "slug": "airtm",
+   "status": "ok",
+   "jobs": 9,
+   "queued": 1
+  },
+  {
+   "company": "Allora Labs",
+   "ats": "lever",
+   "slug": "allora-labs",
+   "status": "ok",
+   "jobs": 0,
+   "queued": 0
+  },
+  {
+   "company": "ANYbotics",
+   "ats": "lever",
+   "slug": "anybotics",
+   "status": "ok",
+   "jobs": 28,
+   "queued": 1
+  },
+  {
+   "company": "Circadia Health",
+   "ats": "lever",
+   "slug": "circadiahealth",
+   "status": "ok",
+   "jobs": 60,
+   "queued": 2
+  },
+  {
+   "company": "Decile Group",
+   "ats": "lever",
+   "slug": "decilegroup",
+   "status": "ok",
+   "jobs": 17,
+   "queued": 1
+  },
+  {
+   "company": "Deliverect",
+   "ats": "lever",
+   "slug": "deliverect",
+   "status": "ok",
+   "jobs": 0,
+   "queued": 0
+  },
+  {
+   "company": "FreedomPay",
+   "ats": "lever",
+   "slug": "freedompay",
+   "status": "ok",
+   "jobs": 21,
+   "queued": 1
+  },
+  {
+   "company": "HHAeXchange",
+   "ats": "lever",
+   "slug": "hhaexchange",
+   "status": "ok",
+   "jobs": 31,
+   "queued": 1
+  },
+  {
+   "company": "Insider One",
+   "ats": "lever",
+   "slug": "insiderone",
+   "status": "ok",
+   "jobs": 110,
+   "queued": 0
+  },
+  {
+   "company": "Insify",
+   "ats": "lever",
+   "slug": "insify",
+   "status": "ok",
+   "jobs": 17,
+   "queued": 0
+  },
+  {
+   "company": "Netlight",
+   "ats": "lever",
+   "slug": "netlight",
+   "status": "ok",
+   "jobs": 42,
+   "queued": 0
+  },
+  {
+   "company": "Palantir",
+   "ats": "lever",
+   "slug": "palantir",
+   "status": "ok",
+   "jobs": 311,
+   "queued": 0
+  },
+  {
+   "company": "PeopleGrove",
+   "ats": "lever",
+   "slug": "peoplegrove",
+   "status": "ok",
+   "jobs": 8,
+   "queued": 1
+  },
+  {
+   "company": "Pickle Robot",
+   "ats": "lever",
+   "slug": "picklerobot",
+   "status": "ok",
+   "jobs": 13,
+   "queued": 1
+  },
+  {
+   "company": "Picus Security",
+   "ats": "lever",
+   "slug": "picus",
+   "status": "ok",
+   "jobs": 14,
+   "queued": 0
+  },
+  {
+   "company": "Qualysoft",
+   "ats": "lever",
+   "slug": "qualysoft",
+   "status": "ok",
+   "jobs": 91,
+   "queued": 1
+  },
+  {
+   "company": "Quantum Health",
+   "ats": "lever",
+   "slug": "quantum-health",
+   "status": "ok",
+   "jobs": 26,
+   "queued": 0
+  },
+  {
+   "company": "Upscale AI",
+   "ats": "lever",
+   "slug": "upscale-ai",
+   "status": "ok",
+   "jobs": 45,
+   "queued": 2
+  },
+  {
+   "company": "Veeva Systems",
+   "ats": "lever",
+   "slug": "veeva",
+   "status": "ok",
+   "jobs": 873,
+   "queued": 25
+  },
+  {
+   "company": "Velo3D",
+   "ats": "lever",
+   "slug": "velo3d",
+   "status": "ok",
+   "jobs": 23,
+   "queued": 1
+  },
+  {
+   "company": "Xsolla",
+   "ats": "lever",
+   "slug": "xsolla",
+   "status": "ok",
+   "jobs": 182,
+   "queued": 4
+  },
+  {
+   "company": "Fairphone",
+   "ats": "personio",
+   "slug": "fairphone",
+   "status": "ok",
+   "jobs": 11,
+   "queued": 3
+  },
+  {
+   "company": "Personio",
+   "ats": "personio",
+   "slug": "personio",
+   "status": "ok",
+   "jobs": 64,
+   "queued": 0
+  },
+  {
+   "company": "Aikido Security",
+   "ats": "recruitee",
+   "slug": "aikidosecurity",
+   "status": "ok",
+   "jobs": 79,
+   "queued": 0
+  },
+  {
+   "company": "Aquablu",
+   "ats": "recruitee",
+   "slug": "aquablu",
+   "status": "ok",
+   "jobs": 12,
+   "queued": 1
+  },
+  {
+   "company": "Attendi",
+   "ats": "recruitee",
+   "slug": "attendi",
+   "status": "ok",
+   "jobs": 5,
+   "queued": 0
+  },
+  {
+   "company": "bunq",
+   "ats": "recruitee",
+   "slug": "bunq",
+   "status": "ok",
+   "jobs": 21,
+   "queued": 0
+  },
+  {
+   "company": "Skytree",
+   "ats": "recruitee",
+   "slug": "skytree",
+   "status": "ok",
+   "jobs": 6,
+   "queued": 1
+  },
+  {
+   "company": "Van Lanschot Kempen",
+   "ats": "recruitee",
+   "slug": "vanlanschotkempen1",
+   "status": "ok",
+   "jobs": 40,
+   "queued": 0
+  },
+  {
+   "company": "Xebia",
+   "ats": "recruitee",
+   "slug": "xebiacareers",
+   "status": "ok",
+   "jobs": 47,
+   "queued": 0
+  },
+  {
+   "company": "About You",
+   "ats": "smartrecruiters",
+   "slug": "ABOUTYOUGmbH",
+   "status": "ok",
+   "jobs": 140,
+   "queued": 4
+  },
+  {
+   "company": "akirolabs",
+   "ats": "smartrecruiters",
+   "slug": "Akirolabs",
+   "status": "ok",
+   "jobs": 7,
+   "queued": 0
+  },
+  {
+   "company": "Avaloq",
+   "ats": "smartrecruiters",
+   "slug": "Avaloq1",
+   "status": "ok",
+   "jobs": 122,
+   "queued": 2
+  },
+  {
+   "company": "DLT Finance",
+   "ats": "smartrecruiters",
+   "slug": "DLTFinance",
+   "status": "ok",
+   "jobs": 0,
+   "queued": 0
+  },
+  {
+   "company": "Sportradar",
+   "ats": "smartrecruiters",
+   "slug": "Sportradar",
+   "status": "ok",
+   "jobs": 119,
+   "queued": 1
+  },
+  {
+   "company": "Delivery Hero",
+   "ats": "smartrecruiters",
+   "slug": "deliveryhero",
+   "status": "ok",
+   "jobs": 789,
+   "queued": 2
+  },
+  {
+   "company": "Netcompany",
+   "ats": "smartrecruiters",
+   "slug": "netcompany1",
+   "status": "ok",
+   "jobs": 193,
+   "queued": 7
+  },
+  {
+   "company": "1GLOBAL",
+   "ats": "workable",
+   "slug": "1global",
+   "status": "ok",
+   "jobs": 74,
+   "queued": 0
+  },
+  {
+   "company": "Enjins",
+   "ats": "workable",
+   "slug": "enjins",
+   "status": "ok",
+   "jobs": 4,
+   "queued": 0
+  },
+  {
+   "company": "Gramian Consulting",
+   "ats": "workable",
+   "slug": "gramian",
+   "status": "ok",
+   "jobs": 125,
+   "queued": 4
+  },
+  {
+   "company": "Hugging Face",
+   "ats": "workable",
+   "slug": "huggingface",
+   "status": "ok",
+   "jobs": 7,
+   "queued": 0
+  },
+  {
+   "company": "RevoData",
+   "ats": "workable",
+   "slug": "revodata-nl",
+   "status": "ok",
+   "jobs": 9,
+   "queued": 0
+  },
+  {
+   "company": "Rydoo",
+   "ats": "workable",
+   "slug": "rydoo",
+   "status": "ok",
+   "jobs": 26,
+   "queued": 0
+  },
+  {
+   "company": "Uni Systems",
+   "ats": "workable",
+   "slug": "uni-systems",
+   "status": "ok",
+   "jobs": 25,
+   "queued": 0
+  }
+ ]
+}
