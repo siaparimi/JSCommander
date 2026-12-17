@@ -1,6 +1,6 @@
 {
- "version": "dd365c0c89a2b7f5",
- "updatedAt": "2026-12-17T12:58:50.216770+00:00",
+ "version": "62445ad3e69e04a5",
+ "updatedAt": "2026-12-17T13:41:15.151925+00:00",
  "jobs": [
   {
    "id": "disc-camunda-senior-manager-qa-engineering",
@@ -10,10 +10,10 @@
    "region": "Worldwide via Remote.com EOR (NL band unconfirmed)",
    "salary": "Annual Total Target Cash location-based: United States $175,600-$283,100; United Kingdom £110,200-£181,300; NL not stated",
    "salaryNum": 0,
-   "lane": "Discovered",
+   "lane": "Closed",
    "tier": "Good Fit",
    "chance": 15,
-   "engagement": "Manual apply by Suresh — probe-only conditional, verify eligibility/terms first; no application sent by Atlas",
+   "engagement": "Closed — official posting removed; no application sent",
    "skills": [
     "QA strategy",
     "quality gates",
@@ -25,12 +25,12 @@
    ],
    "date": "17 Dec 2026",
    "source": "https://www.flexjobs.com/gjw/camunda/senior-manager-quality-assurance-engineering/publicjobs?id=ac739ef8-0865-4fb1-bec1-266ea5de2436",
-   "next": "Manual probe only: verify salary/eligibility/liveness per notes before any apply decision",
+   "next": "Closed 17 Dec 2026: not on official Camunda Ashby board; aggregator copies stale. Monitor Camunda careers for repost.",
    "prep": [],
    "resume": "",
    "resumeFile": "",
    "fitment": 75,
-   "notes": "CONDITIONAL aggregator-only: no official camunda.com posting surfaced 2026-12-17; copies published 2026-08-25, republished 2026-11-25, FlexJobs crawled ~4h prior; verify official liveness + NL eligibility before any manual apply. Eligibility verbatim: 'Fully remote and global'; 'Work from anywhere'; 'If you are based elsewhere, you will be hired via Remote.com (our global employer partner)'. Salary verbatim: 'United States: $175,600.00 to $283,100.00; United Kingdom: £110,200.00 to £181,300.00' — NL band NOT stated, never quote US range as NL offer. Tag '#USEAST' may indicate US-East scoping — probe. Gaps: Kubernetes/chaos reliability, Camunda 8 platform."
+   "notes": "CLOSED/STALE verified 17 Dec 2026: Camunda ATS is Ashby (jobs.ashbyhq.com/camunda); official board API checked 17 Dec — 'Senior Manager, QA Engineering' NOT listed; also 'Senior Software Engineer, Quality' not listed. Aggregator copies only: BuiltIn 2026-08-25, republished 2026-11-25, FlexJobs crawl. JD was: lead end-to-end QA strategy Camunda 8, quality gates/automation/reliability/performance/chaos, manage 12 ICs + principal + manager, reports VP Eng, #USEAST tag. Eligibility wording: 'Fully remote and global', elsewhere hired via Remote.com EOR. Bands location-based Annual Total Target Cash US $175,600-$283,100, UK £110,200-£181,300, NL unstated — never quote US as NL. Fit ~75% preliminary; gaps Kubernetes/chaos, Camunda 8, team scale. No application sent (stop rule). No CV built — dead posting."
   },
   {
    "id": "disc-8am-formerly-affinipay-sdet-manager",
@@ -98,7 +98,7 @@
    "region": "EU (Lithuania)",
    "salary": "EUR 7,000-9,000 gross/month (EUR 84k-108k/yr)",
    "salaryNum": 0,
-   "lane": "Discovered",
+   "lane": "Closed",
    "tier": "Good Fit",
    "chance": 15,
    "engagement": "Manual apply by Suresh — probe-only conditional, verify eligibility/terms first; no application sent by Atlas",
@@ -113,12 +113,12 @@
    ],
    "date": "17 Dec 2026",
    "source": "https://www.linkedin.com/jobs/view/agentic-quality-engineering-lead-at-artea-4489917156",
-   "next": "Manual probe only: verify salary/eligibility/liveness per notes before any apply decision",
+   "next": "Ignored by Suresh 2026-12-17",
    "prep": [],
    "resume": "",
    "resumeFile": "",
    "fitment": 80,
-   "notes": "CONDITIONAL probe-only, aggregator/LinkedIn copy fetched 2026-12-17, official Artea careers liveness unconfirmed. Verbatim salary: 'indicative range of EUR 7,000 - 9000 gross per month'; verbatim deadline: 'send us your information by 20 December 2026'; full-time Vilnius, no B2B-from-NL, remote, relocation or work-permit wording in fetched text. Verify before manual apply: B2B/remote-from-NL acceptance or relocation + Lithuanian work permit for non-EU candidate, official posting URL, remote share. JVM/mobile stack (JUnit 5, REST Assured, Appium/KMP) adjacent to Playwright/TypeScript core - map honestly."
+   "notes": "CONDITIONAL probe-only, aggregator/LinkedIn copy fetched 2026-12-17, official Artea careers liveness unconfirmed. Verbatim salary: 'indicative range of EUR 7,000 - 9000 gross per month'; verbatim deadline: 'send us your information by 20 December 2026'; full-time Vilnius, no B2B-from-NL, remote, relocation or work-permit wording in fetched text. Verify before manual apply: B2B/remote-from-NL acceptance or relocation + Lithuanian work permit for non-EU candidate, official posting URL, remote share. JVM/mobile stack (JUnit 5, REST Assured, Appium/KMP) adjacent to Playwright/TypeScript core - map honestly. IGNORED by Suresh 2026-12-17 — do not resurface/apply."
   },
   {
    "id": "disc-docplanner-qa-director",
