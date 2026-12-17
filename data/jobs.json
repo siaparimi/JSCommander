@@ -1,6 +1,6 @@
 {
- "version": "62445ad3e69e04a5",
- "updatedAt": "2026-12-17T13:41:15.151925+00:00",
+ "version": "9688b8ba5dad1b13",
+ "updatedAt": "2026-12-17T14:19:06.833557+00:00",
  "jobs": [
   {
    "id": "disc-camunda-senior-manager-qa-engineering",
@@ -7231,6 +7231,63 @@
    "resumeFile": "Suresh-Parimi-CV-ZEALNetwork.pdf",
    "fitment": 85,
    "notes": "Submitted 2026-12-17 Ashby exact CV, confirmation 'Success — Your application was successfully submitted.' Stated: B2B contractor Amsterdam remote EU €650/day (€90k+ equiv), not relocating Hamburg, occasional travel negotiable, no sponsorship, available 2-4 weeks. Domain banking-finance/regulated compliance + last-4-projects tailoring; no lottery/gaming claim."
+  },
+  {
+   "id": "disc-muller-muller-holding-qa-manager-m-f-d-lead-test-automation-engineer",
+   "company": "Müller (Müller Holding)",
+   "title": "QA Manager (m/f/d) / Lead Test Automation Engineer",
+   "location": "Bucharest, Romania or Ulm, Germany (hybrid)",
+   "region": "EU",
+   "salary": "Undisclosed (probe Ulm-based >=EUR 80k, prefer EUR 90k+)",
+   "salaryNum": 0,
+   "lane": "Discovered",
+   "tier": "Good Fit",
+   "chance": 15,
+   "engagement": "Manual apply by Suresh — verify eligibility/terms first; no application sent by Atlas (applications stopped 2026-12-17)",
+   "skills": [
+    "Playwright",
+    "API/integration/contract testing",
+    "CI/CD quality gates (GitLab)",
+    "test architecture",
+    "team building/mentoring",
+    "retail/e-commerce transformation"
+   ],
+   "date": "17 Dec 2026",
+   "source": "https://karriere.mueller.de/v1/jobposting/e0cf02ed6ddc7feada28b703f9fef295ea5f7430/export/pdf",
+   "next": "Probe gates in notes (salary/location basis/permit-or-B2B/liveness), then manual apply only if cleared",
+   "prep": [],
+   "resume": "",
+   "resumeFile": "",
+   "fitment": 82,
+   "notes": "DISCOVERED (not applied). CONDITIONAL probe-only, Discovered lane, applications stopped. Official posting fetched 2026-12-17: full-time, start immediately, build test automation team in Bucharest and Ulm, fluent English required (German/Romanian a plus), no salary/B2B/permit/relocation wording. Bucharest-anchored permanent likely below EUR 80k floor; only Ulm-based >=EUR 80k with permit/relocation or B2B-from-NL clears gates. Probe location basis, salary band, permit/B2B, and still-open (aggregator copies from Sep 2026) before manual apply."
+  },
+  {
+   "id": "disc-fdm-group-quality-assurance-manager-servicenow",
+   "company": "FDM Group",
+   "title": "Quality Assurance Manager (ServiceNow)",
+   "location": "Heilbronn, Germany (hybrid)",
+   "region": "EU",
+   "salary": "EUR 85,000-100,000/year (aggregator-only, unconfirmed)",
+   "salaryNum": 100,
+   "lane": "Discovered",
+   "tier": "Worth a Look",
+   "chance": 15,
+   "engagement": "Manual apply by Suresh — verify eligibility/terms first; no application sent by Atlas (applications stopped 2026-12-17)",
+   "skills": [
+    "QA management",
+    "ServiceNow ATF (gap)",
+    "release/regression/UAT",
+    "shift-left",
+    "retail platform"
+   ],
+   "date": "17 Dec 2026",
+   "source": "https://snpro.jobs/jobs/quality-assurance-manager-servicenow-mwd-492b7",
+   "next": "Probe gates in notes (salary/location basis/permit-or-B2B/liveness), then manual apply only if cleared",
+   "prep": [],
+   "resume": "",
+   "resumeFile": "",
+   "fitment": 70,
+   "notes": "DISCOVERED (not applied). CONDITIONAL probe-only, Discovered lane, applications stopped. Aggregator copy only (SNPro.jobs, posted 2026-12-16); official FDM posting/liveness, salary source (employer-stated vs board estimate), German-language need, and permit/B2B-from-NL/relocation terms all unconfirmed. Heilbronn hybrid permanent pattern. ServiceNow ATF depth is a gap; enterprise QA/UAT/release governance transfers. Probe all gates before manual apply."
   }
  ],
  "resumeFiles": {
