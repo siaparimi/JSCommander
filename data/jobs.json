@@ -1,6 +1,6 @@
 {
- "version": "505e3857e453f742",
- "updatedAt": "2026-12-17T19:57:03.328698+00:00",
+ "version": "a5b64b23194803e1",
+ "updatedAt": "2026-12-17T21:06:48.761590+00:00",
  "jobs": [
   {
    "id": "disc-camunda-senior-manager-qa-engineering",
@@ -1634,7 +1634,7 @@
    "region": "USA",
    "salary": "$136–159k Boston / $122–143k other US",
    "salaryNum": 159,
-   "lane": "Applied",
+   "lane": "Rejected",
    "tier": "Good Fit",
    "chance": 35,
    "fitment": 88,
@@ -1646,13 +1646,20 @@
     "Flake/CI"
    ],
    "date": "16 Dec 2026",
-   "source": "Ashby submitted 16 Dec 00:45 CET, Success confirmation; exact CV Suresh-Parimi-CV-Quo.pdf",
-   "next": "Follow up 21 Dec",
+   "source": "Ashby submitted 16 Dec 00:45 CET, Success confirmation; exact CV Suresh-Parimi-CV-Quo.pdf; REJECTED 17 Dec 20:51 CET — Quo Hiring Team via Ashby (msg 1a2858f0b0059b14)",
+   "next": "Rejected 17 Dec — no follow-up (applications stopped)",
    "prep": [
     "Playwright platform",
     "API contract harness"
    ],
-   "resume": "Tailored CV — PostNL title aligned to “QA Automation Engineer (SDET), Web”. JD keywords mirrored only where genuinely held: Playwright/TypeScript/Python, LLM-as-judge & RAG evaluation (DeepEval, Arize Phoenix), agentic test generation, CI/CD quality gates, release governance. Evidence: Canon regression 12→3 days, +45% coverage, 26 months no critical incident; Pfizer validation 3 days→<4h; Dolby triage −40%. Gaps flagged, nothing invented."
+   "resume": "Tailored CV — PostNL title aligned to “QA Automation Engineer (SDET), Web”. JD keywords mirrored only where genuinely held: Playwright/TypeScript/Python, LLM-as-judge & RAG evaluation (DeepEval, Arize Phoenix), agentic test generation, CI/CD quality gates, release governance. Evidence: Canon regression 12→3 days, +45% coverage, 26 months no critical incident; Pfizer validation 3 days→<4h; Dolby triage −40%. Gaps flagged, nothing invented.",
+   "evidence": {
+    "kind": "Rejected",
+    "from": "Quo Hiring Team <no-reply@ashbyhq.com>",
+    "date": "17 Dec 2026 20:51 CET",
+    "subject": "An update on your application for QA Automation Engineer (SDET), Web at Quo",
+    "body": "Our recruiting team carefully reviewed your background and experience and, unfortunately, we won't be moving forward with your application at this time."
+   }
   },
   {
    "id": "tem",
@@ -4855,13 +4862,20 @@
     "Security testing"
    ],
    "date": "14 Dec 2026",
-   "source": "Greenhouse",
+   "source": "Greenhouse; REJECTED 17 Dec 19:15 CET — no-reply@synack.com (msg 1a28536fc023f2e7)",
    "next": "Rejected — email evidence on card; no follow-up (applications stopped)",
    "prep": [
     "Security-focused SDET"
    ],
    "resume": "Tailored CV — PostNL title aligned to “Senior SDET”. JD keywords mirrored only where genuinely held: Playwright/TypeScript/Python, LLM-as-judge & RAG evaluation (DeepEval, Arize Phoenix), agentic test generation, CI/CD quality gates, release governance. Evidence: Canon regression 12→3 days, +45% coverage, 26 months no critical incident; Pfizer validation 3 days→<4h; Dolby triage −40%. Gaps flagged, nothing invented.",
-   "notes": "REJECTED 2026-12-17: rejection email 2026-12-17 19:15 CET from no-reply@synack.com, subject \"Feedback about your Synack application\", body \"move forward with other applicants\", message ID 1a28536fc023f2e7."
+   "notes": "REJECTED 2026-12-17: rejection email 2026-12-17 19:15 CET from no-reply@synack.com, subject \"Feedback about your Synack application\", body \"move forward with other applicants\", message ID 1a28536fc023f2e7.",
+   "evidence": {
+    "kind": "Rejected",
+    "from": "no-reply@synack.com",
+    "date": "17 Dec 2026 19:15 CET",
+    "subject": "Feedback about your Synack application",
+    "body": "Thank you very much for applying for the Senior SDET role at Synack. … At this time we are going to move forward with other applicants for this role …"
+   }
   },
   {
    "id": "sambanova",
