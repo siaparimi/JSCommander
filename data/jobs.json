@@ -1,6 +1,6 @@
 {
- "version": "9688b8ba5dad1b13",
- "updatedAt": "2026-12-17T14:19:06.833557+00:00",
+ "version": "55f7ccc6692f20a7",
+ "updatedAt": "2026-12-17T14:41:59.463951+00:00",
  "jobs": [
   {
    "id": "disc-camunda-senior-manager-qa-engineering",
@@ -7288,6 +7288,94 @@
    "resumeFile": "",
    "fitment": 70,
    "notes": "DISCOVERED (not applied). CONDITIONAL probe-only, Discovered lane, applications stopped. Aggregator copy only (SNPro.jobs, posted 2026-12-16); official FDM posting/liveness, salary source (employer-stated vs board estimate), German-language need, and permit/B2B-from-NL/relocation terms all unconfirmed. Heilbronn hybrid permanent pattern. ServiceNow ATF depth is a gap; enterprise QA/UAT/release governance transfers. Probe all gates before manual apply."
+  },
+  {
+   "id": "disc-sopra-steria-belgium-test-coordinator-test-manager",
+   "company": "Sopra Steria Belgium",
+   "title": "Test Coordinator / Test Manager",
+   "location": "Machelen, Belgium (on-site/hybrid not stated)",
+   "region": "EU",
+   "salary": "Not disclosed (employee package: company car/mobility, insurance, meal vouchers)",
+   "salaryNum": 0,
+   "lane": "Discovered",
+   "tier": "Good Fit",
+   "chance": 15,
+   "engagement": "Manual apply by Suresh — verify eligibility/terms first; no application sent by Atlas (applications stopped 2026-12-17)",
+   "skills": [
+    "test strategy",
+    "risk-based testing",
+    "defect management",
+    "release readiness",
+    "AI agents in test planning/design/reporting",
+    "regulated/financial clients",
+    "stakeholder management"
+   ],
+   "date": "17 Dec 2026",
+   "source": "https://careers.soprasteria.be/job/test-coordinator-test-manager-in-machelen-belgium-jid-10837",
+   "next": "Probe gates in notes (salary/location basis/permit-or-B2B/liveness), then manual apply only if cleared",
+   "prep": [],
+   "resume": "",
+   "resumeFile": "",
+   "fitment": 80,
+   "notes": "DISCOVERED (not applied). CONDITIONAL. Verified live on official careers page, published 2026-12-16. Strong domain fit: Belgian public services/financial/regulated clients + explicit AI-agent use in testing matches PostNL AI evaluation + banking evidence. Probes before any application (applications currently stopped): salary >=EUR80k, B2B contractor from NL vs Belgian employment/permit, Dutch/French language requirement (none stated in posting), on-site frequency in Machelen."
+  },
+  {
+   "id": "disc-capgemini-sogeti-belgium-quality-test-manager",
+   "company": "Capgemini (Sogeti Belgium)",
+   "title": "Quality & Test Manager",
+   "location": "Diegem, Belgium",
+   "region": "EU",
+   "salary": "Not disclosed",
+   "salaryNum": 0,
+   "lane": "Discovered",
+   "tier": "Worth a Look",
+   "chance": 15,
+   "engagement": "Manual apply by Suresh — verify eligibility/terms first; no application sent by Atlas (applications stopped 2026-12-17)",
+   "skills": [
+    "quality engineering",
+    "test management",
+    "test planning",
+    "digital assurance",
+    "people management",
+    "client interface"
+   ],
+   "date": "17 Dec 2026",
+   "source": "https://careers.capgemini.com/job/Diegem-Quality-&-Test-Manager/1466369633",
+   "next": "Probe gates in notes (salary/location basis/permit-or-B2B/liveness), then manual apply only if cleared",
+   "prep": [],
+   "resume": "",
+   "resumeFile": "",
+   "fitment": 76,
+   "notes": "DISCOVERED (not applied). CONDITIONAL. Verified live on official Capgemini careers page; aggregator dates it 15 Dec 2026 and flags 'known to sponsor' (estimate only). Quality Manager/Architect grade, 3+ yrs as Quality Lead. Probes: salary >=EUR80k; language - sibling Sogeti Belgium roles (Test Manager, Test Automation Lead/Architect) require fluent Dutch or French, this posting states none, must confirm English-only possible; B2B vs Belgian employment/permit."
+  },
+  {
+   "id": "disc-whitetech-head-of-qa",
+   "company": "WhiteTech",
+   "title": "Head of QA",
+   "location": "Fully remote, Europe/EEA incl. Netherlands (CET)",
+   "region": "EU",
+   "salary": "Not disclosed ('competitive compensation package')",
+   "salaryNum": 0,
+   "lane": "Discovered",
+   "tier": "Good Fit",
+   "chance": 15,
+   "engagement": "Manual apply by Suresh — verify eligibility/terms first; no application sent by Atlas (applications stopped 2026-12-17)",
+   "skills": [
+    "QA strategy",
+    "team leadership (20 engineers, 6 tech leads)",
+    "payments/EMI/PSP/open banking",
+    "automated + manual testing",
+    "Agile/Scrum",
+    "QA metrics"
+   ],
+   "date": "17 Dec 2026",
+   "source": "https://workpivot.online/remote-jobs/head-of-qa-2",
+   "next": "Probe gates in notes (salary/location basis/permit-or-B2B/liveness), then manual apply only if cleared",
+   "prep": [],
+   "resume": "",
+   "resumeFile": "",
+   "fitment": 80,
+   "notes": "DISCOVERED (not applied). CONDITIONAL - VERIFY FIRST. Fintech white-label SaaS for EMI/PSP/e-commerce/open banking; remote-first across EEA so NL-based B2B plausible; banking/payments domain evidence strong. Caveats: no official careers page found - aggregator republication dated 2026-12-08 of a posting first seen Sep 2025, so liveness is unconfirmed; salary undisclosed and must clear EUR80k; confirm B2B contracting from NL."
   }
  ],
  "resumeFiles": {
