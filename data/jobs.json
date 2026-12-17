@@ -1,7 +1,32 @@
 {
- "version": "3080da88128cc133",
- "updatedAt": "2026-12-17T21:59:24.247885+00:00",
+ "version": "39e0f4ebbc9a4cca",
+ "updatedAt": "2026-12-17T23:20:56.795729+00:00",
  "jobs": [
+  {
+   "id": "claritev-senior-ai-agent-quality-engineer",
+   "company": "Claritev",
+   "title": "Senior AI Agent Quality Engineer",
+   "location": "Not stated in rejection email",
+   "region": "Unknown",
+   "salary": "Undisclosed",
+   "salaryNum": 0,
+   "lane": "Rejected",
+   "tier": "Good Fit",
+   "chance": 0,
+   "fitment": 0,
+   "engagement": "Rejected \u2014 no follow-up (applications stopped)",
+   "skills": [
+    "AI agent quality",
+    "LLM evaluation"
+   ],
+   "date": "17 Dec 2026",
+   "source": "Rejection email 2026-12-17 23:04 CET, Claritev Recruiting <noreply@claritev.com>, subject \"Claritev Employment Update\", message ID 1a286092fa33ed05 (reachparimi@gmail.com)",
+   "next": "Rejected \u2014 email evidence on card; no reply/re-application",
+   "prep": [],
+   "resume": "",
+   "resumeFile": "",
+   "notes": "REJECTED 2026-12-17: \"Thank you for taking the time to apply for the position of Senior AI Agent Quality Engineer.\" \"However, although your work history was impressive, we will be pursuing other applicants who are a closer match to our current needs.\" No prior dashboard card existed; recorded directly in Rejected per email evidence."
+  },
   {
    "id": "disc-camunda-senior-manager-qa-engineering",
    "company": "Camunda",
