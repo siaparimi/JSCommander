@@ -3971,7 +3971,7 @@
    "region": "EU",
    "salary": "Undisclosed staff + equity",
    "salaryNum": 140,
-   "lane": "Applied",
+   "lane": "Rejected",
    "tier": "Perfect Fit",
    "chance": 60,
    "engagement": "B2B contractor",
@@ -3981,11 +3981,12 @@
    ],
    "date": "14 Dec 2026",
    "source": "Ashby",
-   "next": "Follow up in 5 days",
+   "next": "Rejected — email evidence on card; no follow-up (applications stopped)",
    "prep": [
     "Golden-set and rubric design"
    ],
-   "resume": "Tailored CV — PostNL title aligned to “Senior/Staff AI Engineer, Quality & Evals”. JD keywords mirrored only where genuinely held: Playwright/TypeScript/Python, LLM-as-judge & RAG evaluation (DeepEval, Arize Phoenix), agentic test generation, CI/CD quality gates, release governance. Evidence: Canon regression 12→3 days, +45% coverage, 26 months no critical incident; Pfizer validation 3 days→<4h; Dolby triage −40%. Gaps flagged, nothing invented."
+   "resume": "Tailored CV — PostNL title aligned to “Senior/Staff AI Engineer, Quality & Evals”. JD keywords mirrored only where genuinely held: Playwright/TypeScript/Python, LLM-as-judge & RAG evaluation (DeepEval, Arize Phoenix), agentic test generation, CI/CD quality gates, release governance. Evidence: Canon regression 12→3 days, +45% coverage, 26 months no critical incident; Pfizer validation 3 days→<4h; Dolby triage −40%. Gaps flagged, nothing invented.",
+   "notes": "REJECTED 2026-12-17: rejection email 2026-12-17 22:02 CET from Cortea Hiring Team <no-reply@ashbyhq.com>, subject \"Re: Your Application at Cortea AI\", body \"there isn't an ideal fit at this time, and we will not be moving forward with your candidacy\", message ID 1a285d07d849b218."
   },
   {
    "id": "whisk",
