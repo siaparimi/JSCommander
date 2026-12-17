@@ -1,6 +1,6 @@
 {
- "version": "fd30c0340a0304b2",
- "updatedAt": "2026-12-17T16:39:40.896684+00:00",
+ "version": "b632ac2dc075ab96",
+ "updatedAt": "2026-12-17T18:19:48.908659+00:00",
  "jobs": [
   {
    "id": "disc-camunda-senior-manager-qa-engineering",
@@ -3577,7 +3577,7 @@
    ],
    "date": "14 Dec 2026",
    "source": "Ashby → Clera email 14 Dec 19:22 CET",
-   "next": "Preferences sent to Daniel at Clera for other/non-public roles 14 Dec",
+   "next": "Clera recruiter follow-up 17 Dec (Gabriel Sivira): asks about corrected CV + missing profile/dashboard before evaluation — reply decision pending, none sent (applications stopped)",
    "prep": [
     "DeepEval faithfulness/relevance design",
     "Adversarial guardrail regression",
@@ -3591,7 +3591,8 @@
     "date": "14 Dec 2026, 19:22 CET",
     "subject": "Update on your application through Clera",
     "body": "Hey Suresh, We finished reviewing you for Research Engineer, AI Evals at Stealth Consumer Apps Startup. We don't think it's the right match at this time, so we won't pitch you there unfortunately. But this doesn't mean we can't help you. We work with hundreds of startups, and many roles we have access to aren't even public. If you want, tell us what you're looking for (salary range, remote or in person, your relocation preferences) and we can reach back out when we find something fitting."
-   }
+   },
+   "notes": "17 Dec 2026 17:53 CET Gabriel Sivira <gabriel@getclera.com>: noticed corrected-CV message for Research Engineer, AI Evals, asks what happened and whether account was deleted before he runs any evaluation. No lane move (not interview/shortlist evidence); no reply sent."
   },
   {
    "id": "offerup",
