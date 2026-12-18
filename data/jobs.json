@@ -4044,7 +4044,7 @@
     "Golden-set and rubric design"
    ],
    "resume": "Tailored CV — PostNL title aligned to “Senior/Staff AI Engineer, Quality & Evals”. JD keywords mirrored only where genuinely held: Playwright/TypeScript/Python, LLM-as-judge & RAG evaluation (DeepEval, Arize Phoenix), agentic test generation, CI/CD quality gates, release governance. Evidence: Canon regression 12→3 days, +45% coverage, 26 months no critical incident; Pfizer validation 3 days→<4h; Dolby triage −40%. Gaps flagged, nothing invented.",
-   "notes": "REJECTED 2026-12-17: rejection email 2026-12-17 22:02 CET from Cortea Hiring Team <no-reply@ashbyhq.com>, subject \"Re: Your Application at Cortea AI\", body \"there isn't an ideal fit at this time, and we will not be moving forward with your candidacy\", message ID 1a285d07d849b218."
+   "notes": "REJECTED 2026-12-17: rejection email 2026-12-17 22:02 CET from Cortea Hiring Team <no-reply@ashbyhq.com>, subject \"Re: Your Application at Cortea AI\", body \"there isn't an ideal fit at this time, and we will not be moving forward with your candidacy\", message ID 1a285d07d849b218. Second rejection email 2026-12-18 00:20 CET (Cortea Hiring Team <no-reply@ashbyhq.com>, Senior/Staff AI Engineer, Evals & Quality, message ID 1a2864ee24a034f8) — same outcome, already Rejected."
   },
   {
    "id": "whisk",
@@ -5042,7 +5042,7 @@
    "region": "USA",
    "salary": "$147.5–232.2k",
    "salaryNum": 232,
-   "lane": "Applied",
+   "lane": "Rejected",
    "tier": "Good Fit",
    "chance": 55,
    "engagement": "B2B contractor",
@@ -5053,11 +5053,19 @@
    ],
    "date": "14 Dec 2026",
    "source": "Ashby",
-   "next": "Follow up in 5 days",
+   "next": "Rejected — email evidence on card; no follow-up (applications stopped)",
    "prep": [
     "Tailored evidence mapping"
    ],
-   "resume": "Tailored CV — PostNL title aligned to “Software Engineer, AI Evaluation”. JD keywords mirrored only where genuinely held: Playwright/TypeScript/Python, LLM-as-judge & RAG evaluation (DeepEval, Arize Phoenix), agentic test generation, CI/CD quality gates, release governance. Evidence: Canon regression 12→3 days, +45% coverage, 26 months no critical incident; Pfizer validation 3 days→<4h; Dolby triage −40%. Gaps flagged, nothing invented."
+   "resume": "Tailored CV — PostNL title aligned to “Software Engineer, AI Evaluation”. JD keywords mirrored only where genuinely held: Playwright/TypeScript/Python, LLM-as-judge & RAG evaluation (DeepEval, Arize Phoenix), agentic test generation, CI/CD quality gates, release governance. Evidence: Canon regression 12→3 days, +45% coverage, 26 months no critical incident; Pfizer validation 3 days→<4h; Dolby triage −40%. Gaps flagged, nothing invented.",
+   "evidence": {
+    "kind": "Rejected",
+    "from": "no-reply@ashbyhq.com",
+    "date": "2026-12-18 01:25 CET",
+    "subject": "Thank you from Nuna",
+    "body": "Thank you for your interest in Nuna, as well as the time and effort you put into applying for the Software Engineer, AI Evaluation role. At this time, we have decided not to move forward for this position, but we will keep your information on hand for opportunities as our needs change and teams scale. [Message ID 1a2868a1fa9f4748]"
+   },
+   "notes": "REJECTED 2026-12-18 01:25 CET: Nuna Hiring Team <no-reply@ashbyhq.com>, message ID 1a2868a1fa9f4748."
   },
   {
    "id": "idme",
@@ -5810,7 +5818,7 @@
    "region": "USA",
    "salary": "$95–105k",
    "salaryNum": 105,
-   "lane": "Applied",
+   "lane": "Interview Scheduled",
    "tier": "Good Fit",
    "chance": 32,
    "fitment": 72,
@@ -5822,9 +5830,17 @@
    ],
    "date": "16 Dec 2026",
    "source": "Reconstructed 16 Dec audit from hourly run logs (card was jobs.json-only, lost on export — restored); exact CV Suresh-Parimi-CV-Fundingo.pdf. AUDIT 16 Dec: submitted CV footer leaked target company (Suresh Parimi | Suresh Parimi | Company — Title); exact PDF preserved, corrected copy in hidden_files/audit-fix-2026-12-16/corrected-cvs/ for correction-note reapply/follow-up, do not duplicate-submit blindly.",
-   "next": "Follow up 21 Dec",
+   "next": "AI screening interview invited 18 Dec 00:00 CET — awaiting Suresh to start (link in original email, not clicked; applications stopped). Analyst-level title — Suresh to decide whether to proceed.",
    "prep": [],
-   "resume": "Tailored CV — PostNL title aligned to “Salesforce Delivery QA Analyst”. JD keywords mirrored only where genuinely held: Playwright/TypeScript/Python, LLM-as-judge & RAG evaluation (DeepEval, Arize Phoenix), agentic test generation, CI/CD quality gates, release governance. Evidence: Canon regression 12→3 days, +45% coverage, 26 months no critical incident; Pfizer validation 3 days→<4h; Dolby triage −40%. Gaps flagged, nothing invented."
+   "resume": "Tailored CV — PostNL title aligned to “Salesforce Delivery QA Analyst”. JD keywords mirrored only where genuinely held: Playwright/TypeScript/Python, LLM-as-judge & RAG evaluation (DeepEval, Arize Phoenix), agentic test generation, CI/CD quality gates, release governance. Evidence: Canon regression 12→3 days, +45% coverage, 26 months no critical incident; Pfizer validation 3 days→<4h; Dolby triage −40%. Gaps flagged, nothing invented.",
+   "evidence": {
+    "kind": "Interview Scheduled",
+    "from": "hr@fundingo.com",
+    "date": "2026-12-18 00:00 CET",
+    "subject": "Interview for Salesforce Delivery QA Analyst at Fundingo",
+    "body": "Thanks for applying to the Salesforce Delivery QA Analyst opening at Fundingo! We're thrilled to have you join us for the first step of our hiring process. To keep things simple and fair, we use AI to guide our initial screening interviews. But don't worry -- clicking below won't start your interview right away. First, you'll enter a prep area… There's no rush -- you can exit and come back anytime before starting. [Screening link in original email, message ID 1a2863ccbcfbf0bd — not clicked]"
+   },
+   "notes": "AI-SCREENING INVITE 2026-12-18 00:00 CET from FUNDINGO HR <hr@fundingo.com>, message ID 1a2863ccbcfbf0bd; no deadline stated; link not clicked, interview not started (applications stopped, Suresh decision)."
   },
   {
    "id": "makai-labs",
