@@ -1,6 +1,6 @@
 {
- "version": "99e7f8ab8e6e6d37",
- "updatedAt": "2026-12-18T10:44:12.666230+00:00",
+ "version": "2871f9e738eb487d",
+ "updatedAt": "2026-12-18T12:42:22.958311+00:00",
  "jobs": [
   {
    "id": "claritev-senior-ai-agent-quality-engineer",
@@ -7540,6 +7540,36 @@
    "fitment": 85,
    "notes": "DISCOVERED (not applied). CONDITIONAL — verified live on official careers page, published 2026-12-16. Domain: payments/banking foregrounding (J.P. Morgan Calypso FX/derivatives, SWIFT settlement/reconciliation) + PostNL AI evaluation for AI-testing. Probes before any apply (applications stopped): base ≥€80k/€90k+; B2B-from-NL vs Paris/Vilnius employment + work-permit/relocation for non-EU national; 'Contract' employment type meaning; French requirement in practice (none stated, posting in English); Paris vs Vilnius base and on-site days (Vilnius band may sit below floor). Recruiter verified in posting: Charlène (surname not stated in posting; Talent Acquisition) — https://careers.market-pay.com/jobs/8898310-head-of-quality \"15-minute introductory call with Charlène (Talent Acquisition)\"",
    "recruiter": "Charlène (surname not stated in posting; Talent Acquisition)"
+  },
+  {
+   "id": "disc-ey-ireland-qe-lead",
+   "company": "EY Ireland",
+   "title": "FS Technology Consulting - Quality Engineering Lead - Manager/Senior Manager",
+   "location": "Dublin, Ireland (hybrid, full-time permanent; relocation required)",
+   "region": "EU",
+   "salary": "Undisclosed — 'competitive remuneration package'; Dublin Manager/Senior Manager band plausibly €90k+ (market context only, unproven — confirm before applying)",
+   "salaryNum": 0,
+   "lane": "Discovered",
+   "tier": "Strong Match",
+   "chance": 20,
+   "fitment": 84,
+   "engagement": "Manual apply by Suresh — verify salary/official posting first; no application sent by Atlas (applications stopped 2026-12-17)",
+   "skills": [
+    "Financial services QE leadership",
+    "AI-enabled QE / LLM evaluation / agentic testing",
+    "Playwright, Cypress, Selenium",
+    "Azure DevOps / CI-CD",
+    "Banking domain: FX, SWIFT settlement, reconciliation"
+   ],
+   "date": "18 Dec 2026",
+   "source": "https://workfinder.ie/technology-consulting/2026-12-anonymous_i50463815",
+   "next": "Confirm salary band + official EY posting (requisition 1760139) and relocation/sponsorship terms, then manual apply only if cleared; CV eligibility line is EU B2B — adjust if applying as Dublin permanent",
+   "prep": [],
+   "resume": "Suresh-Parimi-CV-disc-ey-ireland-qe-lead.pdf",
+   "resumeFile": "Suresh-Parimi-CV-disc-ey-ireland-qe-lead.pdf",
+   "recruiter": "not publicly shown",
+   "recruiterEmail": "not publicly shown",
+   "notes": "DISCOVERED (not applied) 18 Dec 2026 hourly copilot. Mirror opened live, published 2026-12-13. Verbatim: 'Available for Work Visa Sponsorship: YES'; 'Location: Dublin'; 'Hybrid Working'; 'build and lead a next-generation Quality Engineering capability'; 'agent-assisted exploratory testing'; 'LLM evaluation / agentic testing'. Domain: banking/financial services (J.P. Morgan Calypso FX/derivatives, SWIFT settlement/reconciliation) + SaaS/AI (PostNL multi-agent/RAG/LLM-as-judge). Fitment 84%; gaps: pre-sales/RFP ownership, penetration/vulnerability testing. Salary undisclosed FLAGGED. Distinct from EY Ireland Test Lead card (subordinate role). Recruiter name/email: not publicly shown — never guessed, not contacted."
   }
  ],
  "resumeFiles": {
@@ -8867,6 +8897,11 @@
    "name": "Suresh-Parimi-CV-disc-marketpay-head-of-quality.pdf",
    "label": "Tailored master-format CV ready 18 Dec 2026 — not submitted",
    "file": "/resumes/Suresh-Parimi-CV-disc-marketpay-head-of-quality.pdf"
+  },
+  "disc-ey-ireland-qe-lead": {
+   "name": "Suresh-Parimi-CV-disc-ey-ireland-qe-lead.pdf",
+   "label": "Tailored master-format CV ready 18 Dec 2026 — not submitted",
+   "file": "/resumes/Suresh-Parimi-CV-disc-ey-ireland-qe-lead.pdf"
   }
  },
  "interviews": [],
