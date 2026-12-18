@@ -1,6 +1,6 @@
 {
- "version": "2871f9e738eb487d",
- "updatedAt": "2026-12-18T12:42:22.958311+00:00",
+ "version": "a27e07f173d24746",
+ "updatedAt": "2026-12-18T17:45:10.227379+00:00",
  "jobs": [
   {
    "id": "claritev-senior-ai-agent-quality-engineer",
@@ -990,9 +990,9 @@
    "region": "USA",
    "salary": "$130-140k",
    "salaryNum": 140,
-   "lane": "Applied",
+   "lane": "Rejected",
    "tier": "Good Fit",
-   "chance": 32,
+   "chance": 0,
    "fitment": 85,
    "engagement": "B2B contractor remote from NL — no sponsorship requested",
    "skills": [
@@ -1002,12 +1002,19 @@
     "Health platform"
    ],
    "date": "16 Dec 2026",
-   "source": "Nationwide sweep 16 Dec 10:37 run → Greenhouse 6210270004 submitted, confirmation Thank you for applying. Your application has been received.; sponsorship No, sensor QA No, Menlo Park final Yes, timezone EST forced (CET noted in cover), exact CV Suresh-Parimi-CV-TwinHealth.pdf",
-   "next": "Follow up 21 Dec",
+   "source": "Nationwide sweep 16 Dec 10:37 run → Greenhouse 6210270004 submitted, confirmation Thank you for applying. Your application has been received.; sponsorship No, sensor QA No, Menlo Park final Yes, timezone EST forced (CET noted in cover), exact CV Suresh-Parimi-CV-TwinHealth.pdf | Rejection email 18 Dec 2026, 17:00 CET, no-reply@us.greenhouse-mail.io, subject \"Important information about your application to Twin Health\", message ID 1a289e21fbfa2b2d (sureshparimi48@gmail.com, body read 18 Dec 18:37 run)",
+   "next": "Rejected — original email evidence on card; no reply/re-application",
    "prep": [
     "Sensor/clinical QA basics"
    ],
-   "resume": "Tailored CV — PostNL title aligned to “Lead QA Engineer”. JD keywords mirrored only where genuinely held: Playwright/TypeScript/Python, LLM-as-judge & RAG evaluation (DeepEval, Arize Phoenix), agentic test generation, CI/CD quality gates, release governance. Evidence: Canon regression 12→3 days, +45% coverage, 26 months no critical incident; Pfizer validation 3 days→<4h; Dolby triage −40%. Gaps flagged, nothing invented."
+   "resume": "Tailored CV — PostNL title aligned to “Lead QA Engineer”. JD keywords mirrored only where genuinely held: Playwright/TypeScript/Python, LLM-as-judge & RAG evaluation (DeepEval, Arize Phoenix), agentic test generation, CI/CD quality gates, release governance. Evidence: Canon regression 12→3 days, +45% coverage, 26 months no critical incident; Pfizer validation 3 days→<4h; Dolby triage −40%. Gaps flagged, nothing invented.",
+   "evidence": {
+    "kind": "Rejected",
+    "from": "no-reply@us.greenhouse-mail.io",
+    "date": "18 Dec 2026, 17:00 CET",
+    "subject": "Important information about your application to Twin Health",
+    "body": "After reviewing your application and the qualifications of other candidates, we regret to inform you that we have decided not to move forward with your application at this time."
+   }
   },
   {
    "id": "altruist",
@@ -5186,9 +5193,9 @@
    "region": "USA",
    "salary": "$155–206k",
    "salaryNum": 206,
-   "lane": "Applied",
+   "lane": "Rejected",
    "tier": "Good Fit",
-   "chance": 55,
+   "chance": 0,
    "engagement": "B2B contractor",
    "skills": [
     "Playwright",
@@ -5196,12 +5203,19 @@
     "CI/CD"
    ],
    "date": "14 Dec 2026",
-   "source": "Greenhouse",
-   "next": "Follow up in 5 days",
+   "source": "Greenhouse | Rejection email 18 Dec 2026, 17:15 CET, no-reply@taskrabbit.com, subject \"Your Taskrabbit Application | Suresh Parimi\", message ID 1a289efa0cb28535 (sureshparimi48@gmail.com, body read 18 Dec 18:37 run)",
+   "next": "Rejected — original email evidence on card; no reply/re-application",
    "prep": [
     "Tailored evidence mapping"
    ],
-   "resume": "Tailored CV — PostNL title aligned to “Manager, Test Automation Engineering”. JD keywords mirrored only where genuinely held: Playwright/TypeScript/Python, LLM-as-judge & RAG evaluation (DeepEval, Arize Phoenix), agentic test generation, CI/CD quality gates, release governance. Evidence: Canon regression 12→3 days, +45% coverage, 26 months no critical incident; Pfizer validation 3 days→<4h; Dolby triage −40%. Gaps flagged, nothing invented."
+   "resume": "Tailored CV — PostNL title aligned to “Manager, Test Automation Engineering”. JD keywords mirrored only where genuinely held: Playwright/TypeScript/Python, LLM-as-judge & RAG evaluation (DeepEval, Arize Phoenix), agentic test generation, CI/CD quality gates, release governance. Evidence: Canon regression 12→3 days, +45% coverage, 26 months no critical incident; Pfizer validation 3 days→<4h; Dolby triage −40%. Gaps flagged, nothing invented.",
+   "evidence": {
+    "kind": "Rejected",
+    "from": "no-reply@taskrabbit.com",
+    "date": "18 Dec 2026, 17:15 CET",
+    "subject": "Your Taskrabbit Application | Suresh Parimi",
+    "body": "After careful consideration, we have decided to move forward with other candidates at this time."
+   }
   },
   {
    "id": "hhaexchange",
@@ -6332,9 +6346,9 @@
    "region": "EU",
    "salary": "€13,000/month entered (=€650/day B2B)",
    "salaryNum": 143,
-   "lane": "Applied",
+   "lane": "Rejected",
    "tier": "Good Fit",
-   "chance": 32,
+   "chance": 0,
    "fitment": 88,
    "engagement": "B2B contractor remote from NL — no sponsorship requested",
    "skills": [
@@ -6343,10 +6357,17 @@
     "AI evaluation"
    ],
    "date": "16 Dec 2026",
-   "source": "Reconstructed 16 Dec audit from hourly run logs (card was jobs.json-only, lost on export — restored); exact CV Suresh-Parimi-CV-Proxify.pdf.",
-   "next": "Applied 16 Dec 2026 via Proxify talent portal — confirmation: profile submitted. Follow up ~20 Dec.",
+   "source": "Reconstructed 16 Dec audit from hourly run logs (card was jobs.json-only, lost on export — restored); exact CV Suresh-Parimi-CV-Proxify.pdf. | Rejection email 18 Dec 2026, 16:49 CET, apply@proxify.io, subject \"Thanks for applying to join Proxify\", message ID 1a289d7bae317b39 (sureshparimi48@gmail.com, body read 18 Dec 18:37 run)",
+   "next": "Rejected — original email evidence on card; no reply/re-application",
    "prep": [],
-   "resume": "Tailored CV — PostNL title aligned to “Senior QA Automation Engineer”. JD keywords mirrored only where genuinely held: Playwright/TypeScript/Python, LLM-as-judge & RAG evaluation (DeepEval, Arize Phoenix), agentic test generation, CI/CD quality gates, release governance. Evidence: Canon regression 12→3 days, +45% coverage, 26 months no critical incident; Pfizer validation 3 days→<4h; Dolby triage −40%. Gaps flagged, nothing invented."
+   "resume": "Tailored CV — PostNL title aligned to “Senior QA Automation Engineer”. JD keywords mirrored only where genuinely held: Playwright/TypeScript/Python, LLM-as-judge & RAG evaluation (DeepEval, Arize Phoenix), agentic test generation, CI/CD quality gates, release governance. Evidence: Canon regression 12→3 days, +45% coverage, 26 months no critical incident; Pfizer validation 3 days→<4h; Dolby triage −40%. Gaps flagged, nothing invented.",
+   "evidence": {
+    "kind": "Rejected",
+    "from": "apply@proxify.io",
+    "date": "18 Dec 2026, 16:49 CET",
+    "subject": "Thanks for applying to join Proxify",
+    "body": "Unfortunately, we're unable to progress your application at this time. We encourage you to apply again after 6 months, as our clients' needs are constantly changing."
+   }
   },
   {
    "id": "yonderland",
@@ -7193,9 +7214,9 @@
    "region": "USA",
    "salary": "$350,040-$726,960 TTC",
    "salaryNum": 727,
-   "lane": "Applied",
+   "lane": "Rejected",
    "tier": "Good Fit",
-   "chance": 25,
+   "chance": 0,
    "engagement": "B2B contractor remote from Amsterdam, no sponsorship",
    "skills": [
     "Data resilience",
@@ -7205,8 +7226,8 @@
     "CI/CD"
    ],
    "date": "16 Dec 2026",
-   "source": "https://job-boards.eu.greenhouse.io/veeamsoftware/jobs/5005567101",
-   "next": "Await Veeam reply; confirm B2B-from-NL (San Jose 3d/wk answered No)",
+   "source": "https://job-boards.eu.greenhouse.io/veeamsoftware/jobs/5005567101 | Rejection email 18 Dec 2026, 18:30 CET, no-reply@jobs.veeam.com, subject \"Thank you for your interest in Veeam Software\", message ID 1a28a3423f44c369 (sureshparimi48@gmail.com, body read 18 Dec 18:37 run)",
+   "next": "Rejected — original email evidence on card; no reply/re-application",
    "prep": [
     "Data resilience domain",
     "AI-first quality strategy"
@@ -7214,7 +7235,14 @@
    "resume": "Suresh-Parimi-CV-Veeam.pdf",
    "resumeFile": "Suresh-Parimi-CV-Veeam.pdf",
    "fitment": 82,
-   "notes": "Submitted 2026-12-16 Greenhouse exact CV, confirmation 'Thank you for applying to Veeam! We've received your application'. B2B-from-Amsterdam, not US-employee-authorised, no sponsorship, $350k+ TTC B2B, domain+last-4-projects tailoring, no Veeam/backup claim."
+   "notes": "Submitted 2026-12-16 Greenhouse exact CV, confirmation 'Thank you for applying to Veeam! We've received your application'. B2B-from-Amsterdam, not US-employee-authorised, no sponsorship, $350k+ TTC B2B, domain+last-4-projects tailoring, no Veeam/backup claim.",
+   "evidence": {
+    "kind": "Rejected",
+    "from": "no-reply@jobs.veeam.com",
+    "date": "18 Dec 2026, 18:30 CET",
+    "subject": "Thank you for your interest in Veeam Software",
+    "body": "After careful consideration, we've decided to move forward with other candidates whose qualifications more closely align with our current criteria at this time."
+   }
   },
   {
    "id": "ing-interview-2026-12-24",
@@ -7627,6 +7655,35 @@
     "subject": "Buckhill Application Feedback - Senior QA Engineer",
     "body": "Thank you for your interest in joining Buckhill and taking the time to apply for the Senior QA Engineer role. After careful consideration, we regret to inform you that we will not be moving forward with your application at this time. — Buckhill People & Culture Team"
    }
+  },
+  {
+   "id": "disc-wolters-kluwer-lead-legal-ai-quality",
+   "company": "Wolters Kluwer",
+   "title": "Lead Legal AI Quality and Safety Engineer (m/f/d)",
+   "location": "Alphen aan den Rijn, Netherlands (alternatives: Mechelen BE, Gdańsk PL, Cologne DE, Milan IT) — hybrid",
+   "region": "EU",
+   "salary": "Undisclosed — exceptional-fit flag; confirm ≥€80k before manual application",
+   "salaryNum": 0,
+   "lane": "Discovered",
+   "tier": "Good Fit",
+   "chance": 20,
+   "engagement": "Manual apply by Suresh only — permanent contract, NL base option; HSM sponsorship NOT stated, confirm HSM + salary first; no application sent by Atlas",
+   "skills": [
+    "Legal/regulatory AI evaluation",
+    "Benchmark & golden-answer design",
+    "Dataset governance / expert review",
+    "LLM-as-judge / RAG evaluation",
+    "DeepEval / Arize Phoenix"
+   ],
+   "date": "18 Dec 2026",
+   "source": "https://www.linkedin.com/jobs/view/lead-legal-ai-quality-and-safety-engineer-m-f-d-at-wolters-kluwer-4500172130",
+   "next": "Manual decision: confirm salary ≥€80k and HSM route with recruiter before applying; tailored CV attached, not submitted",
+   "prep": [],
+   "resume": "Suresh-Parimi-CV-disc-wolters-kluwer-lead-legal-ai-quality.pdf",
+   "resumeFile": "Suresh-Parimi-CV-disc-wolters-kluwer-lead-legal-ai-quality.pdf",
+   "fitment": 74,
+   "notes": "Discovered 18 Dec 18:37 run, posted 2026-12-11, fresh. Verbatim: \"you will develop evaluation methods at divisional level within Wolters Kluwer Legal & Regulatory and own a legal AI benchmark\"; \"The position may be based in Alphen aan den Rijn, the Netherlands\"; \"Strong understanding of evaluation methodology, including representative task design, dataset governance, scoring, reproducibility and expert review\"; \"Permanent employment contract from day one\". Salary undisclosed (exceptional-fit flag), HSM/visa not stated — unverified. Legal-domain gap: no direct legal-research evidence; adjacent regulated evidence Pfizer/banking. Second same-title assurance variant (4500151942) deduped. Recruiter email not publicly shown — never guessed, not contacted.",
+   "recruiter": "Michele Kenmogne (Senior Recruiter, Talent Acquisition Manager) — email not publicly shown"
   }
  ],
  "resumeFiles": {
@@ -8959,6 +9016,11 @@
    "name": "Suresh-Parimi-CV-disc-ey-ireland-qe-lead.pdf",
    "label": "Tailored master-format CV ready 18 Dec 2026 — not submitted",
    "file": "/resumes/Suresh-Parimi-CV-disc-ey-ireland-qe-lead.pdf"
+  },
+  "disc-wolters-kluwer-lead-legal-ai-quality": {
+   "name": "Suresh-Parimi-CV-disc-wolters-kluwer-lead-legal-ai-quality.pdf",
+   "label": "Tailored master-format CV ready 18 Dec 2026 — not submitted",
+   "file": "/resumes/Suresh-Parimi-CV-disc-wolters-kluwer-lead-legal-ai-quality.pdf"
   }
  },
  "interviews": [],
