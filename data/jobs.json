@@ -1,6 +1,6 @@
 {
- "version": "a27e07f173d24746",
- "updatedAt": "2026-12-18T17:45:10.227379+00:00",
+ "version": "57fe414642258e01",
+ "updatedAt": "2026-12-18T18:50:19.202334+00:00",
  "jobs": [
   {
    "id": "claritev-senior-ai-agent-quality-engineer",
@@ -657,13 +657,13 @@
    ],
    "date": "17 Dec 2026",
    "source": "https://job-boards.eu.greenhouse.io/justmarkets/jobs/5081237101",
-   "next": "Manual: open source link, verify live/salary/eligibility, apply with own tailored resume",
+   "next": "Manual decision: confirm salary >=EUR80k and NL B2B eligibility before applying; tailored CV attached, not submitted",
    "prep": [],
    "resume": "Suresh-Parimi-CV-disc-justmarkets.pdf",
    "resumeFile": "Suresh-Parimi-CV-disc-justmarkets.pdf",
    "fitment": 80,
-   "notes": "DISCOVERED (not applied). Gate: Ukraine PE benefits, no NL B2B wording, no salary. Manual check only.",
-   "recruiter": "Not identified yet"
+   "notes": "DISCOVERED (not applied) 17 Dec; re-verified 18 Dec 19:37 run — employer page live, Europe full-time, \"Opportunity to work remotely\", posted 2026-12-16. Verbatim: \"Lead the Quality Engineering tribe (around 15-20 QA specialists)\"; \"Launch AI-agent pilots on 1-2 products from month 2... establish rules for validating AI outputs\". Salary undisclosed (exceptional-fit flag, fit 80%); confirm >=EUR80k first. Eligibility: B2B-from-NL not stated; aggregator mentions Ukrainian private-entrepreneur tax support — confirm NL residence/B2B eligibility. Recruiter name/email not publicly shown — never guessed, not contacted. Tailored CV attached; no application sent.",
+   "recruiter": "not publicly shown"
   },
   {
    "id": "disc-fp-markets",
@@ -5215,7 +5215,8 @@
     "date": "18 Dec 2026, 17:15 CET",
     "subject": "Your Taskrabbit Application | Suresh Parimi",
     "body": "After careful consideration, we have decided to move forward with other candidates at this time."
-   }
+   },
+   "notes": "Second rejection notice 18 Dec 19:15 CET from no-reply@taskrabbit.com (snippet: \"Unfortunately we will be moving forward with...\"); full body unread — Gmail rate limit hit, no retry. Lane unchanged (already Rejected)."
   },
   {
    "id": "hhaexchange",
