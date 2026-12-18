@@ -1146,9 +1146,9 @@
    "region": "EU",
    "salary": "€70-80k — €80k expectation entered",
    "salaryNum": 80,
-   "lane": "Applied",
+   "lane": "Rejected",
    "tier": "Good Fit",
-   "chance": 32,
+   "chance": 0,
    "fitment": 85,
    "engagement": "NL HSM sponsorship",
    "skills": [
@@ -1159,12 +1159,19 @@
    ],
    "date": "16 Dec 2026",
    "source": "EU sweep → Recruitee submitted 16 Dec, confirmation All done! Your application has been successfully submitted!; sponsorship Yes (HSM), DICOM No truthfully, salary 80000, exact CV Suresh-Parimi-CV-DeepHealth.pdf",
-   "next": "Follow up 21 Dec — confirm HSM + €80k",
+   "next": "Closed — rejected 18 Dec 2026",
    "prep": [
     "DICOM/radiology basics",
     "Population health"
    ],
-   "resume": "Tailored CV — PostNL title aligned to “QA Automation Manager”. JD keywords mirrored only where genuinely held: Playwright/TypeScript/Python, LLM-as-judge & RAG evaluation (DeepEval, Arize Phoenix), agentic test generation, CI/CD quality gates, release governance. Evidence: Canon regression 12→3 days, +45% coverage, 26 months no critical incident; Pfizer validation 3 days→<4h; Dolby triage −40%. Gaps flagged, nothing invented."
+   "resume": "Tailored CV — PostNL title aligned to “QA Automation Manager”. JD keywords mirrored only where genuinely held: Playwright/TypeScript/Python, LLM-as-judge & RAG evaluation (DeepEval, Arize Phoenix), agentic test generation, CI/CD quality gates, release governance. Evidence: Canon regression 12→3 days, +45% coverage, 26 months no critical incident; Pfizer validation 3 days→<4h; Dolby triage −40%. Gaps flagged, nothing invented.",
+   "evidence": {
+    "kind": "Rejected",
+    "from": "noreply-recruitee@deephealth.com",
+    "date": "2026-12-18 15:05 CET",
+    "subject": "Your Application with DeepHealth",
+    "body": "Thank you for applying for the QA Automation Manager position at DeepHealth. After reviewing your application, we have decided to move forward with other candidates at this time. — Talent Team at DeepHealth (Gmail id 1a28978c44ea83b3)"
+   }
   },
   {
    "id": "avaya",
@@ -3599,9 +3606,9 @@
    "region": "EU",
    "salary": "€120k / €650/day B2B",
    "salaryNum": 143,
-   "lane": "Applied",
+   "lane": "Rejected",
    "tier": "Good Fit",
-   "chance": 58,
+   "chance": 0,
    "engagement": "B2B contractor",
    "skills": [
     "Mobile QA",
@@ -3610,12 +3617,19 @@
    ],
    "date": "14 Dec 2026",
    "source": "LinkedIn → Ashby",
-   "next": "Follow up in 5 days",
+   "next": "Closed — rejected 18 Dec 2026",
    "prep": [
     "Mobile platform QA",
     "Chapter coaching"
    ],
-   "resume": "Tailored CV — PostNL title aligned to “Platform QA Chapter Lead”. JD keywords mirrored only where genuinely held: Playwright/TypeScript/Python, LLM-as-judge & RAG evaluation (DeepEval, Arize Phoenix), agentic test generation, CI/CD quality gates, release governance. Evidence: Canon regression 12→3 days, +45% coverage, 26 months no critical incident; Pfizer validation 3 days→<4h; Dolby triage −40%. Gaps flagged, nothing invented."
+   "resume": "Tailored CV — PostNL title aligned to “Platform QA Chapter Lead”. JD keywords mirrored only where genuinely held: Playwright/TypeScript/Python, LLM-as-judge & RAG evaluation (DeepEval, Arize Phoenix), agentic test generation, CI/CD quality gates, release governance. Evidence: Canon regression 12→3 days, +45% coverage, 26 months no critical incident; Pfizer validation 3 days→<4h; Dolby triage −40%. Gaps flagged, nothing invented.",
+   "evidence": {
+    "kind": "Rejected",
+    "from": "no-reply@ashbyhq.com (JustPlay Talent Team)",
+    "date": "2026-12-18 15:02 CET",
+    "subject": "Your Application at JustPlay GmbH",
+    "body": "Thank you once again for your interest in the Platform QA Chapter Lead (all genders) role at JustPlay. We wanted to inform you that we have filled this position and have closed the application process. — Your JustPlay Talent Team (Gmail id 1a289760ee9078a0)"
+   }
   },
   {
    "id": "sporty",
@@ -6071,9 +6085,9 @@
    "region": "USA",
    "salary": "$100–130k",
    "salaryNum": 130,
-   "lane": "Applied",
+   "lane": "Rejected",
    "tier": "Good Fit",
-   "chance": 32,
+   "chance": 0,
    "fitment": 84,
    "engagement": "B2B contractor remote from NL — no sponsorship requested",
    "skills": [
@@ -6083,9 +6097,16 @@
    ],
    "date": "16 Dec 2026",
    "source": "Reconstructed 16 Dec audit from hourly run logs (card was jobs.json-only, lost on export — restored); exact CV Suresh-Parimi-CV-PerfectServe.pdf. AUDIT 16 Dec: submitted CV footer leaked target company (Suresh Parimi | Suresh Parimi | Company — Title); exact PDF preserved, corrected copy in hidden_files/audit-fix-2026-12-16/corrected-cvs/ for correction-note reapply/follow-up, do not duplicate-submit blindly.",
-   "next": "Follow up 21 Dec",
+   "next": "Closed — rejected 18 Dec 2026",
    "prep": [],
-   "resume": "Tailored CV — PostNL title aligned to “Senior QA Engineer - US Remote”. JD keywords mirrored only where genuinely held: Playwright/TypeScript/Python, LLM-as-judge & RAG evaluation (DeepEval, Arize Phoenix), agentic test generation, CI/CD quality gates, release governance. Evidence: Canon regression 12→3 days, +45% coverage, 26 months no critical incident; Pfizer validation 3 days→<4h; Dolby triage −40%. Gaps flagged, nothing invented."
+   "resume": "Tailored CV — PostNL title aligned to “Senior QA Engineer - US Remote”. JD keywords mirrored only where genuinely held: Playwright/TypeScript/Python, LLM-as-judge & RAG evaluation (DeepEval, Arize Phoenix), agentic test generation, CI/CD quality gates, release governance. Evidence: Canon regression 12→3 days, +45% coverage, 26 months no critical incident; Pfizer validation 3 days→<4h; Dolby triage −40%. Gaps flagged, nothing invented.",
+   "evidence": {
+    "kind": "Rejected",
+    "from": "no-reply@perfectserve.com",
+    "date": "2026-12-18 13:15 CET",
+    "subject": "Following up on your application to PerfectServe",
+    "body": "Thank you for submitting an application for the Senior QA Engineer - US Remote at PerfectServe. However, after carefully evaluating the specific needs of our team and this position, we have decided to move forward with another candidate. — The PerfectServe People Ops Team (Gmail id 1a28913e16faa541)"
+   }
   },
   {
    "id": "novartis",
@@ -7304,9 +7325,9 @@
    "region": "EU",
    "salary": "Undisclosed (€650/day B2B stated)",
    "salaryNum": 0,
-   "lane": "Applied",
+   "lane": "Rejected",
    "tier": "Good Fit",
-   "chance": 25,
+   "chance": 0,
    "engagement": "B2B contractor remote from Amsterdam",
    "skills": [
     "Fintech/payments",
@@ -7317,7 +7338,7 @@
    ],
    "date": "17 Dec 2026",
    "source": "https://jobs.ashbyhq.com/kraken.com/da9e1aff-3fda-4619-9e59-bbb11702de03",
-   "next": "Await Kraken reply; confirm B2B-from-Amsterdam + rate",
+   "next": "Closed — rejected 18 Dec 2026",
    "prep": [
     "Banking/payments domain (Calypso/SWIFT)",
     "Consumer web E2E"
@@ -7325,7 +7346,14 @@
    "resume": "Suresh-Parimi-CV-Kraken.pdf",
    "resumeFile": "Suresh-Parimi-CV-Kraken.pdf",
    "fitment": 78,
-   "notes": "Submitted 2026-12-17 Ashby exact CV, confirmation 'Your application was successfully submitted'. Answered: Kraken product use last 6 months No, working from Amsterdam Netherlands, sponsorship No. Domain banking-finance/payments + last-4-projects tailoring; no crypto claim."
+   "notes": "Submitted 2026-12-17 Ashby exact CV, confirmation 'Your application was successfully submitted'. Answered: Kraken product use last 6 months No, working from Amsterdam Netherlands, sponsorship No. Domain banking-finance/payments + last-4-projects tailoring; no crypto claim.",
+   "evidence": {
+    "kind": "Rejected",
+    "from": "no-reply@ashbyhq.com (Kraken Hiring Team)",
+    "date": "2026-12-18 12:38 CET",
+    "subject": "An update on your application",
+    "body": "Thank you again for your interest in the Senior QA Automation Engineer - Consumer position. After reviewing your application, we have decided not to move ahead with your candidacy at this stage. — Payward Recruiting Team (Gmail id 1a288f26ef0eafa1)"
+   }
   },
   {
    "id": "zeal-network-senior-qa-engineer-backoffice",
@@ -7570,6 +7598,35 @@
    "recruiter": "not publicly shown",
    "recruiterEmail": "not publicly shown",
    "notes": "DISCOVERED (not applied) 18 Dec 2026 hourly copilot. Mirror opened live, published 2026-12-13. Verbatim: 'Available for Work Visa Sponsorship: YES'; 'Location: Dublin'; 'Hybrid Working'; 'build and lead a next-generation Quality Engineering capability'; 'agent-assisted exploratory testing'; 'LLM evaluation / agentic testing'. Domain: banking/financial services (J.P. Morgan Calypso FX/derivatives, SWIFT settlement/reconciliation) + SaaS/AI (PostNL multi-agent/RAG/LLM-as-judge). Fitment 84%; gaps: pre-sales/RFP ownership, penetration/vulnerability testing. Salary undisclosed FLAGGED. Distinct from EY Ireland Test Lead card (subordinate role). Recruiter name/email: not publicly shown — never guessed, not contacted."
+  },
+  {
+   "id": "buckhill",
+   "company": "Buckhill",
+   "title": "Senior QA Engineer",
+   "location": "—",
+   "region": "EU",
+   "salary": "Undisclosed",
+   "salaryNum": 0,
+   "lane": "Rejected",
+   "tier": "Good Fit",
+   "chance": 0,
+   "fitment": null,
+   "engagement": "B2B/HSM per market",
+   "skills": [
+    "QA engineering"
+   ],
+   "date": "18 Dec 2026",
+   "source": "1637 Gmail (reachparimi@gmail.com): rejection from Klara G. via Bob/HiBob 18 Dec 2026 16:16 CET (id 1a289ba38127518a) + update 16:18 CET. No prior dashboard card existed; card created to record evidence.",
+   "next": "Closed — rejected",
+   "prep": [],
+   "resume": "No CV on file for this card (application predates card; not reconstructed).",
+   "evidence": {
+    "kind": "Rejected",
+    "from": "notifications@hibob.com (Klara G. via Bob)",
+    "date": "2026-12-18 16:16 CET",
+    "subject": "Buckhill Application Feedback - Senior QA Engineer",
+    "body": "Thank you for your interest in joining Buckhill and taking the time to apply for the Senior QA Engineer role. After careful consideration, we regret to inform you that we will not be moving forward with your application at this time. — Buckhill People & Culture Team"
+   }
   }
  ],
  "resumeFiles": {
