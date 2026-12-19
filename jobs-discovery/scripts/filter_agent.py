@@ -14,6 +14,9 @@ def load(p):
 def main():
     cand=load(sys.argv[1] if len(sys.argv)>1 else ROOT/"data/candidates.json")
     cur=load(ROOT/"jobs.json")
+    if not cur.get("jobs"):
+        import glob
+        cur={"jobs":[j for fn in sorted(glob.glob(str(ROOT/"data/jobs-part*.json"))) for j in load(fn).get("jobs",[])]}
     cutoff=(datetime.now(timezone.utc)-timedelta(days=180)).date().isoformat()
     pool={}
     for j in cur.get("jobs",[])+cand.get("jobs",[]):
