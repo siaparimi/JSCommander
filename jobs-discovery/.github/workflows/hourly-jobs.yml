@@ -1,0 +1,27 @@
+name: hourly-jobs-discovery
+on:
+  schedule: [{cron: "17 * * * *"}]
+  workflow_dispatch: {}
+permissions: {contents: write}
+concurrency: {group: hourly-jobs, cancel-in-progress: false}
+jobs:
+  discover:
+    runs-on: ubuntu-latest
+    timeout-minutes: 50
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: {python-version: "3.12"}
+      - name: Discover + filter + review (see AGENT.md)
+        run: cd jobs-discovery && python3 scripts/pipeline.py
+      - name: Commit updated jobs data
+        run: |
+          git config user.name "commandyourcareer-jobs[bot]"
+          git config user.email "actions@github.com"
+          git add jobs-discovery/jobs.json jobs-discovery/data/crawl-state.json jobs-discovery/data/review-report.json
+          git diff --cached --quiet || git commit -m "jobs: hourly discovery $(date -u +%FT%TZ)"
+          git push
+      - name: Deploy to Vercel (optional, changed files via CLI)
+        if: ${{ secrets.VERCEL_TOKEN != '' }}
+        env: {VERCEL_TOKEN: "${{ secrets.VERCEL_TOKEN }}", VERCEL_ORG_ID: "${{ secrets.VERCEL_ORG_ID }}", VERCEL_PROJECT_ID: "${{ secrets.VERCEL_PROJECT_ID }}"}
+        run: npx -y vercel@latest deploy --prod --yes --token "$VERCEL_TOKEN"
