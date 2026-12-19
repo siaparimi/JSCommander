@@ -1,0 +1,20 @@
+{
+ "count": 2533,
+ "companies": 587,
+ "visa_true": 49,
+ "salary_disclosed": 1024,
+ "categories": {
+  "engineering_tech": 2455,
+  "qa_ai_qa": 78
+ },
+ "regions": {
+  "eu_location": 983,
+  "EU": 339,
+  "US": 1210,
+  "europe": 1
+ },
+ "link_sample_checked": 60,
+ "link_sample_dead": 0,
+ "errors": [],
+ "verdict": "PASS"
+}
