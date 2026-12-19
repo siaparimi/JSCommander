@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://commandyourcareer-jobs.vercel.app/sitemap.xml
