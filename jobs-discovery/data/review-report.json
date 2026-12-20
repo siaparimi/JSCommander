@@ -8,9 +8,9 @@
   "qa_ai_qa": 594
  },
  "regions": {
-  "EU": 2975,
+  "EU": 2977,
   "US": 8887,
-  "eu_location": 39
+  "eu_location": 37
  },
  "link_sample_checked": 60,
  "link_sample_dead": 0,
