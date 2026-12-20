@@ -1,7 +1,7 @@
 {
  "meta": {
   "count": 11901,
-  "updated_at": "2026-12-20T07:56:25+00:00",
+  "updated_at": "2026-12-20T08:51:23+00:00",
   "scope_label": "EU+US employer-direct + aggregator tech/QA jobs; salary only if disclosed; visa only if explicitly stated."
  },
  "jobs": [
@@ -12316,7 +12316,7 @@
    "link_checked_at": "2026-12-20T04:49:16+00:00"
   },
   {
-   "id": "smartrecruiters:SquareTrade1:51",
+   "id": "smartrecruiters:SquareTrade1:1",
    "title": "Director, Mobile Commercial",
    "company": "SquareTrade",
    "location": "San Francisco, CA, United States",
@@ -12352,7 +12352,7 @@
    "employer_link_type": "employer_careers_board",
    "link_status": 200,
    "employer_link_status": 200,
-   "link_checked_at": "2026-12-19T13:41:04+00:00"
+   "link_checked_at": "2026-12-20T08:51:16+00:00"
   },
   {
    "id": "greenhouse:shinvestmentsllc:41",
@@ -14215,7 +14215,7 @@
    "link_checked_at": "2026-12-20T03:49:16+00:00"
   },
   {
-   "id": "personio:filics:39",
+   "id": "personio:filics:2",
    "title": "OEM Business Development Manager (m/f/d) \u2013 Robotics & Intralogistics",
    "company": "FILICS GmbH",
    "location": "M\u00fcnchen",
@@ -14251,7 +14251,7 @@
    "employer_link_type": "employer_careers_board",
    "link_status": 200,
    "employer_link_status": 200,
-   "link_checked_at": "2026-12-19T14:42:53+00:00"
+   "link_checked_at": "2026-12-20T08:51:16+00:00"
   },
   {
    "id": "teamtailor:emeria:54",
@@ -21344,7 +21344,7 @@
    "link_checked_at": "2026-12-20T07:55:29+00:00"
   },
   {
-   "id": "smartrecruiters:SquareTrade1:93",
+   "id": "smartrecruiters:SquareTrade1:3",
    "title": "Senior Software Engineer",
    "company": "SquareTrade",
    "location": "Dallas, TX, United States",
@@ -21380,7 +21380,7 @@
    "employer_link_type": "employer_careers_board",
    "link_status": 200,
    "employer_link_status": 200,
-   "link_checked_at": "2026-12-19T13:41:04+00:00"
+   "link_checked_at": "2026-12-20T08:51:16+00:00"
   },
   {
    "id": "greenhouse:renttherunway:70",
@@ -23306,7 +23306,7 @@
    "link_checked_at": "2026-12-20T05:44:08+00:00"
   },
   {
-   "id": "personio:filics:66",
+   "id": "personio:filics:4",
    "title": "Key Account Manager (m/f/d) - Robotics & Intralogistics",
    "company": "FILICS GmbH",
    "location": "M\u00fcnchen",
@@ -23342,7 +23342,7 @@
    "employer_link_type": "employer_careers_board",
    "link_status": 200,
    "employer_link_status": 200,
-   "link_checked_at": "2026-12-19T14:42:53+00:00"
+   "link_checked_at": "2026-12-20T08:51:16+00:00"
   },
   {
    "id": "greenhouse:epicgames:77",
@@ -38142,7 +38142,7 @@
    "link_checked_at": "2026-12-20T04:49:16+00:00"
   },
   {
-   "id": "smartrecruiters:DeutscheGlasfaser:134",
+   "id": "smartrecruiters:DeutscheGlasfaser:7",
    "title": "Platform & Security Architect\u2013 Secure by Design (w/m/d)",
    "company": "Deutsche Glasfaser",
    "location": "D\u00fcsseldorf, NRW, Germany",
@@ -38178,7 +38178,7 @@
    "employer_link_type": "employer_careers_board",
    "link_status": 200,
    "employer_link_status": 200,
-   "link_checked_at": "2026-12-19T18:49:30+00:00"
+   "link_checked_at": "2026-12-20T08:51:16+00:00"
   },
   {
    "id": "smartrecruiters:deliveryhero:260",
@@ -41553,7 +41553,7 @@
    "link_checked_at": "2026-12-20T01:52:39+00:00"
   },
   {
-   "id": "greenhouse:ojin:103",
+   "id": "greenhouse:ojin:6",
    "title": "Staff Platform Engineer (m/f/d)",
    "company": "Ojin",
    "location": "Berlin OR Remote (Europe)",
@@ -41588,8 +41588,8 @@
    "employer_link": "https://job-boards.greenhouse.io/ojin",
    "employer_link_type": "employer_careers_board",
    "link_status": 200,
-   "employer_link_status": 403,
-   "link_checked_at": "2026-12-19T14:42:53+00:00"
+   "employer_link_status": 200,
+   "link_checked_at": "2026-12-20T08:51:16+00:00"
   },
   {
    "id": "greenhouse:maymobility:116",
@@ -42432,7 +42432,7 @@
    "link_checked_at": "2026-12-20T01:03:44+00:00"
   },
   {
-   "id": "breezy:summit-integrated-systems:123",
+   "id": "breezy:summit-integrated-systems:5",
    "title": "Solution Architect",
    "company": "Summit Integrated Systems",
    "location": "Louisville, Colorado, United States",
@@ -42474,7 +42474,7 @@
    "employer_link_type": "employer_careers_board",
    "link_status": 200,
    "employer_link_status": 200,
-   "link_checked_at": "2026-12-19T15:41:35+00:00"
+   "link_checked_at": "2026-12-20T08:51:16+00:00"
   },
   {
    "id": "smartrecruiters:softwaremind:108",
@@ -49071,7 +49071,7 @@
    "link_checked_at": "2026-12-20T04:49:16+00:00"
   },
   {
-   "id": "smartrecruiters:DeutscheGlasfaser:156",
+   "id": "smartrecruiters:DeutscheGlasfaser:9",
    "title": "Information Security Manager \u2013 Governance & Awareness (w/m/d)",
    "company": "Deutsche Glasfaser",
    "location": "Borken, , Germany",
@@ -49107,10 +49107,10 @@
    "employer_link_type": "employer_careers_board",
    "link_status": 200,
    "employer_link_status": 200,
-   "link_checked_at": "2026-12-19T18:49:30+00:00"
+   "link_checked_at": "2026-12-20T08:51:16+00:00"
   },
   {
-   "id": "smartrecruiters:DeutscheGlasfaser:157",
+   "id": "smartrecruiters:DeutscheGlasfaser:10",
    "title": "Information Security Manager \u2013 Governance & Awareness (w/m/d)",
    "company": "Deutsche Glasfaser",
    "location": "D\u00fcsseldorf, , Germany",
@@ -49146,7 +49146,7 @@
    "employer_link_type": "employer_careers_board",
    "link_status": 200,
    "employer_link_status": 200,
-   "link_checked_at": "2026-12-19T18:49:30+00:00"
+   "link_checked_at": "2026-12-20T08:51:16+00:00"
   },
   {
    "id": "smartrecruiters:deliveryhero:284",
@@ -53910,7 +53910,7 @@
    "link_checked_at": "2026-12-20T01:03:44+00:00"
   },
   {
-   "id": "smartrecruiters:Ayming:152",
+   "id": "smartrecruiters:Ayming:12",
    "title": "Senior Business Developer I+D+i - Catalu\u00f1a",
    "company": "Ayming",
    "location": "Catalu\u00f1a, Catalu\u00f1a, Spain",
@@ -53946,10 +53946,10 @@
    "employer_link_type": "employer_careers_board",
    "link_status": 200,
    "employer_link_status": 200,
-   "link_checked_at": "2026-12-19T16:45:34+00:00"
+   "link_checked_at": "2026-12-20T08:51:16+00:00"
   },
   {
-   "id": "smartrecruiters:Ayming:153",
+   "id": "smartrecruiters:Ayming:13",
    "title": "Senior Business Developer I+D+i - Arag\u00f3n",
    "company": "Ayming",
    "location": "Arag\u00f3n (comunidad), Arag\u00f3n (comunidad), Spain",
@@ -53985,7 +53985,7 @@
    "employer_link_type": "employer_careers_board",
    "link_status": 200,
    "employer_link_status": 200,
-   "link_checked_at": "2026-12-19T16:45:34+00:00"
+   "link_checked_at": "2026-12-20T08:51:16+00:00"
   },
   {
    "id": "greenhouse:arrivelogistics:135",
@@ -55197,7 +55197,7 @@
    "link_checked_at": "2026-12-20T01:03:44+00:00"
   },
   {
-   "id": "ashby:paxos:148",
+   "id": "ashby:paxos:8",
    "title": "Staff Software Engineer, Blockchain",
    "company": "Paxos",
    "location": "Remote - United States",
@@ -55239,7 +55239,7 @@
    "employer_link_type": "employer_careers_board",
    "link_status": 200,
    "employer_link_status": 200,
-   "link_checked_at": "2026-12-19T18:49:30+00:00"
+   "link_checked_at": "2026-12-20T08:51:16+00:00"
   },
   {
    "id": "greenhouse:okta:276",
@@ -55941,7 +55941,7 @@
    "link_checked_at": "2026-12-20T03:49:16+00:00"
   },
   {
-   "id": "greenhouse:datasystemsanalystsinc:110",
+   "id": "greenhouse:datasystemsanalystsinc:11",
    "title": "Enterprise Architect (Windows Infrastructure & Systems Engineering)",
    "company": "Data Systems Analysts, Inc.",
    "location": "Fort Gordon, Georgia, United States",
@@ -55982,8 +55982,8 @@
    "employer_link": "https://job-boards.greenhouse.io/datasystemsanalystsinc",
    "employer_link_type": "employer_careers_board",
    "link_status": 200,
-   "employer_link_status": 403,
-   "link_checked_at": "2026-12-19T19:42:28+00:00"
+   "employer_link_status": 200,
+   "link_checked_at": "2026-12-20T08:51:16+00:00"
   },
   {
    "id": "greenhouse:callrail:134",
@@ -73303,7 +73303,7 @@
    "link_checked_at": "2026-12-20T07:55:29+00:00"
   },
   {
-   "id": "greenhouse:decathlontechnologyen:240",
+   "id": "greenhouse:decathlontechnologyen:14",
    "title": "Senior Software Engineer (f/m/d)- Member profile",
    "company": "Decathlon Digital EN",
    "location": "Paris, Paris, France",
@@ -73338,8 +73338,8 @@
    "employer_link": "https://job-boards.greenhouse.io/decathlontechnologyen",
    "employer_link_type": "employer_careers_board",
    "link_status": 200,
-   "employer_link_status": 403,
-   "link_checked_at": "2026-12-19T15:41:35+00:00"
+   "employer_link_status": 200,
+   "link_checked_at": "2026-12-20T08:51:16+00:00"
   },
   {
    "id": "greenhouse:datadog:194",
@@ -81244,7 +81244,7 @@
    "link_checked_at": "2026-12-20T01:52:39+00:00"
   },
   {
-   "id": "smartrecruiters:CoffmanEngineersInc:326",
+   "id": "smartrecruiters:CoffmanEngineersInc:16",
    "title": "Senior Electrical Engineer (10+ years)",
    "company": "Coffman Engineers, Inc.",
    "location": "Spokane, WA, United States",
@@ -81280,7 +81280,7 @@
    "employer_link_type": "employer_careers_board",
    "link_status": 200,
    "employer_link_status": 200,
-   "link_checked_at": "2026-12-19T12:55:10+00:00"
+   "link_checked_at": "2026-12-20T08:51:16+00:00"
   },
   {
    "id": "lever:bluesight:273",
@@ -82684,7 +82684,7 @@
    "link_checked_at": "2026-12-20T04:49:16+00:00"
   },
   {
-   "id": "bamboohr:nexthopai:223",
+   "id": "bamboohr:nexthopai:15",
    "title": "Network Hardware Engineer, ODM Platform Lead",
    "company": "NextHop AI",
    "location": "Santa Clara, California, United States",
@@ -82720,7 +82720,7 @@
    "employer_link_type": "employer_careers_board",
    "link_status": 200,
    "employer_link_status": 200,
-   "link_checked_at": "2026-12-19T14:42:53+00:00"
+   "link_checked_at": "2026-12-20T08:51:16+00:00"
   },
   {
    "id": "ashby:inductive-automation-llc:384",
@@ -96394,7 +96394,7 @@
    "link_checked_at": "2026-12-20T03:49:16+00:00"
   },
   {
-   "id": "ashby:andercore:285",
+   "id": "ashby:andercore:19",
    "title": "Senior Product Engineer (Full Stack)",
    "company": "Andercore",
    "location": "Berlin",
@@ -96430,7 +96430,7 @@
    "employer_link_type": "employer_careers_board",
    "link_status": 200,
    "employer_link_status": 200,
-   "link_checked_at": "2026-12-19T14:42:53+00:00"
+   "link_checked_at": "2026-12-20T08:51:16+00:00"
   },
   {
    "id": "smartrecruiters:ABOUTYOUGmbH:461",
@@ -97465,7 +97465,7 @@
    "link_checked_at": "2026-12-20T07:55:29+00:00"
   },
   {
-   "id": "greenhouse:twinhealth:340",
+   "id": "greenhouse:twinhealth:17",
    "title": "Business Solutions Architect, Strategy and Execution",
    "company": "Twin Health",
    "location": "New York, NY",
@@ -97506,8 +97506,8 @@
    "employer_link": "https://job-boards.greenhouse.io/twinhealth",
    "employer_link_type": "employer_careers_board",
    "link_status": 200,
-   "employer_link_status": 403,
-   "link_checked_at": "2026-12-19T13:41:04+00:00"
+   "employer_link_status": 200,
+   "link_checked_at": "2026-12-20T08:51:16+00:00"
   },
   {
    "id": "greenhouse:trueanomalyinc:253",
@@ -100861,7 +100861,7 @@
    "link_checked_at": "2026-12-20T01:52:39+00:00"
   },
   {
-   "id": "workable:ollie:289",
+   "id": "workable:ollie:18",
    "title": "General Manager of Fulfillment",
    "company": "Ollie",
    "location": "Atlanta, Georgia, United States",
@@ -100897,7 +100897,7 @@
    "employer_link_type": "employer_careers_board",
    "link_status": 200,
    "employer_link_status": 200,
-   "link_checked_at": "2026-12-19T16:45:34+00:00"
+   "link_checked_at": "2026-12-20T08:51:16+00:00"
   },
   {
    "id": "greenhouse:kirbygroupengineering:360",
@@ -106758,7 +106758,7 @@
    "link_checked_at": "2026-12-20T05:44:08+00:00"
   },
   {
-   "id": "ashby:xenon:336",
+   "id": "ashby:xenon:20",
    "title": "Senior Manager/Associate Director, Enterprise Integration & Data Engineering",
    "company": "Xenon",
    "location": "Boston",
@@ -106800,7 +106800,7 @@
    "employer_link_type": "employer_careers_board",
    "link_status": 200,
    "employer_link_status": 200,
-   "link_checked_at": "2026-12-19T15:41:35+00:00"
+   "link_checked_at": "2026-12-20T08:51:16+00:00"
   },
   {
    "id": "breezy:vantage-point-solutions-inc:275",
@@ -110151,7 +110151,7 @@
    "link_checked_at": "2026-12-20T06:59:20+00:00"
   },
   {
-   "id": "greenhouse:datasystemsanalystsinc:271",
+   "id": "greenhouse:datasystemsanalystsinc:21",
    "title": "Senior Cybersecurity Internal Controls Administrator (ALTESS)",
    "company": "Data Systems Analysts, Inc.",
    "location": "Radford, VA",
@@ -110192,11 +110192,11 @@
    "employer_link": "https://job-boards.greenhouse.io/datasystemsanalystsinc",
    "employer_link_type": "employer_careers_board",
    "link_status": 200,
-   "employer_link_status": 403,
-   "link_checked_at": "2026-12-19T19:42:28+00:00"
+   "employer_link_status": 200,
+   "link_checked_at": "2026-12-20T08:51:16+00:00"
   },
   {
-   "id": "greenhouse:datasystemsanalystsinc:272",
+   "id": "greenhouse:datasystemsanalystsinc:22",
    "title": "Senior Cybersecurity Incident Response Administrator (ALTESS)",
    "company": "Data Systems Analysts, Inc.",
    "location": "Radford, VA",
@@ -110237,11 +110237,11 @@
    "employer_link": "https://job-boards.greenhouse.io/datasystemsanalystsinc",
    "employer_link_type": "employer_careers_board",
    "link_status": 200,
-   "employer_link_status": 403,
-   "link_checked_at": "2026-12-19T19:42:28+00:00"
+   "employer_link_status": 200,
+   "link_checked_at": "2026-12-20T08:51:16+00:00"
   },
   {
-   "id": "greenhouse:datasystemsanalystsinc:273",
+   "id": "greenhouse:datasystemsanalystsinc:23",
    "title": "Senior Cloud Engineer (ALTESS)",
    "company": "Data Systems Analysts, Inc.",
    "location": "Radford, VA",
@@ -110282,8 +110282,8 @@
    "employer_link": "https://job-boards.greenhouse.io/datasystemsanalystsinc",
    "employer_link_type": "employer_careers_board",
    "link_status": 200,
-   "employer_link_status": 403,
-   "link_checked_at": "2026-12-19T19:42:28+00:00"
+   "employer_link_status": 200,
+   "link_checked_at": "2026-12-20T08:51:16+00:00"
   },
   {
    "id": "greenhouse:coreweave:333",
@@ -111548,7 +111548,7 @@
    "link_checked_at": "2026-12-20T07:55:29+00:00"
   },
   {
-   "id": "ashby:bunch:406",
+   "id": "ashby:bunch:27",
    "title": "(Senior) Full-Stack Engineer | Platform Team (f/m/d) | Berlin",
    "company": "Bunch",
    "location": "Berlin",
@@ -111584,7 +111584,7 @@
    "employer_link_type": "employer_careers_board",
    "link_status": 200,
    "employer_link_status": 200,
-   "link_checked_at": "2026-12-19T13:41:04+00:00"
+   "link_checked_at": "2026-12-20T08:51:16+00:00"
   },
   {
    "id": "greenhouse:agilerobotsse:323",
@@ -113846,7 +113846,7 @@
    "link_checked_at": "2026-12-20T02:49:32+00:00"
   },
   {
-   "id": "ashby:bunch:404",
+   "id": "ashby:bunch:25",
    "title": "(Senior) Full-Stack Engineer | Platform Team | Remote Spain",
    "company": "Bunch",
    "location": "Spain",
@@ -113882,10 +113882,10 @@
    "employer_link_type": "employer_careers_board",
    "link_status": 200,
    "employer_link_status": 200,
-   "link_checked_at": "2026-12-19T13:41:04+00:00"
+   "link_checked_at": "2026-12-20T08:51:16+00:00"
   },
   {
-   "id": "ashby:bunch:405",
+   "id": "ashby:bunch:26",
    "title": "(Senior) Full-Stack Engineer | Platform Team | Remote Portugal",
    "company": "Bunch",
    "location": "Portugal",
@@ -113921,7 +113921,7 @@
    "employer_link_type": "employer_careers_board",
    "link_status": 200,
    "employer_link_status": 200,
-   "link_checked_at": "2026-12-19T13:41:04+00:00"
+   "link_checked_at": "2026-12-20T08:51:16+00:00"
   },
   {
    "id": "greenhouse:waymo:293",
@@ -120908,7 +120908,7 @@
    "link_checked_at": "2026-12-20T06:59:20+00:00"
   },
   {
-   "id": "greenhouse:datasystemsanalystsinc:302",
+   "id": "greenhouse:datasystemsanalystsinc:24",
    "title": "Sr. Infrastructure Engineer (OpenShift / VMware)",
    "company": "Data Systems Analysts, Inc.",
    "location": "Fort Gordon, GA",
@@ -120949,8 +120949,8 @@
    "employer_link": "https://job-boards.greenhouse.io/datasystemsanalystsinc",
    "employer_link_type": "employer_careers_board",
    "link_status": 200,
-   "employer_link_status": 403,
-   "link_checked_at": "2026-12-19T19:42:28+00:00"
+   "employer_link_status": 200,
+   "link_checked_at": "2026-12-20T08:51:16+00:00"
   },
   {
    "id": "greenhouse:d2consulting:321",
@@ -131609,7 +131609,7 @@
    "link_checked_at": "2026-12-20T06:59:20+00:00"
   },
   {
-   "id": "personio:filics:361",
+   "id": "personio:filics:28",
    "title": "Senior Systems Administrator",
    "company": "FILICS GmbH",
    "location": "M\u00fcnchen",
@@ -131645,7 +131645,7 @@
    "employer_link_type": "employer_careers_board",
    "link_status": 200,
    "employer_link_status": 200,
-   "link_checked_at": "2026-12-19T14:42:53+00:00"
+   "link_checked_at": "2026-12-20T08:51:16+00:00"
   },
   {
    "id": "greenhouse:caronsale:398",
@@ -136664,7 +136664,7 @@
    "link_checked_at": "2026-12-20T02:49:32+00:00"
   },
   {
-   "id": "ashby:paxos:360",
+   "id": "ashby:paxos:29",
    "title": "Senior Software Engineer, Liquidity",
    "company": "Paxos",
    "location": "Remote - United States",
@@ -136706,7 +136706,7 @@
    "employer_link_type": "employer_careers_board",
    "link_status": 200,
    "employer_link_status": 200,
-   "link_checked_at": "2026-12-19T18:49:30+00:00"
+   "link_checked_at": "2026-12-20T08:51:16+00:00"
   },
   {
    "id": "teamtailor:multiversecomputing:325",
@@ -171043,7 +171043,7 @@
    "link_checked_at": "2026-12-20T07:55:29+00:00"
   },
   {
-   "id": "smartrecruiters:Ayming:544",
+   "id": "smartrecruiters:Ayming:31",
    "title": "Senior Business Developer I+D+i - Barcelona",
    "company": "Ayming",
    "location": "Barcelona, CT, Spain",
@@ -171079,7 +171079,7 @@
    "employer_link_type": "employer_careers_board",
    "link_status": 200,
    "employer_link_status": 200,
-   "link_checked_at": "2026-12-19T16:45:34+00:00"
+   "link_checked_at": "2026-12-20T08:51:16+00:00"
   },
   {
    "id": "ashby:airwallex:434",
@@ -172270,7 +172270,7 @@
    "link_checked_at": "2026-12-20T01:03:44+00:00"
   },
   {
-   "id": "ashby:paxos:448",
+   "id": "ashby:paxos:30",
    "title": "Senior Application Security Engineer",
    "company": "Paxos",
    "location": "Remote - United States",
@@ -172312,7 +172312,7 @@
    "employer_link_type": "employer_careers_board",
    "link_status": 200,
    "employer_link_status": 200,
-   "link_checked_at": "2026-12-19T18:49:30+00:00"
+   "link_checked_at": "2026-12-20T08:51:16+00:00"
   },
   {
    "id": "greenhouse:okta:654",
@@ -183301,7 +183301,7 @@
    "link_checked_at": "2026-12-20T02:49:32+00:00"
   },
   {
-   "id": "ashby:xenon:571",
+   "id": "ashby:xenon:32",
    "title": "Manager, Quality Assurance, Document Control",
    "company": "Xenon",
    "location": "Boston",
@@ -183343,7 +183343,7 @@
    "employer_link_type": "employer_careers_board",
    "link_status": 200,
    "employer_link_status": 200,
-   "link_checked_at": "2026-12-19T15:41:35+00:00"
+   "link_checked_at": "2026-12-20T08:51:16+00:00"
   },
   {
    "id": "greenhouse:rocketlab:646",
@@ -204287,7 +204287,7 @@
    "link_checked_at": "2026-12-20T06:59:20+00:00"
   },
   {
-   "id": "lever:pivotal:544",
+   "id": "lever:pivotal:33",
    "title": "Embedded Software Engineer II",
    "company": "Pivotal",
    "location": "Palo Alto, CA",
@@ -204329,7 +204329,7 @@
    "employer_link_type": "employer_careers_board",
    "link_status": 200,
    "employer_link_status": 200,
-   "link_checked_at": "2026-12-19T18:49:30+00:00"
+   "link_checked_at": "2026-12-20T08:51:16+00:00"
   },
   {
    "id": "ashby:lgads:631",
@@ -205647,7 +205647,7 @@
    "link_checked_at": "2026-12-20T02:49:32+00:00"
   },
   {
-   "id": "greenhouse:nlighten:685",
+   "id": "greenhouse:nlighten:35",
    "title": "Solutions Architect Pan Europe",
    "company": "nLighten",
    "location": "Madrid",
@@ -205683,7 +205683,7 @@
    "employer_link_type": "employer_careers_board",
    "link_status": 200,
    "employer_link_status": 200,
-   "link_checked_at": "2026-12-19T12:55:10+00:00"
+   "link_checked_at": "2026-12-20T08:51:16+00:00"
   },
   {
    "id": "greenhouse:motional:779",
@@ -207453,7 +207453,7 @@
    "link_checked_at": "2026-12-20T07:55:29+00:00"
   },
   {
-   "id": "greenhouse:salsify:673",
+   "id": "greenhouse:salsify:34",
    "title": "Engineering Manager - Core & Ecosystem",
    "company": "Salsify",
    "location": "Portugal",
@@ -207495,7 +207495,7 @@
    "employer_link_type": "employer_website",
    "link_status": 200,
    "employer_link_status": 200,
-   "link_checked_at": "2026-12-19T15:41:35+00:00"
+   "link_checked_at": "2026-12-20T08:51:16+00:00"
   },
   {
    "id": "greenhouse:rocketlab:736",
@@ -210855,7 +210855,7 @@
    "link_checked_at": "2026-12-20T06:59:20+00:00"
   },
   {
-   "id": "greenhouse:datasystemsanalystsinc:549",
+   "id": "greenhouse:datasystemsanalystsinc:36",
    "title": "Software Developer - Mid (SMDC)",
    "company": "Data Systems Analysts, Inc.",
    "location": "Colorado Springs, CO",
@@ -210896,8 +210896,8 @@
    "employer_link": "https://job-boards.greenhouse.io/datasystemsanalystsinc",
    "employer_link_type": "employer_careers_board",
    "link_status": 200,
-   "employer_link_status": 403,
-   "link_checked_at": "2026-12-19T19:42:28+00:00"
+   "employer_link_status": 200,
+   "link_checked_at": "2026-12-20T08:51:16+00:00"
   },
   {
    "id": "bamboohr:customsoftwaresystems:654",
@@ -221098,7 +221098,7 @@
    "link_checked_at": "2026-12-20T01:03:44+00:00"
   },
   {
-   "id": "lever:pivotal:585",
+   "id": "lever:pivotal:37",
    "title": "Senior Flight Test Engineer",
    "company": "Pivotal",
    "location": "Palo Alto, CA",
@@ -221140,7 +221140,7 @@
    "employer_link_type": "employer_careers_board",
    "link_status": 200,
    "employer_link_status": 200,
-   "link_checked_at": "2026-12-19T18:49:30+00:00"
+   "link_checked_at": "2026-12-20T08:51:16+00:00"
   },
   {
    "id": "ashby:influxdata:823",
@@ -228128,7 +228128,7 @@
    "link_checked_at": "2026-12-20T01:03:44+00:00"
   },
   {
-   "id": "smartrecruiters:DeutscheGlasfaser:620",
+   "id": "smartrecruiters:DeutscheGlasfaser:40",
    "title": "Platform & Security Architect\u2013 Secure by Design (w/m/d)",
    "company": "Deutsche Glasfaser",
    "location": "Saarlouis, SL, Germany",
@@ -228164,10 +228164,10 @@
    "employer_link_type": "employer_careers_board",
    "link_status": 200,
    "employer_link_status": 200,
-   "link_checked_at": "2026-12-19T18:49:30+00:00"
+   "link_checked_at": "2026-12-20T08:51:16+00:00"
   },
   {
-   "id": "smartrecruiters:DeutscheGlasfaser:621",
+   "id": "smartrecruiters:DeutscheGlasfaser:41",
    "title": "Platform & Security Architect\u2013 Secure by Design (w/m/d)",
    "company": "Deutsche Glasfaser",
    "location": "Borken, NRW, Germany",
@@ -228203,7 +228203,7 @@
    "employer_link_type": "employer_careers_board",
    "link_status": 200,
    "employer_link_status": 200,
-   "link_checked_at": "2026-12-19T18:49:30+00:00"
+   "link_checked_at": "2026-12-20T08:51:16+00:00"
   },
   {
    "id": "greenhouse:chainguard:725",
@@ -231440,7 +231440,7 @@
    "link_checked_at": "2026-12-20T05:44:08+00:00"
   },
   {
-   "id": "ashby:gecko-robotics:679",
+   "id": "ashby:gecko-robotics:39",
    "title": "Software Engineer | Infrastructure",
    "company": "Gecko Robotics",
    "location": "New York City",
@@ -231482,7 +231482,7 @@
    "employer_link_type": "employer_careers_board",
    "link_status": 200,
    "employer_link_status": 200,
-   "link_checked_at": "2026-12-19T17:38:56+00:00"
+   "link_checked_at": "2026-12-20T08:51:16+00:00"
   },
   {
    "id": "greenhouse:fanduel:833",
@@ -231893,7 +231893,7 @@
    "link_checked_at": "2026-12-20T02:49:32+00:00"
   },
   {
-   "id": "ashby:paxos:604",
+   "id": "ashby:paxos:38",
    "title": "Senior Software Engineer, Identity & Experience",
    "company": "Paxos",
    "location": "Remote - United States (East Coast)",
@@ -231935,7 +231935,7 @@
    "employer_link_type": "employer_careers_board",
    "link_status": 200,
    "employer_link_status": 200,
-   "link_checked_at": "2026-12-19T18:49:30+00:00"
+   "link_checked_at": "2026-12-20T08:51:16+00:00"
   },
   {
    "id": "breezy:nexxis-solutions:849",
@@ -239360,7 +239360,7 @@
    "link_checked_at": "2026-12-20T01:03:44+00:00"
   },
   {
-   "id": "ashby:bunch:702",
+   "id": "ashby:bunch:42",
    "title": "(Senior) Backend Engineer (f/m/d)",
    "company": "Bunch",
    "location": "Berlin",
@@ -239396,7 +239396,7 @@
    "employer_link_type": "employer_careers_board",
    "link_status": 200,
    "employer_link_status": 200,
-   "link_checked_at": "2026-12-19T13:41:04+00:00"
+   "link_checked_at": "2026-12-20T08:51:16+00:00"
   },
   {
    "id": "greenhouse:agilerobotsse:731",
@@ -240542,7 +240542,7 @@
    "link_checked_at": "2026-12-20T01:52:39+00:00"
   },
   {
-   "id": "ashby:bunch:703",
+   "id": "ashby:bunch:43",
    "title": "(Senior) Backend Engineer",
    "company": "Bunch",
    "location": "Portugal",
@@ -240578,10 +240578,10 @@
    "employer_link_type": "employer_careers_board",
    "link_status": 200,
    "employer_link_status": 200,
-   "link_checked_at": "2026-12-19T13:41:04+00:00"
+   "link_checked_at": "2026-12-20T08:51:16+00:00"
   },
   {
-   "id": "ashby:bunch:704",
+   "id": "ashby:bunch:44",
    "title": "(Senior) Backend Engineer",
    "company": "Bunch",
    "location": "Spain",
@@ -240617,7 +240617,7 @@
    "employer_link_type": "employer_careers_board",
    "link_status": 200,
    "employer_link_status": 200,
-   "link_checked_at": "2026-12-19T13:41:04+00:00"
+   "link_checked_at": "2026-12-20T08:51:16+00:00"
   },
   {
    "id": "greenhouse:auterion:645",
@@ -245000,7 +245000,7 @@
    "link_checked_at": "2026-12-20T07:55:29+00:00"
   },
   {
-   "id": "smartrecruiters:CoffmanEngineersInc:797",
+   "id": "smartrecruiters:CoffmanEngineersInc:46",
    "title": "Senior Electrical Engineer (10+ years)",
    "company": "Coffman Engineers, Inc.",
    "location": "Houston, TX, United States",
@@ -245036,10 +245036,10 @@
    "employer_link_type": "employer_careers_board",
    "link_status": 200,
    "employer_link_status": 200,
-   "link_checked_at": "2026-12-19T12:55:10+00:00"
+   "link_checked_at": "2026-12-20T08:51:16+00:00"
   },
   {
-   "id": "smartrecruiters:CoffmanEngineersInc:798",
+   "id": "smartrecruiters:CoffmanEngineersInc:47",
    "title": "Senior Electrical Engineer (10+ years)",
    "company": "Coffman Engineers, Inc.",
    "location": "Austin, TX, United States",
@@ -245075,7 +245075,7 @@
    "employer_link_type": "employer_careers_board",
    "link_status": 200,
    "employer_link_status": 200,
-   "link_checked_at": "2026-12-19T12:55:10+00:00"
+   "link_checked_at": "2026-12-20T08:51:16+00:00"
   },
   {
    "id": "ashby:uipath:733",
@@ -245162,7 +245162,7 @@
    "link_checked_at": "2026-12-20T07:55:29+00:00"
   },
   {
-   "id": "greenhouse:twinhealth:710",
+   "id": "greenhouse:twinhealth:45",
    "title": "Lead Health Economics Analytics Engineer",
    "company": "Twin Health",
    "location": "New York, NY",
@@ -245203,8 +245203,8 @@
    "employer_link": "https://job-boards.greenhouse.io/twinhealth",
    "employer_link_type": "employer_careers_board",
    "link_status": 200,
-   "employer_link_status": 403,
-   "link_checked_at": "2026-12-19T13:41:04+00:00"
+   "employer_link_status": 200,
+   "link_checked_at": "2026-12-20T08:51:16+00:00"
   },
   {
    "id": "greenhouse:truveta:735",
@@ -255000,7 +255000,7 @@
    "link_checked_at": "2026-12-20T01:03:44+00:00"
   },
   {
-   "id": "smartrecruiters:Meilleurtaux:826",
+   "id": "smartrecruiters:Meilleurtaux:48",
    "title": "Lead Data Scientist (H/F)",
    "company": "Meilleurtaux",
    "location": "Courbevoie, La D\u00e9fense, \u00cele-de-France, France",
@@ -255036,7 +255036,7 @@
    "employer_link_type": "employer_careers_board",
    "link_status": 200,
    "employer_link_status": 200,
-   "link_checked_at": "2026-12-19T12:55:10+00:00"
+   "link_checked_at": "2026-12-20T08:51:16+00:00"
   },
   {
    "id": "greenhouse:flowtraders:682",
@@ -260734,7 +260734,7 @@
    "link_checked_at": "2026-12-19T08:27:16+00:00"
   },
   {
-   "id": "ashby:bunch:758",
+   "id": "ashby:bunch:50",
    "title": "Engineering Manager (f/m/d)",
    "company": "Bunch",
    "location": "Berlin",
@@ -260770,7 +260770,7 @@
    "employer_link_type": "employer_careers_board",
    "link_status": 200,
    "employer_link_status": 200,
-   "link_checked_at": "2026-12-19T13:41:04+00:00"
+   "link_checked_at": "2026-12-20T08:51:16+00:00"
   },
   {
    "id": "greenhouse:avatrgmbh:804",
@@ -261847,7 +261847,7 @@
    "link_checked_at": "2026-12-20T06:59:20+00:00"
   },
   {
-   "id": "smartrecruiters:KohrConsulting:754",
+   "id": "smartrecruiters:KohrConsulting:49",
    "title": "Senior Data Analyst",
    "company": "Kohr Consulting",
    "location": "Bellevue, WA, United States",
@@ -261883,7 +261883,7 @@
    "employer_link_type": "employer_careers_board",
    "link_status": 200,
    "employer_link_status": 200,
-   "link_checked_at": "2026-12-19T13:41:04+00:00"
+   "link_checked_at": "2026-12-20T08:51:16+00:00"
   },
   {
    "id": "ashby:hadrian-automation:680",
@@ -262009,7 +262009,7 @@
    "link_checked_at": "2026-12-20T07:55:29+00:00"
   },
   {
-   "id": "ashby:bunch:759",
+   "id": "ashby:bunch:51",
    "title": "Engineering Manager",
    "company": "Bunch",
    "location": "Portugal",
@@ -262045,10 +262045,10 @@
    "employer_link_type": "employer_careers_board",
    "link_status": 200,
    "employer_link_status": 200,
-   "link_checked_at": "2026-12-19T13:41:04+00:00"
+   "link_checked_at": "2026-12-20T08:51:16+00:00"
   },
   {
-   "id": "ashby:bunch:760",
+   "id": "ashby:bunch:52",
    "title": "Engineering Manager",
    "company": "Bunch",
    "location": "Spain",
@@ -262084,7 +262084,7 @@
    "employer_link_type": "employer_careers_board",
    "link_status": 200,
    "employer_link_status": 200,
-   "link_checked_at": "2026-12-19T13:41:04+00:00"
+   "link_checked_at": "2026-12-20T08:51:16+00:00"
   },
   {
    "id": "greenhouse:anthropic:985",
@@ -269374,7 +269374,7 @@
    "link_checked_at": "2026-12-20T05:44:08+00:00"
   },
   {
-   "id": "greenhouse:portalspacesystems:830",
+   "id": "greenhouse:portalspacesystems:53",
    "title": "Senior Vehicle Test Engineer",
    "company": "Portal Space Systems",
    "location": "Bothell, WA",
@@ -269409,8 +269409,8 @@
    "employer_link": "https://job-boards.greenhouse.io/portalspacesystems",
    "employer_link_type": "employer_careers_board",
    "link_status": 200,
-   "employer_link_status": 403,
-   "link_checked_at": "2026-12-19T16:45:34+00:00"
+   "employer_link_status": 200,
+   "link_checked_at": "2026-12-20T08:51:16+00:00"
   },
   {
    "id": "bamboohr:lunaroutpost:659",
@@ -270955,7 +270955,7 @@
    "link_checked_at": "2026-12-20T05:44:08+00:00"
   },
   {
-   "id": "ashby:archy:732",
+   "id": "ashby:archy:54",
    "title": "Senior Frontend Software Engineer",
    "company": "Archy",
    "location": "United States",
@@ -270997,7 +270997,7 @@
    "employer_link_type": "employer_careers_board",
    "link_status": 200,
    "employer_link_status": 200,
-   "link_checked_at": "2026-12-19T19:42:28+00:00"
+   "link_checked_at": "2026-12-20T08:51:16+00:00"
   },
   {
    "id": "ashby:g2:976",
@@ -275446,7 +275446,7 @@
    "link_checked_at": "2026-12-20T07:55:29+00:00"
   },
   {
-   "id": "smartrecruiters:DeutscheGlasfaser:744",
+   "id": "smartrecruiters:DeutscheGlasfaser:55",
    "title": "Senior Network Engineer DWDM (w/m/d)",
    "company": "Deutsche Glasfaser",
    "location": "Saarlouis, SL, Germany",
@@ -275482,10 +275482,10 @@
    "employer_link_type": "employer_careers_board",
    "link_status": 200,
    "employer_link_status": 200,
-   "link_checked_at": "2026-12-19T18:49:30+00:00"
+   "link_checked_at": "2026-12-20T08:51:16+00:00"
   },
   {
-   "id": "smartrecruiters:DeutscheGlasfaser:745",
+   "id": "smartrecruiters:DeutscheGlasfaser:56",
    "title": "Senior Network Engineer DWDM (w/m/d)",
    "company": "Deutsche Glasfaser",
    "location": "Borken, NRW, Germany",
@@ -275521,10 +275521,10 @@
    "employer_link_type": "employer_careers_board",
    "link_status": 200,
    "employer_link_status": 200,
-   "link_checked_at": "2026-12-19T18:49:30+00:00"
+   "link_checked_at": "2026-12-20T08:51:16+00:00"
   },
   {
-   "id": "smartrecruiters:DeutscheGlasfaser:746",
+   "id": "smartrecruiters:DeutscheGlasfaser:57",
    "title": "Senior Network Engineer DWDM (w/m/d)",
    "company": "Deutsche Glasfaser",
    "location": "D\u00fcsseldorf, NRW, Germany",
@@ -275560,7 +275560,7 @@
    "employer_link_type": "employer_careers_board",
    "link_status": 200,
    "employer_link_status": 200,
-   "link_checked_at": "2026-12-19T18:49:30+00:00"
+   "link_checked_at": "2026-12-20T08:51:16+00:00"
   },
   {
    "id": "ashby:snowflake:729",
@@ -286488,7 +286488,7 @@
    "link_checked_at": "2026-12-20T06:59:20+00:00"
   },
   {
-   "id": "greenhouse:datasystemsanalystsinc:777",
+   "id": "greenhouse:datasystemsanalystsinc:58",
    "title": "Chief/Cloud Architect",
    "company": "Data Systems Analysts, Inc.",
    "location": "Bridgeport, WV",
@@ -286529,8 +286529,8 @@
    "employer_link": "https://job-boards.greenhouse.io/datasystemsanalystsinc",
    "employer_link_type": "employer_careers_board",
    "link_status": 200,
-   "employer_link_status": 403,
-   "link_checked_at": "2026-12-19T19:42:28+00:00"
+   "employer_link_status": 200,
+   "link_checked_at": "2026-12-20T08:51:16+00:00"
   },
   {
    "id": "teamtailor:clearroute:1063",
@@ -292410,7 +292410,7 @@
    "link_checked_at": "2026-12-20T07:55:29+00:00"
   },
   {
-   "id": "smartrecruiters:CoffmanEngineersInc:948",
+   "id": "smartrecruiters:CoffmanEngineersInc:60",
    "title": "Senior Electrical Engineer (10+ Years)",
    "company": "Coffman Engineers, Inc.",
    "location": "Los Angeles, CA, United States",
@@ -292446,10 +292446,10 @@
    "employer_link_type": "employer_careers_board",
    "link_status": 200,
    "employer_link_status": 200,
-   "link_checked_at": "2026-12-19T12:55:10+00:00"
+   "link_checked_at": "2026-12-20T08:51:16+00:00"
   },
   {
-   "id": "smartrecruiters:CoffmanEngineersInc:949",
+   "id": "smartrecruiters:CoffmanEngineersInc:61",
    "title": "Senior Electrical Engineer (10+ Years)",
    "company": "Coffman Engineers, Inc.",
    "location": "Seattle, WA, United States",
@@ -292485,7 +292485,7 @@
    "employer_link_type": "employer_careers_board",
    "link_status": 200,
    "employer_link_status": 200,
-   "link_checked_at": "2026-12-19T12:55:10+00:00"
+   "link_checked_at": "2026-12-20T08:51:16+00:00"
   },
   {
    "id": "ashby:coder:773",
@@ -295503,7 +295503,7 @@
    "link_checked_at": "2026-12-20T03:49:16+00:00"
   },
   {
-   "id": "greenhouse:datasystemsanalystsinc:803",
+   "id": "greenhouse:datasystemsanalystsinc:59",
    "title": "Information Security Specialist (A-ISSM)",
    "company": "Data Systems Analysts, Inc.",
    "location": "Fort Gordon, GA",
@@ -295544,8 +295544,8 @@
    "employer_link": "https://job-boards.greenhouse.io/datasystemsanalystsinc",
    "employer_link_type": "employer_careers_board",
    "link_status": 200,
-   "employer_link_status": 403,
-   "link_checked_at": "2026-12-19T19:42:28+00:00"
+   "employer_link_status": 200,
+   "link_checked_at": "2026-12-20T08:51:16+00:00"
   },
   {
    "id": "greenhouse:databricks:1106",
@@ -300478,7 +300478,7 @@
    "link_checked_at": "2026-12-20T01:52:39+00:00"
   },
   {
-   "id": "greenhouse:datasystemsanalystsinc:817",
+   "id": "greenhouse:datasystemsanalystsinc:62",
    "title": "Senior Software Quality Assurance Engineer and Tester",
    "company": "Data Systems Analysts, Inc.",
    "location": "Fort Gordon, GA",
@@ -300519,11 +300519,11 @@
    "employer_link": "https://job-boards.greenhouse.io/datasystemsanalystsinc",
    "employer_link_type": "employer_careers_board",
    "link_status": 200,
-   "employer_link_status": 403,
-   "link_checked_at": "2026-12-19T19:42:28+00:00"
+   "employer_link_status": 200,
+   "link_checked_at": "2026-12-20T08:51:16+00:00"
   },
   {
-   "id": "greenhouse:datasystemsanalystsinc:818",
+   "id": "greenhouse:datasystemsanalystsinc:63",
    "title": "Senior Software Developer",
    "company": "Data Systems Analysts, Inc.",
    "location": "Fort Gordon, GA",
@@ -300564,8 +300564,8 @@
    "employer_link": "https://job-boards.greenhouse.io/datasystemsanalystsinc",
    "employer_link_type": "employer_careers_board",
    "link_status": 200,
-   "employer_link_status": 403,
-   "link_checked_at": "2026-12-19T19:42:28+00:00"
+   "employer_link_status": 200,
+   "link_checked_at": "2026-12-20T08:51:16+00:00"
   },
   {
    "id": "teamtailor:convotisiberia:724",
@@ -311320,7 +311320,7 @@
    "link_checked_at": "2026-12-20T03:49:16+00:00"
   },
   {
-   "id": "ashby:dodo:908",
+   "id": "ashby:dodo:64",
    "title": "Senior ML Engineer",
    "company": "Dodo",
    "location": "San Francisco",
@@ -311356,7 +311356,7 @@
    "employer_link_type": "employer_careers_board",
    "link_status": 200,
    "employer_link_status": 200,
-   "link_checked_at": "2026-12-19T17:38:56+00:00"
+   "link_checked_at": "2026-12-20T08:51:16+00:00"
   },
   {
    "id": "greenhouse:bvnk:1169",
@@ -326515,7 +326515,7 @@
    "link_checked_at": "2026-12-20T07:55:29+00:00"
   },
   {
-   "id": "greenhouse:escapevelocityentertainmentinc:839",
+   "id": "greenhouse:escapevelocityentertainmentinc:65",
    "title": "Test Manager \u2013 Quality Assurance | Europe | Fully Remote",
    "company": "Escape Velocity Entertainment Inc",
    "location": "Spain, United Kingdom, Czech Republic",
@@ -326550,8 +326550,8 @@
    "employer_link": "https://job-boards.greenhouse.io/escapevelocityentertainmentinc",
    "employer_link_type": "employer_careers_board",
    "link_status": 200,
-   "employer_link_status": 403,
-   "link_checked_at": "2026-12-19T18:49:30+00:00"
+   "employer_link_status": 200,
+   "link_checked_at": "2026-12-20T08:51:16+00:00"
   },
   {
    "id": "ashby:clickhouse:1226",
@@ -348791,7 +348791,7 @@
    "link_checked_at": "2026-12-20T07:55:29+00:00"
   },
   {
-   "id": "greenhouse:twinhealth:1009",
+   "id": "greenhouse:twinhealth:66",
    "title": "Lead QA Engineer",
    "company": "Twin Health",
    "location": "Menlo Park, CA",
@@ -348832,8 +348832,8 @@
    "employer_link": "https://job-boards.greenhouse.io/twinhealth",
    "employer_link_type": "employer_careers_board",
    "link_status": 200,
-   "employer_link_status": 403,
-   "link_checked_at": "2026-12-19T13:41:04+00:00"
+   "employer_link_status": 200,
+   "link_checked_at": "2026-12-20T08:51:16+00:00"
   },
   {
    "id": "ashby:temporal:924",
@@ -351023,7 +351023,7 @@
    "link_checked_at": "2026-12-20T02:49:32+00:00"
   },
   {
-   "id": "ashby:paxos:891",
+   "id": "ashby:paxos:67",
    "title": "Security Engineer, Detection and Response",
    "company": "Paxos",
    "location": "Remote - United States",
@@ -351065,7 +351065,7 @@
    "employer_link_type": "employer_careers_board",
    "link_status": 200,
    "employer_link_status": 200,
-   "link_checked_at": "2026-12-19T18:49:30+00:00"
+   "link_checked_at": "2026-12-20T08:51:16+00:00"
   },
   {
    "id": "greenhouse:onetrust:1313",
@@ -356006,7 +356006,7 @@
    "link_checked_at": "2026-12-20T03:49:16+00:00"
   },
   {
-   "id": "greenhouse:decathlontechnologyen:1189",
+   "id": "greenhouse:decathlontechnologyen:69",
    "title": "Senior Data Scientist - Demand Forecast (f/m/d)",
    "company": "Decathlon Digital EN",
    "location": "Lille, Upline, Nord, France",
@@ -356041,8 +356041,8 @@
    "employer_link": "https://job-boards.greenhouse.io/decathlontechnologyen",
    "employer_link_type": "employer_careers_board",
    "link_status": 200,
-   "employer_link_status": 403,
-   "link_checked_at": "2026-12-19T15:41:35+00:00"
+   "employer_link_status": 200,
+   "link_checked_at": "2026-12-20T08:51:16+00:00"
   },
   {
    "id": "personio:alexander-thamm-gmbh:951",
@@ -356297,7 +356297,7 @@
    "link_checked_at": "2026-12-20T04:49:16+00:00"
   },
   {
-   "id": "greenhouse:drsquatch:1129",
+   "id": "greenhouse:drsquatch:68",
    "title": "Associate Director, Cybersecurity, Privacy & IT",
    "company": "Dr. Squatch",
    "location": "Marina del Rey, California, United States",
@@ -356333,10 +356333,10 @@
    "employer_link_type": "employer_careers_board",
    "link_status": 200,
    "employer_link_status": 200,
-   "link_checked_at": "2026-12-19T12:55:10+00:00"
+   "link_checked_at": "2026-12-20T08:51:16+00:00"
   },
   {
-   "id": "smartrecruiters:CoffmanEngineersInc:1130",
+   "id": "smartrecruiters:CoffmanEngineersInc:70",
    "title": "Senior Electrical Engineer (10+ Years) - Data Center / Mission Critical and Energy",
    "company": "Coffman Engineers, Inc.",
    "location": "Los Angeles, CA, United States",
@@ -356372,7 +356372,7 @@
    "employer_link_type": "employer_careers_board",
    "link_status": 200,
    "employer_link_status": 200,
-   "link_checked_at": "2026-12-19T12:55:10+00:00"
+   "link_checked_at": "2026-12-20T08:51:16+00:00"
   },
   {
    "id": "bamboohr:berkshiregrey:912",
@@ -375557,7 +375557,7 @@
    "link_checked_at": "2026-12-20T05:44:08+00:00"
   },
   {
-   "id": "lever:pivotal:955",
+   "id": "lever:pivotal:71",
    "title": "Staff Scrum Master \u2013 Embedded Software & Firmware",
    "company": "Pivotal",
    "location": "Palo Alto, CA",
@@ -375599,10 +375599,10 @@
    "employer_link_type": "employer_careers_board",
    "link_status": 200,
    "employer_link_status": 200,
-   "link_checked_at": "2026-12-19T18:49:30+00:00"
+   "link_checked_at": "2026-12-20T08:51:16+00:00"
   },
   {
-   "id": "lever:pivotal:956",
+   "id": "lever:pivotal:72",
    "title": "Senior Systems Engineer \u2013 GNC & Flight Controls",
    "company": "Pivotal",
    "location": "Palo Alto, CA",
@@ -375644,7 +375644,7 @@
    "employer_link_type": "employer_careers_board",
    "link_status": 200,
    "employer_link_status": 200,
-   "link_checked_at": "2026-12-19T18:49:30+00:00"
+   "link_checked_at": "2026-12-20T08:51:16+00:00"
   },
   {
    "id": "greenhouse:okta:1309",
@@ -376746,7 +376746,7 @@
    "link_checked_at": "2026-12-20T01:52:39+00:00"
   },
   {
-   "id": "smartrecruiters:SquareTrade1:1082",
+   "id": "smartrecruiters:SquareTrade1:73",
    "title": "Director, Mobile Commercial",
    "company": "SquareTrade",
    "location": "Dallas, TX, United States",
@@ -376782,7 +376782,7 @@
    "employer_link_type": "employer_careers_board",
    "link_status": 200,
    "employer_link_status": 200,
-   "link_checked_at": "2026-12-19T13:41:04+00:00"
+   "link_checked_at": "2026-12-20T08:51:16+00:00"
   },
   {
    "id": "greenhouse:shinvestmentsllc:977",
@@ -391315,7 +391315,7 @@
    "link_checked_at": "2026-12-20T01:52:39+00:00"
   },
   {
-   "id": "greenhouse:datasystemsanalystsinc:1072",
+   "id": "greenhouse:datasystemsanalystsinc:74",
    "title": "AVEVA PI System Engineer, hybrid",
    "company": "Data Systems Analysts, Inc.",
    "location": "Greater Boston Area",
@@ -391356,8 +391356,8 @@
    "employer_link": "https://job-boards.greenhouse.io/datasystemsanalystsinc",
    "employer_link_type": "employer_careers_board",
    "link_status": 200,
-   "employer_link_status": 403,
-   "link_checked_at": "2026-12-19T19:42:28+00:00"
+   "employer_link_status": 200,
+   "link_checked_at": "2026-12-20T08:51:16+00:00"
   },
   {
    "id": "greenhouse:coreweave:1172",
@@ -392323,7 +392323,7 @@
    "link_checked_at": "2026-12-20T03:49:16+00:00"
   },
   {
-   "id": "personio:vestigas:1172",
+   "id": "personio:vestigas:75",
    "title": "Senior AI Engineer (f/m/d)",
    "company": "Vestigas",
    "location": "M\u00fcnchen (Hybrid)",
@@ -392359,10 +392359,10 @@
    "employer_link_type": "employer_careers_board",
    "link_status": 200,
    "employer_link_status": 200,
-   "link_checked_at": "2026-12-19T14:42:53+00:00"
+   "link_checked_at": "2026-12-20T08:51:16+00:00"
   },
   {
-   "id": "personio:vestigas:1173",
+   "id": "personio:vestigas:76",
    "title": "Chapter Lead AI Engineering (f/m/d)",
    "company": "Vestigas",
    "location": "M\u00fcnchen (Hybrid)",
@@ -392398,7 +392398,7 @@
    "employer_link_type": "employer_careers_board",
    "link_status": 200,
    "employer_link_status": 200,
-   "link_checked_at": "2026-12-19T14:42:53+00:00"
+   "link_checked_at": "2026-12-20T08:51:16+00:00"
   },
   {
    "id": "greenhouse:upstart:1202",
@@ -404914,7 +404914,7 @@
    "link_checked_at": "2026-12-20T06:59:20+00:00"
   },
   {
-   "id": "smartrecruiters:CoffmanEngineersInc:1286",
+   "id": "smartrecruiters:CoffmanEngineersInc:77",
    "title": "Senior Electrical Engineer (10+ years)",
    "company": "Coffman Engineers, Inc.",
    "location": "Fulton, MD, United States",
@@ -404950,7 +404950,7 @@
    "employer_link_type": "employer_careers_board",
    "link_status": 200,
    "employer_link_status": 200,
-   "link_checked_at": "2026-12-19T12:55:10+00:00"
+   "link_checked_at": "2026-12-20T08:51:16+00:00"
   },
   {
    "id": "greenhouse:betsson:1059",
@@ -430534,7 +430534,7 @@
    "link_checked_at": "2026-12-20T01:52:39+00:00"
   },
   {
-   "id": "ashby:archy:1188",
+   "id": "ashby:archy:78",
    "title": "Senior Platform Software Engineer",
    "company": "Archy",
    "location": "United States",
@@ -430576,7 +430576,7 @@
    "employer_link_type": "employer_careers_board",
    "link_status": 200,
    "employer_link_status": 200,
-   "link_checked_at": "2026-12-19T19:42:28+00:00"
+   "link_checked_at": "2026-12-20T08:51:16+00:00"
   },
   {
    "id": "workable:tekenable:977",
@@ -444475,7 +444475,7 @@
    "link_checked_at": "2026-12-20T04:49:16+00:00"
   },
   {
-   "id": "ashby:archy:1225",
+   "id": "ashby:archy:79",
    "title": "Senior Backend Software Engineer",
    "company": "Archy",
    "location": "United States",
@@ -444517,7 +444517,7 @@
    "employer_link_type": "employer_careers_board",
    "link_status": 200,
    "employer_link_status": 200,
-   "link_checked_at": "2026-12-19T19:42:28+00:00"
+   "link_checked_at": "2026-12-20T08:51:16+00:00"
   },
   {
    "id": "lever:aeva:1110",
@@ -446791,7 +446791,7 @@
    "link_checked_at": "2026-12-20T05:44:08+00:00"
   },
   {
-   "id": "greenhouse:datasystemsanalystsinc:1234",
+   "id": "greenhouse:datasystemsanalystsinc:80",
    "title": "Lead Cybersecurity Engineer/ISSO",
    "company": "Data Systems Analysts, Inc.",
    "location": "Bridgeport, WV",
@@ -446832,8 +446832,8 @@
    "employer_link": "https://job-boards.greenhouse.io/datasystemsanalystsinc",
    "employer_link_type": "employer_careers_board",
    "link_status": 200,
-   "employer_link_status": 403,
-   "link_checked_at": "2026-12-19T19:42:28+00:00"
+   "employer_link_status": 200,
+   "link_checked_at": "2026-12-20T08:51:16+00:00"
   },
   {
    "id": "personio:zvoove:1360",
@@ -458362,7 +458362,7 @@
    "link_checked_at": "2026-12-20T07:55:29+00:00"
   },
   {
-   "id": "greenhouse:portalspacesystems:1382",
+   "id": "greenhouse:portalspacesystems:81",
    "title": "Senior Software Integration and Test Engineer",
    "company": "Portal Space Systems",
    "location": "Bothell, WA",
@@ -458397,8 +458397,8 @@
    "employer_link": "https://job-boards.greenhouse.io/portalspacesystems",
    "employer_link_type": "employer_careers_board",
    "link_status": 200,
-   "employer_link_status": 403,
-   "link_checked_at": "2026-12-19T16:45:34+00:00"
+   "employer_link_status": 200,
+   "link_checked_at": "2026-12-20T08:51:16+00:00"
   },
   {
    "id": "greenhouse:dkbcodefactory:1538",
@@ -463993,7 +463993,7 @@
    "link_checked_at": "2026-12-20T06:59:20+00:00"
   },
   {
-   "id": "greenhouse:datasystemsanalystsinc:1293",
+   "id": "greenhouse:datasystemsanalystsinc:82",
    "title": "Software Developer",
    "company": "Data Systems Analysts, Inc.",
    "location": "Fort Detrick, MD",
@@ -464034,8 +464034,8 @@
    "employer_link": "https://job-boards.greenhouse.io/datasystemsanalystsinc",
    "employer_link_type": "employer_careers_board",
    "link_status": 200,
-   "employer_link_status": 403,
-   "link_checked_at": "2026-12-19T19:42:28+00:00"
+   "employer_link_status": 200,
+   "link_checked_at": "2026-12-20T08:51:16+00:00"
   },
   {
    "id": "ashby:apify:1199",
@@ -464464,7 +464464,7 @@
    "link_checked_at": "2026-12-20T01:52:39+00:00"
   },
   {
-   "id": "personio:aampere:1405",
+   "id": "personio:aampere:83",
    "title": "Head of Engineering (m/f/d)",
    "company": "Aampere GmbH",
    "location": "M\u00fcnchen",
@@ -464500,7 +464500,7 @@
    "employer_link_type": "employer_careers_board",
    "link_status": 200,
    "employer_link_status": 200,
-   "link_checked_at": "2026-12-19T16:45:34+00:00"
+   "link_checked_at": "2026-12-20T08:51:16+00:00"
   },
   {
    "id": "greenhouse:k2spacecorporation:1209",
@@ -470185,7 +470185,7 @@
    "link_checked_at": "2026-12-20T07:55:29+00:00"
   },
   {
-   "id": "greenhouse:missionlane:1307",
+   "id": "greenhouse:missionlane:84",
    "title": "Senior Data Scientist, Credit",
    "company": "Mission Lane",
    "location": "Remote, United States",
@@ -470220,8 +470220,8 @@
    "employer_link": "https://job-boards.greenhouse.io/missionlane",
    "employer_link_type": "employer_careers_board",
    "link_status": 200,
-   "employer_link_status": 403,
-   "link_checked_at": "2026-12-19T19:42:28+00:00"
+   "employer_link_status": 200,
+   "link_checked_at": "2026-12-20T08:51:16+00:00"
   },
   {
    "id": "smartrecruiters:MissionCriticalGroup:1231",
@@ -484859,7 +484859,7 @@
    "link_checked_at": "2026-12-20T04:49:16+00:00"
   },
   {
-   "id": "ashby:archy:1363",
+   "id": "ashby:archy:85",
    "title": "Migration Automation Software Engineer",
    "company": "Archy",
    "location": "United States",
@@ -484901,7 +484901,7 @@
    "employer_link_type": "employer_careers_board",
    "link_status": 200,
    "employer_link_status": 200,
-   "link_checked_at": "2026-12-19T19:42:28+00:00"
+   "link_checked_at": "2026-12-20T08:51:16+00:00"
   },
   {
    "id": "greenhouse:togetherai:1232",
@@ -488180,7 +488180,7 @@
    "link_checked_at": "2026-12-20T03:49:16+00:00"
   },
   {
-   "id": "rippling:ephemeris-net:1410",
+   "id": "rippling:ephemeris-net:91",
    "title": "Staff Electrical Engineer",
    "company": "Ephemeris Net",
    "location": "Hybrid (El Segundo, California, US); Hybrid (Oakland, California, US)",
@@ -488216,10 +488216,10 @@
    "employer_link_type": "employer_careers_board",
    "link_status": 200,
    "employer_link_status": 200,
-   "link_checked_at": "2026-12-19T13:41:04+00:00"
+   "link_checked_at": "2026-12-20T08:51:16+00:00"
   },
   {
-   "id": "rippling:ephemeris-net:1411",
+   "id": "rippling:ephemeris-net:92",
    "title": "Senior Electrical Engineer",
    "company": "Ephemeris Net",
    "location": "Hybrid (El Segundo, California, US); Hybrid (Oakland, California, US)",
@@ -488255,7 +488255,7 @@
    "employer_link_type": "employer_careers_board",
    "link_status": 200,
    "employer_link_status": 200,
-   "link_checked_at": "2026-12-19T13:41:04+00:00"
+   "link_checked_at": "2026-12-20T08:51:16+00:00"
   },
   {
    "id": "greenhouse:anthropic:1839",
@@ -489392,7 +489392,7 @@
    "link_checked_at": "2026-12-20T05:44:08+00:00"
   },
   {
-   "id": "ashby:lunar:1373",
+   "id": "ashby:lunar:86",
    "title": "Staff Software Engineer, Product",
    "company": "Lunar",
    "location": "San Francisco",
@@ -489434,10 +489434,10 @@
    "employer_link_type": "employer_careers_board",
    "link_status": 200,
    "employer_link_status": 200,
-   "link_checked_at": "2026-12-19T19:42:28+00:00"
+   "link_checked_at": "2026-12-20T08:51:16+00:00"
   },
   {
-   "id": "ashby:lunar:1374",
+   "id": "ashby:lunar:87",
    "title": "Staff Software Engineer, Platform",
    "company": "Lunar",
    "location": "San Francisco",
@@ -489479,10 +489479,10 @@
    "employer_link_type": "employer_careers_board",
    "link_status": 200,
    "employer_link_status": 200,
-   "link_checked_at": "2026-12-19T19:42:28+00:00"
+   "link_checked_at": "2026-12-20T08:51:16+00:00"
   },
   {
-   "id": "ashby:lunar:1375",
+   "id": "ashby:lunar:88",
    "title": "Staff Frontend Engineer",
    "company": "Lunar",
    "location": "San Francisco",
@@ -489524,10 +489524,10 @@
    "employer_link_type": "employer_careers_board",
    "link_status": 200,
    "employer_link_status": 200,
-   "link_checked_at": "2026-12-19T19:42:28+00:00"
+   "link_checked_at": "2026-12-20T08:51:16+00:00"
   },
   {
-   "id": "ashby:lunar:1376",
+   "id": "ashby:lunar:89",
    "title": "Senior Software Engineer, Product",
    "company": "Lunar",
    "location": "San Francisco",
@@ -489569,10 +489569,10 @@
    "employer_link_type": "employer_careers_board",
    "link_status": 200,
    "employer_link_status": 200,
-   "link_checked_at": "2026-12-19T19:42:28+00:00"
+   "link_checked_at": "2026-12-20T08:51:16+00:00"
   },
   {
-   "id": "ashby:lunar:1377",
+   "id": "ashby:lunar:90",
    "title": "Senior Software Engineer, Platform",
    "company": "Lunar",
    "location": "San Francisco",
@@ -489614,7 +489614,7 @@
    "employer_link_type": "employer_careers_board",
    "link_status": 200,
    "employer_link_status": 200,
-   "link_checked_at": "2026-12-19T19:42:28+00:00"
+   "link_checked_at": "2026-12-20T08:51:16+00:00"
   },
   {
    "id": "greenhouse:flowtraders:1289",
