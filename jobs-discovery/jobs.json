@@ -1,7 +1,7 @@
 {
  "meta": {
-  "count": 11892,
-  "updated_at": "2026-12-21T10:08:58+00:00",
+  "count": 11893,
+  "updated_at": "2026-12-21T11:00:05+00:00",
   "scope_label": "EU+US employer-direct + aggregator tech/QA jobs; salary only if disclosed; visa only if explicitly stated."
  },
  "jobs": [
@@ -94,6 +94,51 @@
    "link_status": 200,
    "employer_link_status": 200,
    "link_checked_at": "2026-12-21T09:09:55+00:00"
+  },
+  {
+   "id": "greenhouse:echo:1",
+   "title": "ML Research Engineer (Speech BCI)",
+   "company": "Kaon",
+   "location": "San Francisco, CA",
+   "remote": null,
+   "department": null,
+   "employment_type": null,
+   "date_posted": "2026-12-21",
+   "date_field": "first_published",
+   "category": "engineering_tech",
+   "ats": "greenhouse",
+   "eu_country": null,
+   "location_scope": "us_location",
+   "region": "US",
+   "country": "United States",
+   "source_type": "employer_career_site",
+   "source_board": "echo",
+   "salary": {
+    "min": 180000.0,
+    "max": 240000.0,
+    "currency": "USD",
+    "interval": "year",
+    "text": "$180,000 \u2013 $240,000/yr"
+   },
+   "salary_text": "$180,000 \u2013 $240,000/yr",
+   "salary_label": "$180,000 \u2013 $240,000/yr",
+   "pay_basis": "disclosed_band_max_gte_usd100k_equiv",
+   "salary_min_eur_annual": 165600,
+   "salary_max_eur_annual": 220800,
+   "linkedin_status": "not checked",
+   "visa_sponsorship": "not stated",
+   "visa_evidence": null,
+   "visa_evidence_type": "none",
+   "visa_evidence_source": null,
+   "job_url": "https://job-boards.greenhouse.io/echo/jobs/4552568009",
+   "apply_url": "https://job-boards.greenhouse.io/echo/jobs/4552568009",
+   "employer_website_url": null,
+   "employer_careers_url": "https://job-boards.greenhouse.io/echo",
+   "employer_link": "https://job-boards.greenhouse.io/echo",
+   "employer_link_type": "employer_careers_board",
+   "link_status": 200,
+   "employer_link_status": 200,
+   "link_checked_at": "2026-12-21T10:59:52+00:00"
   },
   {
    "id": "ashby:tutor-intelligence:1",
@@ -9556,7 +9601,7 @@
    "link_checked_at": "2026-12-21T10:08:04+00:00"
   },
   {
-   "id": "greenhouse:snorkelai:15",
+   "id": "greenhouse:snorkelai:2",
    "title": "Engineering Manager, Backend API",
    "company": "Snorkel AI",
    "location": "New York City, NY (Hybrid); San Francisco, CA (Hybrid)",
@@ -9597,8 +9642,8 @@
    "employer_link": "https://job-boards.greenhouse.io/snorkelai",
    "employer_link_type": "employer_careers_board",
    "link_status": 200,
-   "employer_link_status": 403,
-   "link_checked_at": "2026-12-20T03:49:16+00:00"
+   "employer_link_status": 200,
+   "link_checked_at": "2026-12-21T10:59:52+00:00"
   },
   {
    "id": "rippling:joinroot:17",
@@ -17143,7 +17188,7 @@
    "link_checked_at": "2026-12-21T06:06:42+00:00"
   },
   {
-   "id": "greenhouse:fanduel:53",
+   "id": "greenhouse:fanduel:3",
    "title": "Senior Machine Learning Engineer",
    "company": "FanDuel",
    "location": "Atlanta, Georgia, United States",
@@ -17179,7 +17224,7 @@
    "employer_link_type": "employer_website",
    "link_status": 200,
    "employer_link_status": 200,
-   "link_checked_at": "2026-12-20T02:49:32+00:00"
+   "link_checked_at": "2026-12-21T10:59:52+00:00"
   },
   {
    "id": "workable:european-dynamics:64",
@@ -21518,7 +21563,7 @@
    "link_checked_at": "2026-12-21T01:36:39+00:00"
   },
   {
-   "id": "greenhouse:faire:76",
+   "id": "greenhouse:faire:4",
    "title": "Staff IT Infrastructure & AI Platform Engineer",
    "company": "Faire",
    "location": "San Francisco, CA",
@@ -21554,7 +21599,7 @@
    "employer_link_type": "employer_careers_board",
    "link_status": 200,
    "employer_link_status": 403,
-   "link_checked_at": "2026-12-20T07:55:29+00:00"
+   "link_checked_at": "2026-12-21T10:59:52+00:00"
   },
   {
    "id": "greenhouse:blacksky:72",
@@ -24101,7 +24146,7 @@
    "link_checked_at": "2026-12-21T09:09:55+00:00"
   },
   {
-   "id": "greenhouse:backblaze:75",
+   "id": "greenhouse:backblaze:5",
    "title": "Manager, Site ReliabIlity Engineering (SRE)",
    "company": "Backblaze External Website",
    "location": "Remote - US",
@@ -24136,8 +24181,8 @@
    "employer_link": "https://job-boards.greenhouse.io/backblaze",
    "employer_link_type": "employer_careers_board",
    "link_status": 200,
-   "employer_link_status": 403,
-   "link_checked_at": "2026-12-20T04:49:16+00:00"
+   "employer_link_status": 200,
+   "link_checked_at": "2026-12-21T10:59:52+00:00"
   },
   {
    "id": "greenhouse:applovin:85",
@@ -28829,7 +28874,7 @@
    "link_checked_at": "2026-12-21T01:36:39+00:00"
   },
   {
-   "id": "ashby:parloa:84",
+   "id": "ashby:parloa:6",
    "title": "Principal Platform Engineer",
    "company": "Parloa",
    "location": "Berlin",
@@ -28865,7 +28910,7 @@
    "employer_link_type": "employer_careers_board",
    "link_status": 200,
    "employer_link_status": 200,
-   "link_checked_at": "2026-12-20T01:52:39+00:00"
+   "link_checked_at": "2026-12-21T10:59:52+00:00"
   },
   {
    "id": "greenhouse:mozilla:135",
@@ -30425,7 +30470,7 @@
    "link_checked_at": "2026-12-21T09:09:55+00:00"
   },
   {
-   "id": "greenhouse:dropbox:98",
+   "id": "greenhouse:dropbox:8",
    "title": "Backend Product Software Engineer, Product Trust",
    "company": "Dropbox",
    "location": "Remote - US: Select locations",
@@ -30467,7 +30512,7 @@
    "employer_link_type": "employer_website",
    "link_status": 200,
    "employer_link_status": 200,
-   "link_checked_at": "2026-12-20T03:49:16+00:00"
+   "link_checked_at": "2026-12-21T10:59:52+00:00"
   },
   {
    "id": "ashby:ditto:85",
@@ -36698,7 +36743,7 @@
    "link_checked_at": "2026-12-21T02:59:00+00:00"
   },
   {
-   "id": "ashby:dyna-robotics:85",
+   "id": "ashby:dyna-robotics:7",
    "title": "Software Engineer, AI Agents",
    "company": "Dyna Robotics",
    "location": "Redwood City, CA",
@@ -36740,7 +36785,7 @@
    "employer_link_type": "employer_careers_board",
    "link_status": 200,
    "employer_link_status": 200,
-   "link_checked_at": "2026-12-20T01:03:44+00:00"
+   "link_checked_at": "2026-12-21T10:59:52+00:00"
   },
   {
    "id": "greenhouse:cargurus:87",
@@ -49302,7 +49347,7 @@
    "link_checked_at": "2026-12-21T10:08:04+00:00"
   },
   {
-   "id": "smartrecruiters:Magellan:141",
+   "id": "smartrecruiters:Magellan:9",
    "title": "Consultant DevOps Azure Senior (H/F)",
    "company": "Magellan",
    "location": "Paris, IDF, France",
@@ -49338,7 +49383,7 @@
    "employer_link_type": "employer_careers_board",
    "link_status": 200,
    "employer_link_status": 200,
-   "link_checked_at": "2026-12-20T04:49:16+00:00"
+   "link_checked_at": "2026-12-21T10:59:52+00:00"
   },
   {
    "id": "ashby:lexroom:153",
@@ -50679,7 +50724,7 @@
    "link_checked_at": "2026-12-21T01:36:39+00:00"
   },
   {
-   "id": "greenhouse:dropbox:132",
+   "id": "greenhouse:dropbox:10",
    "title": "FDE & AI Platform Engineering Manager, Corp IT",
    "company": "Dropbox",
    "location": "Remote - US: Select locations",
@@ -50721,7 +50766,7 @@
    "employer_link_type": "employer_website",
    "link_status": 200,
    "employer_link_status": 200,
-   "link_checked_at": "2026-12-20T03:49:16+00:00"
+   "link_checked_at": "2026-12-21T10:59:52+00:00"
   },
   {
    "id": "greenhouse:datavant2:146",
@@ -56886,7 +56931,7 @@
    "link_checked_at": "2026-12-21T04:00:34+00:00"
   },
   {
-   "id": "ashby:munich-electrification:186",
+   "id": "ashby:munich-electrification:11",
    "title": "Functional Safety & Cybersecurity Manager (f/m/d)",
    "company": "Munich Electrification",
    "location": "Munich",
@@ -56922,7 +56967,7 @@
    "employer_link_type": "employer_careers_board",
    "link_status": 200,
    "employer_link_status": 200,
-   "link_checked_at": "2026-12-20T01:52:39+00:00"
+   "link_checked_at": "2026-12-21T10:59:52+00:00"
   },
   {
    "id": "lever:malt:151",
@@ -58245,7 +58290,7 @@
    "link_checked_at": "2026-12-21T06:06:42+00:00"
   },
   {
-   "id": "greenhouse:dropbox:147",
+   "id": "greenhouse:dropbox:12",
    "title": "Senior Atlassian Cloud Engineer, Confluence & AI Enablement",
    "company": "Dropbox",
    "location": "Remote - US: Select locations",
@@ -58287,7 +58332,7 @@
    "employer_link_type": "employer_website",
    "link_status": 200,
    "employer_link_status": 200,
-   "link_checked_at": "2026-12-20T03:49:16+00:00"
+   "link_checked_at": "2026-12-21T10:59:52+00:00"
   },
   {
    "id": "greenhouse:betsson:135",
@@ -66265,7 +66310,7 @@
    "link_checked_at": "2026-12-21T01:36:39+00:00"
   },
   {
-   "id": "greenhouse:dropbox:179",
+   "id": "greenhouse:dropbox:13",
    "title": "Staff Infrastructure Software Engineer, Tigris Agent Cloud",
    "company": "Dropbox",
    "location": "Remote - US: All locations",
@@ -66307,10 +66352,10 @@
    "employer_link_type": "employer_website",
    "link_status": 200,
    "employer_link_status": 200,
-   "link_checked_at": "2026-12-20T03:49:16+00:00"
+   "link_checked_at": "2026-12-21T10:59:52+00:00"
   },
   {
-   "id": "greenhouse:dropbox:180",
+   "id": "greenhouse:dropbox:14",
    "title": "Staff Backend Product Software Engineer, Tigris Agent Cloud",
    "company": "Dropbox",
    "location": "Remote - US: All locations",
@@ -66352,7 +66397,7 @@
    "employer_link_type": "employer_website",
    "link_status": 200,
    "employer_link_status": 200,
-   "link_checked_at": "2026-12-20T03:49:16+00:00"
+   "link_checked_at": "2026-12-21T10:59:52+00:00"
   },
   {
    "id": "greenhouse:betsson:168",
@@ -78832,7 +78877,7 @@
    "link_checked_at": "2026-12-21T05:06:58+00:00"
   },
   {
-   "id": "greenhouse:fanduel:274",
+   "id": "greenhouse:fanduel:15",
    "title": "Senior Staff Software Engineer-Native",
    "company": "FanDuel",
    "location": "New York City",
@@ -78868,7 +78913,7 @@
    "employer_link_type": "employer_website",
    "link_status": 200,
    "employer_link_status": 200,
-   "link_checked_at": "2026-12-20T02:49:32+00:00"
+   "link_checked_at": "2026-12-21T10:59:52+00:00"
   },
   {
    "id": "workable:european-dynamics:281",
@@ -78910,7 +78955,7 @@
    "link_checked_at": "2026-12-21T09:09:55+00:00"
   },
   {
-   "id": "ashby:dyna-robotics:181",
+   "id": "ashby:dyna-robotics:16",
    "title": "Robotics Software Engineer, Robot API & SDK",
    "company": "Dyna Robotics",
    "location": "Redwood City, CA",
@@ -78952,10 +78997,10 @@
    "employer_link_type": "employer_careers_board",
    "link_status": 200,
    "employer_link_status": 200,
-   "link_checked_at": "2026-12-20T01:03:44+00:00"
+   "link_checked_at": "2026-12-21T10:59:52+00:00"
   },
   {
-   "id": "ashby:dyna-robotics:182",
+   "id": "ashby:dyna-robotics:17",
    "title": "Robotics Software Engineer, Onboard Runtime",
    "company": "Dyna Robotics",
    "location": "Redwood City, CA",
@@ -78997,7 +79042,7 @@
    "employer_link_type": "employer_careers_board",
    "link_status": 200,
    "employer_link_status": 200,
-   "link_checked_at": "2026-12-20T01:03:44+00:00"
+   "link_checked_at": "2026-12-21T10:59:52+00:00"
   },
   {
    "id": "greenhouse:databricks:285",
@@ -81481,7 +81526,7 @@
    "link_checked_at": "2026-12-21T01:36:39+00:00"
   },
   {
-   "id": "greenhouse:faire:214",
+   "id": "greenhouse:faire:18",
    "title": "Staff Security Engineer - Application Security",
    "company": "Faire",
    "location": "San Francisco, CA",
@@ -81517,10 +81562,10 @@
    "employer_link_type": "employer_careers_board",
    "link_status": 200,
    "employer_link_status": 403,
-   "link_checked_at": "2026-12-20T07:55:29+00:00"
+   "link_checked_at": "2026-12-21T10:59:52+00:00"
   },
   {
-   "id": "greenhouse:faire:215",
+   "id": "greenhouse:faire:19",
    "title": "Senior Security Engineer - Infrastructure Security",
    "company": "Faire",
    "location": "San Francisco, CA",
@@ -81556,7 +81601,7 @@
    "employer_link_type": "employer_careers_board",
    "link_status": 200,
    "employer_link_status": 403,
-   "link_checked_at": "2026-12-20T07:55:29+00:00"
+   "link_checked_at": "2026-12-21T10:59:52+00:00"
   },
   {
    "id": "greenhouse:datavant2:231",
@@ -89560,7 +89605,7 @@
    "link_checked_at": "2026-12-21T01:36:39+00:00"
   },
   {
-   "id": "greenhouse:dropbox:250",
+   "id": "greenhouse:dropbox:24",
    "title": "Senior Developer Support Engineer, Object Storage",
    "company": "Dropbox",
    "location": "Remote - US: Select locations",
@@ -89602,7 +89647,7 @@
    "employer_link_type": "employer_website",
    "link_status": 200,
    "employer_link_status": 200,
-   "link_checked_at": "2026-12-20T03:49:16+00:00"
+   "link_checked_at": "2026-12-21T10:59:52+00:00"
   },
   {
    "id": "greenhouse:datavant2:259",
@@ -93130,7 +93175,7 @@
    "link_checked_at": "2026-12-21T10:08:04+00:00"
   },
   {
-   "id": "greenhouse:nortal:237",
+   "id": "greenhouse:nortal:20",
    "title": "(1646) Senior Software Engineer C#, .NET, VB6-Onsite [Arlington,VA]",
    "company": "Nortal",
    "location": "USA, Virginia",
@@ -93165,8 +93210,8 @@
    "employer_link": "https://job-boards.greenhouse.io/nortal",
    "employer_link_type": "employer_careers_board",
    "link_status": 200,
-   "employer_link_status": 403,
-   "link_checked_at": "2026-12-20T07:55:29+00:00"
+   "employer_link_status": 200,
+   "link_checked_at": "2026-12-21T10:59:52+00:00"
   },
   {
    "id": "greenhouse:newtonresearch:219",
@@ -93454,7 +93499,7 @@
    "link_checked_at": "2026-12-21T02:59:00+00:00"
   },
   {
-   "id": "greenhouse:fanduel:331",
+   "id": "greenhouse:fanduel:21",
    "title": "Staff Software Engineer- Native",
    "company": "FanDuel",
    "location": "New York City",
@@ -93490,10 +93535,10 @@
    "employer_link_type": "employer_website",
    "link_status": 200,
    "employer_link_status": 200,
-   "link_checked_at": "2026-12-20T02:49:32+00:00"
+   "link_checked_at": "2026-12-21T10:59:52+00:00"
   },
   {
-   "id": "greenhouse:fanduel:332",
+   "id": "greenhouse:fanduel:22",
    "title": "Senior Site Reliability Engineer",
    "company": "FanDuel",
    "location": "New York City",
@@ -93529,10 +93574,10 @@
    "employer_link_type": "employer_website",
    "link_status": 200,
    "employer_link_status": 200,
-   "link_checked_at": "2026-12-20T02:49:32+00:00"
+   "link_checked_at": "2026-12-21T10:59:52+00:00"
   },
   {
-   "id": "greenhouse:fanduel:333",
+   "id": "greenhouse:fanduel:23",
    "title": "Senior Site Reliability Engineer",
    "company": "FanDuel",
    "location": "Atlanta, Georgia, United States",
@@ -93568,7 +93613,7 @@
    "employer_link_type": "employer_website",
    "link_status": 200,
    "employer_link_status": 200,
-   "link_checked_at": "2026-12-20T02:49:32+00:00"
+   "link_checked_at": "2026-12-21T10:59:52+00:00"
   },
   {
    "id": "personio:elgin-energy:204",
@@ -96436,7 +96481,7 @@
    "link_checked_at": "2026-12-21T01:36:39+00:00"
   },
   {
-   "id": "smartrecruiters:Magellan:258",
+   "id": "smartrecruiters:Magellan:25",
    "title": "Technical Lead / Salesforce (M/F)",
    "company": "Magellan",
    "location": "Paris, IDF, France",
@@ -96472,10 +96517,10 @@
    "employer_link_type": "employer_careers_board",
    "link_status": 200,
    "employer_link_status": 200,
-   "link_checked_at": "2026-12-20T04:49:16+00:00"
+   "link_checked_at": "2026-12-21T10:59:52+00:00"
   },
   {
-   "id": "smartrecruiters:Magellan:259",
+   "id": "smartrecruiters:Magellan:26",
    "title": "Technical Architect / Salesforce (M/F)",
    "company": "Magellan",
    "location": "Paris, IDF, France",
@@ -96511,10 +96556,10 @@
    "employer_link_type": "employer_careers_board",
    "link_status": 200,
    "employer_link_status": 200,
-   "link_checked_at": "2026-12-20T04:49:16+00:00"
+   "link_checked_at": "2026-12-21T10:59:52+00:00"
   },
   {
-   "id": "smartrecruiters:Magellan:260",
+   "id": "smartrecruiters:Magellan:27",
    "title": "Senior Developer / Salesforce (M/F)",
    "company": "Magellan",
    "location": "Paris, IDF, France",
@@ -96550,7 +96595,7 @@
    "employer_link_type": "employer_careers_board",
    "link_status": 200,
    "employer_link_status": 200,
-   "link_checked_at": "2026-12-20T04:49:16+00:00"
+   "link_checked_at": "2026-12-21T10:59:52+00:00"
   },
   {
    "id": "greenhouse:kirbygroupengineering:375",
@@ -105345,7 +105390,7 @@
    "link_checked_at": "2026-12-21T09:09:55+00:00"
   },
   {
-   "id": "greenhouse:dropbox:290",
+   "id": "greenhouse:dropbox:29",
    "title": "Developer Marketing Manager, Campaigns & Ecosystem",
    "company": "Dropbox",
    "location": "Remote - US: Select locations",
@@ -105387,7 +105432,7 @@
    "employer_link_type": "employer_website",
    "link_status": 200,
    "employer_link_status": 200,
-   "link_checked_at": "2026-12-20T03:49:16+00:00"
+   "link_checked_at": "2026-12-21T10:59:52+00:00"
   },
   {
    "id": "greenhouse:datavant2:303",
@@ -109272,7 +109317,7 @@
    "link_checked_at": "2026-12-21T05:06:58+00:00"
   },
   {
-   "id": "teamtailor:sdworxgroup:259",
+   "id": "teamtailor:sdworxgroup:28",
    "title": "Senior Full Stack Developer",
    "company": "SD Worx Group",
    "location": "Katowice, Poland, PL",
@@ -109308,7 +109353,7 @@
    "employer_link_type": "employer_website",
    "link_status": 200,
    "employer_link_status": 200,
-   "link_checked_at": "2026-12-20T06:59:20+00:00"
+   "link_checked_at": "2026-12-21T10:59:52+00:00"
   },
   {
    "id": "ashby:rivet:340",
@@ -113237,7 +113282,7 @@
    "link_checked_at": "2026-12-21T09:09:55+00:00"
   },
   {
-   "id": "greenhouse:dropbox:315",
+   "id": "greenhouse:dropbox:31",
    "title": "Senior Atlassian Cloud Engineer, Jira Service Management",
    "company": "Dropbox",
    "location": "Remote - US: Select locations",
@@ -113279,7 +113324,7 @@
    "employer_link_type": "employer_website",
    "link_status": 200,
    "employer_link_status": 200,
-   "link_checked_at": "2026-12-20T03:49:16+00:00"
+   "link_checked_at": "2026-12-21T10:59:52+00:00"
   },
   {
    "id": "ashby:backmarket:377",
@@ -119828,7 +119873,7 @@
    "link_checked_at": "2026-12-21T07:32:49+00:00"
   },
   {
-   "id": "teamtailor:sdworxgroup:287",
+   "id": "teamtailor:sdworxgroup:30",
    "title": "SAP Solution Architect \u2013 Belgium",
    "company": "SD Worx Group",
    "location": "Antwerpen, Belgi\u00eb , BE",
@@ -119864,7 +119909,7 @@
    "employer_link_type": "employer_website",
    "link_status": 200,
    "employer_link_status": 200,
-   "link_checked_at": "2026-12-20T06:59:20+00:00"
+   "link_checked_at": "2026-12-21T10:59:52+00:00"
   },
   {
    "id": "greenhouse:robinhood:360",
@@ -122837,7 +122882,7 @@
    "link_checked_at": "2026-12-21T06:06:42+00:00"
   },
   {
-   "id": "greenhouse:faire:393",
+   "id": "greenhouse:faire:43",
    "title": "Staff Software Engineer - Product Security",
    "company": "Faire",
    "location": "San Francisco, CA",
@@ -122873,7 +122918,7 @@
    "employer_link_type": "employer_careers_board",
    "link_status": 200,
    "employer_link_status": 403,
-   "link_checked_at": "2026-12-20T07:55:29+00:00"
+   "link_checked_at": "2026-12-21T10:59:52+00:00"
   },
   {
    "id": "bamboohr:bluecanyontech:456",
@@ -127562,7 +127607,7 @@
    "link_checked_at": "2026-12-21T02:59:00+00:00"
   },
   {
-   "id": "greenhouse:fanduel:437",
+   "id": "greenhouse:fanduel:42",
    "title": "Senior Data Engineer",
    "company": "FanDuel",
    "location": "Atlanta, Georgia, United States",
@@ -127598,7 +127643,7 @@
    "employer_link_type": "employer_website",
    "link_status": 200,
    "employer_link_status": 200,
-   "link_checked_at": "2026-12-20T02:49:32+00:00"
+   "link_checked_at": "2026-12-21T10:59:52+00:00"
   },
   {
    "id": "smartrecruiters:Bet3651:352",
@@ -128060,7 +128105,7 @@
    "link_checked_at": "2026-12-21T04:00:34+00:00"
   },
   {
-   "id": "greenhouse:litify:432",
+   "id": "greenhouse:litify:32",
    "title": "Principal Data Scientist (AI)",
    "company": "Litify",
    "location": "Anywhere, USA",
@@ -128095,11 +128140,11 @@
    "employer_link": "https://job-boards.greenhouse.io/litify",
    "employer_link_type": "employer_careers_board",
    "link_status": 200,
-   "employer_link_status": 403,
-   "link_checked_at": "2026-12-20T02:49:32+00:00"
+   "employer_link_status": 200,
+   "link_checked_at": "2026-12-21T10:59:52+00:00"
   },
   {
-   "id": "greenhouse:litify:433",
+   "id": "greenhouse:litify:33",
    "title": "Director of Engineering (Law Firm Software)",
    "company": "Litify",
    "location": "Anywhere, USA",
@@ -128134,11 +128179,11 @@
    "employer_link": "https://job-boards.greenhouse.io/litify",
    "employer_link_type": "employer_careers_board",
    "link_status": 200,
-   "employer_link_status": 403,
-   "link_checked_at": "2026-12-20T02:49:32+00:00"
+   "employer_link_status": 200,
+   "link_checked_at": "2026-12-21T10:59:52+00:00"
   },
   {
-   "id": "greenhouse:litify:434",
+   "id": "greenhouse:litify:34",
    "title": "Associate Technical Architect (AI Agents)",
    "company": "Litify",
    "location": "Anywhere, USA",
@@ -128173,8 +128218,8 @@
    "employer_link": "https://job-boards.greenhouse.io/litify",
    "employer_link_type": "employer_careers_board",
    "link_status": 200,
-   "employer_link_status": 403,
-   "link_checked_at": "2026-12-20T02:49:32+00:00"
+   "employer_link_status": 200,
+   "link_checked_at": "2026-12-21T10:59:52+00:00"
   },
   {
    "id": "smartrecruiters:LinkSolutionsInc:348",
@@ -128843,7 +128888,7 @@
    "link_checked_at": "2026-12-21T10:08:04+00:00"
   },
   {
-   "id": "greenhouse:echo:350",
+   "id": "greenhouse:echo:35",
    "title": "Staff Software Full Stack Engineer",
    "company": "Kaon",
    "location": "San Francisco, CA",
@@ -128884,11 +128929,11 @@
    "employer_link": "https://job-boards.greenhouse.io/echo",
    "employer_link_type": "employer_careers_board",
    "link_status": 200,
-   "employer_link_status": 403,
-   "link_checked_at": "2026-12-20T04:49:16+00:00"
+   "employer_link_status": 200,
+   "link_checked_at": "2026-12-21T10:59:52+00:00"
   },
   {
-   "id": "greenhouse:echo:351",
+   "id": "greenhouse:echo:36",
    "title": "Software Technical Program Manager",
    "company": "Kaon",
    "location": "San Francisco, CA",
@@ -128929,11 +128974,11 @@
    "employer_link": "https://job-boards.greenhouse.io/echo",
    "employer_link_type": "employer_careers_board",
    "link_status": 200,
-   "employer_link_status": 403,
-   "link_checked_at": "2026-12-20T04:49:16+00:00"
+   "employer_link_status": 200,
+   "link_checked_at": "2026-12-21T10:59:52+00:00"
   },
   {
-   "id": "greenhouse:echo:352",
+   "id": "greenhouse:echo:37",
    "title": "Software Quality Engineer",
    "company": "Kaon",
    "location": "San Francisco, CA",
@@ -128974,11 +129019,11 @@
    "employer_link": "https://job-boards.greenhouse.io/echo",
    "employer_link_type": "employer_careers_board",
    "link_status": 200,
-   "employer_link_status": 403,
-   "link_checked_at": "2026-12-20T04:49:16+00:00"
+   "employer_link_status": 200,
+   "link_checked_at": "2026-12-21T10:59:52+00:00"
   },
   {
-   "id": "greenhouse:echo:353",
+   "id": "greenhouse:echo:38",
    "title": "Senior Software Quality Engineer (Cloud)",
    "company": "Kaon",
    "location": "San Francisco, CA",
@@ -129019,11 +129064,11 @@
    "employer_link": "https://job-boards.greenhouse.io/echo",
    "employer_link_type": "employer_careers_board",
    "link_status": 200,
-   "employer_link_status": 403,
-   "link_checked_at": "2026-12-20T04:49:16+00:00"
+   "employer_link_status": 200,
+   "link_checked_at": "2026-12-21T10:59:52+00:00"
   },
   {
-   "id": "greenhouse:echo:354",
+   "id": "greenhouse:echo:39",
    "title": "Senior Machine Learning Engineer",
    "company": "Kaon",
    "location": "San Francisco, CA",
@@ -129064,11 +129109,11 @@
    "employer_link": "https://job-boards.greenhouse.io/echo",
    "employer_link_type": "employer_careers_board",
    "link_status": 200,
-   "employer_link_status": 403,
-   "link_checked_at": "2026-12-20T04:49:16+00:00"
+   "employer_link_status": 200,
+   "link_checked_at": "2026-12-21T10:59:52+00:00"
   },
   {
-   "id": "greenhouse:echo:355",
+   "id": "greenhouse:echo:40",
    "title": "Senior Firmware Engineer",
    "company": "Kaon",
    "location": "San Francisco, CA",
@@ -129109,11 +129154,11 @@
    "employer_link": "https://job-boards.greenhouse.io/echo",
    "employer_link_type": "employer_careers_board",
    "link_status": 200,
-   "employer_link_status": 403,
-   "link_checked_at": "2026-12-20T04:49:16+00:00"
+   "employer_link_status": 200,
+   "link_checked_at": "2026-12-21T10:59:52+00:00"
   },
   {
-   "id": "greenhouse:echo:356",
+   "id": "greenhouse:echo:41",
    "title": "Firmware Engineer",
    "company": "Kaon",
    "location": "San Francisco, CA",
@@ -129154,8 +129199,8 @@
    "employer_link": "https://job-boards.greenhouse.io/echo",
    "employer_link_type": "employer_careers_board",
    "link_status": 200,
-   "employer_link_status": 403,
-   "link_checked_at": "2026-12-20T04:49:16+00:00"
+   "employer_link_status": 200,
+   "link_checked_at": "2026-12-21T10:59:52+00:00"
   },
   {
    "id": "greenhouse:fivetran:479",
@@ -135869,7 +135914,7 @@
    "link_checked_at": "2026-12-21T06:06:42+00:00"
   },
   {
-   "id": "ashby:raintree-systems:402",
+   "id": "ashby:raintree-systems:44",
    "title": "Engineering Manager",
    "company": "Raintree Systems",
    "location": "Tartu, Estonia - On Site",
@@ -135905,7 +135950,7 @@
    "employer_link_type": "employer_careers_board",
    "link_status": 200,
    "employer_link_status": 200,
-   "link_checked_at": "2026-12-20T01:52:39+00:00"
+   "link_checked_at": "2026-12-21T10:59:52+00:00"
   },
   {
    "id": "ashby:quantexa:501",
@@ -141920,7 +141965,7 @@
    "link_checked_at": "2026-12-21T07:32:49+00:00"
   },
   {
-   "id": "rippling:anaconda:514",
+   "id": "rippling:anaconda:48",
    "title": "Senior GTM Systems Administrator",
    "company": "Anaconda, Inc.",
    "location": "Remote (United States)",
@@ -141956,7 +142001,7 @@
    "employer_link_type": "employer_careers_board",
    "link_status": 200,
    "employer_link_status": 200,
-   "link_checked_at": "2026-12-20T02:49:32+00:00"
+   "link_checked_at": "2026-12-21T10:59:52+00:00"
   },
   {
    "id": "ashby:amenitiz:360",
@@ -142610,7 +142655,7 @@
    "link_checked_at": "2026-12-21T10:08:04+00:00"
   },
   {
-   "id": "greenhouse:fanduel:510",
+   "id": "greenhouse:fanduel:45",
    "title": "Senior Staff Security Engineer",
    "company": "FanDuel",
    "location": "Remote USA",
@@ -142646,10 +142691,10 @@
    "employer_link_type": "employer_website",
    "link_status": 200,
    "employer_link_status": 200,
-   "link_checked_at": "2026-12-20T02:49:32+00:00"
+   "link_checked_at": "2026-12-21T10:59:52+00:00"
   },
   {
-   "id": "greenhouse:fanduel:508",
+   "id": "greenhouse:fanduel:46",
    "title": "Senior Staff Security Engineer",
    "company": "FanDuel",
    "location": "New York City",
@@ -142685,10 +142730,10 @@
    "employer_link_type": "employer_website",
    "link_status": 200,
    "employer_link_status": 200,
-   "link_checked_at": "2026-12-20T02:49:32+00:00"
+   "link_checked_at": "2026-12-21T10:59:52+00:00"
   },
   {
-   "id": "greenhouse:fanduel:509",
+   "id": "greenhouse:fanduel:47",
    "title": "Senior Staff Security Engineer",
    "company": "FanDuel",
    "location": "Atlanta, Georgia, United States",
@@ -142724,7 +142769,7 @@
    "employer_link_type": "employer_website",
    "link_status": 200,
    "employer_link_status": 200,
-   "link_checked_at": "2026-12-20T02:49:32+00:00"
+   "link_checked_at": "2026-12-21T10:59:52+00:00"
   },
   {
    "id": "greenhouse:databricks:529",
@@ -146388,7 +146433,7 @@
    "link_checked_at": "2026-12-21T09:09:55+00:00"
   },
   {
-   "id": "greenhouse:faire:465",
+   "id": "greenhouse:faire:51",
    "title": "Senior Software Engineer - Product Security",
    "company": "Faire",
    "location": "San Francisco, CA",
@@ -146424,10 +146469,10 @@
    "employer_link_type": "employer_careers_board",
    "link_status": 200,
    "employer_link_status": 403,
-   "link_checked_at": "2026-12-20T07:55:29+00:00"
+   "link_checked_at": "2026-12-21T10:59:52+00:00"
   },
   {
-   "id": "greenhouse:dropbox:392",
+   "id": "greenhouse:dropbox:52",
    "title": "Senior Security Engineer, Offensive Security",
    "company": "Dropbox",
    "location": "Remote - US: Select locations",
@@ -146469,10 +146514,10 @@
    "employer_link_type": "employer_website",
    "link_status": 200,
    "employer_link_status": 200,
-   "link_checked_at": "2026-12-20T03:49:16+00:00"
+   "link_checked_at": "2026-12-21T10:59:52+00:00"
   },
   {
-   "id": "greenhouse:dropbox:393",
+   "id": "greenhouse:dropbox:53",
    "title": "Security Engineer, Offensive Security",
    "company": "Dropbox",
    "location": "Remote - US: Select locations",
@@ -146514,7 +146559,7 @@
    "employer_link_type": "employer_website",
    "link_status": 200,
    "employer_link_status": 200,
-   "link_checked_at": "2026-12-20T03:49:16+00:00"
+   "link_checked_at": "2026-12-21T10:59:52+00:00"
   },
   {
    "id": "ashby:coder:407",
@@ -149643,7 +149688,7 @@
    "link_checked_at": "2026-12-21T10:08:04+00:00"
   },
   {
-   "id": "greenhouse:fanduel:523",
+   "id": "greenhouse:fanduel:50",
    "title": "Senior Security Engineer",
    "company": "FanDuel",
    "location": "New York City",
@@ -149679,7 +149724,7 @@
    "employer_link_type": "employer_website",
    "link_status": 200,
    "employer_link_status": 200,
-   "link_checked_at": "2026-12-20T02:49:32+00:00"
+   "link_checked_at": "2026-12-21T10:59:52+00:00"
   },
   {
    "id": "ashby:e2b:404",
@@ -150036,7 +150081,7 @@
    "link_checked_at": "2026-12-21T07:32:49+00:00"
   },
   {
-   "id": "greenhouse:snorkelai:386",
+   "id": "greenhouse:snorkelai:49",
    "title": "Engineering Manager, Product Engineering",
    "company": "Snorkel AI",
    "location": "New York City, NY (Hybrid); San Francisco, CA (Hybrid)",
@@ -150077,8 +150122,8 @@
    "employer_link": "https://job-boards.greenhouse.io/snorkelai",
    "employer_link_type": "employer_careers_board",
    "link_status": 200,
-   "employer_link_status": 403,
-   "link_checked_at": "2026-12-20T03:49:16+00:00"
+   "employer_link_status": 200,
+   "link_checked_at": "2026-12-21T10:59:52+00:00"
   },
   {
    "id": "breezy:sealing-technologies-inc:357",
@@ -159187,7 +159232,7 @@
    "link_checked_at": "2026-12-21T06:06:42+00:00"
   },
   {
-   "id": "smartrecruiters:Trigo:450",
+   "id": "smartrecruiters:Trigo:54",
    "title": "Consulting & Engineering Manager",
    "company": "TRIGO",
    "location": "Budapest, , Hungary",
@@ -159223,7 +159268,7 @@
    "employer_link_type": "employer_careers_board",
    "link_status": 200,
    "employer_link_status": 200,
-   "link_checked_at": "2026-12-20T01:52:39+00:00"
+   "link_checked_at": "2026-12-21T10:59:52+00:00"
   },
   {
    "id": "rippling:positron:383",
@@ -172618,7 +172663,7 @@
    "link_checked_at": "2026-12-21T07:32:49+00:00"
   },
   {
-   "id": "teamtailor:sdworxgroup:419",
+   "id": "teamtailor:sdworxgroup:55",
    "title": "Principal Tech Lead (Head of Engineering) \u2013 Internal Developer AI Platform Tribe",
    "company": "SD Worx Group",
    "location": "M\u00e1laga, Spain, ES",
@@ -172654,7 +172699,7 @@
    "employer_link_type": "employer_website",
    "link_status": 200,
    "employer_link_status": 200,
-   "link_checked_at": "2026-12-20T06:59:20+00:00"
+   "link_checked_at": "2026-12-21T10:59:52+00:00"
   },
   {
    "id": "ashby:poshmark:439",
@@ -178795,7 +178840,7 @@
    "link_checked_at": "2026-12-21T10:08:04+00:00"
   },
   {
-   "id": "ashby:dyna-robotics:447",
+   "id": "ashby:dyna-robotics:56",
    "title": "Senior Firmware / Embedded Engineer",
    "company": "Dyna Robotics",
    "location": "Redwood City, CA",
@@ -178831,7 +178876,7 @@
    "employer_link_type": "employer_careers_board",
    "link_status": 200,
    "employer_link_status": 200,
-   "link_checked_at": "2026-12-20T01:03:44+00:00"
+   "link_checked_at": "2026-12-21T10:59:52+00:00"
   },
   {
    "id": "greenhouse:constantcontact:434",
@@ -181996,7 +182041,7 @@
    "link_checked_at": "2026-12-21T02:59:00+00:00"
   },
   {
-   "id": "greenhouse:faire:575",
+   "id": "greenhouse:faire:58",
    "title": "Strategy & Operations Senior Lead, Fulfillment",
    "company": "Faire",
    "location": "San Francisco, CA",
@@ -182032,7 +182077,7 @@
    "employer_link_type": "employer_careers_board",
    "link_status": 200,
    "employer_link_status": 403,
-   "link_checked_at": "2026-12-20T07:55:29+00:00"
+   "link_checked_at": "2026-12-21T10:59:52+00:00"
   },
   {
    "id": "greenhouse:densityai:471",
@@ -186496,7 +186541,7 @@
    "link_checked_at": "2026-12-21T02:59:00+00:00"
   },
   {
-   "id": "greenhouse:snorkelai:488",
+   "id": "greenhouse:snorkelai:57",
    "title": "Engineering Manager, Data Delivery",
    "company": "Snorkel AI",
    "location": "New York City, NY (Hybrid); San Francisco, CA (Hybrid)",
@@ -186537,8 +186582,8 @@
    "employer_link": "https://job-boards.greenhouse.io/snorkelai",
    "employer_link_type": "employer_careers_board",
    "link_status": 200,
-   "employer_link_status": 403,
-   "link_checked_at": "2026-12-20T03:49:16+00:00"
+   "employer_link_status": 200,
+   "link_checked_at": "2026-12-21T10:59:52+00:00"
   },
   {
    "id": "ashby:sentilink:463",
@@ -192665,7 +192710,7 @@
    "link_checked_at": "2026-12-21T07:32:49+00:00"
   },
   {
-   "id": "greenhouse:snorkelai:504",
+   "id": "greenhouse:snorkelai:59",
    "title": "Research Scientist, Open Benchmarks Red Team",
    "company": "Snorkel AI",
    "location": "New York City, NY (Hybrid); San Francisco, CA (Hybrid)",
@@ -192706,8 +192751,8 @@
    "employer_link": "https://job-boards.greenhouse.io/snorkelai",
    "employer_link_type": "employer_careers_board",
    "link_status": 200,
-   "employer_link_status": 403,
-   "link_checked_at": "2026-12-20T03:49:16+00:00"
+   "employer_link_status": 200,
+   "link_checked_at": "2026-12-21T10:59:52+00:00"
   },
   {
    "id": "ashby:sentry:477",
@@ -194393,7 +194438,7 @@
    "link_checked_at": "2026-12-21T06:06:42+00:00"
   },
   {
-   "id": "greenhouse:dropbox:534",
+   "id": "greenhouse:dropbox:61",
    "title": "Senior Client Platform Engineer, Endpoint Platform & Automation",
    "company": "Dropbox",
    "location": "Remote - Ireland",
@@ -194435,7 +194480,7 @@
    "employer_link_type": "employer_website",
    "link_status": 200,
    "employer_link_status": 200,
-   "link_checked_at": "2026-12-20T03:49:16+00:00"
+   "link_checked_at": "2026-12-21T10:59:52+00:00"
   },
   {
    "id": "smartrecruiters:Trupanion1:751",
@@ -195128,7 +195173,7 @@
    "link_checked_at": "2026-12-21T04:00:34+00:00"
   },
   {
-   "id": "greenhouse:dropbox:535",
+   "id": "greenhouse:dropbox:62",
    "title": "Senior Client Platform Engineer, Endpoint Platform & Automation",
    "company": "Dropbox",
    "location": "Remote - US: Select locations",
@@ -195170,10 +195215,10 @@
    "employer_link_type": "employer_website",
    "link_status": 200,
    "employer_link_status": 200,
-   "link_checked_at": "2026-12-20T03:49:16+00:00"
+   "link_checked_at": "2026-12-21T10:59:52+00:00"
   },
   {
-   "id": "greenhouse:dropbox:536",
+   "id": "greenhouse:dropbox:63",
    "title": "Application Security Engineer",
    "company": "Dropbox",
    "location": "Remote - US: Select locations",
@@ -195215,7 +195260,7 @@
    "employer_link_type": "employer_website",
    "link_status": 200,
    "employer_link_status": 200,
-   "link_checked_at": "2026-12-20T03:49:16+00:00"
+   "link_checked_at": "2026-12-21T10:59:52+00:00"
   },
   {
    "id": "ashby:ditto:484",
@@ -199190,7 +199235,7 @@
    "link_checked_at": "2026-12-21T10:08:04+00:00"
   },
   {
-   "id": "ashby:dyna-robotics:494",
+   "id": "ashby:dyna-robotics:60",
    "title": "Senior Network and Systems Engineer",
    "company": "Dyna Robotics",
    "location": "Redwood City, CA",
@@ -199226,7 +199271,7 @@
    "employer_link_type": "employer_careers_board",
    "link_status": 200,
    "employer_link_status": 200,
-   "link_checked_at": "2026-12-20T01:03:44+00:00"
+   "link_checked_at": "2026-12-21T10:59:52+00:00"
   },
   {
    "id": "greenhouse:databricks:769",
@@ -204623,7 +204668,7 @@
    "link_checked_at": "2026-12-21T10:08:04+00:00"
   },
   {
-   "id": "greenhouse:snorkelai:542",
+   "id": "greenhouse:snorkelai:64",
    "title": "Staff Applied AI Engineer - Pre-Sales",
    "company": "Snorkel AI",
    "location": "New York City, NY (Hybrid); San Francisco, CA (Hybrid); United States (Remote)",
@@ -204664,11 +204709,11 @@
    "employer_link": "https://job-boards.greenhouse.io/snorkelai",
    "employer_link_type": "employer_careers_board",
    "link_status": 200,
-   "employer_link_status": 403,
-   "link_checked_at": "2026-12-20T03:49:16+00:00"
+   "employer_link_status": 200,
+   "link_checked_at": "2026-12-21T10:59:52+00:00"
   },
   {
-   "id": "greenhouse:snorkelai:543",
+   "id": "greenhouse:snorkelai:65",
    "title": "Senior Software Engineer",
    "company": "Snorkel AI",
    "location": "United States (Remote)",
@@ -204709,8 +204754,8 @@
    "employer_link": "https://job-boards.greenhouse.io/snorkelai",
    "employer_link_type": "employer_careers_board",
    "link_status": 200,
-   "employer_link_status": 403,
-   "link_checked_at": "2026-12-20T03:49:16+00:00"
+   "employer_link_status": 200,
+   "link_checked_at": "2026-12-21T10:59:52+00:00"
   },
   {
    "id": "greenhouse:rubrik:722",
@@ -206421,7 +206466,7 @@
    "link_checked_at": "2026-12-21T01:36:39+00:00"
   },
   {
-   "id": "greenhouse:dropbox:563",
+   "id": "greenhouse:dropbox:66",
    "title": "Senior Security Engineer, AI Security",
    "company": "Dropbox",
    "location": "Remote - US: Select locations",
@@ -206463,7 +206508,7 @@
    "employer_link_type": "employer_website",
    "link_status": 200,
    "employer_link_status": 200,
-   "link_checked_at": "2026-12-20T03:49:16+00:00"
+   "link_checked_at": "2026-12-21T10:59:52+00:00"
   },
   {
    "id": "greenhouse:betsson:498",
@@ -220429,7 +220474,7 @@
    "link_checked_at": "2026-12-21T05:06:58+00:00"
   },
   {
-   "id": "smartrecruiters:cieloprojects:592",
+   "id": "smartrecruiters:cieloprojects:67",
    "title": "Lead Site Reliability Engineer (Blockchain)",
    "company": "Cielo Projects",
    "location": "New York, NY, United States",
@@ -220465,7 +220510,7 @@
    "employer_link_type": "employer_careers_board",
    "link_status": 200,
    "employer_link_status": 200,
-   "link_checked_at": "2026-12-20T03:49:16+00:00"
+   "link_checked_at": "2026-12-21T10:59:52+00:00"
   },
   {
    "id": "ashby:1password:564",
@@ -228443,7 +228488,7 @@
    "link_checked_at": "2026-12-21T06:06:42+00:00"
   },
   {
-   "id": "smartrecruiters:Magellan:607",
+   "id": "smartrecruiters:Magellan:68",
    "title": "Lead Developer Java (H/F)",
    "company": "Magellan",
    "location": "M\u00e9rignac, Nouvelle-Aquitaine, France",
@@ -228479,7 +228524,7 @@
    "employer_link_type": "employer_careers_board",
    "link_status": 200,
    "employer_link_status": 200,
-   "link_checked_at": "2026-12-20T04:49:16+00:00"
+   "link_checked_at": "2026-12-21T10:59:52+00:00"
   },
   {
    "id": "ashby:lemrock:570",
@@ -231956,7 +232001,7 @@
    "link_checked_at": "2026-12-21T05:06:58+00:00"
   },
   {
-   "id": "greenhouse:fanduel:833",
+   "id": "greenhouse:fanduel:69",
    "title": "Senior Software Engineer",
    "company": "FanDuel",
    "location": "Jersey City, New Jersey, United States",
@@ -231992,7 +232037,7 @@
    "employer_link_type": "employer_website",
    "link_status": 200,
    "employer_link_status": 200,
-   "link_checked_at": "2026-12-20T02:49:32+00:00"
+   "link_checked_at": "2026-12-21T10:59:52+00:00"
   },
   {
    "id": "greenhouse:earnin:612",
@@ -243404,7 +243449,7 @@
    "link_checked_at": "2026-12-21T10:08:04+00:00"
   },
   {
-   "id": "ashby:dyna-robotics:626",
+   "id": "ashby:dyna-robotics:70",
    "title": "Model Evaluation Program Manager",
    "company": "Dyna Robotics",
    "location": "Redwood City, CA",
@@ -243440,7 +243485,7 @@
    "employer_link_type": "employer_careers_board",
    "link_status": 200,
    "employer_link_status": 200,
-   "link_checked_at": "2026-12-20T01:03:44+00:00"
+   "link_checked_at": "2026-12-21T10:59:52+00:00"
   },
   {
    "id": "greenhouse:didi:638",
@@ -265873,7 +265918,7 @@
    "link_checked_at": "2026-12-21T10:08:04+00:00"
   },
   {
-   "id": "greenhouse:fanduel:981",
+   "id": "greenhouse:fanduel:71",
    "title": "Senior Software Engineer",
    "company": "FanDuel",
    "location": "New York City",
@@ -265909,7 +265954,7 @@
    "employer_link_type": "employer_website",
    "link_status": 200,
    "employer_link_status": 200,
-   "link_checked_at": "2026-12-20T02:49:32+00:00"
+   "link_checked_at": "2026-12-21T10:59:52+00:00"
   },
   {
    "id": "greenhouse:chaosindustries:681",
@@ -267250,7 +267295,7 @@
    "link_checked_at": "2026-12-21T02:59:00+00:00"
   },
   {
-   "id": "ashby:photoroom:656",
+   "id": "ashby:photoroom:73",
    "title": "Senior Backend Engineer - (Django)",
    "company": "Photoroom",
    "location": "Paris",
@@ -267286,7 +267331,7 @@
    "employer_link_type": "employer_careers_board",
    "link_status": 200,
    "employer_link_status": 200,
-   "link_checked_at": "2026-12-20T06:59:20+00:00"
+   "link_checked_at": "2026-12-21T10:59:52+00:00"
   },
   {
    "id": "greenhouse:openup:1089",
@@ -270613,7 +270658,7 @@
    "link_checked_at": "2026-12-21T05:06:58+00:00"
   },
   {
-   "id": "greenhouse:snorkelai:706",
+   "id": "greenhouse:snorkelai:72",
    "title": "Senior / Staff Software Engineer \u2014 Product (Backend-Focused)",
    "company": "Snorkel AI",
    "location": "San Francisco, CA (Hybrid)",
@@ -270654,8 +270699,8 @@
    "employer_link": "https://job-boards.greenhouse.io/snorkelai",
    "employer_link_type": "employer_careers_board",
    "link_status": 200,
-   "employer_link_status": 403,
-   "link_checked_at": "2026-12-20T03:49:16+00:00"
+   "employer_link_status": 200,
+   "link_checked_at": "2026-12-21T10:59:52+00:00"
   },
   {
    "id": "ashby:kong:667",
@@ -273058,7 +273103,7 @@
    "link_checked_at": "2026-12-21T05:06:58+00:00"
   },
   {
-   "id": "greenhouse:backblaze:731",
+   "id": "greenhouse:backblaze:76",
    "title": "Sr. Manager - SRE",
    "company": "Backblaze External Website",
    "location": "Remote - US",
@@ -273093,8 +273138,8 @@
    "employer_link": "https://job-boards.greenhouse.io/backblaze",
    "employer_link_type": "employer_careers_board",
    "link_status": 200,
-   "employer_link_status": 403,
-   "link_checked_at": "2026-12-20T04:49:16+00:00"
+   "employer_link_status": 200,
+   "link_checked_at": "2026-12-21T10:59:52+00:00"
   },
   {
    "id": "greenhouse:westmonroe4:715",
@@ -274120,7 +274165,7 @@
    "link_checked_at": "2026-12-21T05:06:58+00:00"
   },
   {
-   "id": "teamtailor:sdworxgroup:665",
+   "id": "teamtailor:sdworxgroup:74",
    "title": "D\u00e9veloppeur Back-End .NET Senior h/f",
    "company": "SD Worx Group",
    "location": "Bayonne, France, FR",
@@ -274156,7 +274201,7 @@
    "employer_link_type": "employer_website",
    "link_status": 200,
    "employer_link_status": 200,
-   "link_checked_at": "2026-12-20T06:59:20+00:00"
+   "link_checked_at": "2026-12-21T10:59:52+00:00"
   },
   {
    "id": "ashby:NormalComputing:1109",
@@ -274282,7 +274327,7 @@
    "link_checked_at": "2026-12-21T01:36:39+00:00"
   },
   {
-   "id": "greenhouse:litify:1005",
+   "id": "greenhouse:litify:75",
    "title": "Solution Architect, Legal Billing",
    "company": "Litify",
    "location": "Anywhere, USA",
@@ -274317,8 +274362,8 @@
    "employer_link": "https://job-boards.greenhouse.io/litify",
    "employer_link_type": "employer_careers_board",
    "link_status": 200,
-   "employer_link_status": 403,
-   "link_checked_at": "2026-12-20T02:49:32+00:00"
+   "employer_link_status": 200,
+   "link_checked_at": "2026-12-21T10:59:52+00:00"
   },
   {
    "id": "lever:coupa:702",
@@ -285147,7 +285192,7 @@
    "link_checked_at": "2026-12-21T09:09:55+00:00"
   },
   {
-   "id": "smartrecruiters:cieloprojects:751",
+   "id": "smartrecruiters:cieloprojects:77",
    "title": "Senior Testing Engineer - Military Engines",
    "company": "Cielo Projects",
    "location": "Graniteville, SC, United States",
@@ -285183,7 +285228,7 @@
    "employer_link_type": "employer_careers_board",
    "link_status": 200,
    "employer_link_status": 200,
-   "link_checked_at": "2026-12-20T03:49:16+00:00"
+   "link_checked_at": "2026-12-21T10:59:52+00:00"
   },
   {
    "id": "greenhouse:tide:703",
@@ -287043,7 +287088,7 @@
    "link_checked_at": "2026-12-21T09:09:55+00:00"
   },
   {
-   "id": "greenhouse:wolt:746",
+   "id": "greenhouse:wolt:78",
    "title": "Senior Software Engineer, Operations Foundations",
    "company": "Wolt - English",
    "location": "Berlin, Germany",
@@ -287078,8 +287123,8 @@
    "employer_link": "https://job-boards.greenhouse.io/wolt",
    "employer_link_type": "employer_careers_board",
    "link_status": 200,
-   "employer_link_status": 403,
-   "link_checked_at": "2026-12-20T01:03:44+00:00"
+   "employer_link_status": 200,
+   "link_checked_at": "2026-12-21T10:59:52+00:00"
   },
   {
    "id": "lever:vestiairecollective:1178",
@@ -292125,7 +292170,7 @@
    "link_checked_at": "2026-12-21T01:36:39+00:00"
   },
   {
-   "id": "smartrecruiters:Magellan:786",
+   "id": "smartrecruiters:Magellan:79",
    "title": "SAP Technical Architect (M/F)",
    "company": "Magellan",
    "location": "Paris, IDF, France",
@@ -292161,7 +292206,7 @@
    "employer_link_type": "employer_careers_board",
    "link_status": 200,
    "employer_link_status": 200,
-   "link_checked_at": "2026-12-20T04:49:16+00:00"
+   "link_checked_at": "2026-12-21T10:59:52+00:00"
   },
   {
    "id": "personio:exmox-gmbh:1053",
@@ -293856,7 +293901,7 @@
    "link_checked_at": "2026-12-21T02:59:00+00:00"
   },
   {
-   "id": "greenhouse:backblaze:789",
+   "id": "greenhouse:backblaze:80",
    "title": "Senior Software Engineer - Data Infrastructure",
    "company": "Backblaze External Website",
    "location": "Remote - US",
@@ -293891,8 +293936,8 @@
    "employer_link": "https://job-boards.greenhouse.io/backblaze",
    "employer_link_type": "employer_careers_board",
    "link_status": 200,
-   "employer_link_status": 403,
-   "link_checked_at": "2026-12-20T04:49:16+00:00"
+   "employer_link_status": 200,
+   "link_checked_at": "2026-12-21T10:59:52+00:00"
   },
   {
    "id": "greenhouse:airbnb:1061",
@@ -297172,7 +297217,7 @@
    "link_checked_at": "2026-12-21T07:32:49+00:00"
   },
   {
-   "id": "greenhouse:dropbox:785",
+   "id": "greenhouse:dropbox:81",
    "title": "Senior Corporate Enterprise Platform Engineer, Windows",
    "company": "Dropbox",
    "location": "Remote - US: Select locations",
@@ -297214,7 +297259,7 @@
    "employer_link_type": "employer_website",
    "link_status": 200,
    "employer_link_status": 200,
-   "link_checked_at": "2026-12-20T03:49:16+00:00"
+   "link_checked_at": "2026-12-21T10:59:52+00:00"
   },
   {
    "id": "greenhouse:blacksky:906",
@@ -305098,7 +305143,7 @@
    "link_checked_at": "2026-12-21T09:09:55+00:00"
   },
   {
-   "id": "greenhouse:echo:802",
+   "id": "greenhouse:echo:82",
    "title": "Senior Full Stack Software Engineer",
    "company": "Kaon",
    "location": "San Francisco, CA",
@@ -305139,11 +305184,11 @@
    "employer_link": "https://job-boards.greenhouse.io/echo",
    "employer_link_type": "employer_careers_board",
    "link_status": 200,
-   "employer_link_status": 403,
-   "link_checked_at": "2026-12-20T04:49:16+00:00"
+   "employer_link_status": 200,
+   "link_checked_at": "2026-12-21T10:59:52+00:00"
   },
   {
-   "id": "greenhouse:echo:803",
+   "id": "greenhouse:echo:83",
    "title": "Full Stack Software Engineer",
    "company": "Kaon",
    "location": "San Francisco, CA",
@@ -305184,8 +305229,8 @@
    "employer_link": "https://job-boards.greenhouse.io/echo",
    "employer_link_type": "employer_careers_board",
    "link_status": 200,
-   "employer_link_status": 403,
-   "link_checked_at": "2026-12-20T04:49:16+00:00"
+   "employer_link_status": 200,
+   "link_checked_at": "2026-12-21T10:59:52+00:00"
   },
   {
    "id": "greenhouse:ionq:764",
@@ -305713,7 +305758,7 @@
    "link_checked_at": "2026-12-21T10:08:04+00:00"
   },
   {
-   "id": "ashby:parloa:917",
+   "id": "ashby:parloa:84",
    "title": "Principal Software Engineer - Real-Time Voice",
    "company": "Parloa",
    "location": "Berlin",
@@ -305749,7 +305794,7 @@
    "employer_link_type": "employer_careers_board",
    "link_status": 200,
    "employer_link_status": 200,
-   "link_checked_at": "2026-12-20T01:52:39+00:00"
+   "link_checked_at": "2026-12-21T10:59:52+00:00"
   },
   {
    "id": "greenhouse:orbisk:717",
@@ -305869,7 +305914,7 @@
    "link_checked_at": "2026-12-21T06:06:42+00:00"
   },
   {
-   "id": "smartrecruiters:Magellan:810",
+   "id": "smartrecruiters:Magellan:85",
    "title": "Lead Developer Java (H/F)",
    "company": "Magellan",
    "location": "Nantes, Pays de la Loire, France",
@@ -305905,7 +305950,7 @@
    "employer_link_type": "employer_careers_board",
    "link_status": 200,
    "employer_link_status": 200,
-   "link_checked_at": "2026-12-20T04:49:16+00:00"
+   "link_checked_at": "2026-12-21T10:59:52+00:00"
   },
   {
    "id": "ashby:kong:759",
@@ -314758,7 +314803,7 @@
    "link_checked_at": "2026-12-21T01:36:39+00:00"
   },
   {
-   "id": "ashby:dyna-robotics:833",
+   "id": "ashby:dyna-robotics:86",
    "title": "Research Technical Program Manager, Robotics",
    "company": "Dyna Robotics",
    "location": "Redwood City, CA",
@@ -314794,7 +314839,7 @@
    "employer_link_type": "employer_careers_board",
    "link_status": 200,
    "employer_link_status": 200,
-   "link_checked_at": "2026-12-20T01:03:44+00:00"
+   "link_checked_at": "2026-12-21T10:59:52+00:00"
   },
   {
    "id": "greenhouse:duettoresearch:1316",
@@ -319771,7 +319816,7 @@
    "link_checked_at": "2026-12-21T09:09:55+00:00"
   },
   {
-   "id": "greenhouse:echo:844",
+   "id": "greenhouse:echo:87",
    "title": "Senior Electrical Engineer",
    "company": "Kaon",
    "location": "San Francisco",
@@ -319812,11 +319857,11 @@
    "employer_link": "https://job-boards.greenhouse.io/echo",
    "employer_link_type": "employer_careers_board",
    "link_status": 200,
-   "employer_link_status": 403,
-   "link_checked_at": "2026-12-20T04:49:16+00:00"
+   "employer_link_status": 200,
+   "link_checked_at": "2026-12-21T10:59:52+00:00"
   },
   {
-   "id": "greenhouse:echo:845",
+   "id": "greenhouse:echo:88",
    "title": "Firmware Test Engineer",
    "company": "Kaon",
    "location": "San Francisco, CA",
@@ -319857,8 +319902,8 @@
    "employer_link": "https://job-boards.greenhouse.io/echo",
    "employer_link_type": "employer_careers_board",
    "link_status": 200,
-   "employer_link_status": 403,
-   "link_checked_at": "2026-12-20T04:49:16+00:00"
+   "employer_link_status": 200,
+   "link_checked_at": "2026-12-21T10:59:52+00:00"
   },
   {
    "id": "smartrecruiters:inpost:780",
@@ -323491,7 +323536,7 @@
    "link_checked_at": "2026-12-21T10:08:04+00:00"
   },
   {
-   "id": "greenhouse:echo:866",
+   "id": "greenhouse:echo:89",
    "title": "IT Manager, Corporate Infrastructure & Security",
    "company": "Kaon",
    "location": "San Francisco",
@@ -323532,8 +323577,8 @@
    "employer_link": "https://job-boards.greenhouse.io/echo",
    "employer_link_type": "employer_careers_board",
    "link_status": 200,
-   "employer_link_status": 403,
-   "link_checked_at": "2026-12-20T04:49:16+00:00"
+   "employer_link_status": 200,
+   "link_checked_at": "2026-12-21T10:59:52+00:00"
   },
   {
    "id": "greenhouse:flagshippioneeringinc:971",
@@ -326017,7 +326062,7 @@
    "link_checked_at": "2026-12-21T04:00:34+00:00"
   },
   {
-   "id": "ashby:tracelabs:955",
+   "id": "ashby:tracelabs:90",
    "title": "Machine Learning Engineer, Applied",
    "company": "Trace Labs",
    "location": "United States",
@@ -326059,7 +326104,7 @@
    "employer_link_type": "employer_careers_board",
    "link_status": 200,
    "employer_link_status": 200,
-   "link_checked_at": "2026-12-20T07:55:29+00:00"
+   "link_checked_at": "2026-12-21T10:59:52+00:00"
   },
   {
    "id": "greenhouse:scopely:801",
@@ -336274,7 +336319,7 @@
    "link_checked_at": "2026-12-21T05:06:58+00:00"
   },
   {
-   "id": "greenhouse:snorkelai:861",
+   "id": "greenhouse:snorkelai:91",
    "title": "Senior/Staff Applied AI Engineer - Enterprise AI Solutions",
    "company": "Snorkel AI",
    "location": "New York City, NY (Hybrid); San Francisco, CA (Hybrid); United States (Remote)",
@@ -336315,8 +336360,8 @@
    "employer_link": "https://job-boards.greenhouse.io/snorkelai",
    "employer_link_type": "employer_careers_board",
    "link_status": 200,
-   "employer_link_status": 403,
-   "link_checked_at": "2026-12-20T03:49:16+00:00"
+   "employer_link_status": 200,
+   "link_checked_at": "2026-12-21T10:59:52+00:00"
   },
   {
    "id": "ashby:satispay:1003",
@@ -357563,7 +357608,7 @@
    "link_checked_at": "2026-12-21T09:09:55+00:00"
   },
   {
-   "id": "smartrecruiters:cieloprojects:911",
+   "id": "smartrecruiters:cieloprojects:94",
    "title": "Protocol Engineering Lead",
    "company": "Cielo Projects",
    "location": "New York, NY, United States",
@@ -357599,7 +357644,7 @@
    "employer_link_type": "employer_careers_board",
    "link_status": 200,
    "employer_link_status": 200,
-   "link_checked_at": "2026-12-20T03:49:16+00:00"
+   "link_checked_at": "2026-12-21T10:59:52+00:00"
   },
   {
    "id": "greenhouse:blackcanyonconsulting:896",
@@ -358430,7 +358475,7 @@
    "link_checked_at": "2026-12-21T04:00:34+00:00"
   },
   {
-   "id": "greenhouse:snorkelai:901",
+   "id": "greenhouse:snorkelai:92",
    "title": "Senior / Staff Software Engineer \u2014 AI / ML",
    "company": "Snorkel AI",
    "location": "New York City, NY (Hybrid); San Francisco, CA (Hybrid)",
@@ -358471,11 +358516,11 @@
    "employer_link": "https://job-boards.greenhouse.io/snorkelai",
    "employer_link_type": "employer_careers_board",
    "link_status": 200,
-   "employer_link_status": 403,
-   "link_checked_at": "2026-12-20T03:49:16+00:00"
+   "employer_link_status": 200,
+   "link_checked_at": "2026-12-21T10:59:52+00:00"
   },
   {
-   "id": "greenhouse:snorkelai:902",
+   "id": "greenhouse:snorkelai:93",
    "title": "Research Scientist - Human-AI Systems",
    "company": "Snorkel AI",
    "location": "New York City, NY (Hybrid); San Francisco, CA (Hybrid)",
@@ -358516,8 +358561,8 @@
    "employer_link": "https://job-boards.greenhouse.io/snorkelai",
    "employer_link_type": "employer_careers_board",
    "link_status": 200,
-   "employer_link_status": 403,
-   "link_checked_at": "2026-12-20T03:49:16+00:00"
+   "employer_link_status": 200,
+   "link_checked_at": "2026-12-21T10:59:52+00:00"
   },
   {
    "id": "greenhouse:xebiacee:1068",
@@ -365306,7 +365351,7 @@
    "link_checked_at": "2026-12-21T05:06:58+00:00"
   },
   {
-   "id": "ashby:dyna-robotics:963",
+   "id": "ashby:dyna-robotics:95",
    "title": "Senior Software Engineer, Fleet Connectivity",
    "company": "Dyna Robotics",
    "location": "Redwood City, CA",
@@ -365342,7 +365387,7 @@
    "employer_link_type": "employer_careers_board",
    "link_status": 200,
    "employer_link_status": 200,
-   "link_checked_at": "2026-12-20T01:03:44+00:00"
+   "link_checked_at": "2026-12-21T10:59:52+00:00"
   },
   {
    "id": "greenhouse:coreweaveu:837",
@@ -367043,7 +367088,7 @@
    "link_checked_at": "2026-12-21T06:06:42+00:00"
   },
   {
-   "id": "greenhouse:faire:1131",
+   "id": "greenhouse:faire:96",
    "title": "Senior Analytics Engineer - Retailer Growth",
    "company": "Faire",
    "location": "San Francisco, CA",
@@ -367079,7 +367124,7 @@
    "employer_link_type": "employer_careers_board",
    "link_status": 200,
    "employer_link_status": 403,
-   "link_checked_at": "2026-12-20T07:55:29+00:00"
+   "link_checked_at": "2026-12-21T10:59:52+00:00"
   },
   {
    "id": "greenhouse:artofproblemsolving:848",
@@ -367817,7 +367862,7 @@
    "link_checked_at": "2026-12-21T10:08:04+00:00"
   },
   {
-   "id": "bamboohr:5icloudsolutions:902",
+   "id": "bamboohr:5icloudsolutions:97",
    "title": "Sr. ServiceNow Developer/Engineer (CI Poly)",
    "company": "5i Cloud Solutions",
    "location": "Sterling, Virginia, United States",
@@ -367853,7 +367898,7 @@
    "employer_link_type": "employer_careers_board",
    "link_status": 200,
    "employer_link_status": 200,
-   "link_checked_at": "2026-12-20T06:59:20+00:00"
+   "link_checked_at": "2026-12-21T10:59:52+00:00"
   },
   {
    "id": "ashby:standardbots:842",
@@ -370079,7 +370124,7 @@
    "link_checked_at": "2026-12-21T10:08:04+00:00"
   },
   {
-   "id": "greenhouse:faire:1141",
+   "id": "greenhouse:faire:98",
    "title": "Senior Finance Analytics Engineer",
    "company": "Faire",
    "location": "New York City, NY; San Francisco, CA",
@@ -370115,7 +370160,7 @@
    "employer_link_type": "employer_careers_board",
    "link_status": 200,
    "employer_link_status": 403,
-   "link_checked_at": "2026-12-20T07:55:29+00:00"
+   "link_checked_at": "2026-12-21T10:59:52+00:00"
   },
   {
    "id": "ashby:scorewarrior:936",
@@ -389818,7 +389863,7 @@
    "link_checked_at": "2026-12-21T07:32:49+00:00"
   },
   {
-   "id": "greenhouse:faire:1197",
+   "id": "greenhouse:faire:99",
    "title": "Staff Applied Scientist, LTV Modeling",
    "company": "Faire",
    "location": "New York City, NY; San Francisco, CA",
@@ -389854,10 +389899,10 @@
    "employer_link_type": "employer_careers_board",
    "link_status": 200,
    "employer_link_status": 403,
-   "link_checked_at": "2026-12-20T07:55:29+00:00"
+   "link_checked_at": "2026-12-21T10:59:52+00:00"
   },
   {
-   "id": "greenhouse:faire:1198",
+   "id": "greenhouse:faire:100",
    "title": "Senior Product Analytics Engineer - Ads",
    "company": "Faire",
    "location": "San Francisco, CA",
@@ -389893,7 +389938,7 @@
    "employer_link_type": "employer_careers_board",
    "link_status": 200,
    "employer_link_status": 403,
-   "link_checked_at": "2026-12-20T07:55:29+00:00"
+   "link_checked_at": "2026-12-21T10:59:52+00:00"
   },
   {
    "id": "greenhouse:axon:886",
@@ -393925,7 +393970,7 @@
    "link_checked_at": "2026-12-21T01:36:39+00:00"
   },
   {
-   "id": "ashby:raintree-systems:1177",
+   "id": "ashby:raintree-systems:101",
    "title": "Software Architect",
    "company": "Raintree Systems",
    "location": "United States - Remote",
@@ -393961,10 +394006,10 @@
    "employer_link_type": "employer_careers_board",
    "link_status": 200,
    "employer_link_status": 200,
-   "link_checked_at": "2026-12-20T01:52:39+00:00"
+   "link_checked_at": "2026-12-21T10:59:52+00:00"
   },
   {
-   "id": "ashby:raintree-systems:1178",
+   "id": "ashby:raintree-systems:102",
    "title": "Senior Backend Engineer",
    "company": "Raintree Systems",
    "location": "Vilnius, Lithuania",
@@ -394000,10 +394045,10 @@
    "employer_link_type": "employer_careers_board",
    "link_status": 200,
    "employer_link_status": 200,
-   "link_checked_at": "2026-12-20T01:52:39+00:00"
+   "link_checked_at": "2026-12-21T10:59:52+00:00"
   },
   {
-   "id": "ashby:raintree-systems:1179",
+   "id": "ashby:raintree-systems:103",
    "title": "Senior AI Engineer",
    "company": "Raintree Systems",
    "location": "Vilnius, Lithuania",
@@ -394039,10 +394084,10 @@
    "employer_link_type": "employer_careers_board",
    "link_status": 200,
    "employer_link_status": 200,
-   "link_checked_at": "2026-12-20T01:52:39+00:00"
+   "link_checked_at": "2026-12-21T10:59:52+00:00"
   },
   {
-   "id": "ashby:raintree-systems:1180",
+   "id": "ashby:raintree-systems:104",
    "title": "Data Architect",
    "company": "Raintree Systems",
    "location": "United States - Remote",
@@ -394078,7 +394123,7 @@
    "employer_link_type": "employer_careers_board",
    "link_status": 200,
    "employer_link_status": 200,
-   "link_checked_at": "2026-12-20T01:52:39+00:00"
+   "link_checked_at": "2026-12-21T10:59:52+00:00"
   },
   {
    "id": "ashby:notable:1033",
@@ -394732,7 +394777,7 @@
    "link_checked_at": "2026-12-21T10:08:04+00:00"
   },
   {
-   "id": "greenhouse:litify:1464",
+   "id": "greenhouse:litify:105",
    "title": "Solution Architect, AI",
    "company": "Litify",
    "location": "Anywhere, USA",
@@ -394767,8 +394812,8 @@
    "employer_link": "https://job-boards.greenhouse.io/litify",
    "employer_link_type": "employer_careers_board",
    "link_status": 200,
-   "employer_link_status": 403,
-   "link_checked_at": "2026-12-20T02:49:32+00:00"
+   "employer_link_status": 200,
+   "link_checked_at": "2026-12-21T10:59:52+00:00"
   },
   {
    "id": "greenhouse:lightmatter:890",
@@ -399987,7 +400032,7 @@
    "link_checked_at": "2026-12-21T07:32:49+00:00"
   },
   {
-   "id": "greenhouse:snorkelai:1037",
+   "id": "greenhouse:snorkelai:106",
    "title": "Staff Software Engineer \u2014 AI Platform",
    "company": "Snorkel AI",
    "location": "New York City, NY (Hybrid); San Francisco, CA (Hybrid)",
@@ -400022,8 +400067,8 @@
    "employer_link": "https://job-boards.greenhouse.io/snorkelai",
    "employer_link_type": "employer_careers_board",
    "link_status": 200,
-   "employer_link_status": 403,
-   "link_checked_at": "2026-12-20T03:49:16+00:00"
+   "employer_link_status": 200,
+   "link_checked_at": "2026-12-21T10:59:52+00:00"
   },
   {
    "id": "greenhouse:rubrik:1425",
@@ -401886,7 +401931,7 @@
    "link_checked_at": "2026-12-21T09:09:55+00:00"
   },
   {
-   "id": "greenhouse:echo:1041",
+   "id": "greenhouse:echo:107",
    "title": "Senior Software Technical Program Manager",
    "company": "Kaon",
    "location": "San Francisco",
@@ -401927,8 +401972,8 @@
    "employer_link": "https://job-boards.greenhouse.io/echo",
    "employer_link_type": "employer_careers_board",
    "link_status": 200,
-   "employer_link_status": 403,
-   "link_checked_at": "2026-12-20T04:49:16+00:00"
+   "employer_link_status": 200,
+   "link_checked_at": "2026-12-21T10:59:52+00:00"
   },
   {
    "id": "bamboohr:daoninc:1021",
@@ -419402,7 +419447,7 @@
    "link_checked_at": "2026-12-21T04:00:34+00:00"
   },
   {
-   "id": "ashby:kindred:1304",
+   "id": "ashby:kindred:108",
    "title": "Senior Infrastructure Engineer",
    "company": "Kindred",
    "location": "Remote - US or Canada",
@@ -419444,7 +419489,7 @@
    "employer_link_type": "employer_careers_board",
    "link_status": 200,
    "employer_link_status": 200,
-   "link_checked_at": "2026-12-20T07:55:29+00:00"
+   "link_checked_at": "2026-12-21T10:59:52+00:00"
   },
   {
    "id": "greenhouse:anthropic:1751",
@@ -430579,7 +430624,7 @@
    "link_checked_at": "2026-12-21T05:06:58+00:00"
   },
   {
-   "id": "greenhouse:snorkelai:1115",
+   "id": "greenhouse:snorkelai:109",
    "title": "Sr. Security Engineer \u2014 Incident Response",
    "company": "Snorkel AI",
    "location": "San Francisco, CA (Hybrid)",
@@ -430620,11 +430665,11 @@
    "employer_link": "https://job-boards.greenhouse.io/snorkelai",
    "employer_link_type": "employer_careers_board",
    "link_status": 200,
-   "employer_link_status": 403,
-   "link_checked_at": "2026-12-20T03:49:16+00:00"
+   "employer_link_status": 200,
+   "link_checked_at": "2026-12-21T10:59:52+00:00"
   },
   {
-   "id": "greenhouse:snorkelai:1116",
+   "id": "greenhouse:snorkelai:110",
    "title": "Senior / Staff Software Engineer \u2014 Platform",
    "company": "Snorkel AI",
    "location": "New York City, NY (Hybrid); San Francisco, CA (Hybrid)",
@@ -430665,8 +430710,8 @@
    "employer_link": "https://job-boards.greenhouse.io/snorkelai",
    "employer_link_type": "employer_careers_board",
    "link_status": 200,
-   "employer_link_status": 403,
-   "link_checked_at": "2026-12-20T03:49:16+00:00"
+   "employer_link_status": 200,
+   "link_checked_at": "2026-12-21T10:59:52+00:00"
   },
   {
    "id": "personio:peakpeak:1112",
@@ -432750,7 +432795,7 @@
    "link_checked_at": "2026-12-21T05:06:58+00:00"
   },
   {
-   "id": "greenhouse:echo:1109",
+   "id": "greenhouse:echo:111",
    "title": "Machine Learning Engineering Lead",
    "company": "Kaon",
    "location": "San Francisco",
@@ -432785,8 +432830,8 @@
    "employer_link": "https://job-boards.greenhouse.io/echo",
    "employer_link_type": "employer_careers_board",
    "link_status": 200,
-   "employer_link_status": 403,
-   "link_checked_at": "2026-12-20T04:49:16+00:00"
+   "employer_link_status": 200,
+   "link_checked_at": "2026-12-21T10:59:52+00:00"
   },
   {
    "id": "ashby:hipp:993",
@@ -434259,7 +434304,7 @@
    "link_checked_at": "2026-12-21T09:09:55+00:00"
   },
   {
-   "id": "ashby:plane:1462",
+   "id": "ashby:plane:112",
    "title": "Solutions Architect",
    "company": "Plane",
    "location": "United States",
@@ -434295,10 +434340,10 @@
    "employer_link_type": "employer_careers_board",
    "link_status": 200,
    "employer_link_status": 200,
-   "link_checked_at": "2026-12-20T05:44:08+00:00"
+   "link_checked_at": "2026-12-21T10:59:52+00:00"
   },
   {
-   "id": "ashby:plane:1463",
+   "id": "ashby:plane:113",
    "title": "Solutions Architect",
    "company": "Plane",
    "location": "Italy",
@@ -434334,10 +434379,10 @@
    "employer_link_type": "employer_careers_board",
    "link_status": 200,
    "employer_link_status": 200,
-   "link_checked_at": "2026-12-20T05:44:08+00:00"
+   "link_checked_at": "2026-12-21T10:59:52+00:00"
   },
   {
-   "id": "ashby:plane:1464",
+   "id": "ashby:plane:114",
    "title": "Solutions Architect",
    "company": "Plane",
    "location": "Germany",
@@ -434373,7 +434418,7 @@
    "employer_link_type": "employer_careers_board",
    "link_status": 200,
    "employer_link_status": 200,
-   "link_checked_at": "2026-12-20T05:44:08+00:00"
+   "link_checked_at": "2026-12-21T10:59:52+00:00"
   },
   {
    "id": "greenhouse:databricks:1808",
@@ -434970,7 +435015,7 @@
    "link_checked_at": "2026-12-21T04:00:34+00:00"
   },
   {
-   "id": "greenhouse:wolt:1170",
+   "id": "greenhouse:wolt:115",
    "title": "Senior Backend Engineer(Go), Storage Platform",
    "company": "Wolt - English",
    "location": "Berlin, Germany",
@@ -435005,8 +435050,8 @@
    "employer_link": "https://job-boards.greenhouse.io/wolt",
    "employer_link_type": "employer_careers_board",
    "link_status": 200,
-   "employer_link_status": 403,
-   "link_checked_at": "2026-12-20T01:03:44+00:00"
+   "employer_link_status": 200,
+   "link_checked_at": "2026-12-21T10:59:52+00:00"
   },
   {
    "id": "greenhouse:soficonv:1121",
@@ -435501,7 +435546,7 @@
    "link_checked_at": "2026-12-21T04:00:34+00:00"
   },
   {
-   "id": "ashby:kindred:1346",
+   "id": "ashby:kindred:116",
    "title": "Full-Stack Engineer",
    "company": "Kindred",
    "location": "Remote - US or Canada",
@@ -435543,7 +435588,7 @@
    "employer_link_type": "employer_careers_board",
    "link_status": 200,
    "employer_link_status": 200,
-   "link_checked_at": "2026-12-20T07:55:29+00:00"
+   "link_checked_at": "2026-12-21T10:59:52+00:00"
   },
   {
    "id": "greenhouse:katalyst:1816",
@@ -439116,7 +439161,7 @@
    "link_checked_at": "2026-12-21T02:59:00+00:00"
   },
   {
-   "id": "ashby:plane:1475",
+   "id": "ashby:plane:117",
    "title": "Senior Staff Engineer, Frontend",
    "company": "Plane",
    "location": "United States",
@@ -439152,10 +439197,10 @@
    "employer_link_type": "employer_careers_board",
    "link_status": 200,
    "employer_link_status": 200,
-   "link_checked_at": "2026-12-20T05:44:08+00:00"
+   "link_checked_at": "2026-12-21T10:59:52+00:00"
   },
   {
-   "id": "ashby:plane:1476",
+   "id": "ashby:plane:118",
    "title": "Senior Software Engineer, Quality Engineering",
    "company": "Plane",
    "location": "United States",
@@ -439191,7 +439236,7 @@
    "employer_link_type": "employer_careers_board",
    "link_status": 200,
    "employer_link_status": 200,
-   "link_checked_at": "2026-12-20T05:44:08+00:00"
+   "link_checked_at": "2026-12-21T10:59:52+00:00"
   },
   {
    "id": "greenhouse:databricks:1830",
@@ -446053,7 +446098,7 @@
    "link_checked_at": "2026-12-21T10:08:04+00:00"
   },
   {
-   "id": "greenhouse:backblaze:1148",
+   "id": "greenhouse:backblaze:119",
    "title": "Lead Software Engineer",
    "company": "Backblaze External Website",
    "location": "Remote - US",
@@ -446088,8 +446133,8 @@
    "employer_link": "https://job-boards.greenhouse.io/backblaze",
    "employer_link_type": "employer_careers_board",
    "link_status": 200,
-   "employer_link_status": 403,
-   "link_checked_at": "2026-12-20T04:49:16+00:00"
+   "employer_link_status": 200,
+   "link_checked_at": "2026-12-21T10:59:52+00:00"
   },
   {
    "id": "ashby:aslan:1121",
@@ -449353,7 +449398,7 @@
    "link_checked_at": "2026-12-21T07:32:49+00:00"
   },
   {
-   "id": "ashby:dyna-robotics:1201",
+   "id": "ashby:dyna-robotics:120",
    "title": "Staff Robotics Systems Integration Engineer",
    "company": "Dyna Robotics",
    "location": "Redwood City, CA",
@@ -449389,7 +449434,7 @@
    "employer_link_type": "employer_careers_board",
    "link_status": 200,
    "employer_link_status": 200,
-   "link_checked_at": "2026-12-20T01:03:44+00:00"
+   "link_checked_at": "2026-12-21T10:59:52+00:00"
   },
   {
    "id": "lever:circadiahealth:1125",
@@ -456382,7 +456427,7 @@
    "link_checked_at": "2026-12-21T06:06:42+00:00"
   },
   {
-   "id": "greenhouse:faire:1410",
+   "id": "greenhouse:faire:121",
    "title": "Senior Applied ML/AI Scientist - Search",
    "company": "Faire",
    "location": "New York City, NY; San Francisco, CA",
@@ -456418,7 +456463,7 @@
    "employer_link_type": "employer_careers_board",
    "link_status": 200,
    "employer_link_status": 403,
-   "link_checked_at": "2026-12-20T07:55:29+00:00"
+   "link_checked_at": "2026-12-21T10:59:52+00:00"
   },
   {
    "id": "greenhouse:axon:1084",
@@ -474844,7 +474889,7 @@
    "link_checked_at": "2026-12-21T04:00:34+00:00"
   },
   {
-   "id": "greenhouse:echo:1215",
+   "id": "greenhouse:echo:122",
    "title": "Software Engineering Manager, Applications",
    "company": "Kaon",
    "location": "San Francisco",
@@ -474885,11 +474930,11 @@
    "employer_link": "https://job-boards.greenhouse.io/echo",
    "employer_link_type": "employer_careers_board",
    "link_status": 200,
-   "employer_link_status": 403,
-   "link_checked_at": "2026-12-20T04:49:16+00:00"
+   "employer_link_status": 200,
+   "link_checked_at": "2026-12-21T10:59:52+00:00"
   },
   {
-   "id": "greenhouse:echo:1216",
+   "id": "greenhouse:echo:123",
    "title": "Software Design Control Engineer",
    "company": "Kaon",
    "location": "San Francisco",
@@ -474930,8 +474975,8 @@
    "employer_link": "https://job-boards.greenhouse.io/echo",
    "employer_link_type": "employer_careers_board",
    "link_status": 200,
-   "employer_link_status": 403,
-   "link_checked_at": "2026-12-20T04:49:16+00:00"
+   "employer_link_status": 200,
+   "link_checked_at": "2026-12-21T10:59:52+00:00"
   },
   {
    "id": "greenhouse:fivetran:1999",
@@ -477223,7 +477268,7 @@
    "link_checked_at": "2026-12-21T04:00:34+00:00"
   },
   {
-   "id": "greenhouse:echo:1225",
+   "id": "greenhouse:echo:124",
    "title": "Senior Software Quality Engineer",
    "company": "Kaon",
    "location": "San Francisco",
@@ -477264,8 +477309,8 @@
    "employer_link": "https://job-boards.greenhouse.io/echo",
    "employer_link_type": "employer_careers_board",
    "link_status": 200,
-   "employer_link_status": 403,
-   "link_checked_at": "2026-12-20T04:49:16+00:00"
+   "employer_link_status": 200,
+   "link_checked_at": "2026-12-21T10:59:52+00:00"
   },
   {
    "id": "greenhouse:darkwolfsolutions:1193",
@@ -497574,7 +497619,7 @@
    "link_checked_at": "2026-12-21T10:08:04+00:00"
   },
   {
-   "id": "ashby:parloa:1495",
+   "id": "ashby:parloa:125",
    "title": "Senior Software Engineer",
    "company": "Parloa",
    "location": "Berlin",
@@ -497610,7 +497655,7 @@
    "employer_link_type": "employer_careers_board",
    "link_status": 200,
    "employer_link_status": 200,
-   "link_checked_at": "2026-12-20T01:52:39+00:00"
+   "link_checked_at": "2026-12-21T10:59:52+00:00"
   },
   {
    "id": "lever:coupa:1304",
