@@ -1,7 +1,7 @@
 {
  "meta": {
-  "count": 12054,
-  "updated_at": "2026-12-22T08:23:06+00:00",
+  "count": 12057,
+  "updated_at": "2026-12-22T09:56:47+00:00",
   "scope_label": "EU+US employer-direct + aggregator tech/QA jobs; salary only if disclosed; visa only if explicitly stated."
  },
  "jobs": [
@@ -8043,6 +8043,90 @@
    "link_checked_at": "2026-12-22T08:21:17+00:00"
   },
   {
+   "id": "greenhouse:vast:1",
+   "title": "Staff Test Engineer, Thermal Control Systems",
+   "company": "Vast",
+   "location": "Long Beach, California, United States",
+   "remote": null,
+   "department": null,
+   "employment_type": null,
+   "date_posted": "2026-12-21",
+   "date_field": "first_published",
+   "category": "qa_ai_qa",
+   "ats": "greenhouse",
+   "eu_country": null,
+   "location_scope": "us_location",
+   "region": "US",
+   "country": "United States",
+   "source_type": "employer_career_site",
+   "source_board": "vast",
+   "salary": {
+    "min": 162360.0,
+    "max": 230472.0,
+    "currency": "USD",
+    "interval": "year",
+    "text": "$162,360 \u2013 $230,472/yr"
+   },
+   "salary_text": "$162,360 \u2013 $230,472/yr",
+   "salary_label": "$162,360 \u2013 $230,472/yr",
+   "pay_basis": "disclosed_band_max_gte_usd100k_equiv",
+   "salary_min_eur_annual": 149371,
+   "salary_max_eur_annual": 212034,
+   "linkedin_status": "not checked",
+   "visa_sponsorship": "not stated",
+   "visa_evidence": null,
+   "visa_evidence_type": "none",
+   "visa_evidence_source": null,
+   "job_url": "https://boards.greenhouse.io/vast/jobs/4737807006?gh_jid=4737807006",
+   "apply_url": "https://boards.greenhouse.io/vast/jobs/4737807006?gh_jid=4737807006",
+   "employer_website_url": null,
+   "employer_careers_url": "https://job-boards.greenhouse.io/vast",
+   "employer_link": "https://job-boards.greenhouse.io/vast",
+   "employer_link_type": "employer_careers_board",
+   "link_status": 200,
+   "employer_link_status": 200,
+   "link_checked_at": "2026-12-22T09:56:25+00:00"
+  },
+  {
+   "id": "greenhouse:coreweave:2",
+   "title": "Senior Network Engineer, Data Center",
+   "company": "CoreWeave",
+   "location": "New York, NY / Sunnyvale, CA / Bellevue, WA",
+   "remote": null,
+   "department": null,
+   "employment_type": null,
+   "date_posted": "2026-12-21",
+   "date_field": "first_published",
+   "category": "engineering_tech",
+   "ats": "greenhouse",
+   "eu_country": null,
+   "location_scope": "us_location",
+   "region": "US",
+   "country": "United States",
+   "source_type": "employer_career_site",
+   "source_board": "coreweave",
+   "salary": null,
+   "salary_text": null,
+   "salary_label": "salary not disclosed",
+   "pay_basis": "undisclosed_senior_us_market",
+   "salary_min_eur_annual": null,
+   "salary_max_eur_annual": null,
+   "linkedin_status": "not checked",
+   "visa_sponsorship": "not stated",
+   "visa_evidence": null,
+   "visa_evidence_type": "none",
+   "visa_evidence_source": null,
+   "job_url": "https://coreweave.com/careers/job?4737856006&board=coreweave&gh_jid=4737856006",
+   "apply_url": "https://coreweave.com/careers/job?4737856006&board=coreweave&gh_jid=4737856006",
+   "employer_website_url": "https://coreweave.com",
+   "employer_careers_url": "https://job-boards.greenhouse.io/coreweave",
+   "employer_link": "https://coreweave.com",
+   "employer_link_type": "employer_website",
+   "link_status": 200,
+   "employer_link_status": 200,
+   "link_checked_at": "2026-12-22T09:56:25+00:00"
+  },
+  {
    "id": "ashby:tutor-intelligence:15",
    "title": "Mechanical Engineer, Robotics (Early Career)",
    "company": "Tutor Intelligence",
@@ -8346,7 +8430,7 @@
    "link_checked_at": "2026-12-22T03:57:24+00:00"
   },
   {
-   "id": "greenhouse:coreweave:4",
+   "id": "greenhouse:coreweave:3",
    "title": "Senior Systems Engineer II, Facilities Command Center",
    "company": "CoreWeave",
    "location": "Kenilworth, NJ",
@@ -8382,7 +8466,7 @@
    "employer_link_type": "employer_website",
    "link_status": 200,
    "employer_link_status": 200,
-   "link_checked_at": "2026-12-21T10:08:04+00:00"
+   "link_checked_at": "2026-12-22T09:56:25+00:00"
   },
   {
    "id": "greenhouse:dendreon:25",
@@ -18214,7 +18298,7 @@
    "link_checked_at": "2026-12-22T04:58:12+00:00"
   },
   {
-   "id": "greenhouse:coreweave:29",
+   "id": "greenhouse:coreweave:4",
    "title": "Staff Software Engineer, Security",
    "company": "CoreWeave",
    "location": "San Francisco, CA",
@@ -18250,10 +18334,10 @@
    "employer_link_type": "employer_website",
    "link_status": 200,
    "employer_link_status": 200,
-   "link_checked_at": "2026-12-21T10:08:04+00:00"
+   "link_checked_at": "2026-12-22T09:56:25+00:00"
   },
   {
-   "id": "greenhouse:coreweave:30",
+   "id": "greenhouse:coreweave:5",
    "title": "Analyst & Developer Relations Program Manager",
    "company": "CoreWeave",
    "location": "New York, NY",
@@ -18289,7 +18373,7 @@
    "employer_link_type": "employer_website",
    "link_status": 200,
    "employer_link_status": 200,
-   "link_checked_at": "2026-12-21T10:08:04+00:00"
+   "link_checked_at": "2026-12-22T09:56:25+00:00"
   },
   {
    "id": "ashby:coderpad:45",
@@ -23731,7 +23815,7 @@
    "link_checked_at": "2026-12-22T01:11:35+00:00"
   },
   {
-   "id": "greenhouse:ninjaone:31",
+   "id": "greenhouse:ninjaone:6",
    "title": "Senior Software Engineer- AI Enablement",
    "company": "NinjaOne",
    "location": "United States",
@@ -23772,11 +23856,11 @@
    "employer_link": "https://job-boards.greenhouse.io/ninjaone",
    "employer_link_type": "employer_careers_board",
    "link_status": 200,
-   "employer_link_status": 403,
-   "link_checked_at": "2026-12-21T04:00:34+00:00"
+   "employer_link_status": 200,
+   "link_checked_at": "2026-12-22T09:56:25+00:00"
   },
   {
-   "id": "greenhouse:ninjaone:32",
+   "id": "greenhouse:ninjaone:7",
    "title": "Senior Software Engineer C++ - Patching",
    "company": "NinjaOne",
    "location": "United States",
@@ -23817,8 +23901,8 @@
    "employer_link": "https://job-boards.greenhouse.io/ninjaone",
    "employer_link_type": "employer_careers_board",
    "link_status": 200,
-   "employer_link_status": 403,
-   "link_checked_at": "2026-12-21T04:00:34+00:00"
+   "employer_link_status": 200,
+   "link_checked_at": "2026-12-22T09:56:25+00:00"
   },
   {
    "id": "greenhouse:nextdoor:45",
@@ -27394,7 +27478,7 @@
    "link_checked_at": "2026-12-22T03:57:24+00:00"
   },
   {
-   "id": "greenhouse:coreweave:60",
+   "id": "greenhouse:coreweave:8",
    "title": "Senior Controls Systems Engineer, Facilities Command Center",
    "company": "CoreWeave",
    "location": "Kenilworth, NJ",
@@ -27430,7 +27514,7 @@
    "employer_link_type": "employer_website",
    "link_status": 200,
    "employer_link_status": 200,
-   "link_checked_at": "2026-12-21T10:08:04+00:00"
+   "link_checked_at": "2026-12-22T09:56:25+00:00"
   },
   {
    "id": "teamtailor:convotisiberia:68",
@@ -27874,7 +27958,7 @@
    "link_checked_at": "2026-12-22T01:11:35+00:00"
   },
   {
-   "id": "greenhouse:tines:49",
+   "id": "greenhouse:tines:10",
    "title": "Engineering Manager - Cloud & Infrastructure",
    "company": "Tines",
    "location": "Ireland",
@@ -27909,8 +27993,8 @@
    "employer_link": "https://job-boards.greenhouse.io/tines",
    "employer_link_type": "employer_careers_board",
    "link_status": 200,
-   "employer_link_status": 403,
-   "link_checked_at": "2026-12-21T01:36:39+00:00"
+   "employer_link_status": 200,
+   "link_checked_at": "2026-12-22T09:56:25+00:00"
   },
   {
    "id": "greenhouse:riotgames:105",
@@ -31013,7 +31097,7 @@
    "link_checked_at": "2026-12-22T03:57:24+00:00"
   },
   {
-   "id": "smartrecruiters:Wise:45",
+   "id": "smartrecruiters:Wise:9",
    "title": "Senior Software Engineer- Risk & Control Governance team",
    "company": "Wise",
    "location": "Tallinn, , Estonia",
@@ -31049,7 +31133,7 @@
    "employer_link_type": "employer_careers_board",
    "link_status": 200,
    "employer_link_status": 200,
-   "link_checked_at": "2026-12-21T04:00:34+00:00"
+   "link_checked_at": "2026-12-22T09:56:25+00:00"
   },
   {
    "id": "greenhouse:waymo:151",
@@ -33791,7 +33875,7 @@
    "link_checked_at": "2026-12-22T04:58:12+00:00"
   },
   {
-   "id": "greenhouse:ninjaone:52",
+   "id": "greenhouse:ninjaone:15",
    "title": "Senior Software Engineer, Java | Content",
    "company": "NinjaOne",
    "location": "California, USA; Colorado, USA; Connecticut, USA; Florida, USA; Georgia, USA; Illinois, USA; Kansas, USA; Maine, USA; Maryland, USA; Massachusetts, USA; Michigan, USA; New Jersey, USA; New York, USA; North Carolina, USA; Ohio, USA; Oregon, USA; Tennessee, USA; Texas, USA; Virginia, USA; Washington, USA",
@@ -33832,8 +33916,8 @@
    "employer_link": "https://job-boards.greenhouse.io/ninjaone",
    "employer_link_type": "employer_careers_board",
    "link_status": 200,
-   "employer_link_status": 403,
-   "link_checked_at": "2026-12-21T04:00:34+00:00"
+   "employer_link_status": 200,
+   "link_checked_at": "2026-12-22T09:56:25+00:00"
   },
   {
    "id": "greenhouse:medsien:112",
@@ -35282,7 +35366,7 @@
    "link_checked_at": "2026-12-22T08:21:17+00:00"
   },
   {
-   "id": "breezy:revamp-engineering-inc:89",
+   "id": "breezy:revamp-engineering-inc:11",
    "title": "Senior Electrical Engineer - Power System Studies",
    "company": "Revamp Engineering",
    "location": "United States Remote",
@@ -35324,10 +35408,10 @@
    "employer_link_type": "employer_careers_board",
    "link_status": 200,
    "employer_link_status": 200,
-   "link_checked_at": "2026-12-21T09:09:55+00:00"
+   "link_checked_at": "2026-12-22T09:56:25+00:00"
   },
   {
-   "id": "breezy:revamp-engineering-inc:90",
+   "id": "breezy:revamp-engineering-inc:12",
    "title": "Associate Principal Project Manager - Developer Services",
    "company": "Revamp Engineering",
    "location": "Remote, United States Remote",
@@ -35363,10 +35447,10 @@
    "employer_link_type": "employer_careers_board",
    "link_status": 200,
    "employer_link_status": 200,
-   "link_checked_at": "2026-12-21T09:09:55+00:00"
+   "link_checked_at": "2026-12-22T09:56:25+00:00"
   },
   {
-   "id": "breezy:revamp-engineering-inc:91",
+   "id": "breezy:revamp-engineering-inc:13",
    "title": "Associate Principal Electrical Engineer \u2013 Interconnection Studies",
    "company": "Revamp Engineering",
    "location": "United States Remote",
@@ -35408,10 +35492,10 @@
    "employer_link_type": "employer_careers_board",
    "link_status": 200,
    "employer_link_status": 200,
-   "link_checked_at": "2026-12-21T09:09:55+00:00"
+   "link_checked_at": "2026-12-22T09:56:25+00:00"
   },
   {
-   "id": "breezy:revamp-engineering-inc:92",
+   "id": "breezy:revamp-engineering-inc:14",
    "title": "Associate Principal Electrical Engineer \u2013 BESS Design",
    "company": "Revamp Engineering",
    "location": "United States Remote",
@@ -35453,7 +35537,7 @@
    "employer_link_type": "employer_careers_board",
    "link_status": 200,
    "employer_link_status": 200,
-   "link_checked_at": "2026-12-21T09:09:55+00:00"
+   "link_checked_at": "2026-12-22T09:56:25+00:00"
   },
   {
    "id": "greenhouse:onetrust:65",
@@ -38591,7 +38675,7 @@
    "link_checked_at": "2026-12-22T02:58:48+00:00"
   },
   {
-   "id": "greenhouse:aegworldwide:84",
+   "id": "greenhouse:aegworldwide:18",
    "title": "Sr. Manager, Software Engineering - Add-Ons & Ancillary Revenue",
    "company": "AEG Worldwide",
    "location": "Los Angeles, CA",
@@ -38626,11 +38710,11 @@
    "employer_link": "https://job-boards.greenhouse.io/aegworldwide",
    "employer_link_type": "employer_careers_board",
    "link_status": 200,
-   "employer_link_status": 403,
-   "link_checked_at": "2026-12-21T05:06:58+00:00"
+   "employer_link_status": 200,
+   "link_checked_at": "2026-12-22T09:56:25+00:00"
   },
   {
-   "id": "greenhouse:aegworldwide:85",
+   "id": "greenhouse:aegworldwide:19",
    "title": "Director, Software Engineering - Resale, Upgrades & Marketplace",
    "company": "AEG Worldwide",
    "location": "Los Angeles, CA",
@@ -38665,8 +38749,8 @@
    "employer_link": "https://job-boards.greenhouse.io/aegworldwide",
    "employer_link_type": "employer_careers_board",
    "link_status": 200,
-   "employer_link_status": 403,
-   "link_checked_at": "2026-12-21T05:06:58+00:00"
+   "employer_link_status": 200,
+   "link_checked_at": "2026-12-22T09:56:25+00:00"
   },
   {
    "id": "greenhouse:trueanomalyinc:80",
@@ -40676,7 +40760,7 @@
    "link_checked_at": "2026-12-22T03:57:24+00:00"
   },
   {
-   "id": "smartrecruiters:Wise:64",
+   "id": "smartrecruiters:Wise:16",
    "title": "Senior Backend Engineer - Case Lifecycle Platform",
    "company": "Wise",
    "location": "Budapest, , Hungary",
@@ -40712,7 +40796,7 @@
    "employer_link_type": "employer_careers_board",
    "link_status": 200,
    "employer_link_status": 200,
-   "link_checked_at": "2026-12-21T04:00:34+00:00"
+   "link_checked_at": "2026-12-22T09:56:25+00:00"
   },
   {
    "id": "greenhouse:thrivemarket:102",
@@ -43124,7 +43208,7 @@
    "link_checked_at": "2026-12-22T01:11:35+00:00"
   },
   {
-   "id": "greenhouse:ninjaone:69",
+   "id": "greenhouse:ninjaone:17",
    "title": "Senior UI Software Engineer",
    "company": "NinjaOne",
    "location": "United States",
@@ -43165,8 +43249,8 @@
    "employer_link": "https://job-boards.greenhouse.io/ninjaone",
    "employer_link_type": "employer_careers_board",
    "link_status": 200,
-   "employer_link_status": 403,
-   "link_checked_at": "2026-12-21T04:00:34+00:00"
+   "employer_link_status": 200,
+   "link_checked_at": "2026-12-22T09:56:25+00:00"
   },
   {
    "id": "ashby:liquid-ai:88",
@@ -47940,7 +48024,7 @@
    "link_checked_at": "2026-12-22T04:58:12+00:00"
   },
   {
-   "id": "greenhouse:vast:92",
+   "id": "greenhouse:vast:21",
    "title": "Test Engineer I, Structures Test",
    "company": "Vast",
    "location": "Long Beach, California, United States",
@@ -47981,11 +48065,11 @@
    "employer_link": "https://job-boards.greenhouse.io/vast",
    "employer_link_type": "employer_careers_board",
    "link_status": 200,
-   "employer_link_status": 403,
-   "link_checked_at": "2026-12-21T04:00:34+00:00"
+   "employer_link_status": 200,
+   "link_checked_at": "2026-12-22T09:56:25+00:00"
   },
   {
-   "id": "greenhouse:vast:93",
+   "id": "greenhouse:vast:22",
    "title": "Development Test Engineer",
    "company": "Vast",
    "location": "Long Beach, California, United States",
@@ -48026,8 +48110,8 @@
    "employer_link": "https://job-boards.greenhouse.io/vast",
    "employer_link_type": "employer_careers_board",
    "link_status": 200,
-   "employer_link_status": 403,
-   "link_checked_at": "2026-12-21T04:00:34+00:00"
+   "employer_link_status": 200,
+   "link_checked_at": "2026-12-22T09:56:25+00:00"
   },
   {
    "id": "ashby:uipath:134",
@@ -49608,7 +49692,7 @@
    "link_checked_at": "2026-12-22T03:57:24+00:00"
   },
   {
-   "id": "smartrecruiters:Wise:91",
+   "id": "smartrecruiters:Wise:20",
    "title": "Engineering Lead - Business Operations Tooling",
    "company": "Wise",
    "location": "Tallinn, , Estonia",
@@ -49644,7 +49728,7 @@
    "employer_link_type": "employer_careers_board",
    "link_status": 200,
    "employer_link_status": 200,
-   "link_checked_at": "2026-12-21T04:00:34+00:00"
+   "link_checked_at": "2026-12-22T09:56:25+00:00"
   },
   {
    "id": "greenhouse:waymo:226",
@@ -51384,7 +51468,7 @@
    "link_checked_at": "2026-12-22T01:11:35+00:00"
   },
   {
-   "id": "greenhouse:figma:135",
+   "id": "greenhouse:figma:27",
    "title": "AI Engineer",
    "company": "Figma",
    "location": "San Francisco, CA \u2022 New York, NY \u2022 United States",
@@ -51425,8 +51509,8 @@
    "employer_link": "https://job-boards.greenhouse.io/figma",
    "employer_link_type": "employer_careers_board",
    "link_status": 200,
-   "employer_link_status": 403,
-   "link_checked_at": "2026-12-21T01:36:39+00:00"
+   "employer_link_status": 200,
+   "link_checked_at": "2026-12-22T09:56:25+00:00"
   },
   {
    "id": "greenhouse:fanaticsfbg:102",
@@ -51954,7 +52038,7 @@
    "link_checked_at": "2026-12-22T04:58:12+00:00"
   },
   {
-   "id": "greenhouse:ninjaone:100",
+   "id": "greenhouse:ninjaone:24",
    "title": "Staff Software Engineer, Java | Architecture Team",
    "company": "NinjaOne",
    "location": "United States",
@@ -51995,11 +52079,11 @@
    "employer_link": "https://job-boards.greenhouse.io/ninjaone",
    "employer_link_type": "employer_careers_board",
    "link_status": 200,
-   "employer_link_status": 403,
-   "link_checked_at": "2026-12-21T04:00:34+00:00"
+   "employer_link_status": 200,
+   "link_checked_at": "2026-12-22T09:56:25+00:00"
   },
   {
-   "id": "greenhouse:ninjaone:101",
+   "id": "greenhouse:ninjaone:25",
    "title": "Sr. Software Engineer, C++ | NMS",
    "company": "NinjaOne",
    "location": "United States",
@@ -52040,11 +52124,11 @@
    "employer_link": "https://job-boards.greenhouse.io/ninjaone",
    "employer_link_type": "employer_careers_board",
    "link_status": 200,
-   "employer_link_status": 403,
-   "link_checked_at": "2026-12-21T04:00:34+00:00"
+   "employer_link_status": 200,
+   "link_checked_at": "2026-12-22T09:56:25+00:00"
   },
   {
-   "id": "greenhouse:ninjaone:102",
+   "id": "greenhouse:ninjaone:26",
    "title": "Senior Software Engineer, C++ | NMS",
    "company": "NinjaOne",
    "location": "Berlin, Germany",
@@ -52079,8 +52163,8 @@
    "employer_link": "https://job-boards.greenhouse.io/ninjaone",
    "employer_link_type": "employer_careers_board",
    "link_status": 200,
-   "employer_link_status": 403,
-   "link_checked_at": "2026-12-21T04:00:34+00:00"
+   "employer_link_status": 200,
+   "link_checked_at": "2026-12-22T09:56:25+00:00"
   },
   {
    "id": "greenhouse:grvty:109",
@@ -54354,7 +54438,7 @@
    "link_checked_at": "2026-12-22T08:21:17+00:00"
   },
   {
-   "id": "breezy:revamp-engineering-inc:154",
+   "id": "breezy:revamp-engineering-inc:23",
    "title": "Engineering Project Manager - Developer Services",
    "company": "Revamp Engineering",
    "location": "United States Remote",
@@ -54396,7 +54480,7 @@
    "employer_link_type": "employer_careers_board",
    "link_status": 200,
    "employer_link_status": 200,
-   "link_checked_at": "2026-12-21T09:09:55+00:00"
+   "link_checked_at": "2026-12-22T09:56:25+00:00"
   },
   {
    "id": "greenhouse:xebiacee:112",
@@ -54729,7 +54813,7 @@
    "link_checked_at": "2026-12-22T01:11:35+00:00"
   },
   {
-   "id": "teamtailor:bearingpointgmbh:162",
+   "id": "teamtailor:bearingpointgmbh:29",
    "title": "Solution Architect (m/w/x)",
    "company": "BearingPoint Austria",
    "location": "Wien, AT",
@@ -54765,7 +54849,7 @@
    "employer_link_type": "employer_careers_board",
    "link_status": 200,
    "employer_link_status": 200,
-   "link_checked_at": "2026-12-21T02:59:00+00:00"
+   "link_checked_at": "2026-12-22T09:56:25+00:00"
   },
   {
    "id": "greenhouse:avidxchangeinc:253",
@@ -55806,7 +55890,7 @@
    "link_checked_at": "2026-12-22T02:09:59+00:00"
   },
   {
-   "id": "greenhouse:coreweave:123",
+   "id": "greenhouse:coreweave:28",
    "title": "Senior Software Engineer I, CoreUX",
    "company": "CoreWeave",
    "location": "San Francisco, CA",
@@ -55842,7 +55926,7 @@
    "employer_link_type": "employer_website",
    "link_status": 200,
    "employer_link_status": 200,
-   "link_checked_at": "2026-12-21T10:08:04+00:00"
+   "link_checked_at": "2026-12-22T09:56:25+00:00"
   },
   {
    "id": "rippling:ai2io:125",
@@ -59040,7 +59124,7 @@
    "link_checked_at": "2026-12-22T02:58:48+00:00"
   },
   {
-   "id": "greenhouse:vast:127",
+   "id": "greenhouse:vast:30",
    "title": "Avionics Test Software Engineer",
    "company": "Vast",
    "location": "Long Beach, California, United States",
@@ -59081,8 +59165,8 @@
    "employer_link": "https://job-boards.greenhouse.io/vast",
    "employer_link_type": "employer_careers_board",
    "link_status": 200,
-   "employer_link_status": 403,
-   "link_checked_at": "2026-12-21T04:00:34+00:00"
+   "employer_link_status": 200,
+   "link_checked_at": "2026-12-22T09:56:25+00:00"
   },
   {
    "id": "ashby:uberall:150",
@@ -59364,7 +59448,7 @@
    "link_checked_at": "2026-12-22T02:58:48+00:00"
   },
   {
-   "id": "ashby:glia:94",
+   "id": "ashby:glia:35",
    "title": "Senior Software Engineer, Banking",
    "company": "Glia",
    "location": "Tallinn",
@@ -59400,7 +59484,7 @@
    "employer_link_type": "employer_careers_board",
    "link_status": 200,
    "employer_link_status": 200,
-   "link_checked_at": "2026-12-21T06:06:42+00:00"
+   "link_checked_at": "2026-12-22T09:56:25+00:00"
   },
   {
    "id": "greenhouse:engine:141",
@@ -60888,7 +60972,7 @@
    "link_checked_at": "2026-12-22T04:58:12+00:00"
   },
   {
-   "id": "greenhouse:metrostarsystems:140",
+   "id": "greenhouse:metrostarsystems:34",
    "title": "Sr. Site Reliability Engineer III (6934)",
    "company": "MetroStar",
    "location": "Washington, DC",
@@ -60924,7 +61008,7 @@
    "employer_link_type": "employer_website",
    "link_status": 200,
    "employer_link_status": 200,
-   "link_checked_at": "2026-12-21T10:08:04+00:00"
+   "link_checked_at": "2026-12-22T09:56:25+00:00"
   },
   {
    "id": "greenhouse:mercury:116",
@@ -61698,7 +61782,7 @@
    "link_checked_at": "2026-12-22T08:21:17+00:00"
   },
   {
-   "id": "greenhouse:ninjaone:131",
+   "id": "greenhouse:ninjaone:31",
    "title": "Software Engineer, C++",
    "company": "NinjaOne",
    "location": "United States",
@@ -61739,11 +61823,11 @@
    "employer_link": "https://job-boards.greenhouse.io/ninjaone",
    "employer_link_type": "employer_careers_board",
    "link_status": 200,
-   "employer_link_status": 403,
-   "link_checked_at": "2026-12-21T04:00:34+00:00"
+   "employer_link_status": 200,
+   "link_checked_at": "2026-12-22T09:56:25+00:00"
   },
   {
-   "id": "greenhouse:ninjaone:132",
+   "id": "greenhouse:ninjaone:32",
    "title": "Senior Software Engineer, Java | Patching",
    "company": "NinjaOne",
    "location": "United States",
@@ -61784,11 +61868,11 @@
    "employer_link": "https://job-boards.greenhouse.io/ninjaone",
    "employer_link_type": "employer_careers_board",
    "link_status": 200,
-   "employer_link_status": 403,
-   "link_checked_at": "2026-12-21T04:00:34+00:00"
+   "employer_link_status": 200,
+   "link_checked_at": "2026-12-22T09:56:25+00:00"
   },
   {
-   "id": "greenhouse:ninjaone:133",
+   "id": "greenhouse:ninjaone:33",
    "title": "Manager, Software Engineering | Scalability and Systems",
    "company": "NinjaOne",
    "location": "United States",
@@ -61829,8 +61913,8 @@
    "employer_link": "https://job-boards.greenhouse.io/ninjaone",
    "employer_link_type": "employer_careers_board",
    "link_status": 200,
-   "employer_link_status": 403,
-   "link_checked_at": "2026-12-21T04:00:34+00:00"
+   "employer_link_status": 200,
+   "link_checked_at": "2026-12-22T09:56:25+00:00"
   },
   {
    "id": "ashby:LatchBio:157",
@@ -74851,7 +74935,7 @@
    "link_checked_at": "2026-12-22T02:09:59+00:00"
   },
   {
-   "id": "recruitee:coreso:174",
+   "id": "recruitee:coreso:38",
    "title": "IT Senior Solution Architect",
    "company": "Coreso",
    "location": "Brussels, Brussels, Belgium",
@@ -74887,7 +74971,7 @@
    "employer_link_type": "employer_careers_board",
    "link_status": 200,
    "employer_link_status": 200,
-   "link_checked_at": "2026-12-21T07:32:49+00:00"
+   "link_checked_at": "2026-12-22T09:56:25+00:00"
   },
   {
    "id": "breezy:concurrent-technologies-corporation:311",
@@ -80941,7 +81025,7 @@
    "link_checked_at": "2026-12-22T04:58:12+00:00"
   },
   {
-   "id": "greenhouse:coreweave:198",
+   "id": "greenhouse:coreweave:36",
    "title": "Senior Software Engineer II, Inference \u2013 Support / FDE",
    "company": "CoreWeave",
    "location": "Sunnyvale, CA / Bellevue, WA",
@@ -80977,10 +81061,10 @@
    "employer_link_type": "employer_website",
    "link_status": 200,
    "employer_link_status": 200,
-   "link_checked_at": "2026-12-21T10:08:04+00:00"
+   "link_checked_at": "2026-12-22T09:56:25+00:00"
   },
   {
-   "id": "greenhouse:coreweave:199",
+   "id": "greenhouse:coreweave:37",
    "title": "Senior Software Engineer I, Inference \u2013 Support / FDE",
    "company": "CoreWeave",
    "location": "Sunnyvale, CA / Bellevue, WA",
@@ -81016,7 +81100,7 @@
    "employer_link_type": "employer_website",
    "link_status": 200,
    "employer_link_status": 200,
-   "link_checked_at": "2026-12-21T10:08:04+00:00"
+   "link_checked_at": "2026-12-22T09:56:25+00:00"
   },
   {
    "id": "teamtailor:clearroute:263",
@@ -82915,7 +82999,7 @@
    "link_checked_at": "2026-12-22T02:09:59+00:00"
   },
   {
-   "id": "greenhouse:aegworldwide:188",
+   "id": "greenhouse:aegworldwide:39",
    "title": "Sr IT Security Analyst",
    "company": "AEG Worldwide",
    "location": "Los Angeles, CA",
@@ -82950,8 +83034,8 @@
    "employer_link": "https://job-boards.greenhouse.io/aegworldwide",
    "employer_link_type": "employer_careers_board",
    "link_status": 200,
-   "employer_link_status": 403,
-   "link_checked_at": "2026-12-21T05:06:58+00:00"
+   "employer_link_status": 200,
+   "link_checked_at": "2026-12-22T09:56:25+00:00"
   },
   {
    "id": "smartrecruiters:Vattenfall:216",
@@ -89647,7 +89731,7 @@
    "link_checked_at": "2026-12-22T07:16:12+00:00"
   },
   {
-   "id": "greenhouse:vast:205",
+   "id": "greenhouse:vast:45",
    "title": "Senior Software Engineer, Enterprise Applications",
    "company": "Vast",
    "location": "Long Beach, California, United States",
@@ -89688,8 +89772,8 @@
    "employer_link": "https://job-boards.greenhouse.io/vast",
    "employer_link_type": "employer_careers_board",
    "link_status": 200,
-   "employer_link_status": 403,
-   "link_checked_at": "2026-12-21T04:00:34+00:00"
+   "employer_link_status": 200,
+   "link_checked_at": "2026-12-22T09:56:25+00:00"
   },
   {
    "id": "greenhouse:trueanomalyinc:205",
@@ -90466,7 +90550,7 @@
    "link_checked_at": "2026-12-22T03:57:24+00:00"
   },
   {
-   "id": "smartrecruiters:Wise:200",
+   "id": "smartrecruiters:Wise:40",
    "title": "Senior Software Engineer - Risk Intelligence Platform",
    "company": "Wise",
    "location": "Budapest, , Hungary",
@@ -90502,10 +90586,10 @@
    "employer_link_type": "employer_careers_board",
    "link_status": 200,
    "employer_link_status": 200,
-   "link_checked_at": "2026-12-21T04:00:34+00:00"
+   "link_checked_at": "2026-12-22T09:56:25+00:00"
   },
   {
-   "id": "smartrecruiters:Wise:201",
+   "id": "smartrecruiters:Wise:41",
    "title": "Senior Software Engineer - Payment Processing Platform",
    "company": "Wise",
    "location": "Tallinn, , Estonia",
@@ -90541,10 +90625,10 @@
    "employer_link_type": "employer_careers_board",
    "link_status": 200,
    "employer_link_status": 200,
-   "link_checked_at": "2026-12-21T04:00:34+00:00"
+   "link_checked_at": "2026-12-22T09:56:25+00:00"
   },
   {
-   "id": "smartrecruiters:Wise:202",
+   "id": "smartrecruiters:Wise:42",
    "title": "Senior Software Engineer - Fraud Handling",
    "company": "Wise",
    "location": "Budapest, , Hungary",
@@ -90580,10 +90664,10 @@
    "employer_link_type": "employer_careers_board",
    "link_status": 200,
    "employer_link_status": 200,
-   "link_checked_at": "2026-12-21T04:00:34+00:00"
+   "link_checked_at": "2026-12-22T09:56:25+00:00"
   },
   {
-   "id": "smartrecruiters:Wise:203",
+   "id": "smartrecruiters:Wise:43",
    "title": "Senior Software Engineer - Fincrime Reporting",
    "company": "Wise",
    "location": "Tallinn, , Estonia",
@@ -90619,10 +90703,10 @@
    "employer_link_type": "employer_careers_board",
    "link_status": 200,
    "employer_link_status": 200,
-   "link_checked_at": "2026-12-21T04:00:34+00:00"
+   "link_checked_at": "2026-12-22T09:56:25+00:00"
   },
   {
-   "id": "smartrecruiters:Wise:204",
+   "id": "smartrecruiters:Wise:44",
    "title": "Senior Software Engineer - Cloud Platform",
    "company": "Wise",
    "location": "Tallinn, , Estonia",
@@ -90658,7 +90742,7 @@
    "employer_link_type": "employer_careers_board",
    "link_status": 200,
    "employer_link_status": 200,
-   "link_checked_at": "2026-12-21T04:00:34+00:00"
+   "link_checked_at": "2026-12-22T09:56:25+00:00"
   },
   {
    "id": "greenhouse:waymo:338",
@@ -91951,7 +92035,7 @@
    "link_checked_at": "2026-12-22T04:58:12+00:00"
   },
   {
-   "id": "greenhouse:metrostarsystems:224",
+   "id": "greenhouse:metrostarsystems:47",
    "title": "Sr. Network Security Engineer III (6929)",
    "company": "MetroStar",
    "location": "Washington, DC",
@@ -91987,7 +92071,7 @@
    "employer_link_type": "employer_website",
    "link_status": 200,
    "employer_link_status": 200,
-   "link_checked_at": "2026-12-21T10:08:04+00:00"
+   "link_checked_at": "2026-12-22T09:56:25+00:00"
   },
   {
    "id": "ashby:meridianlink:285",
@@ -92923,7 +93007,7 @@
    "link_checked_at": "2026-12-22T05:56:30+00:00"
   },
   {
-   "id": "greenhouse:ninjaone:210",
+   "id": "greenhouse:ninjaone:46",
    "title": "Senior Software Engineer, C++",
    "company": "NinjaOne",
    "location": "Berlin, Germany",
@@ -92958,8 +93042,8 @@
    "employer_link": "https://job-boards.greenhouse.io/ninjaone",
    "employer_link_type": "employer_careers_board",
    "link_status": 200,
-   "employer_link_status": 403,
-   "link_checked_at": "2026-12-21T04:00:34+00:00"
+   "employer_link_status": 200,
+   "link_checked_at": "2026-12-22T09:56:25+00:00"
   },
   {
    "id": "greenhouse:justworks:271",
@@ -100150,7 +100234,7 @@
    "link_checked_at": "2026-12-22T02:58:48+00:00"
   },
   {
-   "id": "greenhouse:offerup:292",
+   "id": "greenhouse:offerup:49",
    "title": "Engineering Manager, Quality (Hybrid @ Bellevue or Remote @ Florida)",
    "company": "OfferUp",
    "location": "Hybrid @ Bellevue or Remote @ Florida",
@@ -100185,8 +100269,8 @@
    "employer_link": "https://job-boards.greenhouse.io/offerup",
    "employer_link_type": "employer_careers_board",
    "link_status": 200,
-   "employer_link_status": 403,
-   "link_checked_at": "2026-12-21T01:36:39+00:00"
+   "employer_link_status": 200,
+   "link_checked_at": "2026-12-22T09:56:25+00:00"
   },
   {
    "id": "ashby:lilt-corporate:296",
@@ -101296,7 +101380,7 @@
    "link_checked_at": "2026-12-22T07:16:12+00:00"
   },
   {
-   "id": "personio:elgin-energy:204",
+   "id": "personio:elgin-energy:51",
    "title": "Head of Engineering",
    "company": "Elgin Energy",
    "location": "Dublin",
@@ -101332,7 +101416,7 @@
    "employer_link_type": "employer_careers_board",
    "link_status": 200,
    "employer_link_status": 200,
-   "link_checked_at": "2026-12-21T06:06:42+00:00"
+   "link_checked_at": "2026-12-22T09:56:25+00:00"
   },
   {
    "id": "greenhouse:databricks:302",
@@ -101692,7 +101776,7 @@
    "link_checked_at": "2026-12-22T02:09:59+00:00"
   },
   {
-   "id": "breezy:revamp-engineering-inc:342",
+   "id": "breezy:revamp-engineering-inc:48",
    "title": "Power Systems Engineer II/III",
    "company": "Revamp Engineering",
    "location": "Anywhere, United States Remote",
@@ -101734,7 +101818,7 @@
    "employer_link_type": "employer_careers_board",
    "link_status": 200,
    "employer_link_status": 200,
-   "link_checked_at": "2026-12-21T09:09:55+00:00"
+   "link_checked_at": "2026-12-22T09:56:25+00:00"
   },
   {
    "id": "ashby:reframesystems:327",
@@ -102655,7 +102739,7 @@
    "link_checked_at": "2026-12-22T04:58:12+00:00"
   },
   {
-   "id": "greenhouse:generatebiomedicines:298",
+   "id": "greenhouse:generatebiomedicines:50",
    "title": "Laboratory IT System Engineer\u2013 Sr. Engineer I",
    "company": "Generate Biomedicines",
    "location": "Somerville, MA",
@@ -102697,7 +102781,7 @@
    "employer_link_type": "employer_website",
    "link_status": 200,
    "employer_link_status": 200,
-   "link_checked_at": "2026-12-21T01:36:39+00:00"
+   "link_checked_at": "2026-12-22T09:56:25+00:00"
   },
   {
    "id": "ashby:gem-technologies:274",
@@ -102946,7 +103030,7 @@
    "link_checked_at": "2026-12-22T03:57:24+00:00"
   },
   {
-   "id": "greenhouse:coreweave:260",
+   "id": "greenhouse:coreweave:52",
    "title": "Senior Software Engineer, ML Workflows - W&B",
    "company": "CoreWeave",
    "location": "New York, NY / San Francisco, CA / Bellevue, WA",
@@ -102982,10 +103066,10 @@
    "employer_link_type": "employer_website",
    "link_status": 200,
    "employer_link_status": 200,
-   "link_checked_at": "2026-12-21T10:08:04+00:00"
+   "link_checked_at": "2026-12-22T09:56:25+00:00"
   },
   {
-   "id": "greenhouse:coreweave:261",
+   "id": "greenhouse:coreweave:53",
    "title": "Senior Security Engineer, OT Security Operations",
    "company": "CoreWeave",
    "location": "Sunnyvale, CA/Bellevue, WA",
@@ -103021,10 +103105,10 @@
    "employer_link_type": "employer_website",
    "link_status": 200,
    "employer_link_status": 200,
-   "link_checked_at": "2026-12-21T10:08:04+00:00"
+   "link_checked_at": "2026-12-22T09:56:25+00:00"
   },
   {
-   "id": "greenhouse:coreweave:262",
+   "id": "greenhouse:coreweave:54",
    "title": "Senior Security Engineer, OT Incident Response",
    "company": "CoreWeave",
    "location": "Livingston, NJ / New York, NY / Sunnyvale, CA / Bellevue, WA",
@@ -103060,10 +103144,10 @@
    "employer_link_type": "employer_website",
    "link_status": 200,
    "employer_link_status": 200,
-   "link_checked_at": "2026-12-21T10:08:04+00:00"
+   "link_checked_at": "2026-12-22T09:56:25+00:00"
   },
   {
-   "id": "greenhouse:coreweave:263",
+   "id": "greenhouse:coreweave:55",
    "title": "Senior Manager, Security Engineering, Offensive Security",
    "company": "CoreWeave",
    "location": "Livingston, NJ / New York, NY / Sunnyvale, CA / Bellevue, WA",
@@ -103099,10 +103183,10 @@
    "employer_link_type": "employer_website",
    "link_status": 200,
    "employer_link_status": 200,
-   "link_checked_at": "2026-12-21T10:08:04+00:00"
+   "link_checked_at": "2026-12-22T09:56:25+00:00"
   },
   {
-   "id": "greenhouse:coreweave:264",
+   "id": "greenhouse:coreweave:56",
    "title": "Hardware Engineering Manager",
    "company": "CoreWeave",
    "location": "New York, NY / Sunnyvale, CA / Bellevue, WA",
@@ -103138,7 +103222,7 @@
    "employer_link_type": "employer_website",
    "link_status": 200,
    "employer_link_status": 200,
-   "link_checked_at": "2026-12-21T10:08:04+00:00"
+   "link_checked_at": "2026-12-22T09:56:25+00:00"
   },
   {
    "id": "greenhouse:braze:279",
@@ -107965,7 +108049,7 @@
    "link_checked_at": "2026-12-22T07:16:12+00:00"
   },
   {
-   "id": "greenhouse:metrostarsystems:279",
+   "id": "greenhouse:metrostarsystems:57",
    "title": "Sr. Database Administrator I (6893)",
    "company": "MetroStar",
    "location": "Washington, DC",
@@ -108001,7 +108085,7 @@
    "employer_link_type": "employer_website",
    "link_status": 200,
    "employer_link_status": 200,
-   "link_checked_at": "2026-12-21T10:08:04+00:00"
+   "link_checked_at": "2026-12-22T09:56:25+00:00"
   },
   {
    "id": "ashby:meridianlink:356",
@@ -111157,7 +111241,7 @@
    "link_checked_at": "2026-12-22T02:58:48+00:00"
   },
   {
-   "id": "greenhouse:coreweave:288",
+   "id": "greenhouse:coreweave:58",
    "title": "Staff Software Engineer, Full-Stack (Security Products)",
    "company": "CoreWeave",
    "location": "Sunnyvale, CA / New York, NY",
@@ -111193,7 +111277,7 @@
    "employer_link_type": "employer_website",
    "link_status": 200,
    "employer_link_status": 200,
-   "link_checked_at": "2026-12-21T10:08:04+00:00"
+   "link_checked_at": "2026-12-22T09:56:25+00:00"
   },
   {
    "id": "ashby:angi:270",
@@ -117972,7 +118056,7 @@
    "link_checked_at": "2026-12-22T03:57:24+00:00"
   },
   {
-   "id": "ashby:ouster:262",
+   "id": "ashby:ouster:59",
    "title": "System Engineer",
    "company": "Ouster",
    "location": "San Francisco",
@@ -118014,10 +118098,10 @@
    "employer_link_type": "employer_careers_board",
    "link_status": 200,
    "employer_link_status": 200,
-   "link_checked_at": "2026-12-21T07:32:49+00:00"
+   "link_checked_at": "2026-12-22T09:56:25+00:00"
   },
   {
-   "id": "ashby:ouster:263",
+   "id": "ashby:ouster:60",
    "title": "Staff Electrical Engineer",
    "company": "Ouster",
    "location": "San Francisco",
@@ -118059,10 +118143,10 @@
    "employer_link_type": "employer_careers_board",
    "link_status": 200,
    "employer_link_status": 200,
-   "link_checked_at": "2026-12-21T07:32:49+00:00"
+   "link_checked_at": "2026-12-22T09:56:25+00:00"
   },
   {
-   "id": "ashby:ouster:264",
+   "id": "ashby:ouster:61",
    "title": "Senior Embedded Software Engineer",
    "company": "Ouster",
    "location": "San Francisco",
@@ -118104,7 +118188,7 @@
    "employer_link_type": "employer_careers_board",
    "link_status": 200,
    "employer_link_status": 200,
-   "link_checked_at": "2026-12-21T07:32:49+00:00"
+   "link_checked_at": "2026-12-22T09:56:25+00:00"
   },
   {
    "id": "ashby:langchain:321",
@@ -118482,7 +118566,7 @@
    "link_checked_at": "2026-12-22T08:21:17+00:00"
   },
   {
-   "id": "greenhouse:coreweave:308",
+   "id": "greenhouse:coreweave:62",
    "title": "Senior Security Engineer, Vulnerability Management",
    "company": "CoreWeave",
    "location": "New York, NY",
@@ -118518,10 +118602,10 @@
    "employer_link_type": "employer_website",
    "link_status": 200,
    "employer_link_status": 200,
-   "link_checked_at": "2026-12-21T10:08:04+00:00"
+   "link_checked_at": "2026-12-22T09:56:25+00:00"
   },
   {
-   "id": "greenhouse:coreweave:309",
+   "id": "greenhouse:coreweave:63",
    "title": "Senior Security Engineer, Production Engineering",
    "company": "CoreWeave",
    "location": "New York, NY",
@@ -118557,7 +118641,7 @@
    "employer_link_type": "employer_website",
    "link_status": 200,
    "employer_link_status": 200,
-   "link_checked_at": "2026-12-21T10:08:04+00:00"
+   "link_checked_at": "2026-12-22T09:56:25+00:00"
   },
   {
    "id": "greenhouse:coreweave:310",
@@ -118599,7 +118683,7 @@
    "link_checked_at": "2026-12-21T10:08:04+00:00"
   },
   {
-   "id": "greenhouse:coreweave:311",
+   "id": "greenhouse:coreweave:65",
    "title": "Senior Security Engineer, PKI & Secrets",
    "company": "CoreWeave",
    "location": "New York, NY / Sunnyvale, CA / Bellevue, WA",
@@ -118635,10 +118719,10 @@
    "employer_link_type": "employer_website",
    "link_status": 200,
    "employer_link_status": 200,
-   "link_checked_at": "2026-12-21T10:08:04+00:00"
+   "link_checked_at": "2026-12-22T09:56:25+00:00"
   },
   {
-   "id": "greenhouse:coreweave:312",
+   "id": "greenhouse:coreweave:66",
    "title": "Senior Security Engineer, Enterprise Security",
    "company": "CoreWeave",
    "location": "New York, NY / Sunnyvale, CA / Bellevue, WA",
@@ -118674,10 +118758,10 @@
    "employer_link_type": "employer_website",
    "link_status": 200,
    "employer_link_status": 200,
-   "link_checked_at": "2026-12-21T10:08:04+00:00"
+   "link_checked_at": "2026-12-22T09:56:25+00:00"
   },
   {
-   "id": "greenhouse:coreweave:313",
+   "id": "greenhouse:coreweave:67",
    "title": "Senior Network Engineer, Data Center",
    "company": "CoreWeave",
    "location": "Sunnyvale, CA",
@@ -118713,7 +118797,7 @@
    "employer_link_type": "employer_website",
    "link_status": 200,
    "employer_link_status": 200,
-   "link_checked_at": "2026-12-21T10:08:04+00:00"
+   "link_checked_at": "2026-12-22T09:56:25+00:00"
   },
   {
    "id": "ashby:astro-mechanica:285",
@@ -123797,8 +123881,8 @@
    "link_checked_at": "2026-12-22T05:56:30+00:00"
   },
   {
-   "id": "greenhouse:metrostarsystems:323",
-   "title": "Sr. Cybersecurity Engineer I (6922)",
+   "id": "greenhouse:metrostarsystems:73",
+   "title": "Sr. Cybersecurity Engineer II (6922)",
    "company": "MetroStar",
    "location": "Washington, DC",
    "remote": null,
@@ -123833,7 +123917,7 @@
    "employer_link_type": "employer_website",
    "link_status": 200,
    "employer_link_status": 200,
-   "link_checked_at": "2026-12-21T10:08:04+00:00"
+   "link_checked_at": "2026-12-22T09:56:25+00:00"
   },
   {
    "id": "greenhouse:mercury:253",
@@ -124814,7 +124898,7 @@
    "link_checked_at": "2026-12-22T05:56:30+00:00"
   },
   {
-   "id": "greenhouse:ninjaone:281",
+   "id": "greenhouse:ninjaone:72",
    "title": "Staff Software Engineer, Java | Ticketing, PSA/Billing and ITSM Integrations",
    "company": "NinjaOne",
    "location": "California, USA; Colorado, USA; Connecticut, USA; Florida, USA; Georgia, USA; Illinois, USA; Kansas, USA; Maine, USA; Maryland, USA; Massachusetts, USA; Michigan, USA; New Jersey, USA; New York, USA; North Carolina, USA; Ohio, USA; Oregon, USA; Tennessee, USA; Texas, USA; Virginia, USA; Washington, USA",
@@ -124855,8 +124939,8 @@
    "employer_link": "https://job-boards.greenhouse.io/ninjaone",
    "employer_link_type": "employer_careers_board",
    "link_status": 200,
-   "employer_link_status": 403,
-   "link_checked_at": "2026-12-21T04:00:34+00:00"
+   "employer_link_status": 200,
+   "link_checked_at": "2026-12-22T09:56:25+00:00"
   },
   {
    "id": "rippling:mbryonics:322",
@@ -128432,7 +128516,7 @@
    "link_checked_at": "2026-12-22T05:56:30+00:00"
   },
   {
-   "id": "greenhouse:tines:355",
+   "id": "greenhouse:tines:68",
    "title": "Engineering Manager - Government Cloud",
    "company": "Tines",
    "location": "United States - Central (Remote); United States - East (Remote)",
@@ -128467,8 +128551,8 @@
    "employer_link": "https://job-boards.greenhouse.io/tines",
    "employer_link_type": "employer_careers_board",
    "link_status": 200,
-   "employer_link_status": 403,
-   "link_checked_at": "2026-12-21T01:36:39+00:00"
+   "employer_link_status": 200,
+   "link_checked_at": "2026-12-22T09:56:25+00:00"
   },
   {
    "id": "ashby:tessera-labs:239",
@@ -128639,7 +128723,7 @@
    "link_checked_at": "2026-12-22T01:11:35+00:00"
   },
   {
-   "id": "ashby:ouster:285",
+   "id": "ashby:ouster:69",
    "title": "Staff Software Engineer in Test, Lidar Systems",
    "company": "Ouster",
    "location": "San Francisco",
@@ -128681,10 +128765,10 @@
    "employer_link_type": "employer_careers_board",
    "link_status": 200,
    "employer_link_status": 200,
-   "link_checked_at": "2026-12-21T07:32:49+00:00"
+   "link_checked_at": "2026-12-22T09:56:25+00:00"
   },
   {
-   "id": "ashby:ouster:286",
+   "id": "ashby:ouster:70",
    "title": "Senior Electrical Engineer",
    "company": "Ouster",
    "location": "San Francisco",
@@ -128726,10 +128810,10 @@
    "employer_link_type": "employer_careers_board",
    "link_status": 200,
    "employer_link_status": 200,
-   "link_checked_at": "2026-12-21T07:32:49+00:00"
+   "link_checked_at": "2026-12-22T09:56:25+00:00"
   },
   {
-   "id": "ashby:ouster:287",
+   "id": "ashby:ouster:71",
    "title": "Senior Data Infrastructure and Quality Engineer",
    "company": "Ouster",
    "location": "San Francisco",
@@ -128771,7 +128855,7 @@
    "employer_link_type": "employer_careers_board",
    "link_status": 200,
    "employer_link_status": 200,
-   "link_checked_at": "2026-12-21T07:32:49+00:00"
+   "link_checked_at": "2026-12-22T09:56:25+00:00"
   },
   {
    "id": "bamboohr:officernd:252",
@@ -139604,7 +139688,7 @@
    "link_checked_at": "2026-12-22T04:58:12+00:00"
   },
   {
-   "id": "recruitee:brainsquare:312",
+   "id": "recruitee:brainsquare:74",
    "title": "Senior Software Solution Architect - Enterprise Integration",
    "company": "Brainsquare",
    "location": "Antwerp, Antwerpen, Belgium",
@@ -139640,7 +139724,7 @@
    "employer_link_type": "employer_careers_board",
    "link_status": 200,
    "employer_link_status": 200,
-   "link_checked_at": "2026-12-21T04:00:34+00:00"
+   "link_checked_at": "2026-12-22T09:56:25+00:00"
   },
   {
    "id": "lever:aeva:367",
@@ -142652,7 +142736,7 @@
    "link_checked_at": "2026-12-22T04:58:12+00:00"
   },
   {
-   "id": "greenhouse:metrostarsystems:367",
+   "id": "greenhouse:metrostarsystems:75",
    "title": "Sr. Azure Cloud Architect I (6907)",
    "company": "MetroStar",
    "location": "Washington, DC",
@@ -142688,7 +142772,7 @@
    "employer_link_type": "employer_website",
    "link_status": 200,
    "employer_link_status": 200,
-   "link_checked_at": "2026-12-21T10:08:04+00:00"
+   "link_checked_at": "2026-12-22T09:56:25+00:00"
   },
   {
    "id": "workable:joom:381",
@@ -145661,7 +145745,7 @@
    "link_checked_at": "2026-12-22T02:09:59+00:00"
   },
   {
-   "id": "lever:paralleldomain:361",
+   "id": "lever:paralleldomain:76",
    "title": "Senior Machine Learning Engineer, FeedForward 3D/4D Reconstruction",
    "company": "Parallel Domain",
    "location": "European Union",
@@ -145703,7 +145787,7 @@
    "employer_link_type": "employer_careers_board",
    "link_status": 200,
    "employer_link_status": 200,
-   "link_checked_at": "2026-12-21T06:06:42+00:00"
+   "link_checked_at": "2026-12-22T09:56:25+00:00"
   },
   {
    "id": "personio:dpa:506",
@@ -152285,7 +152369,7 @@
    "link_checked_at": "2026-12-22T01:11:35+00:00"
   },
   {
-   "id": "greenhouse:coreweave:384",
+   "id": "greenhouse:coreweave:77",
    "title": "Engineering Manager, Object Storage Control Plane",
    "company": "CoreWeave",
    "location": "New York",
@@ -152321,10 +152405,10 @@
    "employer_link_type": "employer_website",
    "link_status": 200,
    "employer_link_status": 200,
-   "link_checked_at": "2026-12-21T10:08:04+00:00"
+   "link_checked_at": "2026-12-22T09:56:25+00:00"
   },
   {
-   "id": "greenhouse:coreweave:385",
+   "id": "greenhouse:coreweave:78",
    "title": "Engineering Manager, Object Storage (Caching)",
    "company": "CoreWeave",
    "location": "Livingston, NJ / New York, NY / Sunnyvale, CA / Bellevue, WA",
@@ -152360,7 +152444,7 @@
    "employer_link_type": "employer_website",
    "link_status": 200,
    "employer_link_status": 200,
-   "link_checked_at": "2026-12-21T10:08:04+00:00"
+   "link_checked_at": "2026-12-22T09:56:25+00:00"
   },
   {
    "id": "greenhouse:bettyjobboard:483",
@@ -154209,7 +154293,7 @@
    "link_checked_at": "2026-12-22T05:56:30+00:00"
   },
   {
-   "id": "ashby:coder:407",
+   "id": "ashby:coder:83",
    "title": "Senior Platform Engineer",
    "company": "Coder",
    "location": "United States",
@@ -154251,7 +154335,7 @@
    "employer_link_type": "employer_careers_board",
    "link_status": 200,
    "employer_link_status": 200,
-   "link_checked_at": "2026-12-21T10:08:04+00:00"
+   "link_checked_at": "2026-12-22T09:56:25+00:00"
   },
   {
    "id": "smartrecruiters:CircleLogistics1:433",
@@ -155256,7 +155340,7 @@
    "link_checked_at": "2026-12-22T04:58:12+00:00"
   },
   {
-   "id": "greenhouse:selffinancial:533",
+   "id": "greenhouse:selffinancial:79",
    "title": "Senior Data Engineer",
    "company": "Self Financial",
    "location": "Austin, TX",
@@ -155291,8 +155375,8 @@
    "employer_link": "https://job-boards.greenhouse.io/selffinancial",
    "employer_link_type": "employer_careers_board",
    "link_status": 200,
-   "employer_link_status": 403,
-   "link_checked_at": "2026-12-21T09:09:55+00:00"
+   "employer_link_status": 200,
+   "link_checked_at": "2026-12-22T09:56:25+00:00"
   },
   {
    "id": "ashby:sardine:414",
@@ -156276,7 +156360,7 @@
    "link_checked_at": "2026-12-22T03:57:24+00:00"
   },
   {
-   "id": "greenhouse:globalizationpartners:541",
+   "id": "greenhouse:globalizationpartners:80",
    "title": "Senior Data Engineer \u2014 Data Platform",
    "company": "G-P",
    "location": "Poland (Remote-First)",
@@ -156311,11 +156395,11 @@
    "employer_link": "https://job-boards.greenhouse.io/globalizationpartners",
    "employer_link_type": "employer_careers_board",
    "link_status": 200,
-   "employer_link_status": 403,
-   "link_checked_at": "2026-12-21T09:09:55+00:00"
+   "employer_link_status": 200,
+   "link_checked_at": "2026-12-22T09:56:25+00:00"
   },
   {
-   "id": "greenhouse:figma:459",
+   "id": "greenhouse:figma:81",
    "title": "Data Scientist, Marketing",
    "company": "Figma",
    "location": "San Francisco, CA \u2022 New York, NY \u2022 United States",
@@ -156356,8 +156440,8 @@
    "employer_link": "https://job-boards.greenhouse.io/figma",
    "employer_link_type": "employer_careers_board",
    "link_status": 200,
-   "employer_link_status": 403,
-   "link_checked_at": "2026-12-21T01:36:39+00:00"
+   "employer_link_status": 200,
+   "link_checked_at": "2026-12-22T09:56:25+00:00"
   },
   {
    "id": "greenhouse:fanaticsfbg:388",
@@ -158562,7 +158646,7 @@
    "link_checked_at": "2026-12-22T07:16:12+00:00"
   },
   {
-   "id": "greenhouse:coreweave:406",
+   "id": "greenhouse:coreweave:82",
    "title": "Data Center - Manufacturing Engineering Manager",
    "company": "CoreWeave",
    "location": "Sunnyvale, CA / San Francisco, CA",
@@ -158598,7 +158682,7 @@
    "employer_link_type": "employer_website",
    "link_status": 200,
    "employer_link_status": 200,
-   "link_checked_at": "2026-12-21T10:08:04+00:00"
+   "link_checked_at": "2026-12-22T09:56:25+00:00"
   },
   {
    "id": "greenhouse:braze:434",
@@ -161887,7 +161971,7 @@
    "link_checked_at": "2026-12-22T01:11:35+00:00"
   },
   {
-   "id": "greenhouse:vast:365",
+   "id": "greenhouse:vast:85",
    "title": "Sensor Development Test Engineer",
    "company": "Vast",
    "location": "Long Beach, California, United States",
@@ -161928,8 +162012,8 @@
    "employer_link": "https://job-boards.greenhouse.io/vast",
    "employer_link_type": "employer_careers_board",
    "link_status": 200,
-   "employer_link_status": 403,
-   "link_checked_at": "2026-12-21T04:00:34+00:00"
+   "employer_link_status": 200,
+   "link_checked_at": "2026-12-22T09:56:25+00:00"
   },
   {
    "id": "ashby:temporal:503",
@@ -162667,7 +162751,7 @@
    "link_checked_at": "2026-12-22T03:57:24+00:00"
   },
   {
-   "id": "smartrecruiters:Wise:364",
+   "id": "smartrecruiters:Wise:84",
    "title": "Engineering Lead - Send Convenience",
    "company": "Wise",
    "location": "Tallinn, , Estonia",
@@ -162703,7 +162787,7 @@
    "employer_link_type": "employer_careers_board",
    "link_status": 200,
    "employer_link_status": 200,
-   "link_checked_at": "2026-12-21T04:00:34+00:00"
+   "link_checked_at": "2026-12-22T09:56:25+00:00"
   },
   {
    "id": "ashby:videa.ai:377",
@@ -163969,7 +164053,7 @@
    "link_checked_at": "2026-12-22T04:58:12+00:00"
   },
   {
-   "id": "greenhouse:metrostarsystems:412",
+   "id": "greenhouse:metrostarsystems:88",
    "title": "Sr. DevOps Engineer III (6842) (Up to $25k Sign-on)",
    "company": "MetroStar",
    "location": "Reston, VA",
@@ -164005,10 +164089,10 @@
    "employer_link_type": "employer_website",
    "link_status": 200,
    "employer_link_status": 200,
-   "link_checked_at": "2026-12-21T10:08:04+00:00"
+   "link_checked_at": "2026-12-22T09:56:25+00:00"
   },
   {
-   "id": "greenhouse:metrostarsystems:413",
+   "id": "greenhouse:metrostarsystems:89",
    "title": "Sr. DevOps Engineer II (6842) (Up to $25k Sign-on)",
    "company": "MetroStar",
    "location": "Reston, VA",
@@ -164044,10 +164128,10 @@
    "employer_link_type": "employer_website",
    "link_status": 200,
    "employer_link_status": 200,
-   "link_checked_at": "2026-12-21T10:08:04+00:00"
+   "link_checked_at": "2026-12-22T09:56:25+00:00"
   },
   {
-   "id": "greenhouse:metrostarsystems:414",
+   "id": "greenhouse:metrostarsystems:90",
    "title": "Sr. DevOps Engineer I (6842) (Up to $25k Sign-on)",
    "company": "MetroStar",
    "location": "Reston, VA",
@@ -164083,10 +164167,10 @@
    "employer_link_type": "employer_website",
    "link_status": 200,
    "employer_link_status": 200,
-   "link_checked_at": "2026-12-21T10:08:04+00:00"
+   "link_checked_at": "2026-12-22T09:56:25+00:00"
   },
   {
-   "id": "greenhouse:metrostarsystems:415",
+   "id": "greenhouse:metrostarsystems:91",
    "title": "Sr. DevOps Engineer (Level 1, 2, 3) (6842) (Up to $25k Sign-on)",
    "company": "MetroStar",
    "location": "Reston, VA",
@@ -164122,7 +164206,7 @@
    "employer_link_type": "employer_website",
    "link_status": 200,
    "employer_link_status": 200,
-   "link_checked_at": "2026-12-21T10:08:04+00:00"
+   "link_checked_at": "2026-12-22T09:56:25+00:00"
   },
   {
    "id": "ashby:meridianlink:550",
@@ -165031,7 +165115,7 @@
    "link_checked_at": "2026-12-22T08:21:17+00:00"
   },
   {
-   "id": "greenhouse:ninjaone:367",
+   "id": "greenhouse:ninjaone:86",
    "title": "Senior Software Engineer, Java | NinjaOne Remote",
    "company": "NinjaOne",
    "location": "United States",
@@ -165072,11 +165156,11 @@
    "employer_link": "https://job-boards.greenhouse.io/ninjaone",
    "employer_link_type": "employer_careers_board",
    "link_status": 200,
-   "employer_link_status": 403,
-   "link_checked_at": "2026-12-21T04:00:34+00:00"
+   "employer_link_status": 200,
+   "link_checked_at": "2026-12-22T09:56:25+00:00"
   },
   {
-   "id": "greenhouse:ninjaone:368",
+   "id": "greenhouse:ninjaone:87",
    "title": "Senior Software Engineer, Java | Network Management System",
    "company": "NinjaOne",
    "location": "United States",
@@ -165117,8 +165201,8 @@
    "employer_link": "https://job-boards.greenhouse.io/ninjaone",
    "employer_link_type": "employer_careers_board",
    "link_status": 200,
-   "employer_link_status": 403,
-   "link_checked_at": "2026-12-21T04:00:34+00:00"
+   "employer_link_status": 200,
+   "link_checked_at": "2026-12-22T09:56:25+00:00"
   },
   {
    "id": "rippling:nikohealth:385",
@@ -170920,7 +171004,7 @@
    "link_checked_at": "2026-12-22T03:57:24+00:00"
   },
   {
-   "id": "greenhouse:metrostarsystems:429",
+   "id": "greenhouse:metrostarsystems:94",
    "title": "Sr. Security Engineer II (6836) (25k Sign-on)",
    "company": "MetroStar",
    "location": "Reston, VA",
@@ -170956,10 +171040,10 @@
    "employer_link_type": "employer_website",
    "link_status": 200,
    "employer_link_status": 200,
-   "link_checked_at": "2026-12-21T10:08:04+00:00"
+   "link_checked_at": "2026-12-22T09:56:25+00:00"
   },
   {
-   "id": "greenhouse:metrostarsystems:430",
+   "id": "greenhouse:metrostarsystems:95",
    "title": "Sr. Platform Security Engineer II (6836) (25k Sign-on)",
    "company": "MetroStar",
    "location": "Reston, VA",
@@ -170995,7 +171079,7 @@
    "employer_link_type": "employer_website",
    "link_status": 200,
    "employer_link_status": 200,
-   "link_checked_at": "2026-12-21T10:08:04+00:00"
+   "link_checked_at": "2026-12-22T09:56:25+00:00"
   },
   {
    "id": "greenhouse:metrostarsystems:431",
@@ -171037,7 +171121,7 @@
    "link_checked_at": "2026-12-21T10:08:04+00:00"
   },
   {
-   "id": "greenhouse:metrostarsystems:432",
+   "id": "greenhouse:metrostarsystems:96",
    "title": "Sr. Information Systems Security Engineer (ISSE) II (6836) (25k Sign-on)",
    "company": "MetroStar",
    "location": "Reston, VA",
@@ -171073,7 +171157,7 @@
    "employer_link_type": "employer_website",
    "link_status": 200,
    "employer_link_status": 200,
-   "link_checked_at": "2026-12-21T10:08:04+00:00"
+   "link_checked_at": "2026-12-22T09:56:25+00:00"
   },
   {
    "id": "ashby:maintainx:472",
@@ -171730,7 +171814,7 @@
    "link_checked_at": "2026-12-22T02:09:59+00:00"
   },
   {
-   "id": "greenhouse:ninjaone:388",
+   "id": "greenhouse:ninjaone:93",
    "title": "Sr. Software Engineer, C++ | Platform & Asset Management",
    "company": "NinjaOne",
    "location": "United States",
@@ -171771,8 +171855,8 @@
    "employer_link": "https://job-boards.greenhouse.io/ninjaone",
    "employer_link_type": "employer_careers_board",
    "link_status": 200,
-   "employer_link_status": 403,
-   "link_checked_at": "2026-12-21T04:00:34+00:00"
+   "employer_link_status": 200,
+   "link_checked_at": "2026-12-22T09:56:25+00:00"
   },
   {
    "id": "greenhouse:nextdoor:428",
@@ -173248,7 +173332,7 @@
    "link_checked_at": "2026-12-22T02:58:48+00:00"
   },
   {
-   "id": "breezy:revamp-engineering-inc:585",
+   "id": "breezy:revamp-engineering-inc:92",
    "title": "Project Engineer II - Developer Services",
    "company": "Revamp Engineering",
    "location": "United States Remote",
@@ -173290,7 +173374,7 @@
    "employer_link_type": "employer_careers_board",
    "link_status": 200,
    "employer_link_status": 200,
-   "link_checked_at": "2026-12-21T09:09:55+00:00"
+   "link_checked_at": "2026-12-22T09:56:25+00:00"
   },
   {
    "id": "ashby:ovoko:427",
@@ -174310,7 +174394,7 @@
    "link_checked_at": "2026-12-22T02:09:59+00:00"
   },
   {
-   "id": "greenhouse:coreweave:439",
+   "id": "greenhouse:coreweave:97",
    "title": "Senior Systems Engineer, Virtualization",
    "company": "CoreWeave",
    "location": "New York, NY / Sunnyvale, CA / Bellevue, WA",
@@ -174346,7 +174430,7 @@
    "employer_link_type": "employer_website",
    "link_status": 200,
    "employer_link_status": 200,
-   "link_checked_at": "2026-12-21T10:08:04+00:00"
+   "link_checked_at": "2026-12-22T09:56:25+00:00"
   },
   {
    "id": "greenhouse:coreweave:440",
@@ -174388,7 +174472,7 @@
    "link_checked_at": "2026-12-21T10:08:04+00:00"
   },
   {
-   "id": "greenhouse:coreweave:441",
+   "id": "greenhouse:coreweave:98",
    "title": "Senior Firmware Engineer, FPGA",
    "company": "CoreWeave",
    "location": "New York, NY / Sunnyvale, CA",
@@ -174424,7 +174508,7 @@
    "employer_link_type": "employer_website",
    "link_status": 200,
    "employer_link_status": 200,
-   "link_checked_at": "2026-12-21T10:08:04+00:00"
+   "link_checked_at": "2026-12-22T09:56:25+00:00"
   },
   {
    "id": "greenhouse:amperity:530",
@@ -176281,7 +176365,7 @@
    "link_checked_at": "2026-12-22T03:57:24+00:00"
   },
   {
-   "id": "smartrecruiters:Wise:401",
+   "id": "smartrecruiters:Wise:99",
    "title": "Senior Software Developer - Fraud Risk",
    "company": "Wise",
    "location": "Tallinn, , Estonia",
@@ -176317,7 +176401,7 @@
    "employer_link_type": "employer_careers_board",
    "link_status": 200,
    "employer_link_status": 200,
-   "link_checked_at": "2026-12-21T04:00:34+00:00"
+   "link_checked_at": "2026-12-22T09:56:25+00:00"
   },
   {
    "id": "greenhouse:waymo:598",
@@ -178810,7 +178894,7 @@
    "link_checked_at": "2026-12-22T04:58:12+00:00"
   },
   {
-   "id": "greenhouse:ninjaone:406",
+   "id": "greenhouse:ninjaone:100",
    "title": "Senior Software Engineer, Java (Multi-Cloud Platform)",
    "company": "NinjaOne",
    "location": "Austin, Texas, United States",
@@ -178845,8 +178929,8 @@
    "employer_link": "https://job-boards.greenhouse.io/ninjaone",
    "employer_link_type": "employer_careers_board",
    "link_status": 200,
-   "employer_link_status": 403,
-   "link_checked_at": "2026-12-21T04:00:34+00:00"
+   "employer_link_status": 200,
+   "link_checked_at": "2026-12-22T09:56:25+00:00"
   },
   {
    "id": "greenhouse:nextdoor:451",
@@ -181240,7 +181324,7 @@
    "link_checked_at": "2026-12-22T04:58:12+00:00"
   },
   {
-   "id": "greenhouse:coreweave:463",
+   "id": "greenhouse:coreweave:101",
    "title": "Staff Electrical Engineer",
    "company": "CoreWeave",
    "location": "New York, NY / Sunnyvale, CA / Bellevue, WA",
@@ -181276,10 +181360,10 @@
    "employer_link_type": "employer_website",
    "link_status": 200,
    "employer_link_status": 200,
-   "link_checked_at": "2026-12-21T10:08:04+00:00"
+   "link_checked_at": "2026-12-22T09:56:25+00:00"
   },
   {
-   "id": "greenhouse:coreweave:464",
+   "id": "greenhouse:coreweave:102",
    "title": "Senior Security Engineer, Threat Intelligence (Cyber - Threat Hunting)",
    "company": "CoreWeave",
    "location": "Sunnyvale, CA/Livingston, NJ/ Manhattan, NY, Washington, DC/ US - Remote",
@@ -181315,10 +181399,10 @@
    "employer_link_type": "employer_website",
    "link_status": 200,
    "employer_link_status": 200,
-   "link_checked_at": "2026-12-21T10:08:04+00:00"
+   "link_checked_at": "2026-12-22T09:56:25+00:00"
   },
   {
-   "id": "greenhouse:coreweave:465",
+   "id": "greenhouse:coreweave:103",
    "title": "Senior Security Engineer, Threat Intelligence (Cyber - Actor Analysis)",
    "company": "CoreWeave",
    "location": "Sunnyvale, CA / Bellevue, WA / New York, NY / Washington, DC / Livingston, NJ / US - Remote",
@@ -181354,7 +181438,7 @@
    "employer_link_type": "employer_website",
    "link_status": 200,
    "employer_link_status": 200,
-   "link_checked_at": "2026-12-21T10:08:04+00:00"
+   "link_checked_at": "2026-12-22T09:56:25+00:00"
   },
   {
    "id": "greenhouse:asteralabs:542",
@@ -183463,7 +183547,7 @@
    "link_checked_at": "2026-12-22T03:57:24+00:00"
   },
   {
-   "id": "smartrecruiters:Wise:419",
+   "id": "smartrecruiters:Wise:104",
    "title": "Quality Assurance Team Lead",
    "company": "Wise",
    "location": "Tallinn, , Estonia",
@@ -183499,10 +183583,10 @@
    "employer_link_type": "employer_careers_board",
    "link_status": 200,
    "employer_link_status": 200,
-   "link_checked_at": "2026-12-21T04:00:34+00:00"
+   "link_checked_at": "2026-12-22T09:56:25+00:00"
   },
   {
-   "id": "smartrecruiters:Wise:420",
+   "id": "smartrecruiters:Wise:105",
    "title": "Quality Assurance Senior Specialist",
    "company": "Wise",
    "location": "Tallinn, , Estonia",
@@ -183538,7 +183622,7 @@
    "employer_link_type": "employer_careers_board",
    "link_status": 200,
    "employer_link_status": 200,
-   "link_checked_at": "2026-12-21T04:00:34+00:00"
+   "link_checked_at": "2026-12-22T09:56:25+00:00"
   },
   {
    "id": "greenhouse:waymo:544",
@@ -188833,7 +188917,7 @@
    "link_checked_at": "2026-12-22T04:58:12+00:00"
   },
   {
-   "id": "recruitee:hyand:660",
+   "id": "recruitee:hyand:108",
    "title": "Senior AI Engineer (m/w/d) \u2013 Agentic & Applied AI",
    "company": "HyPlus Technology GmbH",
    "location": "Ratingen, Nordrhein-Westfalen, Germany",
@@ -188869,7 +188953,7 @@
    "employer_link_type": "employer_website",
    "link_status": 200,
    "employer_link_status": 200,
-   "link_checked_at": "2026-12-21T02:59:00+00:00"
+   "link_checked_at": "2026-12-22T09:56:25+00:00"
   },
   {
    "id": "greenhouse:enmacc:519",
@@ -189700,7 +189784,7 @@
    "link_checked_at": "2026-12-22T02:09:59+00:00"
   },
   {
-   "id": "ashby:coder:504",
+   "id": "ashby:coder:110",
    "title": "Senior Software Engineer (Agentic Engineering, US)",
    "company": "Coder",
    "location": "United States",
@@ -189742,7 +189826,7 @@
    "employer_link_type": "employer_careers_board",
    "link_status": 200,
    "employer_link_status": 200,
-   "link_checked_at": "2026-12-21T10:08:04+00:00"
+   "link_checked_at": "2026-12-22T09:56:25+00:00"
   },
   {
    "id": "bamboohr:carlsmed:580",
@@ -190669,7 +190753,7 @@
    "link_checked_at": "2026-12-22T02:09:59+00:00"
   },
   {
-   "id": "greenhouse:selffinancial:686",
+   "id": "greenhouse:selffinancial:106",
    "title": "Principal Data Scientist, Machine Learning",
    "company": "Self Financial",
    "location": "Austin, TX",
@@ -190704,8 +190788,8 @@
    "employer_link": "https://job-boards.greenhouse.io/selffinancial",
    "employer_link_type": "employer_careers_board",
    "link_status": 200,
-   "employer_link_status": 403,
-   "link_checked_at": "2026-12-21T09:09:55+00:00"
+   "employer_link_status": 200,
+   "link_checked_at": "2026-12-22T09:56:25+00:00"
   },
   {
    "id": "greenhouse:relativity:573",
@@ -192685,7 +192769,7 @@
    "link_checked_at": "2026-12-22T02:09:59+00:00"
   },
   {
-   "id": "greenhouse:ninjaone:443",
+   "id": "greenhouse:ninjaone:107",
    "title": "Engineering Manager, DevOps",
    "company": "NinjaOne",
    "location": "California, USA; Colorado, USA; Connecticut, USA; Florida, USA; Georgia, USA; Illinois, USA; Kansas, USA; Maine, USA; Maryland, USA; Massachusetts, USA; Michigan, USA; New Jersey, USA; New York, USA; North Carolina, USA; Ohio, USA; Oregon, USA; Tennessee, USA; Texas, USA; Virginia, USA; Washington, USA",
@@ -192726,8 +192810,8 @@
    "employer_link": "https://job-boards.greenhouse.io/ninjaone",
    "employer_link_type": "employer_careers_board",
    "link_status": 200,
-   "employer_link_status": 403,
-   "link_checked_at": "2026-12-21T04:00:34+00:00"
+   "employer_link_status": 200,
+   "link_checked_at": "2026-12-22T09:56:25+00:00"
   },
   {
    "id": "greenhouse:kikoff:461",
@@ -194812,7 +194896,7 @@
    "link_checked_at": "2026-12-22T08:21:17+00:00"
   },
   {
-   "id": "greenhouse:generatebiomedicines:566",
+   "id": "greenhouse:generatebiomedicines:109",
    "title": "Principal Software Engineer, Applied AI",
    "company": "Generate Biomedicines",
    "location": "Somerville, MA",
@@ -194854,7 +194938,7 @@
    "employer_link_type": "employer_website",
    "link_status": 200,
    "employer_link_status": 200,
-   "link_checked_at": "2026-12-21T01:36:39+00:00"
+   "link_checked_at": "2026-12-22T09:56:25+00:00"
   },
   {
    "id": "ashby:iterable:659",
@@ -195823,7 +195907,7 @@
    "link_checked_at": "2026-12-22T01:11:35+00:00"
   },
   {
-   "id": "greenhouse:ninjaone:456",
+   "id": "greenhouse:ninjaone:111",
    "title": "Staff Software Engineer | Emerging Products",
    "company": "NinjaOne",
    "location": "Austin, Texas, United States",
@@ -195864,8 +195948,8 @@
    "employer_link": "https://job-boards.greenhouse.io/ninjaone",
    "employer_link_type": "employer_careers_board",
    "link_status": 200,
-   "employer_link_status": 403,
-   "link_checked_at": "2026-12-21T04:00:34+00:00"
+   "employer_link_status": 200,
+   "link_checked_at": "2026-12-22T09:56:25+00:00"
   },
   {
    "id": "ashby:claylabs:585",
@@ -201449,7 +201533,7 @@
    "link_checked_at": "2026-12-22T05:56:30+00:00"
   },
   {
-   "id": "greenhouse:coreweave:523",
+   "id": "greenhouse:coreweave:112",
    "title": "Engineering Manager, Security Infrastructure",
    "company": "CoreWeave",
    "location": "New York, NY / Sunnyvale, CA / Bellevue,WA / San Francisco, CA",
@@ -201485,7 +201569,7 @@
    "employer_link_type": "employer_website",
    "link_status": 200,
    "employer_link_status": 200,
-   "link_checked_at": "2026-12-21T10:08:04+00:00"
+   "link_checked_at": "2026-12-22T09:56:25+00:00"
   },
   {
    "id": "greenhouse:braze:538",
@@ -203186,7 +203270,7 @@
    "link_checked_at": "2026-12-22T02:58:48+00:00"
   },
   {
-   "id": "greenhouse:aegworldwide:473",
+   "id": "greenhouse:aegworldwide:114",
    "title": "Lead Software Engineer - Fullstack",
    "company": "AEG Worldwide",
    "location": "Los Angeles, CA",
@@ -203221,8 +203305,8 @@
    "employer_link": "https://job-boards.greenhouse.io/aegworldwide",
    "employer_link_type": "employer_careers_board",
    "link_status": 200,
-   "employer_link_status": 403,
-   "link_checked_at": "2026-12-21T05:06:58+00:00"
+   "employer_link_status": 200,
+   "link_checked_at": "2026-12-22T09:56:25+00:00"
   },
   {
    "id": "ashby:writer:700",
@@ -208607,7 +208691,7 @@
    "link_checked_at": "2026-12-22T02:58:48+00:00"
   },
   {
-   "id": "greenhouse:coreweave:533",
+   "id": "greenhouse:coreweave:113",
    "title": "Engineering Manager, Object Storage Control Plane",
    "company": "CoreWeave",
    "location": "Livingston, NJ / New York, NY / Sunnyvale, CA / Bellevue, WA",
@@ -208643,7 +208727,7 @@
    "employer_link_type": "employer_website",
    "link_status": 200,
    "employer_link_status": 200,
-   "link_checked_at": "2026-12-21T10:08:04+00:00"
+   "link_checked_at": "2026-12-22T09:56:25+00:00"
   },
   {
    "id": "greenhouse:agilityrobotics:561",
@@ -209144,7 +209228,7 @@
    "link_checked_at": "2026-12-22T02:58:48+00:00"
   },
   {
-   "id": "teamtailor:zanders:716",
+   "id": "teamtailor:zanders:115",
    "title": "Senior Manager AML Data Scientist",
    "company": "Zanders",
    "location": "Amsterdam, Europe, NL",
@@ -209180,7 +209264,7 @@
    "employer_link_type": "employer_website",
    "link_status": 200,
    "employer_link_status": 200,
-   "link_checked_at": "2026-12-21T02:59:00+00:00"
+   "link_checked_at": "2026-12-22T09:56:25+00:00"
   },
   {
    "id": "smartrecruiters:sigmasoftware2:564",
@@ -211403,7 +211487,7 @@
    "link_checked_at": "2026-12-22T03:57:24+00:00"
   },
   {
-   "id": "greenhouse:ninjaone:494",
+   "id": "greenhouse:ninjaone:116",
    "title": "Sr. Software Engineer, Front End React | Platform & Asset Management",
    "company": "NinjaOne",
    "location": "United States",
@@ -211444,11 +211528,11 @@
    "employer_link": "https://job-boards.greenhouse.io/ninjaone",
    "employer_link_type": "employer_careers_board",
    "link_status": 200,
-   "employer_link_status": 403,
-   "link_checked_at": "2026-12-21T04:00:34+00:00"
+   "employer_link_status": 200,
+   "link_checked_at": "2026-12-22T09:56:25+00:00"
   },
   {
-   "id": "greenhouse:ninjaone:495",
+   "id": "greenhouse:ninjaone:117",
    "title": "Senior Salesforce Solutions Architect",
    "company": "NinjaOne",
    "location": "Austin, Texas, United States",
@@ -211483,8 +211567,8 @@
    "employer_link": "https://job-boards.greenhouse.io/ninjaone",
    "employer_link_type": "employer_careers_board",
    "link_status": 200,
-   "employer_link_status": 403,
-   "link_checked_at": "2026-12-21T04:00:34+00:00"
+   "employer_link_status": 200,
+   "link_checked_at": "2026-12-22T09:56:25+00:00"
   },
   {
    "id": "ashby:liquid-ai:515",
@@ -214305,7 +214389,7 @@
    "link_checked_at": "2026-12-22T07:16:12+00:00"
   },
   {
-   "id": "greenhouse:vast:509",
+   "id": "greenhouse:vast:119",
    "title": "Information Security Analyst",
    "company": "Vast",
    "location": "Long Beach, California, United States",
@@ -214346,8 +214430,8 @@
    "employer_link": "https://job-boards.greenhouse.io/vast",
    "employer_link_type": "employer_careers_board",
    "link_status": 200,
-   "employer_link_status": 403,
-   "link_checked_at": "2026-12-21T04:00:34+00:00"
+   "employer_link_status": 200,
+   "link_checked_at": "2026-12-22T09:56:25+00:00"
   },
   {
    "id": "ashby:temporal:674",
@@ -214749,7 +214833,7 @@
    "link_checked_at": "2026-12-22T03:57:24+00:00"
   },
   {
-   "id": "smartrecruiters:Wise:508",
+   "id": "smartrecruiters:Wise:118",
    "title": "Engineering Lead - Personal Onboarding Verification",
    "company": "Wise",
    "location": "Tallinn, , Estonia",
@@ -214785,7 +214869,7 @@
    "employer_link_type": "employer_careers_board",
    "link_status": 200,
    "employer_link_status": 200,
-   "link_checked_at": "2026-12-21T04:00:34+00:00"
+   "link_checked_at": "2026-12-22T09:56:25+00:00"
   },
   {
    "id": "bamboohr:sunayu:675",
@@ -215769,7 +215853,7 @@
    "link_checked_at": "2026-12-22T02:58:48+00:00"
   },
   {
-   "id": "greenhouse:metrostarsystems:558",
+   "id": "greenhouse:metrostarsystems:121",
    "title": "Sr. Oracle Cloud Engineer I",
    "company": "MetroStar",
    "location": "Washington, DC",
@@ -215805,7 +215889,7 @@
    "employer_link_type": "employer_website",
    "link_status": 200,
    "employer_link_status": 200,
-   "link_checked_at": "2026-12-21T10:08:04+00:00"
+   "link_checked_at": "2026-12-22T09:56:25+00:00"
   },
   {
    "id": "greenhouse:machindustries:583",
@@ -216786,7 +216870,7 @@
    "link_checked_at": "2026-12-22T02:58:48+00:00"
   },
   {
-   "id": "greenhouse:ninjaone:516",
+   "id": "greenhouse:ninjaone:120",
    "title": "Staff Software Engineer - Java Architect",
    "company": "NinjaOne",
    "location": "United States",
@@ -216827,8 +216911,8 @@
    "employer_link": "https://job-boards.greenhouse.io/ninjaone",
    "employer_link_type": "employer_careers_board",
    "link_status": 200,
-   "employer_link_status": 403,
-   "link_checked_at": "2026-12-21T04:00:34+00:00"
+   "employer_link_status": 200,
+   "link_checked_at": "2026-12-22T09:56:25+00:00"
   },
   {
    "id": "greenhouse:instacart:550",
@@ -218991,7 +219075,7 @@
    "link_checked_at": "2026-12-22T01:11:35+00:00"
   },
   {
-   "id": "greenhouse:coreweave:563",
+   "id": "greenhouse:coreweave:122",
    "title": "Product Strategy Lead - AI Developer Platform",
    "company": "CoreWeave",
    "location": "Livingston, NJ / New York, NY / Sunnyvale, CA / San Francisco, CA / Bellevue, WA",
@@ -219027,7 +219111,7 @@
    "employer_link_type": "employer_website",
    "link_status": 200,
    "employer_link_status": 200,
-   "link_checked_at": "2026-12-21T10:08:04+00:00"
+   "link_checked_at": "2026-12-22T09:56:25+00:00"
   },
   {
    "id": "greenhouse:celonis:591",
@@ -220317,7 +220401,7 @@
    "link_checked_at": "2026-12-22T03:57:24+00:00"
   },
   {
-   "id": "greenhouse:vast:528",
+   "id": "greenhouse:vast:123",
    "title": "Senior Test Engineer, Lunar",
    "company": "Vast",
    "location": "Long Beach, California, United States",
@@ -220358,8 +220442,8 @@
    "employer_link": "https://job-boards.greenhouse.io/vast",
    "employer_link_type": "employer_careers_board",
    "link_status": 200,
-   "employer_link_status": 403,
-   "link_checked_at": "2026-12-21T04:00:34+00:00"
+   "employer_link_status": 200,
+   "link_checked_at": "2026-12-22T09:56:25+00:00"
   },
   {
    "id": "ashby:replit:580",
@@ -220716,7 +220800,7 @@
    "link_checked_at": "2026-12-22T02:09:59+00:00"
   },
   {
-   "id": "greenhouse:selffinancial:817",
+   "id": "greenhouse:selffinancial:124",
    "title": "Staff Data Scientist",
    "company": "Self Financial",
    "location": "Austin, TX",
@@ -220751,8 +220835,8 @@
    "employer_link": "https://job-boards.greenhouse.io/selffinancial",
    "employer_link_type": "employer_careers_board",
    "link_status": 200,
-   "employer_link_status": 403,
-   "link_checked_at": "2026-12-21T09:09:55+00:00"
+   "employer_link_status": 200,
+   "link_checked_at": "2026-12-22T09:56:25+00:00"
   },
   {
    "id": "ashby:inductive-automation-llc:695",
@@ -221793,7 +221877,7 @@
    "link_checked_at": "2026-12-22T03:57:24+00:00"
   },
   {
-   "id": "greenhouse:figma:659",
+   "id": "greenhouse:figma:126",
    "title": "Researcher, AI Evaluations",
    "company": "Figma",
    "location": "San Francisco, CA \u2022 New York, NY \u2022 United States",
@@ -221834,8 +221918,8 @@
    "employer_link": "https://job-boards.greenhouse.io/figma",
    "employer_link_type": "employer_careers_board",
    "link_status": 200,
-   "employer_link_status": 403,
-   "link_checked_at": "2026-12-21T01:36:39+00:00"
+   "employer_link_status": 200,
+   "link_checked_at": "2026-12-22T09:56:25+00:00"
   },
   {
    "id": "greenhouse:fanaticsfbg:568",
@@ -222519,7 +222603,7 @@
    "link_checked_at": "2026-12-22T03:57:24+00:00"
   },
   {
-   "id": "greenhouse:ninjaone:536",
+   "id": "greenhouse:ninjaone:125",
    "title": "Staff Software Engineer, Backend Java",
    "company": "NinjaOne",
    "location": "United States",
@@ -222560,8 +222644,8 @@
    "employer_link": "https://job-boards.greenhouse.io/ninjaone",
    "employer_link_type": "employer_careers_board",
    "link_status": 200,
-   "employer_link_status": 403,
-   "link_checked_at": "2026-12-21T04:00:34+00:00"
+   "employer_link_status": 200,
+   "link_checked_at": "2026-12-22T09:56:25+00:00"
   },
   {
    "id": "bamboohr:lunaroutpost:607",
@@ -224127,7 +224211,7 @@
    "link_checked_at": "2026-12-22T04:58:12+00:00"
   },
   {
-   "id": "greenhouse:coreweave:581",
+   "id": "greenhouse:coreweave:127",
    "title": "Staff Security Engineer, Detection Engineering",
    "company": "CoreWeave",
    "location": "Bellevue, WA / Sunnyvale, CA / New York, NY / Livingston, NJ / San Francisco, CA",
@@ -224163,7 +224247,7 @@
    "employer_link_type": "employer_website",
    "link_status": 200,
    "employer_link_status": 200,
-   "link_checked_at": "2026-12-21T10:08:04+00:00"
+   "link_checked_at": "2026-12-22T09:56:25+00:00"
   },
   {
    "id": "teamtailor:convotisiberia:542",
@@ -227785,7 +227869,7 @@
    "link_checked_at": "2026-12-22T02:58:48+00:00"
   },
   {
-   "id": "greenhouse:figma:681",
+   "id": "greenhouse:figma:129",
    "title": "Software Engineer - Application Platform",
    "company": "Figma",
    "location": "San Francisco, CA \u2022 New York, NY \u2022 United States",
@@ -227826,8 +227910,8 @@
    "employer_link": "https://job-boards.greenhouse.io/figma",
    "employer_link_type": "employer_careers_board",
    "link_status": 200,
-   "employer_link_status": 403,
-   "link_checked_at": "2026-12-21T01:36:39+00:00"
+   "employer_link_status": 200,
+   "link_checked_at": "2026-12-22T09:56:25+00:00"
   },
   {
    "id": "ashby:fal-ai:563",
@@ -230275,6 +230359,51 @@
    "link_checked_at": "2026-12-22T07:16:12+00:00"
   },
   {
+   "id": "greenhouse:ninjaone:128",
+   "title": "Senior Software Engineer, Java | MDM",
+   "company": "NinjaOne",
+   "location": "United States",
+   "remote": null,
+   "department": null,
+   "employment_type": null,
+   "date_posted": "2026-11-06",
+   "date_field": "first_published",
+   "category": "engineering_tech",
+   "ats": "greenhouse",
+   "eu_country": null,
+   "location_scope": "us_location",
+   "region": "US",
+   "country": "United States",
+   "source_type": "employer_career_site",
+   "source_board": "ninjaone",
+   "salary": {
+    "min": 150000.0,
+    "max": 200000.0,
+    "currency": "USD",
+    "interval": "year",
+    "text": "$150,000 \u2013 $200,000/yr"
+   },
+   "salary_text": "$150,000 \u2013 $200,000/yr",
+   "salary_label": "$150,000 \u2013 $200,000/yr",
+   "pay_basis": "disclosed_band_max_gte_usd100k_equiv",
+   "salary_min_eur_annual": 138000,
+   "salary_max_eur_annual": 184000,
+   "linkedin_status": "not checked",
+   "visa_sponsorship": true,
+   "visa_evidence": "ur work with opportunity for growth and advancement. Additional Information This position is NOT eligible for Visa sponsorship. Due to federal government security requirements associated with our FedRAMP-authorized environment, candidat",
+   "visa_evidence_type": "explicit_support",
+   "visa_evidence_source": "greenhouse posting description (ATS API)",
+   "job_url": "https://job-boards.greenhouse.io/ninjaone/jobs/4484894009",
+   "apply_url": "https://job-boards.greenhouse.io/ninjaone/jobs/4484894009",
+   "employer_website_url": null,
+   "employer_careers_url": "https://job-boards.greenhouse.io/ninjaone",
+   "employer_link": "https://job-boards.greenhouse.io/ninjaone",
+   "employer_link_type": "employer_careers_board",
+   "link_status": 200,
+   "employer_link_status": 200,
+   "link_checked_at": "2026-12-22T09:56:25+00:00"
+  },
+  {
    "id": "greenhouse:toast:609",
    "title": "Senior Software Engineer - Infrastructure",
    "company": "Toast",
@@ -230738,7 +230867,7 @@
    "link_checked_at": "2026-12-22T02:58:48+00:00"
   },
   {
-   "id": "recruitee:basalt:891",
+   "id": "recruitee:basalt:134",
    "title": "ANIOS Volwassenenrevalidatie",
    "company": "Basalt",
    "location": "Den Haag, Zuid-Holland, Nederland",
@@ -230780,7 +230909,7 @@
    "employer_link_type": "employer_website",
    "link_status": null,
    "employer_link_status": null,
-   "link_checked_at": "2026-12-21T09:09:55+00:00"
+   "link_checked_at": "2026-12-22T09:56:25+00:00"
   },
   {
    "id": "ashby:tonal:653",
@@ -233480,7 +233609,7 @@
    "link_checked_at": "2026-12-22T08:21:17+00:00"
   },
   {
-   "id": "greenhouse:ninjaone:568",
+   "id": "greenhouse:ninjaone:130",
    "title": "Senior Software Engineer, Java | SaaS Backup",
    "company": "NinjaOne",
    "location": "United States",
@@ -233521,11 +233650,11 @@
    "employer_link": "https://job-boards.greenhouse.io/ninjaone",
    "employer_link_type": "employer_careers_board",
    "link_status": 200,
-   "employer_link_status": 403,
-   "link_checked_at": "2026-12-21T04:00:34+00:00"
+   "employer_link_status": 200,
+   "link_checked_at": "2026-12-22T09:56:25+00:00"
   },
   {
-   "id": "greenhouse:ninjaone:569",
+   "id": "greenhouse:ninjaone:131",
    "title": "Senior Software Engineer, Java | Mainline",
    "company": "NinjaOne",
    "location": "California, USA; Colorado, USA; Connecticut, USA; Florida, USA; Georgia, USA; Illinois, USA; Kansas, USA; Maine, USA; New Jersey, USA; New York, USA; North Carolina, USA; Ohio, USA; Oregon, USA; Tennessee, USA; Texas, USA; Virginia, USA; Washington, USA",
@@ -233566,11 +233695,11 @@
    "employer_link": "https://job-boards.greenhouse.io/ninjaone",
    "employer_link_type": "employer_careers_board",
    "link_status": 200,
-   "employer_link_status": 403,
-   "link_checked_at": "2026-12-21T04:00:34+00:00"
+   "employer_link_status": 200,
+   "link_checked_at": "2026-12-22T09:56:25+00:00"
   },
   {
-   "id": "greenhouse:ninjaone:570",
+   "id": "greenhouse:ninjaone:132",
    "title": "Senior Software Engineer, Java | Mainline",
    "company": "NinjaOne",
    "location": "United States",
@@ -233611,11 +233740,11 @@
    "employer_link": "https://job-boards.greenhouse.io/ninjaone",
    "employer_link_type": "employer_careers_board",
    "link_status": 200,
-   "employer_link_status": 403,
-   "link_checked_at": "2026-12-21T04:00:34+00:00"
+   "employer_link_status": 200,
+   "link_checked_at": "2026-12-22T09:56:25+00:00"
   },
   {
-   "id": "greenhouse:ninjaone:571",
+   "id": "greenhouse:ninjaone:133",
    "title": "Senior Software Engineer",
    "company": "NinjaOne",
    "location": "United States",
@@ -233656,8 +233785,8 @@
    "employer_link": "https://job-boards.greenhouse.io/ninjaone",
    "employer_link_type": "employer_careers_board",
    "link_status": 200,
-   "employer_link_status": 403,
-   "link_checked_at": "2026-12-21T04:00:34+00:00"
+   "employer_link_status": 200,
+   "link_checked_at": "2026-12-22T09:56:25+00:00"
   },
   {
    "id": "personio:kreiosspace:691",
@@ -236879,7 +237008,7 @@
    "link_checked_at": "2026-12-22T08:21:17+00:00"
   },
   {
-   "id": "greenhouse:vast:579",
+   "id": "greenhouse:vast:135",
    "title": "Electrical Engineer, Avionics",
    "company": "Vast",
    "location": "Long Beach, California, United States",
@@ -236920,8 +237049,8 @@
    "employer_link": "https://job-boards.greenhouse.io/vast",
    "employer_link_type": "employer_careers_board",
    "link_status": 200,
-   "employer_link_status": 403,
-   "link_checked_at": "2026-12-21T04:00:34+00:00"
+   "employer_link_status": 200,
+   "link_checked_at": "2026-12-22T09:56:25+00:00"
   },
   {
    "id": "greenhouse:trueanomalyinc:592",
@@ -238997,7 +239126,7 @@
    "link_checked_at": "2026-12-22T05:56:30+00:00"
   },
   {
-   "id": "greenhouse:ninjaone:581",
+   "id": "greenhouse:ninjaone:136",
    "title": "Senior Software Engineer, Java | Vulnerability",
    "company": "NinjaOne",
    "location": "California, USA; Colorado, USA; Connecticut, USA; Florida, USA; Georgia, USA; Illinois, USA; Kansas, USA; Maine, USA; Maryland, USA; Massachusetts, USA; New Jersey, USA; New York, USA; North Carolina, USA; Ohio, USA; Oregon, USA; Tennessee, USA; Texas, USA; Virginia, USA; Washington, USA",
@@ -239038,11 +239167,11 @@
    "employer_link": "https://job-boards.greenhouse.io/ninjaone",
    "employer_link_type": "employer_careers_board",
    "link_status": 200,
-   "employer_link_status": 403,
-   "link_checked_at": "2026-12-21T04:00:34+00:00"
+   "employer_link_status": 200,
+   "link_checked_at": "2026-12-22T09:56:25+00:00"
   },
   {
-   "id": "greenhouse:ninjaone:582",
+   "id": "greenhouse:ninjaone:137",
    "title": "Senior Software Engineer, Java | Patching",
    "company": "NinjaOne",
    "location": "Austin, Texas, United States; California, USA; Colorado, USA; Connecticut, USA; Florida, USA; Georgia, USA; Illinois, USA; Kansas, USA; Maine, USA; Maryland, USA; Massachusetts, USA; Michigan, USA; New Jersey, USA; New York, USA; Ohio, USA; Oregon, USA; Virginia, USA; Washington, USA",
@@ -239083,11 +239212,11 @@
    "employer_link": "https://job-boards.greenhouse.io/ninjaone",
    "employer_link_type": "employer_careers_board",
    "link_status": 200,
-   "employer_link_status": 403,
-   "link_checked_at": "2026-12-21T04:00:34+00:00"
+   "employer_link_status": 200,
+   "link_checked_at": "2026-12-22T09:56:25+00:00"
   },
   {
-   "id": "greenhouse:ninjaone:583",
+   "id": "greenhouse:ninjaone:138",
    "title": "Senior Software Engineer, Java",
    "company": "NinjaOne",
    "location": "United States",
@@ -239128,11 +239257,11 @@
    "employer_link": "https://job-boards.greenhouse.io/ninjaone",
    "employer_link_type": "employer_careers_board",
    "link_status": 200,
-   "employer_link_status": 403,
-   "link_checked_at": "2026-12-21T04:00:34+00:00"
+   "employer_link_status": 200,
+   "link_checked_at": "2026-12-22T09:56:25+00:00"
   },
   {
-   "id": "greenhouse:ninjaone:584",
+   "id": "greenhouse:ninjaone:139",
    "title": "Principal DevOps Engineer, Continuous Delivery",
    "company": "NinjaOne",
    "location": "United States",
@@ -239173,11 +239302,11 @@
    "employer_link": "https://job-boards.greenhouse.io/ninjaone",
    "employer_link_type": "employer_careers_board",
    "link_status": 200,
-   "employer_link_status": 403,
-   "link_checked_at": "2026-12-21T04:00:34+00:00"
+   "employer_link_status": 200,
+   "link_checked_at": "2026-12-22T09:56:25+00:00"
   },
   {
-   "id": "greenhouse:ninjaone:585",
+   "id": "greenhouse:ninjaone:140",
    "title": "Application Security Architect",
    "company": "NinjaOne",
    "location": "California, USA; Colorado, USA; Connecticut, USA; Florida, USA; Georgia, USA; Illinois, USA; Kansas, USA; Maine, USA; Maryland, USA; Massachusetts, USA; Michigan, USA; New Jersey, USA; New York, USA; North Carolina, USA; Ohio, USA; Oregon, USA; Tennessee, USA; Texas, USA; Virginia, USA; Washington, USA",
@@ -239218,8 +239347,8 @@
    "employer_link": "https://job-boards.greenhouse.io/ninjaone",
    "employer_link_type": "employer_careers_board",
    "link_status": 200,
-   "employer_link_status": 403,
-   "link_checked_at": "2026-12-21T04:00:34+00:00"
+   "employer_link_status": 200,
+   "link_checked_at": "2026-12-22T09:56:25+00:00"
   },
   {
    "id": "ashby:hims-and-hers:735",
@@ -239939,7 +240068,7 @@
    "link_checked_at": "2026-12-22T03:57:24+00:00"
   },
   {
-   "id": "breezy:nexxis-solutions:705",
+   "id": "breezy:nexxis-solutions:141",
    "title": "Information / Cybersecurity Engineer (Clearance Required)",
    "company": "Nexxis Solutions",
    "location": "Annapolis Junction, Maryland, United States",
@@ -239981,10 +240110,10 @@
    "employer_link_type": "employer_careers_board",
    "link_status": 200,
    "employer_link_status": 200,
-   "link_checked_at": "2026-12-21T01:36:39+00:00"
+   "link_checked_at": "2026-12-22T09:56:25+00:00"
   },
   {
-   "id": "breezy:nexxis-solutions:706",
+   "id": "breezy:nexxis-solutions:142",
    "title": "DevOps / Cloud Engineer General Application (Clearance Required)",
    "company": "Nexxis Solutions",
    "location": "Annapolis Junction, Maryland, United States",
@@ -240026,10 +240155,10 @@
    "employer_link_type": "employer_careers_board",
    "link_status": 200,
    "employer_link_status": 200,
-   "link_checked_at": "2026-12-21T01:36:39+00:00"
+   "link_checked_at": "2026-12-22T09:56:25+00:00"
   },
   {
-   "id": "breezy:nexxis-solutions:707",
+   "id": "breezy:nexxis-solutions:143",
    "title": "Cybersecurity / Network Analyst General Application (Clearance Required)",
    "company": "Nexxis Solutions",
    "location": "Annapolis Junction, Maryland, United States",
@@ -240071,10 +240200,10 @@
    "employer_link_type": "employer_careers_board",
    "link_status": 200,
    "employer_link_status": 200,
-   "link_checked_at": "2026-12-21T01:36:39+00:00"
+   "link_checked_at": "2026-12-22T09:56:25+00:00"
   },
   {
-   "id": "breezy:nexxis-solutions:708",
+   "id": "breezy:nexxis-solutions:144",
    "title": "CNO Developer (Embedded/Reverse Engineering) General Application [Clearance Required]",
    "company": "Nexxis Solutions",
    "location": "Annapolis Junction, Maryland, United States",
@@ -240116,7 +240245,7 @@
    "employer_link_type": "employer_careers_board",
    "link_status": 200,
    "employer_link_status": 200,
-   "link_checked_at": "2026-12-21T01:36:39+00:00"
+   "link_checked_at": "2026-12-22T09:56:25+00:00"
   },
   {
    "id": "workable:netguru:730",
@@ -242735,7 +242864,7 @@
    "link_checked_at": "2026-12-22T02:58:48+00:00"
   },
   {
-   "id": "ashby:glia:589",
+   "id": "ashby:glia:146",
    "title": "Senior Software Engineer, Sudo",
    "company": "Glia",
    "location": "Poland",
@@ -242771,10 +242900,10 @@
    "employer_link_type": "employer_careers_board",
    "link_status": 200,
    "employer_link_status": 200,
-   "link_checked_at": "2026-12-21T06:06:42+00:00"
+   "link_checked_at": "2026-12-22T09:56:25+00:00"
   },
   {
-   "id": "ashby:glia:590",
+   "id": "ashby:glia:147",
    "title": "Senior Software Engineer, Sudo",
    "company": "Glia",
    "location": "Tallinn",
@@ -242810,7 +242939,7 @@
    "employer_link_type": "employer_careers_board",
    "link_status": 200,
    "employer_link_status": 200,
-   "link_checked_at": "2026-12-21T06:06:42+00:00"
+   "link_checked_at": "2026-12-22T09:56:25+00:00"
   },
   {
    "id": "greenhouse:anthropic:836",
@@ -242948,7 +243077,7 @@
    "link_checked_at": "2026-12-22T03:57:24+00:00"
   },
   {
-   "id": "smartrecruiters:Wise:597",
+   "id": "smartrecruiters:Wise:145",
    "title": "Senior Staff Software Engineer",
    "company": "Wise",
    "location": "Budapest, , Hungary",
@@ -242984,7 +243113,7 @@
    "employer_link_type": "employer_careers_board",
    "link_status": 200,
    "employer_link_status": 200,
-   "link_checked_at": "2026-12-21T04:00:34+00:00"
+   "link_checked_at": "2026-12-22T09:56:25+00:00"
   },
   {
    "id": "smartrecruiters:ScalableGmbH:615",
@@ -260190,7 +260319,7 @@
    "link_checked_at": "2026-12-22T08:21:17+00:00"
   },
   {
-   "id": "greenhouse:figma:769",
+   "id": "greenhouse:figma:148",
    "title": "Manager, Software Engineering - AI Design Systems",
    "company": "Figma",
    "location": "San Francisco, CA \u2022 New York, NY \u2022 United States",
@@ -260231,11 +260360,11 @@
    "employer_link": "https://job-boards.greenhouse.io/figma",
    "employer_link_type": "employer_careers_board",
    "link_status": 200,
-   "employer_link_status": 403,
-   "link_checked_at": "2026-12-21T01:36:39+00:00"
+   "employer_link_status": 200,
+   "link_checked_at": "2026-12-22T09:56:25+00:00"
   },
   {
-   "id": "greenhouse:figma:770",
+   "id": "greenhouse:figma:149",
    "title": "Developer Advocate, Payload",
    "company": "Figma",
    "location": "San Francisco, CA \u2022 New York, NY \u2022 United States",
@@ -260276,8 +260405,8 @@
    "employer_link": "https://job-boards.greenhouse.io/figma",
    "employer_link_type": "employer_careers_board",
    "link_status": 200,
-   "employer_link_status": 403,
-   "link_checked_at": "2026-12-21T01:36:39+00:00"
+   "employer_link_status": 200,
+   "link_checked_at": "2026-12-22T09:56:25+00:00"
   },
   {
    "id": "ashby:1password:678",
@@ -266040,7 +266169,7 @@
    "link_checked_at": "2026-12-22T02:58:48+00:00"
   },
   {
-   "id": "greenhouse:metrostarsystems:671",
+   "id": "greenhouse:metrostarsystems:150",
    "title": "Sr. Systems Engineer II (6891)",
    "company": "MetroStar",
    "location": "Washington, DC",
@@ -266076,7 +266205,7 @@
    "employer_link_type": "employer_website",
    "link_status": 200,
    "employer_link_status": 200,
-   "link_checked_at": "2026-12-21T10:08:04+00:00"
+   "link_checked_at": "2026-12-22T09:56:25+00:00"
   },
   {
    "id": "greenhouse:idme:735",
@@ -266169,7 +266298,7 @@
    "link_checked_at": "2026-12-22T04:58:12+00:00"
   },
   {
-   "id": "greenhouse:globalizationpartners:1044",
+   "id": "greenhouse:globalizationpartners:151",
    "title": "Principal Software Engineer - Marketing Technology",
    "company": "G-P",
    "location": "United States (Remote-First)",
@@ -266204,11 +266333,11 @@
    "employer_link": "https://job-boards.greenhouse.io/globalizationpartners",
    "employer_link_type": "employer_careers_board",
    "link_status": 200,
-   "employer_link_status": 403,
-   "link_checked_at": "2026-12-21T09:09:55+00:00"
+   "employer_link_status": 200,
+   "link_checked_at": "2026-12-22T09:56:25+00:00"
   },
   {
-   "id": "greenhouse:figma:782",
+   "id": "greenhouse:figma:152",
    "title": "Manager, Software Engineering - UX Platform",
    "company": "Figma",
    "location": "San Francisco, CA \u2022 New York, NY \u2022 United States",
@@ -266249,8 +266378,8 @@
    "employer_link": "https://job-boards.greenhouse.io/figma",
    "employer_link_type": "employer_careers_board",
    "link_status": 200,
-   "employer_link_status": 403,
-   "link_checked_at": "2026-12-21T01:36:39+00:00"
+   "employer_link_status": 200,
+   "link_checked_at": "2026-12-22T09:56:25+00:00"
   },
   {
    "id": "greenhouse:allenintegratedsolutions:828",
@@ -268741,7 +268870,7 @@
    "link_checked_at": "2026-12-22T01:11:35+00:00"
   },
   {
-   "id": "greenhouse:avatrgmbh:683",
+   "id": "greenhouse:avatrgmbh:157",
    "title": "IT Manager",
    "company": "Avatr GmbH",
    "location": "Munich",
@@ -268776,8 +268905,8 @@
    "employer_link": "https://job-boards.greenhouse.io/avatrgmbh",
    "employer_link_type": "employer_careers_board",
    "link_status": 200,
-   "employer_link_status": 403,
-   "link_checked_at": "2026-12-21T04:00:34+00:00"
+   "employer_link_status": 200,
+   "link_checked_at": "2026-12-22T09:56:25+00:00"
   },
   {
    "id": "greenhouse:autoscout24:711",
@@ -269356,7 +269485,7 @@
    "link_checked_at": "2026-12-22T02:09:59+00:00"
   },
   {
-   "id": "greenhouse:vast:668",
+   "id": "greenhouse:vast:155",
    "title": "Senior Infrastructure Engineer",
    "company": "Vast",
    "location": "Long Beach, California, United States",
@@ -269397,8 +269526,8 @@
    "employer_link": "https://job-boards.greenhouse.io/vast",
    "employer_link_type": "employer_careers_board",
    "link_status": 200,
-   "employer_link_status": 403,
-   "link_checked_at": "2026-12-21T04:00:34+00:00"
+   "employer_link_status": 200,
+   "link_checked_at": "2026-12-22T09:56:25+00:00"
   },
   {
    "id": "greenhouse:trueanomalyinc:694",
@@ -270139,7 +270268,7 @@
    "link_checked_at": "2026-12-22T08:21:17+00:00"
   },
   {
-   "id": "smartrecruiters:Wise:666",
+   "id": "smartrecruiters:Wise:153",
    "title": "Senior Software Engineer \u2014 Support Tooling",
    "company": "Wise",
    "location": "Tallinn, , Estonia",
@@ -270175,10 +270304,10 @@
    "employer_link_type": "employer_careers_board",
    "link_status": 200,
    "employer_link_status": 200,
-   "link_checked_at": "2026-12-21T04:00:34+00:00"
+   "link_checked_at": "2026-12-22T09:56:25+00:00"
   },
   {
-   "id": "smartrecruiters:Wise:667",
+   "id": "smartrecruiters:Wise:154",
    "title": "Senior Engineering Lead - Identities and Attributes",
    "company": "Wise",
    "location": "Budapest, , Hungary",
@@ -270214,7 +270343,7 @@
    "employer_link_type": "employer_careers_board",
    "link_status": 200,
    "employer_link_status": 200,
-   "link_checked_at": "2026-12-21T04:00:34+00:00"
+   "link_checked_at": "2026-12-22T09:56:25+00:00"
   },
   {
    "id": "greenhouse:verkada:812",
@@ -272071,7 +272200,7 @@
    "link_checked_at": "2026-12-22T04:58:12+00:00"
   },
   {
-   "id": "greenhouse:figma:799",
+   "id": "greenhouse:figma:156",
    "title": "AI Engineer, Internal Tools",
    "company": "Figma",
    "location": "San Francisco, CA \u2022 New York, NY \u2022 United States",
@@ -272112,8 +272241,8 @@
    "employer_link": "https://job-boards.greenhouse.io/figma",
    "employer_link_type": "employer_careers_board",
    "link_status": 200,
-   "employer_link_status": 403,
-   "link_checked_at": "2026-12-21T01:36:39+00:00"
+   "employer_link_status": 200,
+   "link_checked_at": "2026-12-22T09:56:25+00:00"
   },
   {
    "id": "greenhouse:tide:717",
@@ -275272,7 +275401,7 @@
    "link_checked_at": "2026-12-22T02:09:59+00:00"
   },
   {
-   "id": "greenhouse:avatrgmbh:694",
+   "id": "greenhouse:avatrgmbh:159",
    "title": "Senior IT Specialist",
    "company": "Avatr GmbH",
    "location": "Munich",
@@ -275307,8 +275436,8 @@
    "employer_link": "https://job-boards.greenhouse.io/avatrgmbh",
    "employer_link_type": "employer_careers_board",
    "link_status": 200,
-   "employer_link_status": 403,
-   "link_checked_at": "2026-12-21T04:00:34+00:00"
+   "employer_link_status": 200,
+   "link_checked_at": "2026-12-22T09:56:25+00:00"
   },
   {
    "id": "smartrecruiters:Trupanion1:1084",
@@ -275602,7 +275731,7 @@
    "link_checked_at": "2026-12-22T08:21:17+00:00"
   },
   {
-   "id": "greenhouse:vast:685",
+   "id": "greenhouse:vast:158",
    "title": "Senior Power Systems Engineer, Lunar",
    "company": "Vast",
    "location": "Long Beach, California, United States",
@@ -275643,8 +275772,8 @@
    "employer_link": "https://job-boards.greenhouse.io/vast",
    "employer_link_type": "employer_careers_board",
    "link_status": 200,
-   "employer_link_status": 403,
-   "link_checked_at": "2026-12-21T04:00:34+00:00"
+   "employer_link_status": 200,
+   "link_checked_at": "2026-12-22T09:56:25+00:00"
   },
   {
    "id": "greenhouse:ursamajor:837",
@@ -290121,7 +290250,7 @@
    "link_checked_at": "2026-12-22T02:58:48+00:00"
   },
   {
-   "id": "teamtailor:zanders:1003",
+   "id": "teamtailor:zanders:160",
    "title": "Senior Manager and Quantitative Developer (HPC)",
    "company": "Zanders",
    "location": "Utrecht, Europe, NL",
@@ -290157,7 +290286,7 @@
    "employer_link_type": "employer_website",
    "link_status": 200,
    "employer_link_status": 200,
-   "link_checked_at": "2026-12-21T02:59:00+00:00"
+   "link_checked_at": "2026-12-22T09:56:25+00:00"
   },
   {
    "id": "ashby:snowflake:885",
@@ -291462,7 +291591,7 @@
    "link_checked_at": "2026-12-22T03:57:24+00:00"
   },
   {
-   "id": "smartrecruiters:Wise:716",
+   "id": "smartrecruiters:Wise:161",
    "title": "Senior Fullstack Engineer - Customer Risk Assessment",
    "company": "Wise",
    "location": "Tallinn, , Estonia",
@@ -291498,7 +291627,7 @@
    "employer_link_type": "employer_careers_board",
    "link_status": 200,
    "employer_link_status": 200,
-   "link_checked_at": "2026-12-21T04:00:34+00:00"
+   "link_checked_at": "2026-12-22T09:56:25+00:00"
   },
   {
    "id": "greenhouse:verkada:883",
@@ -294936,7 +295065,7 @@
    "link_checked_at": "2026-12-22T05:56:30+00:00"
   },
   {
-   "id": "recruitee:hyand:1038",
+   "id": "recruitee:hyand:163",
    "title": "Senior Data Scientist (m/w/d)",
    "company": "HyPlus Technology GmbH",
    "location": "Ratingen, Nordrhein-Westfalen, Germany",
@@ -294972,10 +295101,10 @@
    "employer_link_type": "employer_website",
    "link_status": 200,
    "employer_link_status": 200,
-   "link_checked_at": "2026-12-21T02:59:00+00:00"
+   "link_checked_at": "2026-12-22T09:56:25+00:00"
   },
   {
-   "id": "recruitee:hyand:1039",
+   "id": "recruitee:hyand:164",
    "title": "Senior Data Engineer (m/w/d)",
    "company": "HyPlus Technology GmbH",
    "location": "Ratingen, Nordrhein-Westfalen, Germany",
@@ -295011,7 +295140,7 @@
    "employer_link_type": "employer_website",
    "link_status": 200,
    "employer_link_status": 200,
-   "link_checked_at": "2026-12-21T02:59:00+00:00"
+   "link_checked_at": "2026-12-22T09:56:25+00:00"
   },
   {
    "id": "greenhouse:flaconi:904",
@@ -295866,7 +295995,7 @@
    "link_checked_at": "2026-12-22T08:21:17+00:00"
   },
   {
-   "id": "greenhouse:vast:727",
+   "id": "greenhouse:vast:162",
    "title": "Senior Flight Software Engineer",
    "company": "Vast",
    "location": "Long Beach, California, United States",
@@ -295907,8 +296036,8 @@
    "employer_link": "https://job-boards.greenhouse.io/vast",
    "employer_link_type": "employer_careers_board",
    "link_status": 200,
-   "employer_link_status": 403,
-   "link_checked_at": "2026-12-21T04:00:34+00:00"
+   "employer_link_status": 200,
+   "link_checked_at": "2026-12-22T09:56:25+00:00"
   },
   {
    "id": "ashby:surfshark:766",
@@ -299421,7 +299550,7 @@
    "link_checked_at": "2026-12-22T01:11:35+00:00"
   },
   {
-   "id": "greenhouse:coreweave:752",
+   "id": "greenhouse:coreweave:165",
    "title": "Senior Productivity Platforms Developer",
    "company": "CoreWeave",
    "location": "Dallas, TX / Bellevue, WA / Sunnyvale, CA",
@@ -299457,7 +299586,7 @@
    "employer_link_type": "employer_website",
    "link_status": 200,
    "employer_link_status": 200,
-   "link_checked_at": "2026-12-21T10:08:04+00:00"
+   "link_checked_at": "2026-12-22T09:56:25+00:00"
   },
   {
    "id": "greenhouse:braze:829",
@@ -300450,7 +300579,7 @@
    "link_checked_at": "2026-12-22T05:56:30+00:00"
   },
   {
-   "id": "ashby:coder:762",
+   "id": "ashby:coder:169",
    "title": "Software Engineering Manager (Agentic Engineering, US Eastern)",
    "company": "Coder",
    "location": "United States",
@@ -300492,7 +300621,7 @@
    "employer_link_type": "employer_careers_board",
    "link_status": 200,
    "employer_link_status": 200,
-   "link_checked_at": "2026-12-21T10:08:04+00:00"
+   "link_checked_at": "2026-12-22T09:56:25+00:00"
   },
   {
    "id": "ashby:amplify:781",
@@ -301857,7 +301986,7 @@
    "link_checked_at": "2026-12-22T05:56:30+00:00"
   },
   {
-   "id": "greenhouse:figma:888",
+   "id": "greenhouse:figma:166",
    "title": "Manager, Software Engineering - Production Engineering",
    "company": "Figma",
    "location": "San Francisco, CA \u2022 New York, NY \u2022 United States",
@@ -301898,11 +302027,11 @@
    "employer_link": "https://job-boards.greenhouse.io/figma",
    "employer_link_type": "employer_careers_board",
    "link_status": 200,
-   "employer_link_status": 403,
-   "link_checked_at": "2026-12-21T01:36:39+00:00"
+   "employer_link_status": 200,
+   "link_checked_at": "2026-12-22T09:56:25+00:00"
   },
   {
-   "id": "greenhouse:figma:889",
+   "id": "greenhouse:figma:167",
    "title": "Manager, Software Engineering - External Platform",
    "company": "Figma",
    "location": "New York, NY \u2022 United States",
@@ -301943,11 +302072,11 @@
    "employer_link": "https://job-boards.greenhouse.io/figma",
    "employer_link_type": "employer_careers_board",
    "link_status": 200,
-   "employer_link_status": 403,
-   "link_checked_at": "2026-12-21T01:36:39+00:00"
+   "employer_link_status": 200,
+   "link_checked_at": "2026-12-22T09:56:25+00:00"
   },
   {
-   "id": "greenhouse:figma:890",
+   "id": "greenhouse:figma:168",
    "title": "Manager, Software Engineering - AI Platform",
    "company": "Figma",
    "location": "San Francisco, CA \u2022 New York, NY \u2022 United States",
@@ -301988,8 +302117,8 @@
    "employer_link": "https://job-boards.greenhouse.io/figma",
    "employer_link_type": "employer_careers_board",
    "link_status": 200,
-   "employer_link_status": 403,
-   "link_checked_at": "2026-12-21T01:36:39+00:00"
+   "employer_link_status": 200,
+   "link_checked_at": "2026-12-22T09:56:25+00:00"
   },
   {
    "id": "greenhouse:fanaticsfbg:778",
@@ -306871,7 +307000,7 @@
    "link_checked_at": "2026-12-22T01:11:35+00:00"
   },
   {
-   "id": "greenhouse:cooksys:772",
+   "id": "greenhouse:cooksys:170",
    "title": "Cybersecurity - Standard - Security Engineer Level: Senior",
    "company": "Cook Systems",
    "location": "San Antonio, Texas",
@@ -306906,8 +307035,8 @@
    "employer_link": "https://job-boards.greenhouse.io/cooksys",
    "employer_link_type": "employer_careers_board",
    "link_status": 200,
-   "employer_link_status": 403,
-   "link_checked_at": "2026-12-21T10:08:04+00:00"
+   "employer_link_status": 200,
+   "link_checked_at": "2026-12-22T09:56:25+00:00"
   },
   {
    "id": "ashby:cloaked:832",
@@ -323218,7 +323347,7 @@
    "link_checked_at": "2026-12-22T02:58:48+00:00"
   },
   {
-   "id": "greenhouse:coreweave:812",
+   "id": "greenhouse:coreweave:171",
    "title": "Senior Account Solutions Architect",
    "company": "CoreWeave",
    "location": "Sunnyvale, CA",
@@ -323254,7 +323383,7 @@
    "employer_link_type": "employer_website",
    "link_status": 200,
    "employer_link_status": 200,
-   "link_checked_at": "2026-12-21T10:08:04+00:00"
+   "link_checked_at": "2026-12-22T09:56:25+00:00"
   },
   {
    "id": "teamtailor:wade:998",
@@ -327559,7 +327688,7 @@
    "link_checked_at": "2026-12-22T05:56:30+00:00"
   },
   {
-   "id": "greenhouse:coreweave:825",
+   "id": "greenhouse:coreweave:172",
    "title": "Senior Security Engineer, Vulnerability Management",
    "company": "CoreWeave",
    "location": "Livingston, NJ / New York, NY / Sunnyvale, CA / Bellevue, WA",
@@ -327595,10 +327724,10 @@
    "employer_link_type": "employer_website",
    "link_status": 200,
    "employer_link_status": 200,
-   "link_checked_at": "2026-12-21T10:08:04+00:00"
+   "link_checked_at": "2026-12-22T09:56:25+00:00"
   },
   {
-   "id": "greenhouse:coreweave:826",
+   "id": "greenhouse:coreweave:173",
    "title": "Senior Security Engineer, Networking",
    "company": "CoreWeave",
    "location": "Livingston, NJ / New York, NY / Sunnyvale, CA / Bellevue, WA",
@@ -327634,7 +327763,7 @@
    "employer_link_type": "employer_website",
    "link_status": 200,
    "employer_link_status": 200,
-   "link_checked_at": "2026-12-21T10:08:04+00:00"
+   "link_checked_at": "2026-12-22T09:56:25+00:00"
   },
   {
    "id": "greenhouse:schubergphilis:993",
@@ -329878,7 +330007,7 @@
    "link_checked_at": "2026-12-22T02:58:48+00:00"
   },
   {
-   "id": "greenhouse:metrostarsystems:837",
+   "id": "greenhouse:metrostarsystems:174",
    "title": "Sr. Cybersecurity Engineer I (6861)",
    "company": "MetroStar",
    "location": "Washington, DC",
@@ -329914,7 +330043,7 @@
    "employer_link_type": "employer_website",
    "link_status": 200,
    "employer_link_status": 200,
-   "link_checked_at": "2026-12-21T10:08:04+00:00"
+   "link_checked_at": "2026-12-22T09:56:25+00:00"
   },
   {
    "id": "lever:ispace-inc:885",
@@ -335002,7 +335131,7 @@
    "link_checked_at": "2026-12-22T03:57:24+00:00"
   },
   {
-   "id": "greenhouse:coreweave:856",
+   "id": "greenhouse:coreweave:175",
    "title": "Senior Software Engineer II, Observability",
    "company": "CoreWeave",
    "location": "Sunnyvale, CA",
@@ -335038,7 +335167,7 @@
    "employer_link_type": "employer_website",
    "link_status": 200,
    "employer_link_status": 200,
-   "link_checked_at": "2026-12-21T10:08:04+00:00"
+   "link_checked_at": "2026-12-22T09:56:25+00:00"
   },
   {
    "id": "ashby:vertanical:1014",
@@ -349787,7 +349916,7 @@
    "link_checked_at": "2026-12-22T02:09:59+00:00"
   },
   {
-   "id": "ashby:glia:828",
+   "id": "ashby:glia:176",
    "title": "Senior Software Engineer - Conversational AI",
    "company": "Glia",
    "location": "Estonia - Remote",
@@ -349823,10 +349952,10 @@
    "employer_link_type": "employer_careers_board",
    "link_status": 200,
    "employer_link_status": 200,
-   "link_checked_at": "2026-12-21T06:06:42+00:00"
+   "link_checked_at": "2026-12-22T09:56:25+00:00"
   },
   {
-   "id": "ashby:glia:829",
+   "id": "ashby:glia:177",
    "title": "Senior Software Engineer - Conversational AI",
    "company": "Glia",
    "location": "Poland",
@@ -349862,7 +349991,7 @@
    "employer_link_type": "employer_careers_board",
    "link_status": 200,
    "employer_link_status": 200,
-   "link_checked_at": "2026-12-21T06:06:42+00:00"
+   "link_checked_at": "2026-12-22T09:56:25+00:00"
   },
   {
    "id": "rippling:aalo-atomics:989",
@@ -353612,7 +353741,7 @@
    "link_checked_at": "2026-12-22T08:21:17+00:00"
   },
   {
-   "id": "smartrecruiters:Wise:868",
+   "id": "smartrecruiters:Wise:178",
    "title": "Senior Fullstack Developer - Scam Prevention",
    "company": "Wise",
    "location": "Budapest, , Hungary",
@@ -353648,7 +353777,7 @@
    "employer_link_type": "employer_careers_board",
    "link_status": 200,
    "employer_link_status": 200,
-   "link_checked_at": "2026-12-21T04:00:34+00:00"
+   "link_checked_at": "2026-12-22T09:56:25+00:00"
   },
   {
    "id": "bamboohr:sunayu:1047",
@@ -355868,7 +355997,7 @@
    "link_checked_at": "2026-12-22T07:16:12+00:00"
   },
   {
-   "id": "greenhouse:coreweave:922",
+   "id": "greenhouse:coreweave:179",
    "title": "Senior Security Engineer, Networking",
    "company": "CoreWeave",
    "location": "Bellevue, WA / Sunnyvale, CA / New York, NY / Livingston, NJ / San Francisco, CA",
@@ -355904,7 +356033,7 @@
    "employer_link_type": "employer_website",
    "link_status": 200,
    "employer_link_status": 200,
-   "link_checked_at": "2026-12-21T10:08:04+00:00"
+   "link_checked_at": "2026-12-22T09:56:25+00:00"
   },
   {
    "id": "greenhouse:agilityrobotics:1002",
@@ -359462,7 +359591,7 @@
    "link_checked_at": "2026-12-22T07:16:12+00:00"
   },
   {
-   "id": "greenhouse:coreweave:932",
+   "id": "greenhouse:coreweave:180",
    "title": "Senior Systems Engineer, Enterprise AI Platforms",
    "company": "CoreWeave",
    "location": "Sunnyvale, CA / Bellevue, WA",
@@ -359498,10 +359627,10 @@
    "employer_link_type": "employer_website",
    "link_status": 200,
    "employer_link_status": 200,
-   "link_checked_at": "2026-12-21T10:08:04+00:00"
+   "link_checked_at": "2026-12-22T09:56:25+00:00"
   },
   {
-   "id": "greenhouse:coreweave:933",
+   "id": "greenhouse:coreweave:181",
    "title": "Senior Manager, Managed Databases",
    "company": "CoreWeave",
    "location": "Sunnyvale, CA/Bellevue, WA",
@@ -359537,10 +359666,10 @@
    "employer_link_type": "employer_website",
    "link_status": 200,
    "employer_link_status": 200,
-   "link_checked_at": "2026-12-21T10:08:04+00:00"
+   "link_checked_at": "2026-12-22T09:56:25+00:00"
   },
   {
-   "id": "greenhouse:coreweave:934",
+   "id": "greenhouse:coreweave:182",
    "title": "Senior Hardware Engineer, Server Infrastructure",
    "company": "CoreWeave",
    "location": "New York, NY/ Bellevue, WA",
@@ -359576,7 +359705,7 @@
    "employer_link_type": "employer_website",
    "link_status": 200,
    "employer_link_status": 200,
-   "link_checked_at": "2026-12-21T10:08:04+00:00"
+   "link_checked_at": "2026-12-22T09:56:25+00:00"
   },
   {
    "id": "smartrecruiters:sigmasoftware2:1014",
@@ -363134,7 +363263,7 @@
    "link_checked_at": "2026-12-22T01:11:35+00:00"
   },
   {
-   "id": "teamtailor:bearingpointgmbh:1300",
+   "id": "teamtailor:bearingpointgmbh:183",
    "title": "Solution Architect \u2013 Steuerungs- & Energiesysteme (m/w/x)",
    "company": "BearingPoint Austria",
    "location": "Wien, AT",
@@ -363170,7 +363299,7 @@
    "employer_link_type": "employer_careers_board",
    "link_status": 200,
    "employer_link_status": 200,
-   "link_checked_at": "2026-12-21T02:59:00+00:00"
+   "link_checked_at": "2026-12-22T09:56:25+00:00"
   },
   {
    "id": "greenhouse:astspacemobile:962",
@@ -365138,7 +365267,7 @@
    "link_checked_at": "2026-12-22T01:11:35+00:00"
   },
   {
-   "id": "greenhouse:blackcanyonconsulting:896",
+   "id": "greenhouse:blackcanyonconsulting:186",
    "title": "Solutions Architect",
    "company": "Black Canyon Consulting",
    "location": "Bethesda, MD",
@@ -365173,11 +365302,11 @@
    "employer_link": "https://job-boards.greenhouse.io/blackcanyonconsulting",
    "employer_link_type": "employer_careers_board",
    "link_status": 200,
-   "employer_link_status": 403,
-   "link_checked_at": "2026-12-21T07:32:49+00:00"
+   "employer_link_status": 200,
+   "link_checked_at": "2026-12-22T09:56:25+00:00"
   },
   {
-   "id": "greenhouse:blackcanyonconsulting:897",
+   "id": "greenhouse:blackcanyonconsulting:187",
    "title": "Lead Data Engineer",
    "company": "Black Canyon Consulting",
    "location": "Bethesda, MD",
@@ -365212,11 +365341,11 @@
    "employer_link": "https://job-boards.greenhouse.io/blackcanyonconsulting",
    "employer_link_type": "employer_careers_board",
    "link_status": 200,
-   "employer_link_status": 403,
-   "link_checked_at": "2026-12-21T07:32:49+00:00"
+   "employer_link_status": 200,
+   "link_checked_at": "2026-12-22T09:56:25+00:00"
   },
   {
-   "id": "greenhouse:blackcanyonconsulting:898",
+   "id": "greenhouse:blackcanyonconsulting:188",
    "title": "Data Architect",
    "company": "Black Canyon Consulting",
    "location": "Bethesda, MD",
@@ -365251,8 +365380,8 @@
    "employer_link": "https://job-boards.greenhouse.io/blackcanyonconsulting",
    "employer_link_type": "employer_careers_board",
    "link_status": 200,
-   "employer_link_status": 403,
-   "link_checked_at": "2026-12-21T07:32:49+00:00"
+   "employer_link_status": 200,
+   "link_checked_at": "2026-12-22T09:56:25+00:00"
   },
   {
    "id": "lever:anybotics:965",
@@ -366671,7 +366800,7 @@
    "link_checked_at": "2026-12-22T07:16:12+00:00"
   },
   {
-   "id": "greenhouse:coreweave:947",
+   "id": "greenhouse:coreweave:184",
    "title": "Senior Software Engineer, PKI",
    "company": "CoreWeave",
    "location": "New York, NY / Sunnyvale, CA / Bellevue, WA",
@@ -366707,10 +366836,10 @@
    "employer_link_type": "employer_website",
    "link_status": 200,
    "employer_link_status": 200,
-   "link_checked_at": "2026-12-21T10:08:04+00:00"
+   "link_checked_at": "2026-12-22T09:56:25+00:00"
   },
   {
-   "id": "greenhouse:coreweave:948",
+   "id": "greenhouse:coreweave:185",
    "title": "Senior Security Engineer, Detection Engineer",
    "company": "CoreWeave",
    "location": "New York, NY / Sunnyvale, CA",
@@ -366746,7 +366875,7 @@
    "employer_link_type": "employer_website",
    "link_status": 200,
    "employer_link_status": 200,
-   "link_checked_at": "2026-12-21T10:08:04+00:00"
+   "link_checked_at": "2026-12-22T09:56:25+00:00"
   },
   {
    "id": "greenhouse:sumup:1036",
@@ -367589,7 +367718,7 @@
    "link_checked_at": "2026-12-22T02:58:48+00:00"
   },
   {
-   "id": "greenhouse:vast:902",
+   "id": "greenhouse:vast:189",
    "title": "Technical Project Manager, Software",
    "company": "Vast",
    "location": "Long Beach, California, United States",
@@ -367630,11 +367759,11 @@
    "employer_link": "https://job-boards.greenhouse.io/vast",
    "employer_link_type": "employer_careers_board",
    "link_status": 200,
-   "employer_link_status": 403,
-   "link_checked_at": "2026-12-21T04:00:34+00:00"
+   "employer_link_status": 200,
+   "link_checked_at": "2026-12-22T09:56:25+00:00"
   },
   {
-   "id": "greenhouse:vast:903",
+   "id": "greenhouse:vast:190",
    "title": "Senior/Staff Avionics Systems Engineer",
    "company": "Vast",
    "location": "Long Beach, California, United States",
@@ -367675,8 +367804,8 @@
    "employer_link": "https://job-boards.greenhouse.io/vast",
    "employer_link_type": "employer_careers_board",
    "link_status": 200,
-   "employer_link_status": 403,
-   "link_checked_at": "2026-12-21T04:00:34+00:00"
+   "employer_link_status": 200,
+   "link_checked_at": "2026-12-22T09:56:25+00:00"
   },
   {
    "id": "ashby:replit:1004",
@@ -369932,7 +370061,7 @@
    "link_checked_at": "2026-12-22T02:09:59+00:00"
   },
   {
-   "id": "greenhouse:generatebiomedicines:1080",
+   "id": "greenhouse:generatebiomedicines:191",
    "title": "Director/ Senior Director, Research Engineering",
    "company": "Generate Biomedicines",
    "location": "Somerville, MA",
@@ -369974,7 +370103,7 @@
    "employer_link_type": "employer_website",
    "link_status": 200,
    "employer_link_status": 200,
-   "link_checked_at": "2026-12-21T01:36:39+00:00"
+   "link_checked_at": "2026-12-22T09:56:25+00:00"
   },
   {
    "id": "rippling:eridu-ai:975",
@@ -370880,7 +371009,7 @@
    "link_checked_at": "2026-12-22T05:56:30+00:00"
   },
   {
-   "id": "rippling:complycareers:889",
+   "id": "rippling:complycareers:192",
    "title": "Sr. Engineering Manager",
    "company": "Comply",
    "location": "Austin, TX",
@@ -370922,7 +371051,7 @@
    "employer_link_type": "employer_careers_board",
    "link_status": 200,
    "employer_link_status": 200,
-   "link_checked_at": "2026-12-21T06:06:42+00:00"
+   "link_checked_at": "2026-12-22T09:56:25+00:00"
   },
   {
    "id": "ashby:cobot:1085",
@@ -374657,7 +374786,7 @@
    "link_checked_at": "2026-12-22T02:09:59+00:00"
   },
   {
-   "id": "greenhouse:vast:927",
+   "id": "greenhouse:vast:193",
    "title": "Solar Array Test Engineer",
    "company": "Vast",
    "location": "Long Beach, California, United States",
@@ -374698,11 +374827,11 @@
    "employer_link": "https://job-boards.greenhouse.io/vast",
    "employer_link_type": "employer_careers_board",
    "link_status": 200,
-   "employer_link_status": 403,
-   "link_checked_at": "2026-12-21T04:00:34+00:00"
+   "employer_link_status": 200,
+   "link_checked_at": "2026-12-22T09:56:25+00:00"
   },
   {
-   "id": "greenhouse:vast:928",
+   "id": "greenhouse:vast:194",
    "title": "Senior Power Systems Engineer",
    "company": "Vast",
    "location": "Long Beach, California, United States",
@@ -374743,11 +374872,11 @@
    "employer_link": "https://job-boards.greenhouse.io/vast",
    "employer_link_type": "employer_careers_board",
    "link_status": 200,
-   "employer_link_status": 403,
-   "link_checked_at": "2026-12-21T04:00:34+00:00"
+   "employer_link_status": 200,
+   "link_checked_at": "2026-12-22T09:56:25+00:00"
   },
   {
-   "id": "greenhouse:vast:929",
+   "id": "greenhouse:vast:195",
    "title": "Assembly Integration & Test Engineer, Satellites",
    "company": "Vast",
    "location": "Long Beach, California, United States",
@@ -374788,8 +374917,8 @@
    "employer_link": "https://job-boards.greenhouse.io/vast",
    "employer_link_type": "employer_careers_board",
    "link_status": 200,
-   "employer_link_status": 403,
-   "link_checked_at": "2026-12-21T04:00:34+00:00"
+   "employer_link_status": 200,
+   "link_checked_at": "2026-12-22T09:56:25+00:00"
   },
   {
    "id": "ashby:render:1270",
@@ -381578,7 +381707,7 @@
    "link_checked_at": "2026-12-22T03:57:24+00:00"
   },
   {
-   "id": "smartrecruiters:Wise:948",
+   "id": "smartrecruiters:Wise:196",
    "title": "Regulatory Compliance Testing Manager, North America",
    "company": "Wise",
    "location": "Austin, , United States",
@@ -381614,7 +381743,7 @@
    "employer_link_type": "employer_careers_board",
    "link_status": 200,
    "employer_link_status": 200,
-   "link_checked_at": "2026-12-21T04:00:34+00:00"
+   "link_checked_at": "2026-12-22T09:56:25+00:00"
   },
   {
    "id": "greenhouse:waymo:1012",
@@ -384131,7 +384260,7 @@
    "link_checked_at": "2026-12-22T08:21:17+00:00"
   },
   {
-   "id": "greenhouse:coreweave:989",
+   "id": "greenhouse:coreweave:197",
    "title": "Principal Software Engineer - Models",
    "company": "CoreWeave",
    "location": "San Francisco, CA, Bellevue, WA, Sunnyvale, CA, New York, Livingston, NJ",
@@ -384167,7 +384296,7 @@
    "employer_link_type": "employer_website",
    "link_status": 200,
    "employer_link_status": 200,
-   "link_checked_at": "2026-12-21T10:08:04+00:00"
+   "link_checked_at": "2026-12-22T09:56:25+00:00"
   },
   {
    "id": "breezy:competitive-range-solutions-llc:1019",
@@ -384702,7 +384831,7 @@
    "link_checked_at": "2026-12-22T04:58:12+00:00"
   },
   {
-   "id": "greenhouse:vast:958",
+   "id": "greenhouse:vast:198",
    "title": "Staff HPC Infrastructure Engineer",
    "company": "Vast",
    "location": "Long Beach, California, United States",
@@ -384743,8 +384872,8 @@
    "employer_link": "https://job-boards.greenhouse.io/vast",
    "employer_link_type": "employer_careers_board",
    "link_status": 200,
-   "employer_link_status": 403,
-   "link_checked_at": "2026-12-21T04:00:34+00:00"
+   "employer_link_status": 200,
+   "link_checked_at": "2026-12-22T09:56:25+00:00"
   },
   {
    "id": "smartrecruiters:SquareTrade1:1299",
@@ -388722,7 +388851,7 @@
    "link_checked_at": "2026-12-22T08:21:17+00:00"
   },
   {
-   "id": "ashby:coder:1006",
+   "id": "ashby:coder:200",
    "title": "Software Engineer (Enterprise Experience, Backend)",
    "company": "Coder",
    "location": "Europe",
@@ -388764,7 +388893,7 @@
    "employer_link_type": "employer_careers_board",
    "link_status": 200,
    "employer_link_status": 200,
-   "link_checked_at": "2026-12-21T10:08:04+00:00"
+   "link_checked_at": "2026-12-22T09:56:25+00:00"
   },
   {
    "id": "ashby:wispr-flow:1204",
@@ -389394,7 +389523,7 @@
    "link_checked_at": "2026-12-22T08:21:17+00:00"
   },
   {
-   "id": "recruitee:aikidosecurity:951",
+   "id": "recruitee:aikidosecurity:201",
    "title": "Senior Cloud Engineer (GovCloud / FedRAMP)",
    "company": "Aikido Security",
    "location": "Boston, Massachusetts, United States",
@@ -389430,7 +389559,7 @@
    "employer_link_type": "employer_careers_board",
    "link_status": 200,
    "employer_link_status": 200,
-   "link_checked_at": "2026-12-21T06:06:42+00:00"
+   "link_checked_at": "2026-12-22T09:56:25+00:00"
   },
   {
    "id": "greenhouse:sapienceaicorporation:983",
@@ -389595,7 +389724,7 @@
    "link_checked_at": "2026-12-22T02:09:59+00:00"
   },
   {
-   "id": "greenhouse:globalizationpartners:1584",
+   "id": "greenhouse:globalizationpartners:199",
    "title": "Senior Application Security Engineer",
    "company": "G-P",
    "location": "Ireland (Remote-First)",
@@ -389630,8 +389759,8 @@
    "employer_link": "https://job-boards.greenhouse.io/globalizationpartners",
    "employer_link_type": "employer_careers_board",
    "link_status": 200,
-   "employer_link_status": 403,
-   "link_checked_at": "2026-12-21T09:09:55+00:00"
+   "employer_link_status": 200,
+   "link_checked_at": "2026-12-22T09:56:25+00:00"
   },
   {
    "id": "greenhouse:fanaticsfbg:1027",
@@ -397522,7 +397651,7 @@
    "link_checked_at": "2026-12-22T08:21:17+00:00"
   },
   {
-   "id": "greenhouse:vast:983",
+   "id": "greenhouse:vast:202",
    "title": "Senior Linux Systems Administrator",
    "company": "Vast",
    "location": "Long Beach, California, United States",
@@ -397563,8 +397692,8 @@
    "employer_link": "https://job-boards.greenhouse.io/vast",
    "employer_link_type": "employer_careers_board",
    "link_status": 200,
-   "employer_link_status": 403,
-   "link_checked_at": "2026-12-21T04:00:34+00:00"
+   "employer_link_status": 200,
+   "link_checked_at": "2026-12-22T09:56:25+00:00"
   },
   {
    "id": "greenhouse:sonyinteractiveentertainmentglobal:1001",
@@ -399361,7 +399490,7 @@
    "link_checked_at": "2026-12-22T08:21:17+00:00"
   },
   {
-   "id": "greenhouse:coreweave:1029",
+   "id": "greenhouse:coreweave:203",
    "title": "Senior Software Engineer I",
    "company": "CoreWeave",
    "location": "Bellevue, WA / Sunnyvale, CA / San Francisco, CA / Livingston, NJ / Manhattan, NY / Philadelphia, PA / Dallas, TX",
@@ -399397,7 +399526,7 @@
    "employer_link_type": "employer_website",
    "link_status": 200,
    "employer_link_status": 200,
-   "link_checked_at": "2026-12-21T10:08:04+00:00"
+   "link_checked_at": "2026-12-22T09:56:25+00:00"
   },
   {
    "id": "rippling:ai2io:1246",
@@ -399892,7 +400021,7 @@
    "link_checked_at": "2026-12-22T04:58:12+00:00"
   },
   {
-   "id": "greenhouse:vast:987",
+   "id": "greenhouse:vast:204",
    "title": "Avionics System Test Engineer",
    "company": "Vast",
    "location": "Long Beach, California, United States",
@@ -399933,8 +400062,8 @@
    "employer_link": "https://job-boards.greenhouse.io/vast",
    "employer_link_type": "employer_careers_board",
    "link_status": 200,
-   "employer_link_status": 403,
-   "link_checked_at": "2026-12-21T04:00:34+00:00"
+   "employer_link_status": 200,
+   "link_checked_at": "2026-12-22T09:56:25+00:00"
   },
   {
    "id": "ashby:seqera.io:1129",
@@ -401344,7 +401473,7 @@
    "link_checked_at": "2026-12-22T08:21:17+00:00"
   },
   {
-   "id": "greenhouse:blackcanyonconsulting:1002",
+   "id": "greenhouse:blackcanyonconsulting:205",
    "title": "Senior Data Analyst",
    "company": "Black Canyon Consulting",
    "location": "Bethesda, Maryland",
@@ -401379,8 +401508,8 @@
    "employer_link": "https://job-boards.greenhouse.io/blackcanyonconsulting",
    "employer_link_type": "employer_careers_board",
    "link_status": 200,
-   "employer_link_status": 403,
-   "link_checked_at": "2026-12-21T07:32:49+00:00"
+   "employer_link_status": 200,
+   "link_checked_at": "2026-12-22T09:56:25+00:00"
   },
   {
    "id": "greenhouse:spacex:1047",
@@ -406059,7 +406188,7 @@
    "link_checked_at": "2026-12-22T03:57:24+00:00"
   },
   {
-   "id": "smartrecruiters:Wise:1009",
+   "id": "smartrecruiters:Wise:206",
    "title": "Senior Backend Engineer",
    "company": "Wise",
    "location": "Budapest, , Hungary",
@@ -406095,7 +406224,7 @@
    "employer_link_type": "employer_careers_board",
    "link_status": 200,
    "employer_link_status": 200,
-   "link_checked_at": "2026-12-21T04:00:34+00:00"
+   "link_checked_at": "2026-12-22T09:56:25+00:00"
   },
   {
    "id": "greenhouse:waymo:1080",
@@ -411682,7 +411811,7 @@
    "link_checked_at": "2026-12-22T01:11:35+00:00"
   },
   {
-   "id": "greenhouse:scandit:1056",
+   "id": "greenhouse:scandit:207",
    "title": "Senior Backend Engineer (Python) - Computer Vision Platform",
    "company": "Scandit",
    "location": "Tampere",
@@ -411718,7 +411847,7 @@
    "employer_link_type": "employer_website",
    "link_status": 200,
    "employer_link_status": 200,
-   "link_checked_at": "2026-12-21T10:08:04+00:00"
+   "link_checked_at": "2026-12-22T09:56:25+00:00"
   },
   {
    "id": "ashby:foundry-robotics:1397",
@@ -413284,7 +413413,7 @@
    "link_checked_at": "2026-12-22T03:57:24+00:00"
   },
   {
-   "id": "smartrecruiters:Wise:1030",
+   "id": "smartrecruiters:Wise:208",
    "title": "Senior Full Stack Developer",
    "company": "Wise",
    "location": "Tallinn, , Estonia",
@@ -413320,7 +413449,7 @@
    "employer_link_type": "employer_careers_board",
    "link_status": 200,
    "employer_link_status": 200,
-   "link_checked_at": "2026-12-21T04:00:34+00:00"
+   "link_checked_at": "2026-12-22T09:56:25+00:00"
   },
   {
    "id": "greenhouse:verkada:1295",
@@ -415816,7 +415945,7 @@
    "link_checked_at": "2026-12-22T04:58:12+00:00"
   },
   {
-   "id": "greenhouse:vast:1039",
+   "id": "greenhouse:vast:209",
    "title": "Senior RF Test Engineer",
    "company": "Vast",
    "location": "Long Beach, California, United States",
@@ -415857,11 +415986,11 @@
    "employer_link": "https://job-boards.greenhouse.io/vast",
    "employer_link_type": "employer_careers_board",
    "link_status": 200,
-   "employer_link_status": 403,
-   "link_checked_at": "2026-12-21T04:00:34+00:00"
+   "employer_link_status": 200,
+   "link_checked_at": "2026-12-22T09:56:25+00:00"
   },
   {
-   "id": "greenhouse:vast:1040",
+   "id": "greenhouse:vast:210",
    "title": "Avionics Test Engineer",
    "company": "Vast",
    "location": "Long Beach, California, United States",
@@ -415902,8 +416031,8 @@
    "employer_link": "https://job-boards.greenhouse.io/vast",
    "employer_link_type": "employer_careers_board",
    "link_status": 200,
-   "employer_link_status": 403,
-   "link_checked_at": "2026-12-21T04:00:34+00:00"
+   "employer_link_status": 200,
+   "link_checked_at": "2026-12-22T09:56:25+00:00"
   },
   {
    "id": "breezy:next-generation-inc:1100",
@@ -416125,7 +416254,7 @@
    "link_checked_at": "2026-12-22T08:21:17+00:00"
   },
   {
-   "id": "ashby:opusclip:1042",
+   "id": "ashby:opusclip:211",
    "title": "Lead AI Researcher",
    "company": "Opus Clip",
    "location": "Mountain View",
@@ -416167,7 +416296,7 @@
    "employer_link_type": "employer_careers_board",
    "link_status": 200,
    "employer_link_status": 200,
-   "link_checked_at": "2026-12-21T04:00:34+00:00"
+   "link_checked_at": "2026-12-22T09:56:25+00:00"
   },
   {
    "id": "ashby:illumio:1189",
@@ -417922,7 +418051,7 @@
    "link_checked_at": "2026-12-22T08:21:17+00:00"
   },
   {
-   "id": "greenhouse:coreweave:1078",
+   "id": "greenhouse:coreweave:212",
    "title": "Sr. Software Engineer, Sandboxes & Virtualization",
    "company": "CoreWeave",
    "location": "Livingston, NJ / Sunnyvale, CA / Bellevue, WA",
@@ -417958,7 +418087,7 @@
    "employer_link_type": "employer_website",
    "link_status": 200,
    "employer_link_status": 200,
-   "link_checked_at": "2026-12-21T10:08:04+00:00"
+   "link_checked_at": "2026-12-22T09:56:25+00:00"
   },
   {
    "id": "ashby:buildops:1317",
@@ -418958,7 +419087,7 @@
    "link_checked_at": "2026-12-22T08:21:17+00:00"
   },
   {
-   "id": "greenhouse:vast:1048",
+   "id": "greenhouse:vast:213",
    "title": "Software Engineer II, Enterprise Applications",
    "company": "Vast",
    "location": "Long Beach, California, United States",
@@ -418999,8 +419128,8 @@
    "employer_link": "https://job-boards.greenhouse.io/vast",
    "employer_link_type": "employer_careers_board",
    "link_status": 200,
-   "employer_link_status": 403,
-   "link_checked_at": "2026-12-21T04:00:34+00:00"
+   "employer_link_status": 200,
+   "link_checked_at": "2026-12-22T09:56:25+00:00"
   },
   {
    "id": "greenhouse:trueanomalyinc:1061",
@@ -424907,7 +425036,7 @@
    "link_checked_at": "2026-12-22T08:21:17+00:00"
   },
   {
-   "id": "greenhouse:vast:1069",
+   "id": "greenhouse:vast:214",
    "title": "Senior System Architect, Lunar",
    "company": "Vast",
    "location": "Long Beach, California, United States",
@@ -424948,8 +425077,8 @@
    "employer_link": "https://job-boards.greenhouse.io/vast",
    "employer_link_type": "employer_careers_board",
    "link_status": 200,
-   "employer_link_status": 403,
-   "link_checked_at": "2026-12-21T04:00:34+00:00"
+   "employer_link_status": 200,
+   "link_checked_at": "2026-12-22T09:56:25+00:00"
   },
   {
    "id": "greenhouse:trueanomalyinc:1068",
@@ -425450,7 +425579,7 @@
    "link_checked_at": "2026-12-22T07:16:12+00:00"
   },
   {
-   "id": "greenhouse:metrostarsystems:1088",
+   "id": "greenhouse:metrostarsystems:215",
    "title": "Solutions Architect (6812)",
    "company": "MetroStar",
    "location": "Indianapolis, IN",
@@ -425486,7 +425615,7 @@
    "employer_link_type": "employer_website",
    "link_status": 200,
    "employer_link_status": 200,
-   "link_checked_at": "2026-12-21T10:08:04+00:00"
+   "link_checked_at": "2026-12-22T09:56:25+00:00"
   },
   {
    "id": "greenhouse:mavenclinic:1357",
@@ -426335,7 +426464,7 @@
    "link_checked_at": "2026-12-22T02:58:48+00:00"
   },
   {
-   "id": "greenhouse:coreweave:1091",
+   "id": "greenhouse:coreweave:216",
    "title": "Sr. Software Engineer II, Sandboxes & Virtualization",
    "company": "CoreWeave",
    "location": "Livingston, NJ / New York, NY / Sunnyvale, CA / Bellevue, WA",
@@ -426371,10 +426500,10 @@
    "employer_link_type": "employer_website",
    "link_status": 200,
    "employer_link_status": 200,
-   "link_checked_at": "2026-12-21T10:08:04+00:00"
+   "link_checked_at": "2026-12-22T09:56:25+00:00"
   },
   {
-   "id": "greenhouse:coreweave:1092",
+   "id": "greenhouse:coreweave:217",
    "title": "Software Developer Manager, AI Engineering",
    "company": "CoreWeave",
    "location": "New York, NY",
@@ -426410,10 +426539,10 @@
    "employer_link_type": "employer_website",
    "link_status": 200,
    "employer_link_status": 200,
-   "link_checked_at": "2026-12-21T10:08:04+00:00"
+   "link_checked_at": "2026-12-22T09:56:25+00:00"
   },
   {
-   "id": "greenhouse:coreweave:1093",
+   "id": "greenhouse:coreweave:218",
    "title": "Senior Software Engineer, Network Datapath Monitoring/Observability",
    "company": "CoreWeave",
    "location": "Sunnyvale, CA / New York City, NY / Livingston, NJ",
@@ -426449,7 +426578,7 @@
    "employer_link_type": "employer_website",
    "link_status": 200,
    "employer_link_status": 200,
-   "link_checked_at": "2026-12-21T10:08:04+00:00"
+   "link_checked_at": "2026-12-22T09:56:25+00:00"
   },
   {
    "id": "ashby:anyscale:1216",
@@ -429504,7 +429633,7 @@
    "link_checked_at": "2026-12-22T01:11:35+00:00"
   },
   {
-   "id": "rippling:complycareers:1062",
+   "id": "rippling:complycareers:220",
    "title": "Data Platform Architect",
    "company": "Comply",
    "location": "New York, NY; Arlington, VA",
@@ -429546,7 +429675,7 @@
    "employer_link_type": "employer_careers_board",
    "link_status": 200,
    "employer_link_status": 200,
-   "link_checked_at": "2026-12-21T06:06:42+00:00"
+   "link_checked_at": "2026-12-22T09:56:25+00:00"
   },
   {
    "id": "smartrecruiters:Bosch-HomeComfort:1387",
@@ -430344,7 +430473,7 @@
    "link_checked_at": "2026-12-22T02:58:48+00:00"
   },
   {
-   "id": "greenhouse:metrostarsystems:1104",
+   "id": "greenhouse:metrostarsystems:219",
    "title": "Sr. AI Engineer I (6811)",
    "company": "MetroStar",
    "location": "Indianapolis, IN",
@@ -430380,7 +430509,7 @@
    "employer_link_type": "employer_website",
    "link_status": 200,
    "employer_link_status": 200,
-   "link_checked_at": "2026-12-21T10:08:04+00:00"
+   "link_checked_at": "2026-12-22T09:56:25+00:00"
   },
   {
    "id": "ashby:first-resonance:1112",
@@ -433104,7 +433233,7 @@
    "link_checked_at": "2026-12-22T03:57:24+00:00"
   },
   {
-   "id": "recruitee:hyand:1540",
+   "id": "recruitee:hyand:221",
    "title": "Senior Test Engineer (m/w/d) f\u00fcr Brandenburg, Braunschweig, Berlin",
    "company": "HyPlus Technology GmbH",
    "location": "Berlin, Berlin, Germany",
@@ -433140,7 +433269,7 @@
    "employer_link_type": "employer_website",
    "link_status": 200,
    "employer_link_status": 200,
-   "link_checked_at": "2026-12-21T02:59:00+00:00"
+   "link_checked_at": "2026-12-22T09:56:25+00:00"
   },
   {
    "id": "workable:fuseenergy:970",
@@ -438535,7 +438664,7 @@
    "link_checked_at": "2026-12-22T05:56:30+00:00"
   },
   {
-   "id": "greenhouse:coreweave:1114",
+   "id": "greenhouse:coreweave:222",
    "title": "Engineering Manager, Fleet Engineering",
    "company": "CoreWeave",
    "location": "Livingston, NJ / New York, NY / Sunnyvale, CA / Bellevue, WA",
@@ -438571,7 +438700,7 @@
    "employer_link_type": "employer_website",
    "link_status": 200,
    "employer_link_status": 200,
-   "link_checked_at": "2026-12-21T10:08:04+00:00"
+   "link_checked_at": "2026-12-22T09:56:25+00:00"
   },
   {
    "id": "ashby:archy:1485",
@@ -438939,7 +439068,7 @@
    "link_checked_at": "2026-12-22T08:21:17+00:00"
   },
   {
-   "id": "greenhouse:vast:1112",
+   "id": "greenhouse:vast:223",
    "title": "Senior Test Engineer, Thermal Control Systems",
    "company": "Vast",
    "location": "Long Beach, California, United States",
@@ -438980,8 +439109,8 @@
    "employer_link": "https://job-boards.greenhouse.io/vast",
    "employer_link_type": "employer_careers_board",
    "link_status": 200,
-   "employer_link_status": 403,
-   "link_checked_at": "2026-12-21T04:00:34+00:00"
+   "employer_link_status": 200,
+   "link_checked_at": "2026-12-22T09:56:25+00:00"
   },
   {
    "id": "greenhouse:roivantsciences:1179",
@@ -447667,7 +447796,7 @@
    "link_checked_at": "2026-12-22T02:09:59+00:00"
   },
   {
-   "id": "greenhouse:vast:1136",
+   "id": "greenhouse:vast:224",
    "title": "Test Engineer",
    "company": "Vast",
    "location": "Mojave, California, United States",
@@ -447708,8 +447837,8 @@
    "employer_link": "https://job-boards.greenhouse.io/vast",
    "employer_link_type": "employer_careers_board",
    "link_status": 200,
-   "employer_link_status": 403,
-   "link_checked_at": "2026-12-21T04:00:34+00:00"
+   "employer_link_status": 200,
+   "link_checked_at": "2026-12-22T09:56:25+00:00"
   },
   {
    "id": "greenhouse:sonyinteractiveentertainmentglobal:1126",
@@ -449128,7 +449257,7 @@
    "link_checked_at": "2026-12-22T04:58:12+00:00"
   },
   {
-   "id": "greenhouse:coreweave:1126",
+   "id": "greenhouse:coreweave:225",
    "title": "Senior Software Engineer - AI Infrastructure Performance Insights & Observability",
    "company": "CoreWeave",
    "location": "Sunnyvale, CA / Bellevue, WA",
@@ -449164,7 +449293,7 @@
    "employer_link_type": "employer_website",
    "link_status": 200,
    "employer_link_status": 200,
-   "link_checked_at": "2026-12-21T10:08:04+00:00"
+   "link_checked_at": "2026-12-22T09:56:25+00:00"
   },
   {
    "id": "greenhouse:sumup:1267",
@@ -453583,7 +453712,7 @@
    "link_checked_at": "2026-12-22T02:58:48+00:00"
   },
   {
-   "id": "greenhouse:selffinancial:1875",
+   "id": "greenhouse:selffinancial:226",
    "title": "Senior Software Engineer - Business Systems",
    "company": "Self Financial",
    "location": "Austin, TX",
@@ -453608,9 +453737,9 @@
    "salary_max_eur_annual": null,
    "linkedin_status": "not checked",
    "visa_sponsorship": "not stated",
-   "visa_evidence": null,
-   "visa_evidence_type": "none",
-   "visa_evidence_source": null,
+   "visa_evidence": "ion We can only consider candidates who are U.S. citizens or permanent residents (green card holders). We are unable to offer visa sponsorship of any kind, now or in the future. All new hires must successfully pass a background check. AI Integrity",
+   "visa_evidence_type": "explicit_no_sponsorship",
+   "visa_evidence_source": "greenhouse posting description (ATS API)",
    "job_url": "https://job-boards.greenhouse.io/selffinancial/jobs/6138318004",
    "apply_url": "https://job-boards.greenhouse.io/selffinancial/jobs/6138318004",
    "employer_website_url": null,
@@ -453618,8 +453747,8 @@
    "employer_link": "https://job-boards.greenhouse.io/selffinancial",
    "employer_link_type": "employer_careers_board",
    "link_status": 200,
-   "employer_link_status": 403,
-   "link_checked_at": "2026-12-21T09:09:55+00:00"
+   "employer_link_status": 200,
+   "link_checked_at": "2026-12-22T09:56:25+00:00"
   },
   {
    "id": "ashby:baseten:1210",
@@ -454450,7 +454579,7 @@
    "link_checked_at": "2026-12-22T05:56:30+00:00"
   },
   {
-   "id": "greenhouse:coreweave:1144",
+   "id": "greenhouse:coreweave:227",
    "title": "Senior Network Security Engineer, Operational Technology",
    "company": "CoreWeave",
    "location": "Livingston, NJ / New York, NY / Sunnyvale, CA / Bellevue, WA / San Francisco, CA",
@@ -454486,7 +454615,7 @@
    "employer_link_type": "employer_website",
    "link_status": 200,
    "employer_link_status": 200,
-   "link_checked_at": "2026-12-21T10:08:04+00:00"
+   "link_checked_at": "2026-12-22T09:56:25+00:00"
   },
   {
    "id": "bamboohr:3dgsinc:1289",
@@ -463750,7 +463879,7 @@
    "link_checked_at": "2026-12-22T02:58:48+00:00"
   },
   {
-   "id": "greenhouse:coreweave:1158",
+   "id": "greenhouse:coreweave:228",
    "title": "Engineering Manager, Weave - W&B",
    "company": "CoreWeave",
    "location": "San Francisco, CA",
@@ -463786,7 +463915,7 @@
    "employer_link_type": "employer_website",
    "link_status": 200,
    "employer_link_status": 200,
-   "link_checked_at": "2026-12-21T10:08:04+00:00"
+   "link_checked_at": "2026-12-22T09:56:25+00:00"
   },
   {
    "id": "greenhouse:asteralabs:1252",
@@ -465442,7 +465571,7 @@
    "link_checked_at": "2026-12-22T04:58:12+00:00"
   },
   {
-   "id": "greenhouse:coreweave:1160",
+   "id": "greenhouse:coreweave:229",
    "title": "Account Solutions Architect - Greenfield",
    "company": "CoreWeave",
    "location": "San Francisco, CA / Boston, MA",
@@ -465478,10 +465607,10 @@
    "employer_link_type": "employer_website",
    "link_status": 200,
    "employer_link_status": 200,
-   "link_checked_at": "2026-12-21T10:08:04+00:00"
+   "link_checked_at": "2026-12-22T09:56:25+00:00"
   },
   {
-   "id": "greenhouse:coreweave:1161",
+   "id": "greenhouse:coreweave:230",
    "title": "Account Solutions Architect - Engaged",
    "company": "CoreWeave",
    "location": "Seattle, WA",
@@ -465517,7 +465646,7 @@
    "employer_link_type": "employer_website",
    "link_status": 200,
    "employer_link_status": 200,
-   "link_checked_at": "2026-12-21T10:08:04+00:00"
+   "link_checked_at": "2026-12-22T09:56:25+00:00"
   },
   {
    "id": "greenhouse:toast:1245",
@@ -465997,7 +466126,7 @@
    "link_checked_at": "2026-12-22T04:58:12+00:00"
   },
   {
-   "id": "greenhouse:vast:1194",
+   "id": "greenhouse:vast:231",
    "title": "Systems Engineer",
    "company": "Vast",
    "location": "Long Beach, California, United States",
@@ -466038,8 +466167,8 @@
    "employer_link": "https://job-boards.greenhouse.io/vast",
    "employer_link_type": "employer_careers_board",
    "link_status": 200,
-   "employer_link_status": 403,
-   "link_checked_at": "2026-12-21T04:00:34+00:00"
+   "employer_link_status": 200,
+   "link_checked_at": "2026-12-22T09:56:25+00:00"
   },
   {
    "id": "lever:lyrahealth:1203",
@@ -468517,7 +468646,7 @@
    "link_checked_at": "2026-12-22T03:57:24+00:00"
   },
   {
-   "id": "greenhouse:coreweave:1167",
+   "id": "greenhouse:coreweave:232",
    "title": "Senior Systems Engineer",
    "company": "CoreWeave",
    "location": "Livingston, NJ / New York, NY / Sunnyvale, CA / Bellevue, WA",
@@ -468553,7 +468682,7 @@
    "employer_link_type": "employer_website",
    "link_status": 200,
    "employer_link_status": 200,
-   "link_checked_at": "2026-12-21T10:08:04+00:00"
+   "link_checked_at": "2026-12-22T09:56:25+00:00"
   },
   {
    "id": "greenhouse:veeamsoftware:1624",
@@ -474901,7 +475030,7 @@
    "link_checked_at": "2026-12-22T07:16:12+00:00"
   },
   {
-   "id": "greenhouse:metrostarsystems:1188",
+   "id": "greenhouse:metrostarsystems:233",
    "title": "Sr. Systems Engineer III (6706)",
    "company": "MetroStar",
    "location": "Reston, VA",
@@ -474937,10 +475066,10 @@
    "employer_link_type": "employer_website",
    "link_status": 200,
    "employer_link_status": 200,
-   "link_checked_at": "2026-12-21T10:08:04+00:00"
+   "link_checked_at": "2026-12-22T09:56:25+00:00"
   },
   {
-   "id": "greenhouse:metrostarsystems:1189",
+   "id": "greenhouse:metrostarsystems:234",
    "title": "Sr. Cybersecurity Engineer III (6708)",
    "company": "MetroStar",
    "location": "Herndon, VA; Tysons Corner, VA; Washington, DC",
@@ -474976,7 +475105,7 @@
    "employer_link_type": "employer_website",
    "link_status": 200,
    "employer_link_status": 200,
-   "link_checked_at": "2026-12-21T10:08:04+00:00"
+   "link_checked_at": "2026-12-22T09:56:25+00:00"
   },
   {
    "id": "greenhouse:k2spacecorporation:1195",
@@ -475540,7 +475669,7 @@
    "link_checked_at": "2026-12-22T02:58:48+00:00"
   },
   {
-   "id": "greenhouse:coreweave:1190",
+   "id": "greenhouse:coreweave:235",
    "title": "Senior Software Engineer- Billing Product",
    "company": "CoreWeave",
    "location": "New York, NY / Bellevue, WA",
@@ -475576,7 +475705,7 @@
    "employer_link_type": "employer_website",
    "link_status": 200,
    "employer_link_status": 200,
-   "link_checked_at": "2026-12-21T10:08:04+00:00"
+   "link_checked_at": "2026-12-22T09:56:25+00:00"
   },
   {
    "id": "greenhouse:otterai:1650",
@@ -477940,7 +478069,7 @@
    "link_checked_at": "2026-12-22T07:16:12+00:00"
   },
   {
-   "id": "greenhouse:blackcanyonconsulting:1184",
+   "id": "greenhouse:blackcanyonconsulting:236",
    "title": "Front-End Technical Lead \u2013 Wagtail CMS",
    "company": "Black Canyon Consulting",
    "location": "Bethesda, Maryland",
@@ -477975,8 +478104,8 @@
    "employer_link": "https://job-boards.greenhouse.io/blackcanyonconsulting",
    "employer_link_type": "employer_careers_board",
    "link_status": 200,
-   "employer_link_status": 403,
-   "link_checked_at": "2026-12-21T07:32:49+00:00"
+   "employer_link_status": 200,
+   "link_checked_at": "2026-12-22T09:56:25+00:00"
   },
   {
    "id": "greenhouse:beyondtrust:1271",
@@ -482866,7 +482995,7 @@
    "link_checked_at": "2026-12-22T01:11:35+00:00"
   },
   {
-   "id": "recruitee:hyand:1691",
+   "id": "recruitee:hyand:237",
    "title": "Senior Java Fullstack Entwickler (m/w/d) f\u00fcr Brandenburg, Braunschweig, Berlin",
    "company": "HyPlus Technology GmbH",
    "location": "Brunswick, Niedersachsen, Germany",
@@ -482902,10 +483031,10 @@
    "employer_link_type": "employer_website",
    "link_status": 200,
    "employer_link_status": 200,
-   "link_checked_at": "2026-12-21T02:59:00+00:00"
+   "link_checked_at": "2026-12-22T09:56:25+00:00"
   },
   {
-   "id": "recruitee:hyand:1692",
+   "id": "recruitee:hyand:238",
    "title": "Senior DevOps Engineer (m/w/d) f\u00fcr Brandenburg, Berlin, Braunschweig",
    "company": "HyPlus Technology GmbH",
    "location": "Brunswick, Niedersachsen, Germany",
@@ -482947,7 +483076,7 @@
    "employer_link_type": "employer_website",
    "link_status": 200,
    "employer_link_status": 200,
-   "link_checked_at": "2026-12-21T02:59:00+00:00"
+   "link_checked_at": "2026-12-22T09:56:25+00:00"
   },
   {
    "id": "ashby:harvey:1208",
@@ -486595,7 +486724,7 @@
    "link_checked_at": "2026-12-22T02:09:59+00:00"
   },
   {
-   "id": "greenhouse:coreweave:1208",
+   "id": "greenhouse:coreweave:239",
    "title": "Senior Software Engineer - GPU Kernel Authoring & Optimization",
    "company": "CoreWeave",
    "location": "Sunnyvale, CA / Bellevue, WA",
@@ -486631,7 +486760,7 @@
    "employer_link_type": "employer_website",
    "link_status": 200,
    "employer_link_status": 200,
-   "link_checked_at": "2026-12-21T10:08:04+00:00"
+   "link_checked_at": "2026-12-22T09:56:25+00:00"
   },
   {
    "id": "lever:aeva:1289",
@@ -493739,7 +493868,7 @@
    "link_checked_at": "2026-12-22T02:09:59+00:00"
   },
   {
-   "id": "personio:fuchs-eule:1730",
+   "id": "personio:fuchs-eule:240",
    "title": "(Senior) Infrastructure Engineer (all genders)",
    "company": "Fuchs Eule",
    "location": "Berlin",
@@ -493775,7 +493904,7 @@
    "employer_link_type": "employer_careers_board",
    "link_status": 200,
    "employer_link_status": 200,
-   "link_checked_at": "2026-12-21T02:59:00+00:00"
+   "link_checked_at": "2026-12-22T09:56:25+00:00"
   },
   {
    "id": "ashby:twenty:1308",
@@ -494069,7 +494198,7 @@
    "link_checked_at": "2026-12-22T04:58:12+00:00"
   },
   {
-   "id": "greenhouse:coreweave:1230",
+   "id": "greenhouse:coreweave:241",
    "title": "Senior Software Engineer, W&B Agent - W&B",
    "company": "CoreWeave",
    "location": "Livingston, NJ / New York, NY / San Francisco, CA / Sunnyvale, CA / Bellevue, WA",
@@ -494105,7 +494234,7 @@
    "employer_link_type": "employer_website",
    "link_status": 200,
    "employer_link_status": 200,
-   "link_checked_at": "2026-12-21T10:08:04+00:00"
+   "link_checked_at": "2026-12-22T09:56:25+00:00"
   },
   {
    "id": "ashby:airspace-intelligence.com:1352",
@@ -499611,7 +499740,7 @@
    "link_checked_at": "2026-12-22T03:57:24+00:00"
   },
   {
-   "id": "smartrecruiters:Wise:1286",
+   "id": "smartrecruiters:Wise:242",
    "title": "Lead Data Analyst",
    "company": "Wise",
    "location": "Tallinn, , Estonia",
@@ -499647,7 +499776,7 @@
    "employer_link_type": "employer_careers_board",
    "link_status": 200,
    "employer_link_status": 200,
-   "link_checked_at": "2026-12-21T04:00:34+00:00"
+   "link_checked_at": "2026-12-22T09:56:25+00:00"
   },
   {
    "id": "greenhouse:waymo:1375",
@@ -500463,7 +500592,7 @@
    "link_checked_at": "2026-12-22T01:11:35+00:00"
   },
   {
-   "id": "greenhouse:coreweave:1243",
+   "id": "greenhouse:coreweave:243",
    "title": "Solutions Architect",
    "company": "CoreWeave",
    "location": "Washington, D.C.",
@@ -500499,7 +500628,7 @@
    "employer_link_type": "employer_website",
    "link_status": 200,
    "employer_link_status": 200,
-   "link_checked_at": "2026-12-21T10:08:04+00:00"
+   "link_checked_at": "2026-12-22T09:56:25+00:00"
   },
   {
    "id": "ashby:stack-ai:1620",
@@ -505137,7 +505266,7 @@
    "link_checked_at": "2026-12-22T07:16:12+00:00"
   },
   {
-   "id": "greenhouse:coreweave:1257",
+   "id": "greenhouse:coreweave:244",
    "title": "Senior Software Engineer II, Applied Training",
    "company": "CoreWeave",
    "location": "Sunnyvale, CA / Bellevue, WA",
@@ -505173,10 +505302,10 @@
    "employer_link_type": "employer_website",
    "link_status": 200,
    "employer_link_status": 200,
-   "link_checked_at": "2026-12-21T10:08:04+00:00"
+   "link_checked_at": "2026-12-22T09:56:25+00:00"
   },
   {
-   "id": "greenhouse:coreweave:1258",
+   "id": "greenhouse:coreweave:245",
    "title": "Senior Software Engineer - Performance Optimization",
    "company": "CoreWeave",
    "location": "Sunnyvale, CA / Bellevue, WA",
@@ -505212,7 +505341,7 @@
    "employer_link_type": "employer_website",
    "link_status": 200,
    "employer_link_status": 200,
-   "link_checked_at": "2026-12-21T10:08:04+00:00"
+   "link_checked_at": "2026-12-22T09:56:25+00:00"
   },
   {
    "id": "greenhouse:gusto:1300",
