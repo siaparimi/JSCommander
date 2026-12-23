@@ -1,7 +1,7 @@
 {
  "meta": {
-  "count": 12235,
-  "updated_at": "2026-12-23T08:24:15+00:00",
+  "count": 12238,
+  "updated_at": "2026-12-23T09:57:27+00:00",
   "scope_label": "EU+US employer-direct + aggregator tech/QA jobs; salary only if disclosed; visa only if explicitly stated."
  },
  "jobs": [
@@ -9721,6 +9721,96 @@
    "link_status": 200,
    "employer_link_status": 200,
    "link_checked_at": "2026-12-23T08:23:02+00:00"
+  },
+  {
+   "id": "greenhouse:trace3:1",
+   "title": "Enterprise Platform Developer | PSA platforms - Remote (US based)",
+   "company": "Trace3",
+   "location": "Chicago, IL",
+   "remote": null,
+   "department": null,
+   "employment_type": null,
+   "date_posted": "2026-12-22",
+   "date_field": "first_published",
+   "category": "engineering_tech",
+   "ats": "greenhouse",
+   "eu_country": null,
+   "location_scope": "us_location",
+   "region": "US",
+   "country": "United States",
+   "source_type": "employer_career_site",
+   "source_board": "trace3",
+   "salary": {
+    "min": 130000.0,
+    "max": 160000.0,
+    "currency": "USD",
+    "interval": "year",
+    "text": "$130,000 \u2013 $160,000/yr"
+   },
+   "salary_text": "$130,000 \u2013 $160,000/yr",
+   "salary_label": "$130,000 \u2013 $160,000/yr",
+   "pay_basis": "disclosed_band_max_gte_usd100k_equiv",
+   "salary_min_eur_annual": 119600,
+   "salary_max_eur_annual": 147200,
+   "linkedin_status": "not checked",
+   "visa_sponsorship": "not stated",
+   "visa_evidence": null,
+   "visa_evidence_type": "none",
+   "visa_evidence_source": null,
+   "job_url": "https://job-boards.greenhouse.io/trace3/jobs/8510362?gh_jid=8510362",
+   "apply_url": "https://job-boards.greenhouse.io/trace3/jobs/8510362?gh_jid=8510362",
+   "employer_website_url": null,
+   "employer_careers_url": "https://job-boards.greenhouse.io/trace3",
+   "employer_link": "https://job-boards.greenhouse.io/trace3",
+   "employer_link_type": "employer_careers_board",
+   "link_status": 200,
+   "employer_link_status": 200,
+   "link_checked_at": "2026-12-23T09:57:14+00:00"
+  },
+  {
+   "id": "lever:asapp-2:2",
+   "title": "Senior Staff Site Reliability Engineer",
+   "company": "Asapp 2",
+   "location": "New York",
+   "remote": "hybrid",
+   "department": "Technology",
+   "employment_type": "Full-time",
+   "date_posted": "2026-12-22",
+   "date_field": "createdAt",
+   "category": "engineering_tech",
+   "ats": "lever",
+   "eu_country": null,
+   "location_scope": "us_location",
+   "region": "US",
+   "country": "United States",
+   "source_type": "employer_career_site",
+   "source_board": "asapp-2",
+   "salary": {
+    "min": 220000.0,
+    "max": 250000.0,
+    "currency": "USD",
+    "interval": "per-year-salary",
+    "text": "$220,000 \u2013 $250,000"
+   },
+   "salary_text": "$220,000 \u2013 $250,000",
+   "salary_label": "$220,000 \u2013 $250,000",
+   "pay_basis": "disclosed_band_max_gte_usd100k_equiv",
+   "salary_min_eur_annual": 202400,
+   "salary_max_eur_annual": 230000,
+   "linkedin_status": "not checked",
+   "visa_sponsorship": "not stated",
+   "visa_evidence": null,
+   "visa_evidence_type": "none",
+   "visa_evidence_source": null,
+   "job_url": "https://jobs.lever.co/asapp-2/dafcd3ce-91d7-4f1c-bb6e-bf811e38ad89",
+   "apply_url": "https://jobs.lever.co/asapp-2/dafcd3ce-91d7-4f1c-bb6e-bf811e38ad89/apply",
+   "employer_website_url": null,
+   "employer_careers_url": "https://jobs.lever.co/asapp-2",
+   "employer_link": "https://jobs.lever.co/asapp-2",
+   "employer_link_type": "employer_careers_board",
+   "link_status": 200,
+   "employer_link_status": 200,
+   "link_checked_at": "2026-12-23T09:57:14+00:00"
   },
   {
    "id": "ashby:goteleport:28",
@@ -24568,7 +24658,7 @@
    "link_checked_at": "2026-12-23T05:56:18+00:00"
   },
   {
-   "id": "ashby:hims-and-hers:58",
+   "id": "ashby:hims-and-hers:3",
    "title": "Senior Operations Manager, Dispense and Fulfillment Operations",
    "company": "Hims & Hers",
    "location": "Mesa, Arizona",
@@ -24604,7 +24694,7 @@
    "employer_link_type": "employer_careers_board",
    "link_status": 200,
    "employer_link_status": 200,
-   "link_checked_at": "2026-12-22T04:58:12+00:00"
+   "link_checked_at": "2026-12-23T09:57:14+00:00"
   },
   {
    "id": "greenhouse:gusto:56",
@@ -47411,7 +47501,7 @@
    "link_checked_at": "2026-12-23T02:57:22+00:00"
   },
   {
-   "id": "teamtailor:axiansgroup:141",
+   "id": "teamtailor:axiansgroup:5",
    "title": "Senior Network Engineer / L\u00edder T\u00e9cnico",
    "company": "Axians Portugal Group",
    "location": "Lisboa, PT",
@@ -47447,7 +47537,7 @@
    "employer_link_type": "employer_careers_board",
    "link_status": 200,
    "employer_link_status": 200,
-   "link_checked_at": "2026-12-22T04:58:12+00:00"
+   "link_checked_at": "2026-12-23T09:57:14+00:00"
   },
   {
    "id": "greenhouse:atoms:125",
@@ -53354,7 +53444,7 @@
    "link_checked_at": "2026-12-23T07:16:38+00:00"
   },
   {
-   "id": "personio:netcom-connected-services-gmbh:115",
+   "id": "personio:netcom-connected-services-gmbh:4",
    "title": "Lead Architect (m/w/d) - Telecom & Network Solution Architecture",
    "company": "Netcom Connected Services GmbH",
    "location": "Berlin",
@@ -53390,7 +53480,7 @@
    "employer_link_type": "employer_careers_board",
    "link_status": 200,
    "employer_link_status": 200,
-   "link_checked_at": "2026-12-22T07:16:12+00:00"
+   "link_checked_at": "2026-12-23T09:57:14+00:00"
   },
   {
    "id": "ashby:lambda:138",
@@ -60360,7 +60450,7 @@
    "link_checked_at": "2026-12-23T04:59:11+00:00"
   },
   {
-   "id": "greenhouse:figma:27",
+   "id": "greenhouse:figma:11",
    "title": "AI Engineer",
    "company": "Figma",
    "location": "San Francisco, CA \u2022 New York, NY \u2022 United States",
@@ -60402,7 +60492,7 @@
    "employer_link_type": "employer_careers_board",
    "link_status": 200,
    "employer_link_status": 200,
-   "link_checked_at": "2026-12-22T09:56:25+00:00"
+   "link_checked_at": "2026-12-23T09:57:14+00:00"
   },
   {
    "id": "greenhouse:fanaticsfbg:282",
@@ -62616,7 +62706,7 @@
    "link_checked_at": "2026-12-23T02:11:09+00:00"
   },
   {
-   "id": "ashby:servicetitan:107",
+   "id": "ashby:servicetitan:6",
    "title": "Staff Product Security Engineer",
    "company": "ServiceTitan",
    "location": "United States Remote",
@@ -62658,10 +62748,10 @@
    "employer_link_type": "employer_careers_board",
    "link_status": 200,
    "employer_link_status": 200,
-   "link_checked_at": "2026-12-22T05:56:30+00:00"
+   "link_checked_at": "2026-12-23T09:57:14+00:00"
   },
   {
-   "id": "ashby:servicetitan:108",
+   "id": "ashby:servicetitan:7",
    "title": "Senior Staff Software Engineer, Mobile",
    "company": "ServiceTitan",
    "location": "United States Remote",
@@ -62703,10 +62793,10 @@
    "employer_link_type": "employer_careers_board",
    "link_status": 200,
    "employer_link_status": 200,
-   "link_checked_at": "2026-12-22T05:56:30+00:00"
+   "link_checked_at": "2026-12-23T09:57:14+00:00"
   },
   {
-   "id": "ashby:servicetitan:109",
+   "id": "ashby:servicetitan:8",
    "title": "Principal Software Engineer, Mobile",
    "company": "ServiceTitan",
    "location": "United States Remote",
@@ -62748,10 +62838,10 @@
    "employer_link_type": "employer_careers_board",
    "link_status": 200,
    "employer_link_status": 200,
-   "link_checked_at": "2026-12-22T05:56:30+00:00"
+   "link_checked_at": "2026-12-23T09:57:14+00:00"
   },
   {
-   "id": "ashby:servicetitan:110",
+   "id": "ashby:servicetitan:9",
    "title": "Principal Software Engineer",
    "company": "ServiceTitan",
    "location": "United States Remote",
@@ -62793,10 +62883,10 @@
    "employer_link_type": "employer_careers_board",
    "link_status": 200,
    "employer_link_status": 200,
-   "link_checked_at": "2026-12-22T05:56:30+00:00"
+   "link_checked_at": "2026-12-23T09:57:14+00:00"
   },
   {
-   "id": "ashby:servicetitan:111",
+   "id": "ashby:servicetitan:10",
    "title": "Manager, Software Engineering - Contact Center Pro",
    "company": "ServiceTitan",
    "location": "United States Remote",
@@ -62838,7 +62928,7 @@
    "employer_link_type": "employer_careers_board",
    "link_status": 200,
    "employer_link_status": 200,
-   "link_checked_at": "2026-12-22T05:56:30+00:00"
+   "link_checked_at": "2026-12-23T09:57:14+00:00"
   },
   {
    "id": "greenhouse:robinhood:170",
@@ -66003,7 +66093,7 @@
    "link_checked_at": "2026-12-23T07:16:38+00:00"
   },
   {
-   "id": "greenhouse:schubergphilis:181",
+   "id": "greenhouse:schubergphilis:13",
    "title": "Senior DevOps DBA - MS SQL Server",
    "company": "Schuberg Philis",
    "location": "Schiphol-Rijk, North Holland, Netherlands",
@@ -66039,7 +66129,7 @@
    "employer_link_type": "employer_website",
    "link_status": 403,
    "employer_link_status": 403,
-   "link_checked_at": "2026-12-22T04:58:12+00:00"
+   "link_checked_at": "2026-12-23T09:57:14+00:00"
   },
   {
    "id": "smartrecruiters:Magellan:147",
@@ -70887,7 +70977,7 @@
    "link_checked_at": "2026-12-23T05:56:18+00:00"
   },
   {
-   "id": "ashby:hims-and-hers:196",
+   "id": "ashby:hims-and-hers:14",
    "title": "R&D Senior Formulation Developer",
    "company": "Hims & Hers",
    "location": "New Albany, Ohio",
@@ -70923,7 +71013,7 @@
    "employer_link_type": "employer_careers_board",
    "link_status": 200,
    "employer_link_status": 200,
-   "link_checked_at": "2026-12-22T04:58:12+00:00"
+   "link_checked_at": "2026-12-23T09:57:14+00:00"
   },
   {
    "id": "breezy:eigenblue:187",
@@ -72861,7 +72951,7 @@
    "link_checked_at": "2026-12-23T05:56:18+00:00"
   },
   {
-   "id": "greenhouse:trace3:177",
+   "id": "greenhouse:trace3:12",
    "title": "Sr. Solutions Architect | Security (Remote)",
    "company": "Trace3",
    "location": "Houston, TX",
@@ -72902,8 +72992,8 @@
    "employer_link": "https://job-boards.greenhouse.io/trace3",
    "employer_link_type": "employer_careers_board",
    "link_status": 200,
-   "employer_link_status": 403,
-   "link_checked_at": "2026-12-22T03:57:24+00:00"
+   "employer_link_status": 200,
+   "link_checked_at": "2026-12-23T09:57:14+00:00"
   },
   {
    "id": "smartrecruiters:Sportradar:167",
@@ -84454,7 +84544,7 @@
    "link_checked_at": "2026-12-23T02:57:22+00:00"
   },
   {
-   "id": "ashby:thndr:164",
+   "id": "ashby:thndr:15",
    "title": "Senior Backend Engineer - Money Movements Squad",
    "company": "Thndr",
    "location": "Sofia, Bulgaria",
@@ -84490,7 +84580,7 @@
    "employer_link_type": "employer_careers_board",
    "link_status": 200,
    "employer_link_status": 200,
-   "link_checked_at": "2026-12-22T05:56:30+00:00"
+   "link_checked_at": "2026-12-23T09:57:14+00:00"
   },
   {
    "id": "bamboohr:sunayu:223",
@@ -90910,7 +91000,7 @@
    "link_checked_at": "2026-12-23T05:56:18+00:00"
   },
   {
-   "id": "greenhouse:tastytrade:261",
+   "id": "greenhouse:tastytrade:16",
    "title": "Engineering Manager - Trade Routing & Settlement",
    "company": "tastytrade",
    "location": "Chicago, IL or New York, NY",
@@ -90945,11 +91035,11 @@
    "employer_link": "https://job-boards.greenhouse.io/tastytrade",
    "employer_link_type": "employer_careers_board",
    "link_status": 200,
-   "employer_link_status": 403,
-   "link_checked_at": "2026-12-22T03:57:24+00:00"
+   "employer_link_status": 200,
+   "link_checked_at": "2026-12-23T09:57:14+00:00"
   },
   {
-   "id": "greenhouse:tastytrade:262",
+   "id": "greenhouse:tastytrade:17",
    "title": "Engineering Manager - Account Opening & Funding",
    "company": "tastytrade",
    "location": "Chicago, IL or New York, NY",
@@ -90984,8 +91074,8 @@
    "employer_link": "https://job-boards.greenhouse.io/tastytrade",
    "employer_link_type": "employer_careers_board",
    "link_status": 200,
-   "employer_link_status": 403,
-   "link_checked_at": "2026-12-22T03:57:24+00:00"
+   "employer_link_status": 200,
+   "link_checked_at": "2026-12-23T09:57:14+00:00"
   },
   {
    "id": "ashby:snowflake:277",
@@ -94681,7 +94771,7 @@
    "link_checked_at": "2026-12-23T03:58:23+00:00"
   },
   {
-   "id": "ashby:hims-and-hers:284",
+   "id": "ashby:hims-and-hers:18",
    "title": "Staff Platform Engineer",
    "company": "Hims & Hers",
    "location": "US - Remote",
@@ -94723,7 +94813,7 @@
    "employer_link_type": "employer_careers_board",
    "link_status": 200,
    "employer_link_status": 200,
-   "link_checked_at": "2026-12-22T04:58:12+00:00"
+   "link_checked_at": "2026-12-23T09:57:14+00:00"
   },
   {
    "id": "greenhouse:grvty:271",
@@ -103858,7 +103948,7 @@
    "link_checked_at": "2026-12-23T02:11:09+00:00"
   },
   {
-   "id": "teamtailor:bunnynet:180",
+   "id": "teamtailor:bunnynet:19",
    "title": "Staff Software Engineer (Storage)",
    "company": "bunny.net",
    "location": "Ljubljana, Europe, SI",
@@ -103894,7 +103984,7 @@
    "employer_link_type": "employer_careers_board",
    "link_status": 200,
    "employer_link_status": 200,
-   "link_checked_at": "2026-12-22T01:11:35+00:00"
+   "link_checked_at": "2026-12-23T09:57:14+00:00"
   },
   {
    "id": "lever:basis:379",
@@ -105718,7 +105808,7 @@
    "link_checked_at": "2026-12-23T03:58:23+00:00"
   },
   {
-   "id": "greenhouse:tastytrade:306",
+   "id": "greenhouse:tastytrade:20",
    "title": "Head of Security Engineering",
    "company": "tastytrade",
    "location": "Chicago, IL or NYC",
@@ -105753,11 +105843,11 @@
    "employer_link": "https://job-boards.greenhouse.io/tastytrade",
    "employer_link_type": "employer_careers_board",
    "link_status": 200,
-   "employer_link_status": 403,
-   "link_checked_at": "2026-12-22T03:57:24+00:00"
+   "employer_link_status": 200,
+   "link_checked_at": "2026-12-23T09:57:14+00:00"
   },
   {
-   "id": "greenhouse:tastytrade:307",
+   "id": "greenhouse:tastytrade:21",
    "title": "Engineering Manager - Platform",
    "company": "tastytrade",
    "location": "Chicago, IL or New York, NY",
@@ -105792,8 +105882,8 @@
    "employer_link": "https://job-boards.greenhouse.io/tastytrade",
    "employer_link_type": "employer_careers_board",
    "link_status": 200,
-   "employer_link_status": 403,
-   "link_checked_at": "2026-12-22T03:57:24+00:00"
+   "employer_link_status": 200,
+   "link_checked_at": "2026-12-23T09:57:14+00:00"
   },
   {
    "id": "lever:sysdig:387",
@@ -106390,7 +106480,7 @@
    "link_checked_at": "2026-12-23T01:13:52+00:00"
   },
   {
-   "id": "teamtailor:sofigategroupoy:262",
+   "id": "teamtailor:sofigategroupoy:22",
    "title": "AI Architect",
    "company": "Sofigate",
    "location": "Helsinki, Finland, FI",
@@ -106426,7 +106516,7 @@
    "employer_link_type": "employer_careers_board",
    "link_status": 200,
    "employer_link_status": 200,
-   "link_checked_at": "2026-12-22T02:09:59+00:00"
+   "link_checked_at": "2026-12-23T09:57:14+00:00"
   },
   {
    "id": "rippling:mytra:339",
@@ -118033,7 +118123,7 @@
    "link_checked_at": "2026-12-23T03:58:23+00:00"
   },
   {
-   "id": "ashby:hims-and-hers:362",
+   "id": "ashby:hims-and-hers:26",
    "title": "Sr. Software Engineer (Fullstack/Backend)",
    "company": "Hims & Hers",
    "location": "US - Remote",
@@ -118075,7 +118165,7 @@
    "employer_link_type": "employer_careers_board",
    "link_status": 200,
    "employer_link_status": 200,
-   "link_checked_at": "2026-12-22T04:58:12+00:00"
+   "link_checked_at": "2026-12-23T09:57:14+00:00"
   },
   {
    "id": "ashby:cybercare:379",
@@ -119512,7 +119602,7 @@
    "link_checked_at": "2026-12-23T08:23:02+00:00"
   },
   {
-   "id": "greenhouse:trace3:341",
+   "id": "greenhouse:trace3:23",
    "title": "Cloud Engineer III",
    "company": "Trace3",
    "location": "Denver, CO",
@@ -119553,11 +119643,11 @@
    "employer_link": "https://job-boards.greenhouse.io/trace3",
    "employer_link_type": "employer_careers_board",
    "link_status": 200,
-   "employer_link_status": 403,
-   "link_checked_at": "2026-12-22T03:57:24+00:00"
+   "employer_link_status": 200,
+   "link_checked_at": "2026-12-23T09:57:14+00:00"
   },
   {
-   "id": "greenhouse:trace3:342",
+   "id": "greenhouse:trace3:24",
    "title": "Cloud Engineer II",
    "company": "Trace3",
    "location": "Denver, CO",
@@ -119598,11 +119688,11 @@
    "employer_link": "https://job-boards.greenhouse.io/trace3",
    "employer_link_type": "employer_careers_board",
    "link_status": 200,
-   "employer_link_status": 403,
-   "link_checked_at": "2026-12-22T03:57:24+00:00"
+   "employer_link_status": 200,
+   "link_checked_at": "2026-12-23T09:57:14+00:00"
   },
   {
-   "id": "greenhouse:trace3:343",
+   "id": "greenhouse:trace3:25",
    "title": "Cloud Engineer I",
    "company": "Trace3",
    "location": "Denver, CO",
@@ -119643,8 +119733,8 @@
    "employer_link": "https://job-boards.greenhouse.io/trace3",
    "employer_link_type": "employer_careers_board",
    "link_status": 200,
-   "employer_link_status": 403,
-   "link_checked_at": "2026-12-22T03:57:24+00:00"
+   "employer_link_status": 200,
+   "link_checked_at": "2026-12-23T09:57:14+00:00"
   },
   {
    "id": "lever:ro:247",
@@ -123018,7 +123108,7 @@
    "link_checked_at": "2026-12-23T05:56:18+00:00"
   },
   {
-   "id": "ashby:thndr:273",
+   "id": "ashby:thndr:30",
    "title": "Senior DevOps/Infrastructure Engineer",
    "company": "Thndr",
    "location": "Sofia, Bulgaria",
@@ -123054,7 +123144,7 @@
    "employer_link_type": "employer_careers_board",
    "link_status": 200,
    "employer_link_status": 200,
-   "link_checked_at": "2026-12-22T05:56:30+00:00"
+   "link_checked_at": "2026-12-23T09:57:14+00:00"
   },
   {
    "id": "bamboohr:sunayu:337",
@@ -126540,7 +126630,7 @@
    "link_checked_at": "2026-12-23T01:13:52+00:00"
   },
   {
-   "id": "greenhouse:trace3:381",
+   "id": "greenhouse:trace3:27",
    "title": "System Engineer",
    "company": "Trace3",
    "location": "Colorado Springs, CO",
@@ -126581,11 +126671,11 @@
    "employer_link": "https://job-boards.greenhouse.io/trace3",
    "employer_link_type": "employer_careers_board",
    "link_status": 200,
-   "employer_link_status": 403,
-   "link_checked_at": "2026-12-22T03:57:24+00:00"
+   "employer_link_status": 200,
+   "link_checked_at": "2026-12-23T09:57:14+00:00"
   },
   {
-   "id": "greenhouse:trace3:382",
+   "id": "greenhouse:trace3:28",
    "title": "Senior Network Engineer",
    "company": "Trace3",
    "location": "Colorado Springs, CO",
@@ -126626,11 +126716,11 @@
    "employer_link": "https://job-boards.greenhouse.io/trace3",
    "employer_link_type": "employer_careers_board",
    "link_status": 200,
-   "employer_link_status": 403,
-   "link_checked_at": "2026-12-22T03:57:24+00:00"
+   "employer_link_status": 200,
+   "link_checked_at": "2026-12-23T09:57:14+00:00"
   },
   {
-   "id": "greenhouse:trace3:383",
+   "id": "greenhouse:trace3:29",
    "title": "Full Stack Developer",
    "company": "Trace3",
    "location": "Colorado Springs, CO",
@@ -126671,8 +126761,8 @@
    "employer_link": "https://job-boards.greenhouse.io/trace3",
    "employer_link_type": "employer_careers_board",
    "link_status": 200,
-   "employer_link_status": 403,
-   "link_checked_at": "2026-12-22T03:57:24+00:00"
+   "employer_link_status": 200,
+   "link_checked_at": "2026-12-23T09:57:14+00:00"
   },
   {
    "id": "smartrecruiters:Sportradar:338",
@@ -130583,7 +130673,7 @@
    "link_checked_at": "2026-12-23T02:11:09+00:00"
   },
   {
-   "id": "personio:ftapi:423",
+   "id": "personio:ftapi:32",
    "title": "(Senior) Analytics Engineer (w/m/d)",
    "company": "Ftapi",
    "location": "M\u00fcnchen",
@@ -130619,7 +130709,7 @@
    "employer_link_type": "employer_careers_board",
    "link_status": 200,
    "employer_link_status": 200,
-   "link_checked_at": "2026-12-22T03:57:24+00:00"
+   "link_checked_at": "2026-12-23T09:57:14+00:00"
   },
   {
    "id": "ashby:Elveo:419",
@@ -136682,7 +136772,7 @@
    "link_checked_at": "2026-12-23T07:16:38+00:00"
   },
   {
-   "id": "lever:matchgroup:401",
+   "id": "lever:matchgroup:31",
    "title": "Data Scientist II, Marketing Analytics",
    "company": "Match Group",
    "location": "Los Angeles, California",
@@ -136724,7 +136814,7 @@
    "employer_link_type": "employer_careers_board",
    "link_status": 200,
    "employer_link_status": 200,
-   "link_checked_at": "2026-12-22T04:58:12+00:00"
+   "link_checked_at": "2026-12-23T09:57:14+00:00"
   },
   {
    "id": "greenhouse:lendingtree:380",
@@ -150329,7 +150419,7 @@
    "link_checked_at": "2026-12-23T08:23:02+00:00"
   },
   {
-   "id": "ashby:conetic-group:397",
+   "id": "ashby:conetic-group:37",
    "title": "Senior Full Stack Developer",
    "company": "Conetic Group",
    "location": "Lisbon",
@@ -150365,7 +150455,7 @@
    "employer_link_type": "employer_careers_board",
    "link_status": 200,
    "employer_link_status": 200,
-   "link_checked_at": "2026-12-22T02:09:59+00:00"
+   "link_checked_at": "2026-12-23T09:57:14+00:00"
   },
   {
    "id": "lever:bluesight:359",
@@ -152252,7 +152342,7 @@
    "link_checked_at": "2026-12-23T02:11:09+00:00"
   },
   {
-   "id": "ashby:raintree-systems:373",
+   "id": "ashby:raintree-systems:33",
    "title": "Engineering Manager",
    "company": "Raintree Systems",
    "location": "Tartu, Estonia - On Site",
@@ -152288,7 +152378,7 @@
    "employer_link_type": "employer_careers_board",
    "link_status": 200,
    "employer_link_status": 200,
-   "link_checked_at": "2026-12-22T07:16:12+00:00"
+   "link_checked_at": "2026-12-23T09:57:14+00:00"
   },
   {
    "id": "ashby:quantexa:469",
@@ -152774,7 +152864,7 @@
    "link_checked_at": "2026-12-23T02:11:09+00:00"
   },
   {
-   "id": "personio:netcom-connected-services-gmbh:376",
+   "id": "personio:netcom-connected-services-gmbh:34",
    "title": "Senior System Engineer Voice - Mitel und AudioCodes (m/w/d)",
    "company": "Netcom Connected Services GmbH",
    "location": "Berlin",
@@ -152810,10 +152900,10 @@
    "employer_link_type": "employer_careers_board",
    "link_status": 200,
    "employer_link_status": 200,
-   "link_checked_at": "2026-12-22T07:16:12+00:00"
+   "link_checked_at": "2026-12-23T09:57:14+00:00"
   },
   {
-   "id": "personio:netcom-connected-services-gmbh:377",
+   "id": "personio:netcom-connected-services-gmbh:35",
    "title": "Senior Network Engineer LAN/WAN (m/w/d)",
    "company": "Netcom Connected Services GmbH",
    "location": "Berlin",
@@ -152849,10 +152939,10 @@
    "employer_link_type": "employer_careers_board",
    "link_status": 200,
    "employer_link_status": 200,
-   "link_checked_at": "2026-12-22T07:16:12+00:00"
+   "link_checked_at": "2026-12-23T09:57:14+00:00"
   },
   {
-   "id": "personio:netcom-connected-services-gmbh:378",
+   "id": "personio:netcom-connected-services-gmbh:36",
    "title": "Senior IT Security Engineer (m/w/d)",
    "company": "Netcom Connected Services GmbH",
    "location": "Berlin",
@@ -152888,7 +152978,7 @@
    "employer_link_type": "employer_careers_board",
    "link_status": 200,
    "employer_link_status": 200,
-   "link_checked_at": "2026-12-22T07:16:12+00:00"
+   "link_checked_at": "2026-12-23T09:57:14+00:00"
   },
   {
    "id": "greenhouse:mozilla:480",
@@ -156389,7 +156479,7 @@
    "link_checked_at": "2026-12-23T02:11:09+00:00"
   },
   {
-   "id": "ashby:thndr:341",
+   "id": "ashby:thndr:38",
    "title": "Senior Backend Engineer - Feed Squad",
    "company": "Thndr",
    "location": "Sofia, Bulgaria",
@@ -156425,7 +156515,7 @@
    "employer_link_type": "employer_careers_board",
    "link_status": 200,
    "employer_link_status": 200,
-   "link_checked_at": "2026-12-22T05:56:30+00:00"
+   "link_checked_at": "2026-12-23T09:57:14+00:00"
   },
   {
    "id": "greenhouse:senrasystems:357",
@@ -161306,7 +161396,7 @@
    "link_checked_at": "2026-12-23T02:57:22+00:00"
   },
   {
-   "id": "smartrecruiters:synava:353",
+   "id": "smartrecruiters:synava:39",
    "title": "Senior Systems Engineer - Shared Services Microsoft, IT Infrastructure & Cloud (m/w/d)",
    "company": "synava",
    "location": "Karlsruhe, BW, Germany",
@@ -161342,7 +161432,7 @@
    "employer_link_type": "employer_careers_board",
    "link_status": 200,
    "employer_link_status": 200,
-   "link_checked_at": "2026-12-22T05:56:30+00:00"
+   "link_checked_at": "2026-12-23T09:57:14+00:00"
   },
   {
    "id": "ashby:seon:554",
@@ -163365,7 +163455,7 @@
    "link_checked_at": "2026-12-23T05:56:18+00:00"
   },
   {
-   "id": "teamtailor:sofigategroupoy:423",
+   "id": "teamtailor:sofigategroupoy:40",
    "title": "Senior Solution Architect Salesforce - Stockholm",
    "company": "Sofigate",
    "location": "Stockholm, Sweden, SE",
@@ -163401,7 +163491,7 @@
    "employer_link_type": "employer_careers_board",
    "link_status": 200,
    "employer_link_status": 200,
-   "link_checked_at": "2026-12-22T02:09:59+00:00"
+   "link_checked_at": "2026-12-23T09:57:14+00:00"
   },
   {
    "id": "teamtailor:sharkmob:553",
@@ -165012,7 +165102,7 @@
    "link_checked_at": "2026-12-23T05:56:18+00:00"
   },
   {
-   "id": "greenhouse:figma:81",
+   "id": "greenhouse:figma:41",
    "title": "Data Scientist, Marketing",
    "company": "Figma",
    "location": "San Francisco, CA \u2022 New York, NY \u2022 United States",
@@ -165054,7 +165144,7 @@
    "employer_link_type": "employer_careers_board",
    "link_status": 200,
    "employer_link_status": 200,
-   "link_checked_at": "2026-12-22T09:56:25+00:00"
+   "link_checked_at": "2026-12-23T09:57:14+00:00"
   },
   {
    "id": "greenhouse:fanaticsfbg:541",
@@ -187663,7 +187753,7 @@
    "link_checked_at": "2026-12-23T05:56:18+00:00"
   },
   {
-   "id": "ashby:hims-and-hers:569",
+   "id": "ashby:hims-and-hers:42",
    "title": "Sr. Engineer, Design Quality Assurance",
    "company": "Hims & Hers",
    "location": "Menlo Park, California",
@@ -187705,7 +187795,7 @@
    "employer_link_type": "employer_careers_board",
    "link_status": 200,
    "employer_link_status": 200,
-   "link_checked_at": "2026-12-22T04:58:12+00:00"
+   "link_checked_at": "2026-12-23T09:57:14+00:00"
   },
   {
    "id": "greenhouse:gusto:433",
@@ -188593,7 +188683,7 @@
    "link_checked_at": "2026-12-23T02:57:22+00:00"
   },
   {
-   "id": "greenhouse:alnylampharmaceuticals:576",
+   "id": "greenhouse:alnylampharmaceuticals:43",
    "title": "Senior Manager, R&D Quality Assurance",
    "company": "Alnylam Pharmaceuticals",
    "location": "Cambridge, MA",
@@ -188634,8 +188724,8 @@
    "employer_link": "https://job-boards.greenhouse.io/alnylampharmaceuticals",
    "employer_link_type": "employer_careers_board",
    "link_status": 200,
-   "employer_link_status": 403,
-   "link_checked_at": "2026-12-22T04:58:12+00:00"
+   "employer_link_status": 200,
+   "link_checked_at": "2026-12-23T09:57:14+00:00"
   },
   {
    "id": "breezy:tsunami-tsolutions:460",
@@ -190360,7 +190450,7 @@
    "link_checked_at": "2026-12-23T05:56:18+00:00"
   },
   {
-   "id": "ashby:avelios-medical:443",
+   "id": "ashby:avelios-medical:45",
    "title": "Senior Data Scientist (all genders)",
    "company": "Avelios Medical",
    "location": "Munich",
@@ -190396,7 +190486,7 @@
    "employer_link_type": "employer_careers_board",
    "link_status": 200,
    "employer_link_status": 200,
-   "link_checked_at": "2026-12-22T05:56:30+00:00"
+   "link_checked_at": "2026-12-23T09:57:14+00:00"
   },
   {
    "id": "smartrecruiters:Trupanion1:532",
@@ -190921,7 +191011,7 @@
    "link_checked_at": "2026-12-23T08:23:02+00:00"
   },
   {
-   "id": "teamtailor:axiansgroup:604",
+   "id": "teamtailor:axiansgroup:44",
    "title": "Test Lead - English & French",
    "company": "Axians Portugal Group",
    "location": "Porto, PT",
@@ -190957,7 +191047,7 @@
    "employer_link_type": "employer_careers_board",
    "link_status": 200,
    "employer_link_status": 200,
-   "link_checked_at": "2026-12-22T04:58:12+00:00"
+   "link_checked_at": "2026-12-23T09:57:14+00:00"
   },
   {
    "id": "greenhouse:atoms:551",
@@ -201400,7 +201490,7 @@
    "link_checked_at": "2026-12-23T08:23:02+00:00"
   },
   {
-   "id": "greenhouse:kikoff:461",
+   "id": "greenhouse:kikoff:46",
    "title": "Senior Software Engineer",
    "company": "Kikoff",
    "location": "San Francisco",
@@ -201441,8 +201531,8 @@
    "employer_link": "https://job-boards.greenhouse.io/kikoff",
    "employer_link_type": "employer_careers_board",
    "link_status": 200,
-   "employer_link_status": 403,
-   "link_checked_at": "2026-12-22T05:56:30+00:00"
+   "employer_link_status": 200,
+   "link_checked_at": "2026-12-23T09:57:14+00:00"
   },
   {
    "id": "greenhouse:gusto:465",
@@ -208685,7 +208775,7 @@
    "link_checked_at": "2026-12-23T04:59:11+00:00"
   },
   {
-   "id": "greenhouse:alnylampharmaceuticals:641",
+   "id": "greenhouse:alnylampharmaceuticals:48",
    "title": "Senior Manager, R&D Quality Assurance",
    "company": "Alnylam Pharmaceuticals",
    "location": "Philadelphia, PA",
@@ -208726,8 +208816,8 @@
    "employer_link": "https://job-boards.greenhouse.io/alnylampharmaceuticals",
    "employer_link_type": "employer_careers_board",
    "link_status": 200,
-   "employer_link_status": 403,
-   "link_checked_at": "2026-12-22T04:58:12+00:00"
+   "employer_link_status": 200,
+   "link_checked_at": "2026-12-23T09:57:14+00:00"
   },
   {
    "id": "greenhouse:voyagertechnologiesinc:579",
@@ -209711,7 +209801,7 @@
    "link_checked_at": "2026-12-23T01:13:52+00:00"
   },
   {
-   "id": "greenhouse:trace3:675",
+   "id": "greenhouse:trace3:47",
    "title": "Senior Developer, NetSuite CRM",
    "company": "Trace3",
    "location": "Dallas, TX",
@@ -209752,8 +209842,8 @@
    "employer_link": "https://job-boards.greenhouse.io/trace3",
    "employer_link_type": "employer_careers_board",
    "link_status": 200,
-   "employer_link_status": 403,
-   "link_checked_at": "2026-12-22T03:57:24+00:00"
+   "employer_link_status": 200,
+   "link_checked_at": "2026-12-23T09:57:14+00:00"
   },
   {
    "id": "teamtailor:qbdbv:664",
@@ -218621,7 +218711,7 @@
    "link_checked_at": "2026-12-23T08:23:02+00:00"
   },
   {
-   "id": "personio:glassdollar:626",
+   "id": "personio:glassdollar:49",
    "title": "Senior Data Engineer (m/f/d)",
    "company": "Glassdollar",
    "location": "Berlin",
@@ -218657,7 +218747,7 @@
    "employer_link_type": "employer_careers_board",
    "link_status": 200,
    "employer_link_status": 200,
-   "link_checked_at": "2026-12-22T08:21:17+00:00"
+   "link_checked_at": "2026-12-23T09:57:14+00:00"
   },
   {
    "id": "greenhouse:engine:710",
@@ -225507,7 +225597,7 @@
    "link_checked_at": "2026-12-23T07:16:38+00:00"
   },
   {
-   "id": "ashby:hims-and-hers:684",
+   "id": "ashby:hims-and-hers:50",
    "title": "Principal Machine Learning Engineer",
    "company": "Hims & Hers",
    "location": "US - Remote",
@@ -225549,7 +225639,7 @@
    "employer_link_type": "employer_careers_board",
    "link_status": 200,
    "employer_link_status": 200,
-   "link_checked_at": "2026-12-22T04:58:12+00:00"
+   "link_checked_at": "2026-12-23T09:57:14+00:00"
   },
   {
    "id": "smartrecruiters:Hiflylabs:719",
@@ -230424,7 +230514,7 @@
    "link_checked_at": "2026-12-23T02:11:09+00:00"
   },
   {
-   "id": "greenhouse:figma:126",
+   "id": "greenhouse:figma:51",
    "title": "Researcher, AI Evaluations",
    "company": "Figma",
    "location": "San Francisco, CA \u2022 New York, NY \u2022 United States",
@@ -230466,7 +230556,7 @@
    "employer_link_type": "employer_careers_board",
    "link_status": 200,
    "employer_link_status": 200,
-   "link_checked_at": "2026-12-22T09:56:25+00:00"
+   "link_checked_at": "2026-12-23T09:57:14+00:00"
   },
   {
    "id": "greenhouse:fanaticsfbg:734",
@@ -236416,7 +236506,7 @@
    "link_checked_at": "2026-12-23T07:16:38+00:00"
   },
   {
-   "id": "greenhouse:figma:129",
+   "id": "greenhouse:figma:52",
    "title": "Software Engineer - Application Platform",
    "company": "Figma",
    "location": "San Francisco, CA \u2022 New York, NY \u2022 United States",
@@ -236458,7 +236548,7 @@
    "employer_link_type": "employer_careers_board",
    "link_status": 200,
    "employer_link_status": 200,
-   "link_checked_at": "2026-12-22T09:56:25+00:00"
+   "link_checked_at": "2026-12-23T09:57:14+00:00"
   },
   {
    "id": "ashby:fal-ai:751",
@@ -247781,7 +247871,7 @@
    "link_checked_at": "2026-12-23T08:23:02+00:00"
   },
   {
-   "id": "ashby:hims-and-hers:735",
+   "id": "ashby:hims-and-hers:53",
    "title": "Sr. Application Security Engineer",
    "company": "Hims & Hers",
    "location": "US - Remote",
@@ -247823,7 +247913,7 @@
    "employer_link_type": "employer_careers_board",
    "link_status": 200,
    "employer_link_status": 200,
-   "link_checked_at": "2026-12-22T04:58:12+00:00"
+   "link_checked_at": "2026-12-23T09:57:14+00:00"
   },
   {
    "id": "ashby:confido:593",
@@ -253160,7 +253250,7 @@
    "link_checked_at": "2026-12-23T08:23:02+00:00"
   },
   {
-   "id": "ashby:hims-and-hers:747",
+   "id": "ashby:hims-and-hers:54",
    "title": "Staff Data Scientist",
    "company": "Hims & Hers",
    "location": "US - Remote",
@@ -253202,7 +253292,7 @@
    "employer_link_type": "employer_careers_board",
    "link_status": 200,
    "employer_link_status": 200,
-   "link_checked_at": "2026-12-22T04:58:12+00:00"
+   "link_checked_at": "2026-12-23T09:57:14+00:00"
   },
   {
    "id": "greenhouse:grvty:868",
@@ -260051,7 +260141,7 @@
    "link_checked_at": "2026-12-23T01:13:52+00:00"
   },
   {
-   "id": "greenhouse:trace3:839",
+   "id": "greenhouse:trace3:55",
    "title": "DevSecOps Cloud Engineer II",
    "company": "Trace3",
    "location": "Colorado Springs, CO",
@@ -260092,8 +260182,8 @@
    "employer_link": "https://job-boards.greenhouse.io/trace3",
    "employer_link_type": "employer_careers_board",
    "link_status": 200,
-   "employer_link_status": 403,
-   "link_checked_at": "2026-12-22T03:57:24+00:00"
+   "employer_link_status": 200,
+   "link_checked_at": "2026-12-23T09:57:14+00:00"
   },
   {
    "id": "ashby:tessera-labs:772",
@@ -262736,7 +262826,7 @@
    "link_checked_at": "2026-12-23T08:23:02+00:00"
   },
   {
-   "id": "greenhouse:jjsnackfoods:778",
+   "id": "greenhouse:jjsnackfoods:60",
    "title": "Packaging Engineering Lead",
    "company": "J&J Snack Foods",
    "location": "TN - Nashville (ICEE)",
@@ -262771,8 +262861,8 @@
    "employer_link": "https://job-boards.greenhouse.io/jjsnackfoods",
    "employer_link_type": "employer_careers_board",
    "link_status": 200,
-   "employer_link_status": 403,
-   "link_checked_at": "2026-12-22T04:58:12+00:00"
+   "employer_link_status": 200,
+   "link_checked_at": "2026-12-23T09:57:14+00:00"
   },
   {
    "id": "teamtailor:itracing-1749199701:773",
@@ -264407,7 +264497,7 @@
    "link_checked_at": "2026-12-23T05:56:18+00:00"
   },
   {
-   "id": "greenhouse:uberfreight:667",
+   "id": "greenhouse:uberfreight:56",
    "title": "Senior Software Engineer (Fullstack)",
    "company": "Uber Freight",
    "location": "Frisco, TX 75034, United States",
@@ -264442,11 +264532,11 @@
    "employer_link": "https://job-boards.greenhouse.io/uberfreight",
    "employer_link_type": "employer_careers_board",
    "link_status": 200,
-   "employer_link_status": 403,
-   "link_checked_at": "2026-12-22T07:16:12+00:00"
+   "employer_link_status": 200,
+   "link_checked_at": "2026-12-23T09:57:14+00:00"
   },
   {
-   "id": "greenhouse:uberfreight:666",
+   "id": "greenhouse:uberfreight:57",
    "title": "Senior Software Engineer (Fullstack)",
    "company": "Uber Freight",
    "location": "Chicago, IL 60607, United States",
@@ -264481,11 +264571,11 @@
    "employer_link": "https://job-boards.greenhouse.io/uberfreight",
    "employer_link_type": "employer_careers_board",
    "link_status": 200,
-   "employer_link_status": 403,
-   "link_checked_at": "2026-12-22T07:16:12+00:00"
+   "employer_link_status": 200,
+   "link_checked_at": "2026-12-23T09:57:14+00:00"
   },
   {
-   "id": "greenhouse:uberfreight:668",
+   "id": "greenhouse:uberfreight:58",
    "title": "Senior Software Engineer (Backend)",
    "company": "Uber Freight",
    "location": "Frisco, TX 75034, United States",
@@ -264520,11 +264610,11 @@
    "employer_link": "https://job-boards.greenhouse.io/uberfreight",
    "employer_link_type": "employer_careers_board",
    "link_status": 200,
-   "employer_link_status": 403,
-   "link_checked_at": "2026-12-22T07:16:12+00:00"
+   "employer_link_status": 200,
+   "link_checked_at": "2026-12-23T09:57:14+00:00"
   },
   {
-   "id": "greenhouse:uberfreight:669",
+   "id": "greenhouse:uberfreight:59",
    "title": "Senior Software Engineer (Backend)",
    "company": "Uber Freight",
    "location": "Chicago, IL 60607, United States",
@@ -264559,8 +264649,8 @@
    "employer_link": "https://job-boards.greenhouse.io/uberfreight",
    "employer_link_type": "employer_careers_board",
    "link_status": 200,
-   "employer_link_status": 403,
-   "link_checked_at": "2026-12-22T07:16:12+00:00"
+   "employer_link_status": 200,
+   "link_checked_at": "2026-12-23T09:57:14+00:00"
   },
   {
    "id": "ashby:tillster:583",
@@ -268794,7 +268884,7 @@
    "link_checked_at": "2026-12-23T04:59:11+00:00"
   },
   {
-   "id": "greenhouse:figma:148",
+   "id": "greenhouse:figma:61",
    "title": "Manager, Software Engineering - AI Design Systems",
    "company": "Figma",
    "location": "San Francisco, CA \u2022 New York, NY \u2022 United States",
@@ -268836,10 +268926,10 @@
    "employer_link_type": "employer_careers_board",
    "link_status": 200,
    "employer_link_status": 200,
-   "link_checked_at": "2026-12-22T09:56:25+00:00"
+   "link_checked_at": "2026-12-23T09:57:14+00:00"
   },
   {
-   "id": "greenhouse:figma:149",
+   "id": "greenhouse:figma:62",
    "title": "Developer Advocate, Payload",
    "company": "Figma",
    "location": "San Francisco, CA \u2022 New York, NY \u2022 United States",
@@ -268881,7 +268971,7 @@
    "employer_link_type": "employer_careers_board",
    "link_status": 200,
    "employer_link_status": 200,
-   "link_checked_at": "2026-12-22T09:56:25+00:00"
+   "link_checked_at": "2026-12-23T09:57:14+00:00"
   },
   {
    "id": "ashby:1password:793",
@@ -274812,7 +274902,7 @@
    "link_checked_at": "2026-12-23T05:56:18+00:00"
   },
   {
-   "id": "greenhouse:figma:152",
+   "id": "greenhouse:figma:65",
    "title": "Manager, Software Engineering - UX Platform",
    "company": "Figma",
    "location": "San Francisco, CA \u2022 New York, NY \u2022 United States",
@@ -274854,7 +274944,7 @@
    "employer_link_type": "employer_careers_board",
    "link_status": 200,
    "employer_link_status": 200,
-   "link_checked_at": "2026-12-22T09:56:25+00:00"
+   "link_checked_at": "2026-12-23T09:57:14+00:00"
   },
   {
    "id": "greenhouse:allenintegratedsolutions:660",
@@ -275175,7 +275265,7 @@
    "link_checked_at": "2026-12-23T05:56:18+00:00"
   },
   {
-   "id": "ashby:hims-and-hers:825",
+   "id": "ashby:hims-and-hers:64",
    "title": "Sr. Staff Engineer, Care (Fullstack/Backend)",
    "company": "Hims & Hers",
    "location": "US - Remote",
@@ -275217,7 +275307,7 @@
    "employer_link_type": "employer_careers_board",
    "link_status": 200,
    "employer_link_status": 200,
-   "link_checked_at": "2026-12-22T04:58:12+00:00"
+   "link_checked_at": "2026-12-23T09:57:14+00:00"
   },
   {
    "id": "greenhouse:grvty:936",
@@ -275304,7 +275394,7 @@
    "link_checked_at": "2026-12-23T02:11:09+00:00"
   },
   {
-   "id": "lever:asapp-2:693",
+   "id": "lever:asapp-2:67",
    "title": "Principal AI Architect",
    "company": "Asapp 2",
    "location": "New York",
@@ -275346,7 +275436,7 @@
    "employer_link_type": "employer_careers_board",
    "link_status": 200,
    "employer_link_status": 200,
-   "link_checked_at": "2026-12-22T05:56:30+00:00"
+   "link_checked_at": "2026-12-23T09:57:14+00:00"
   },
   {
    "id": "greenhouse:appian:875",
@@ -276561,7 +276651,7 @@
    "link_checked_at": "2026-12-23T08:23:02+00:00"
   },
   {
-   "id": "greenhouse:trace3:876",
+   "id": "greenhouse:trace3:63",
    "title": "Sr. Solutions Architect, AI Solutions",
    "company": "Trace3",
    "location": "United States",
@@ -276602,8 +276692,8 @@
    "employer_link": "https://job-boards.greenhouse.io/trace3",
    "employer_link_type": "employer_careers_board",
    "link_status": 200,
-   "employer_link_status": 403,
-   "link_checked_at": "2026-12-22T03:57:24+00:00"
+   "employer_link_status": 200,
+   "link_checked_at": "2026-12-23T09:57:14+00:00"
   },
   {
    "id": "greenhouse:seatgeek:817",
@@ -276948,7 +277038,7 @@
    "link_checked_at": "2026-12-23T01:13:52+00:00"
   },
   {
-   "id": "teamtailor:bunnynet:702",
+   "id": "teamtailor:bunnynet:66",
    "title": "Solutions Engineering Lead",
    "company": "bunny.net",
    "location": "Ljubljana, Europe, SI",
@@ -276984,7 +277074,7 @@
    "employer_link_type": "employer_careers_board",
    "link_status": 200,
    "employer_link_status": 200,
-   "link_checked_at": "2026-12-22T01:11:35+00:00"
+   "link_checked_at": "2026-12-23T09:57:14+00:00"
   },
   {
    "id": "ashby:astro-mechanica:659",
@@ -278911,7 +279001,7 @@
    "link_checked_at": "2026-12-23T03:58:23+00:00"
   },
   {
-   "id": "ashby:thndr:695",
+   "id": "ashby:thndr:68",
    "title": "Senior Cyber Security Engineer / DevSecOps",
    "company": "Thndr",
    "location": "Sofia, Bulgaria",
@@ -278947,7 +279037,7 @@
    "employer_link_type": "employer_careers_board",
    "link_status": 200,
    "employer_link_status": 200,
-   "link_checked_at": "2026-12-22T05:56:30+00:00"
+   "link_checked_at": "2026-12-23T09:57:14+00:00"
   },
   {
    "id": "greenhouse:singlestore:615",
@@ -280675,7 +280765,7 @@
    "link_checked_at": "2026-12-23T05:56:18+00:00"
   },
   {
-   "id": "greenhouse:figma:156",
+   "id": "greenhouse:figma:70",
    "title": "AI Engineer, Internal Tools",
    "company": "Figma",
    "location": "San Francisco, CA \u2022 New York, NY \u2022 United States",
@@ -280717,7 +280807,7 @@
    "employer_link_type": "employer_careers_board",
    "link_status": 200,
    "employer_link_status": 200,
-   "link_checked_at": "2026-12-22T09:56:25+00:00"
+   "link_checked_at": "2026-12-23T09:57:14+00:00"
   },
   {
    "id": "greenhouse:tide:723",
@@ -281296,7 +281386,7 @@
    "link_checked_at": "2026-12-23T03:58:23+00:00"
   },
   {
-   "id": "ashby:hims-and-hers:848",
+   "id": "ashby:hims-and-hers:69",
    "title": "Sr. Staff SDET, Customer Engineering",
    "company": "Hims & Hers",
    "location": "US - Remote",
@@ -281338,7 +281428,7 @@
    "employer_link_type": "employer_careers_board",
    "link_status": 200,
    "employer_link_status": 200,
-   "link_checked_at": "2026-12-22T04:58:12+00:00"
+   "link_checked_at": "2026-12-23T09:57:14+00:00"
   },
   {
    "id": "greenhouse:five9:715",
@@ -290674,7 +290764,7 @@
    "link_checked_at": "2026-12-23T08:23:02+00:00"
   },
   {
-   "id": "greenhouse:trace3:922",
+   "id": "greenhouse:trace3:71",
    "title": "Senior Solutions Architect | Vulnerability/Exposure Management (Remote)",
    "company": "Trace3",
    "location": "Dallas, TX",
@@ -290715,8 +290805,8 @@
    "employer_link": "https://job-boards.greenhouse.io/trace3",
    "employer_link_type": "employer_careers_board",
    "link_status": 200,
-   "employer_link_status": 403,
-   "link_checked_at": "2026-12-22T03:57:24+00:00"
+   "employer_link_status": 200,
+   "link_checked_at": "2026-12-23T09:57:14+00:00"
   },
   {
    "id": "breezy:strata-g-llc:639",
@@ -295798,7 +295888,7 @@
    "link_checked_at": "2026-12-23T02:57:22+00:00"
   },
   {
-   "id": "ashby:hims-and-hers:884",
+   "id": "ashby:hims-and-hers:72",
    "title": "Staff Software Engineer, Frontend",
    "company": "Hims & Hers",
    "location": "US - Remote",
@@ -295840,7 +295930,7 @@
    "employer_link_type": "employer_careers_board",
    "link_status": 200,
    "employer_link_status": 200,
-   "link_checked_at": "2026-12-22T04:58:12+00:00"
+   "link_checked_at": "2026-12-23T09:57:14+00:00"
   },
   {
    "id": "smartrecruiters:Hiflylabs:922",
@@ -307992,7 +308082,7 @@
    "link_checked_at": "2026-12-23T08:23:02+00:00"
   },
   {
-   "id": "greenhouse:trace3:987",
+   "id": "greenhouse:trace3:73",
    "title": "User Interface Automated Test Engineer (26-381)",
    "company": "Trace3",
    "location": "Colorado Springs, CO",
@@ -308033,8 +308123,8 @@
    "employer_link": "https://job-boards.greenhouse.io/trace3",
    "employer_link_type": "employer_careers_board",
    "link_status": 200,
-   "employer_link_status": 403,
-   "link_checked_at": "2026-12-22T03:57:24+00:00"
+   "employer_link_status": 200,
+   "link_checked_at": "2026-12-23T09:57:14+00:00"
   },
   {
    "id": "ashby:tenex:914",
@@ -310551,7 +310641,7 @@
    "link_checked_at": "2026-12-23T02:57:22+00:00"
   },
   {
-   "id": "greenhouse:figma:166",
+   "id": "greenhouse:figma:74",
    "title": "Manager, Software Engineering - Production Engineering",
    "company": "Figma",
    "location": "San Francisco, CA \u2022 New York, NY \u2022 United States",
@@ -310593,10 +310683,10 @@
    "employer_link_type": "employer_careers_board",
    "link_status": 200,
    "employer_link_status": 200,
-   "link_checked_at": "2026-12-22T09:56:25+00:00"
+   "link_checked_at": "2026-12-23T09:57:14+00:00"
   },
   {
-   "id": "greenhouse:figma:167",
+   "id": "greenhouse:figma:75",
    "title": "Manager, Software Engineering - External Platform",
    "company": "Figma",
    "location": "New York, NY \u2022 United States",
@@ -310638,10 +310728,10 @@
    "employer_link_type": "employer_careers_board",
    "link_status": 200,
    "employer_link_status": 200,
-   "link_checked_at": "2026-12-22T09:56:25+00:00"
+   "link_checked_at": "2026-12-23T09:57:14+00:00"
   },
   {
-   "id": "greenhouse:figma:168",
+   "id": "greenhouse:figma:76",
    "title": "Manager, Software Engineering - AI Platform",
    "company": "Figma",
    "location": "San Francisco, CA \u2022 New York, NY \u2022 United States",
@@ -310683,7 +310773,7 @@
    "employer_link_type": "employer_careers_board",
    "link_status": 200,
    "employer_link_status": 200,
-   "link_checked_at": "2026-12-22T09:56:25+00:00"
+   "link_checked_at": "2026-12-23T09:57:14+00:00"
   },
   {
    "id": "greenhouse:fanaticsfbg:932",
@@ -322708,7 +322798,7 @@
    "link_checked_at": "2026-12-23T05:56:18+00:00"
   },
   {
-   "id": "teamtailor:sofigategroupoy:873",
+   "id": "teamtailor:sofigategroupoy:80",
    "title": "ServiceNow Solutions Architect -Stockholm",
    "company": "Sofigate",
    "location": "Stockholm, Sweden, SE",
@@ -322744,7 +322834,7 @@
    "employer_link_type": "employer_careers_board",
    "link_status": 200,
    "employer_link_status": 200,
-   "link_checked_at": "2026-12-22T02:09:59+00:00"
+   "link_checked_at": "2026-12-23T09:57:14+00:00"
   },
   {
    "id": "ashby:preply:956",
@@ -323761,7 +323851,7 @@
    "link_checked_at": "2026-12-23T02:11:09+00:00"
   },
   {
-   "id": "ashby:somana.tech:809",
+   "id": "ashby:somana.tech:79",
    "title": "Senior Forward Deployed Hardware Engineer",
    "company": "Somana",
    "location": "New York City",
@@ -323797,7 +323887,7 @@
    "employer_link_type": "employer_careers_board",
    "link_status": 200,
    "employer_link_status": 200,
-   "link_checked_at": "2026-12-22T05:56:30+00:00"
+   "link_checked_at": "2026-12-23T09:57:14+00:00"
   },
   {
    "id": "greenhouse:scoutmotors:977",
@@ -324562,7 +324652,7 @@
    "link_checked_at": "2026-12-23T08:23:02+00:00"
   },
   {
-   "id": "greenhouse:trace3:1054",
+   "id": "greenhouse:trace3:77",
    "title": "Software Developer, Java & Platform Integration",
    "company": "Trace3",
    "location": "Colorado Springs, CO",
@@ -324603,11 +324693,11 @@
    "employer_link": "https://job-boards.greenhouse.io/trace3",
    "employer_link_type": "employer_careers_board",
    "link_status": 200,
-   "employer_link_status": 403,
-   "link_checked_at": "2026-12-22T03:57:24+00:00"
+   "employer_link_status": 200,
+   "link_checked_at": "2026-12-23T09:57:14+00:00"
   },
   {
-   "id": "greenhouse:trace3:1055",
+   "id": "greenhouse:trace3:78",
    "title": "DevOps Engineer, TKG Platform Integrator",
    "company": "Trace3",
    "location": "Colorado Springs, CO",
@@ -324648,8 +324738,8 @@
    "employer_link": "https://job-boards.greenhouse.io/trace3",
    "employer_link_type": "employer_careers_board",
    "link_status": 200,
-   "employer_link_status": 403,
-   "link_checked_at": "2026-12-22T03:57:24+00:00"
+   "employer_link_status": 200,
+   "link_checked_at": "2026-12-23T09:57:14+00:00"
   },
   {
    "id": "smartrecruiters:TechSurSolutions:719",
@@ -325795,7 +325885,7 @@
    "link_checked_at": "2026-12-23T04:59:11+00:00"
   },
   {
-   "id": "teamtailor:axiansgroup:967",
+   "id": "teamtailor:axiansgroup:81",
    "title": "Senior Datacenter & Private Cloud Engineer",
    "company": "Axians Portugal Group",
    "location": "Lisbon, PT",
@@ -325831,7 +325921,7 @@
    "employer_link_type": "employer_careers_board",
    "link_status": 200,
    "employer_link_status": 200,
-   "link_checked_at": "2026-12-22T04:58:12+00:00"
+   "link_checked_at": "2026-12-23T09:57:14+00:00"
   },
   {
    "id": "ashby:wayve:1104",
@@ -329161,7 +329251,7 @@
    "link_checked_at": "2026-12-23T02:11:09+00:00"
   },
   {
-   "id": "teamtailor:axiansgroup:976",
+   "id": "teamtailor:axiansgroup:82",
    "title": "Senior Data Scientist",
    "company": "Axians Portugal Group",
    "location": "Lisboa, PT",
@@ -329197,7 +329287,7 @@
    "employer_link_type": "employer_careers_board",
    "link_status": 200,
    "employer_link_status": 200,
-   "link_checked_at": "2026-12-22T04:58:12+00:00"
+   "link_checked_at": "2026-12-23T09:57:14+00:00"
   },
   {
    "id": "greenhouse:zocdoc:733",
@@ -336331,7 +336421,7 @@
    "link_checked_at": "2026-12-23T02:57:22+00:00"
   },
   {
-   "id": "greenhouse:schubergphilis:993",
+   "id": "greenhouse:schubergphilis:83",
    "title": "Proposition Director Delivery - Software",
    "company": "Schuberg Philis",
    "location": "Schiphol-Rijk, North Holland, Netherlands",
@@ -336367,7 +336457,7 @@
    "employer_link_type": "employer_website",
    "link_status": 403,
    "employer_link_status": 403,
-   "link_checked_at": "2026-12-22T04:58:12+00:00"
+   "link_checked_at": "2026-12-23T09:57:14+00:00"
   },
   {
    "id": "ashby:rivianvw.tech:1009",
@@ -356953,7 +357043,7 @@
    "link_checked_at": "2026-12-23T01:13:52+00:00"
   },
   {
-   "id": "greenhouse:trace3:1170",
+   "id": "greenhouse:trace3:84",
    "title": "Regional Senior Solutions Architect",
    "company": "Trace3",
    "location": "Michigan",
@@ -356994,8 +357084,8 @@
    "employer_link": "https://job-boards.greenhouse.io/trace3",
    "employer_link_type": "employer_careers_board",
    "link_status": 200,
-   "employer_link_status": 403,
-   "link_checked_at": "2026-12-22T03:57:24+00:00"
+   "employer_link_status": 200,
+   "link_checked_at": "2026-12-23T09:57:14+00:00"
   },
   {
    "id": "lever:ro:797",
@@ -360932,7 +361022,7 @@
    "link_checked_at": "2026-12-23T04:59:11+00:00"
   },
   {
-   "id": "greenhouse:schubergphilis:1050",
+   "id": "greenhouse:schubergphilis:85",
    "title": "Senior Platform Engineer (Kubernetes)",
    "company": "Schuberg Philis",
    "location": "Schiphol-Rijk, North Holland, Netherlands",
@@ -360968,7 +361058,7 @@
    "employer_link_type": "employer_website",
    "link_status": 403,
    "employer_link_status": 403,
-   "link_checked_at": "2026-12-22T04:58:12+00:00"
+   "link_checked_at": "2026-12-23T09:57:14+00:00"
   },
   {
    "id": "personio:magazino:1270",
@@ -363230,7 +363320,7 @@
    "link_checked_at": "2026-12-23T02:11:09+00:00"
   },
   {
-   "id": "greenhouse:kikoff:920",
+   "id": "greenhouse:kikoff:86",
    "title": "Senior Data Scientist",
    "company": "Kikoff",
    "location": "San Francisco",
@@ -363271,8 +363361,8 @@
    "employer_link": "https://job-boards.greenhouse.io/kikoff",
    "employer_link_type": "employer_careers_board",
    "link_status": 200,
-   "employer_link_status": 403,
-   "link_checked_at": "2026-12-22T05:56:30+00:00"
+   "employer_link_status": 200,
+   "link_checked_at": "2026-12-23T09:57:14+00:00"
   },
   {
    "id": "greenhouse:justworks:1082",
@@ -366932,7 +367022,7 @@
    "link_checked_at": "2026-12-23T08:23:02+00:00"
   },
   {
-   "id": "ashby:hims-and-hers:1060",
+   "id": "ashby:hims-and-hers:87",
    "title": "Sr. Director of Machine Learning",
    "company": "Hims & Hers",
    "location": "US - Remote",
@@ -366974,7 +367064,7 @@
    "employer_link_type": "employer_careers_board",
    "link_status": 200,
    "employer_link_status": 200,
-   "link_checked_at": "2026-12-22T04:58:12+00:00"
+   "link_checked_at": "2026-12-23T09:57:14+00:00"
   },
   {
    "id": "lever:field-ai:1052",
@@ -372455,7 +372545,7 @@
    "link_checked_at": "2026-12-23T02:57:22+00:00"
   },
   {
-   "id": "ashby:hims-and-hers:1065",
+   "id": "ashby:hims-and-hers:88",
    "title": "Industrial Engineering Manager",
    "company": "Hims & Hers",
    "location": "Mesa, Arizona",
@@ -372491,7 +372581,7 @@
    "employer_link_type": "employer_careers_board",
    "link_status": 200,
    "employer_link_status": 200,
-   "link_checked_at": "2026-12-22T04:58:12+00:00"
+   "link_checked_at": "2026-12-23T09:57:14+00:00"
   },
   {
    "id": "ashby:nollahealth:1115",
@@ -374234,7 +374324,7 @@
    "link_checked_at": "2026-12-23T02:11:09+00:00"
   },
   {
-   "id": "greenhouse:kikoff:936",
+   "id": "greenhouse:kikoff:89",
    "title": "Staff Data Scientist",
    "company": "Kikoff",
    "location": "San Francisco",
@@ -374275,8 +374365,8 @@
    "employer_link": "https://job-boards.greenhouse.io/kikoff",
    "employer_link_type": "employer_careers_board",
    "link_status": 200,
-   "employer_link_status": 403,
-   "link_checked_at": "2026-12-22T05:56:30+00:00"
+   "employer_link_status": 200,
+   "link_checked_at": "2026-12-23T09:57:14+00:00"
   },
   {
    "id": "greenhouse:gusto:909",
@@ -396012,7 +396102,7 @@
    "link_checked_at": "2026-12-23T05:56:18+00:00"
   },
   {
-   "id": "greenhouse:trace3:1297",
+   "id": "greenhouse:trace3:90",
    "title": "Sr. Security Solutions Architect | IGA/PAM/NHI (Remote)",
    "company": "Trace3",
    "location": "Denver, CO",
@@ -396053,11 +396143,11 @@
    "employer_link": "https://job-boards.greenhouse.io/trace3",
    "employer_link_type": "employer_careers_board",
    "link_status": 200,
-   "employer_link_status": 403,
-   "link_checked_at": "2026-12-22T03:57:24+00:00"
+   "employer_link_status": 200,
+   "link_checked_at": "2026-12-23T09:57:14+00:00"
   },
   {
-   "id": "greenhouse:trace3:1298",
+   "id": "greenhouse:trace3:91",
    "title": "Network Engineer III",
    "company": "Trace3",
    "location": "Linthicum Heights, MD",
@@ -396098,8 +396188,8 @@
    "employer_link": "https://job-boards.greenhouse.io/trace3",
    "employer_link_type": "employer_careers_board",
    "link_status": 200,
-   "employer_link_status": 403,
-   "link_checked_at": "2026-12-22T03:57:24+00:00"
+   "employer_link_status": 200,
+   "link_checked_at": "2026-12-23T09:57:14+00:00"
   },
   {
    "id": "lever:lingarogroup:950",
@@ -401874,7 +401964,7 @@
    "link_checked_at": "2026-12-23T07:16:38+00:00"
   },
   {
-   "id": "greenhouse:alnylampharmaceuticals:1131",
+   "id": "greenhouse:alnylampharmaceuticals:92",
    "title": "Associate Director, Biostatistics",
    "company": "Alnylam Pharmaceuticals",
    "location": "United States",
@@ -401915,8 +402005,8 @@
    "employer_link": "https://job-boards.greenhouse.io/alnylampharmaceuticals",
    "employer_link_type": "employer_careers_board",
    "link_status": 200,
-   "employer_link_status": 403,
-   "link_checked_at": "2026-12-22T04:58:12+00:00"
+   "employer_link_status": 200,
+   "link_checked_at": "2026-12-23T09:57:14+00:00"
   },
   {
    "id": "greenhouse:aircallioinc:1212",
@@ -404706,7 +404796,7 @@
    "link_checked_at": "2026-12-23T02:57:22+00:00"
   },
   {
-   "id": "greenhouse:alnylampharmaceuticals:1140",
+   "id": "greenhouse:alnylampharmaceuticals:93",
    "title": "Director, Cybersecurity Architect",
    "company": "Alnylam Pharmaceuticals",
    "location": "Cambridge, MA",
@@ -404747,11 +404837,11 @@
    "employer_link": "https://job-boards.greenhouse.io/alnylampharmaceuticals",
    "employer_link_type": "employer_careers_board",
    "link_status": 200,
-   "employer_link_status": 403,
-   "link_checked_at": "2026-12-22T04:58:12+00:00"
+   "employer_link_status": 200,
+   "link_checked_at": "2026-12-23T09:57:14+00:00"
   },
   {
-   "id": "greenhouse:alnylampharmaceuticals:1141",
+   "id": "greenhouse:alnylampharmaceuticals:94",
    "title": "Director, Biostatistics",
    "company": "Alnylam Pharmaceuticals",
    "location": "Cambridge, MA",
@@ -404792,8 +404882,8 @@
    "employer_link": "https://job-boards.greenhouse.io/alnylampharmaceuticals",
    "employer_link_type": "employer_careers_board",
    "link_status": 200,
-   "employer_link_status": 403,
-   "link_checked_at": "2026-12-22T04:58:12+00:00"
+   "employer_link_status": 200,
+   "link_checked_at": "2026-12-23T09:57:14+00:00"
   },
   {
    "id": "rippling:accelerant:1157",
@@ -407248,7 +407338,7 @@
    "link_checked_at": "2026-12-23T02:11:09+00:00"
   },
   {
-   "id": "lever:asapp-2:1008",
+   "id": "lever:asapp-2:95",
    "title": "Staff Machine Learning Engineer, Evaluations",
    "company": "Asapp 2",
    "location": "Mountain View",
@@ -407290,7 +407380,7 @@
    "employer_link_type": "employer_careers_board",
    "link_status": 200,
    "employer_link_status": 200,
-   "link_checked_at": "2026-12-22T05:56:30+00:00"
+   "link_checked_at": "2026-12-23T09:57:14+00:00"
   },
   {
    "id": "greenhouse:appian:1244",
@@ -408547,7 +408637,7 @@
    "link_checked_at": "2026-12-23T02:11:09+00:00"
   },
   {
-   "id": "teamtailor:axiansgroup:1157",
+   "id": "teamtailor:axiansgroup:100",
    "title": "Solution Architecture Lead",
    "company": "Axians Portugal Group",
    "location": "Lisboa, PT",
@@ -408583,7 +408673,7 @@
    "employer_link_type": "employer_careers_board",
    "link_status": 200,
    "employer_link_status": 200,
-   "link_checked_at": "2026-12-22T04:58:12+00:00"
+   "link_checked_at": "2026-12-23T09:57:14+00:00"
   },
   {
    "id": "greenhouse:vast:990",
@@ -410155,7 +410245,7 @@
    "link_checked_at": "2026-12-23T03:58:23+00:00"
   },
   {
-   "id": "ashby:raintree-systems:1097",
+   "id": "ashby:raintree-systems:96",
    "title": "Software Architect",
    "company": "Raintree Systems",
    "location": "United States - Remote",
@@ -410191,10 +410281,10 @@
    "employer_link_type": "employer_careers_board",
    "link_status": 200,
    "employer_link_status": 200,
-   "link_checked_at": "2026-12-22T07:16:12+00:00"
+   "link_checked_at": "2026-12-23T09:57:14+00:00"
   },
   {
-   "id": "ashby:raintree-systems:1098",
+   "id": "ashby:raintree-systems:97",
    "title": "Senior Backend Engineer",
    "company": "Raintree Systems",
    "location": "Vilnius, Lithuania",
@@ -410230,10 +410320,10 @@
    "employer_link_type": "employer_careers_board",
    "link_status": 200,
    "employer_link_status": 200,
-   "link_checked_at": "2026-12-22T07:16:12+00:00"
+   "link_checked_at": "2026-12-23T09:57:14+00:00"
   },
   {
-   "id": "ashby:raintree-systems:1099",
+   "id": "ashby:raintree-systems:98",
    "title": "Senior AI Engineer",
    "company": "Raintree Systems",
    "location": "Vilnius, Lithuania",
@@ -410269,10 +410359,10 @@
    "employer_link_type": "employer_careers_board",
    "link_status": 200,
    "employer_link_status": 200,
-   "link_checked_at": "2026-12-22T07:16:12+00:00"
+   "link_checked_at": "2026-12-23T09:57:14+00:00"
   },
   {
-   "id": "ashby:raintree-systems:1100",
+   "id": "ashby:raintree-systems:99",
    "title": "Data Architect",
    "company": "Raintree Systems",
    "location": "United States - Remote",
@@ -410308,7 +410398,7 @@
    "employer_link_type": "employer_careers_board",
    "link_status": 200,
    "employer_link_status": 200,
-   "link_checked_at": "2026-12-22T07:16:12+00:00"
+   "link_checked_at": "2026-12-23T09:57:14+00:00"
   },
   {
    "id": "ashby:notable:1089",
@@ -413081,7 +413171,7 @@
    "link_checked_at": "2026-12-23T03:58:23+00:00"
   },
   {
-   "id": "greenhouse:kikoff:1018",
+   "id": "greenhouse:kikoff:101",
    "title": "Senior Security Engineer, Data Security",
    "company": "Kikoff",
    "location": "San Francisco",
@@ -413122,8 +413212,8 @@
    "employer_link": "https://job-boards.greenhouse.io/kikoff",
    "employer_link_type": "employer_careers_board",
    "link_status": 200,
-   "employer_link_status": 403,
-   "link_checked_at": "2026-12-22T05:56:30+00:00"
+   "employer_link_status": 200,
+   "link_checked_at": "2026-12-23T09:57:14+00:00"
   },
   {
    "id": "lever:field-ai:1178",
@@ -414131,7 +414221,7 @@
    "link_checked_at": "2026-12-23T02:11:09+00:00"
   },
   {
-   "id": "greenhouse:schubergphilis:1167",
+   "id": "greenhouse:schubergphilis:102",
    "title": "Senior Network Engineer - Mission-Critical Infrastructure",
    "company": "Schuberg Philis",
    "location": "Rotterdam, South Holland, Netherlands",
@@ -414167,7 +414257,7 @@
    "employer_link_type": "employer_website",
    "link_status": 403,
    "employer_link_status": 403,
-   "link_checked_at": "2026-12-22T04:58:12+00:00"
+   "link_checked_at": "2026-12-23T09:57:14+00:00"
   },
   {
    "id": "greenhouse:planetlabs:1002",
@@ -414546,7 +414636,7 @@
    "link_checked_at": "2026-12-23T07:16:38+00:00"
   },
   {
-   "id": "personio:contabo:1382",
+   "id": "personio:contabo:103",
    "title": "Senior Software Developer \u2013 Platform & Infrastructure Engineering (all genders)",
    "company": "Contabo Czech s.r.o.",
    "location": "Remote (Germany)",
@@ -414582,7 +414672,7 @@
    "employer_link_type": "employer_careers_board",
    "link_status": 200,
    "employer_link_status": 200,
-   "link_checked_at": "2026-12-22T03:57:24+00:00"
+   "link_checked_at": "2026-12-23T09:57:14+00:00"
   },
   {
    "id": "greenhouse:atoms:1194",
@@ -416985,7 +417075,7 @@
    "link_checked_at": "2026-12-23T08:23:02+00:00"
   },
   {
-   "id": "recruitee:payter:1059",
+   "id": "recruitee:payter:104",
    "title": "Full Stack Tech Lead",
    "company": "Payter B.V.",
    "location": "Rotterdam, Zuid-Holland, Nederland",
@@ -417021,7 +417111,7 @@
    "employer_link_type": "employer_careers_board",
    "link_status": 200,
    "employer_link_status": 200,
-   "link_checked_at": "2026-12-22T01:11:35+00:00"
+   "link_checked_at": "2026-12-23T09:57:14+00:00"
   },
   {
    "id": "personio:ommax:1255",
@@ -417627,7 +417717,7 @@
    "link_checked_at": "2026-12-23T02:57:22+00:00"
   },
   {
-   "id": "teamtailor:bunnynet:1064",
+   "id": "teamtailor:bunnynet:105",
    "title": "Lead Product Engineer (Developer Platform)",
    "company": "bunny.net",
    "location": "Ljubljana, Europe, SI",
@@ -417663,7 +417753,7 @@
    "employer_link_type": "employer_careers_board",
    "link_status": 200,
    "employer_link_status": 200,
-   "link_checked_at": "2026-12-22T01:11:35+00:00"
+   "link_checked_at": "2026-12-23T09:57:14+00:00"
   },
   {
    "id": "greenhouse:togetherai:1272",
@@ -419770,7 +419860,7 @@
    "link_checked_at": "2026-12-23T04:59:11+00:00"
   },
   {
-   "id": "greenhouse:kikoff:1035",
+   "id": "greenhouse:kikoff:106",
    "title": "Staff Machine Learning Engineer",
    "company": "Kikoff",
    "location": "San Francisco",
@@ -419811,8 +419901,8 @@
    "employer_link": "https://job-boards.greenhouse.io/kikoff",
    "employer_link_type": "employer_careers_board",
    "link_status": 200,
-   "employer_link_status": 403,
-   "link_checked_at": "2026-12-22T05:56:30+00:00"
+   "employer_link_status": 200,
+   "link_checked_at": "2026-12-23T09:57:14+00:00"
   },
   {
    "id": "greenhouse:jetbrains:1456",
@@ -422974,7 +423064,7 @@
    "link_checked_at": "2026-12-23T04:59:11+00:00"
   },
   {
-   "id": "ashby:hims-and-hers:1187",
+   "id": "ashby:hims-and-hers:107",
    "title": "Principal Data Engineer",
    "company": "Hims & Hers",
    "location": "US - Remote",
@@ -423016,7 +423106,7 @@
    "employer_link_type": "employer_careers_board",
    "link_status": 200,
    "employer_link_status": 200,
-   "link_checked_at": "2026-12-22T04:58:12+00:00"
+   "link_checked_at": "2026-12-23T09:57:14+00:00"
   },
   {
    "id": "greenhouse:grvty:1468",
@@ -440313,7 +440403,7 @@
    "link_checked_at": "2026-12-23T08:23:02+00:00"
   },
   {
-   "id": "greenhouse:trace3:1463",
+   "id": "greenhouse:trace3:108",
    "title": "Regional Principal Security Solutions Architect | Wiz/PAN/CrowdStrike (Remote)",
    "company": "Trace3",
    "location": "Houston, TX",
@@ -440354,8 +440444,8 @@
    "employer_link": "https://job-boards.greenhouse.io/trace3",
    "employer_link_type": "employer_careers_board",
    "link_status": 200,
-   "employer_link_status": 403,
-   "link_checked_at": "2026-12-22T03:57:24+00:00"
+   "employer_link_status": 200,
+   "link_checked_at": "2026-12-23T09:57:14+00:00"
   },
   {
    "id": "teamtailor:providentromania:1067",
@@ -440436,7 +440526,7 @@
    "link_checked_at": "2026-12-23T08:23:02+00:00"
   },
   {
-   "id": "teamtailor:axiansgroup:1224",
+   "id": "teamtailor:axiansgroup:109",
    "title": "Senior Developer / Tech Lead (Java/Spring)",
    "company": "Axians Portugal Group",
    "location": "Porto, PT",
@@ -440472,7 +440562,7 @@
    "employer_link_type": "employer_careers_board",
    "link_status": 200,
    "employer_link_status": 200,
-   "link_checked_at": "2026-12-22T04:58:12+00:00"
+   "link_checked_at": "2026-12-23T09:57:14+00:00"
   },
   {
    "id": "greenhouse:keepersecurity:1282",
@@ -441829,6 +441919,45 @@
    "link_status": 200,
    "employer_link_status": 200,
    "link_checked_at": "2026-12-23T02:11:09+00:00"
+  },
+  {
+   "id": "teamtailor:axiansgroup:110",
+   "title": "Senior Java Developer",
+   "company": "Axians Portugal Group",
+   "location": "Lisboa, PT",
+   "remote": null,
+   "department": null,
+   "employment_type": "FULL_TIME",
+   "date_posted": "2026-08-25",
+   "date_field": "date_published",
+   "category": "engineering_tech",
+   "ats": "teamtailor",
+   "eu_country": "Portugal",
+   "location_scope": "eu_location",
+   "region": "EU",
+   "country": "Portugal",
+   "source_type": "employer_career_site",
+   "source_board": "axiansgroup",
+   "salary": null,
+   "salary_text": null,
+   "salary_label": "salary not disclosed",
+   "pay_basis": "undisclosed_senior_highpay_eu_market",
+   "salary_min_eur_annual": null,
+   "salary_max_eur_annual": null,
+   "linkedin_status": "not checked",
+   "visa_sponsorship": "not stated",
+   "visa_evidence": null,
+   "visa_evidence_type": "none",
+   "visa_evidence_source": null,
+   "job_url": "https://axiansdigitalconsulting.teamtailor.com/jobs/8268628-senior-java-developer",
+   "apply_url": "https://axiansdigitalconsulting.teamtailor.com/jobs/8268628-senior-java-developer",
+   "employer_website_url": null,
+   "employer_careers_url": "https://axiansgroup.teamtailor.com/jobs",
+   "employer_link": "https://axiansgroup.teamtailor.com/jobs",
+   "employer_link_type": "employer_careers_board",
+   "link_status": 200,
+   "employer_link_status": 200,
+   "link_checked_at": "2026-12-23T09:57:14+00:00"
   },
   {
    "id": "greenhouse:kinexon:1182",
@@ -443371,7 +443500,7 @@
    "link_checked_at": "2026-12-23T05:56:18+00:00"
   },
   {
-   "id": "greenhouse:trace3:1469",
+   "id": "greenhouse:trace3:111",
    "title": "System Administrator II",
    "company": "Trace3",
    "location": "Colorado Springs, CO",
@@ -443412,8 +443541,8 @@
    "employer_link": "https://job-boards.greenhouse.io/trace3",
    "employer_link_type": "employer_careers_board",
    "link_status": 200,
-   "employer_link_status": 403,
-   "link_checked_at": "2026-12-22T03:57:24+00:00"
+   "employer_link_status": 200,
+   "link_checked_at": "2026-12-23T09:57:14+00:00"
   },
   {
    "id": "lever:mainspringenergy:1327",
@@ -445255,7 +445384,7 @@
    "link_checked_at": "2026-12-23T03:58:23+00:00"
   },
   {
-   "id": "lever:matchgroup:1236",
+   "id": "lever:matchgroup:112",
    "title": "Android Engineer III",
    "company": "Match Group",
    "location": "New York, New York",
@@ -445297,7 +445426,7 @@
    "employer_link_type": "employer_careers_board",
    "link_status": 200,
    "employer_link_status": 200,
-   "link_checked_at": "2026-12-22T04:58:12+00:00"
+   "link_checked_at": "2026-12-23T09:57:14+00:00"
   },
   {
    "id": "ashby:tessera-labs:1326",
@@ -447262,7 +447391,7 @@
    "link_checked_at": "2026-12-23T01:13:52+00:00"
   },
   {
-   "id": "ashby:restream:1103",
+   "id": "ashby:restream:113",
    "title": "Senior Software Engineer - Frontend - AI Clips Team",
    "company": "Restream",
    "location": "Remote (Europe)",
@@ -447298,7 +447427,7 @@
    "employer_link_type": "employer_careers_board",
    "link_status": 200,
    "employer_link_status": 200,
-   "link_checked_at": "2026-12-22T05:56:30+00:00"
+   "link_checked_at": "2026-12-23T09:57:14+00:00"
   },
   {
    "id": "greenhouse:coreweave:1337",
@@ -460642,7 +460771,7 @@
    "link_checked_at": "2026-12-21T04:00:34+00:00"
   },
   {
-   "id": "greenhouse:kikoff:1133",
+   "id": "greenhouse:kikoff:114",
    "title": "Engineering Manager, Infrastructure",
    "company": "Kikoff",
    "location": "San Francisco",
@@ -460683,8 +460812,8 @@
    "employer_link": "https://job-boards.greenhouse.io/kikoff",
    "employer_link_type": "employer_careers_board",
    "link_status": 200,
-   "employer_link_status": 403,
-   "link_checked_at": "2026-12-22T05:56:30+00:00"
+   "employer_link_status": 200,
+   "link_checked_at": "2026-12-23T09:57:14+00:00"
   },
   {
    "id": "greenhouse:garnerhealth:1326",
@@ -477232,7 +477361,7 @@
    "link_checked_at": "2026-12-23T08:23:02+00:00"
   },
   {
-   "id": "lever:matchgroup:1318",
+   "id": "lever:matchgroup:115",
    "title": "Software Engineer II, Backend",
    "company": "Match Group",
    "location": "Los Angeles, California",
@@ -477274,7 +477403,7 @@
    "employer_link_type": "employer_careers_board",
    "link_status": 200,
    "employer_link_status": 200,
-   "link_checked_at": "2026-12-22T04:58:12+00:00"
+   "link_checked_at": "2026-12-23T09:57:14+00:00"
   },
   {
    "id": "greenhouse:labelbox:1371",
@@ -491140,7 +491269,7 @@
    "link_checked_at": "2026-12-23T01:13:52+00:00"
   },
   {
-   "id": "greenhouse:trace3:1672",
+   "id": "greenhouse:trace3:116",
    "title": "Lead Database Engineer and Administrator",
    "company": "Trace3",
    "location": "Colorado Springs, CO",
@@ -491181,8 +491310,8 @@
    "employer_link": "https://job-boards.greenhouse.io/trace3",
    "employer_link_type": "employer_careers_board",
    "link_status": 200,
-   "employer_link_status": 403,
-   "link_checked_at": "2026-12-22T03:57:24+00:00"
+   "employer_link_status": 200,
+   "link_checked_at": "2026-12-23T09:57:14+00:00"
   },
   {
    "id": "ashby:leovegasgroup:1477",
@@ -497629,7 +497758,7 @@
    "link_checked_at": "2026-12-23T02:11:09+00:00"
   },
   {
-   "id": "ashby:hims-and-hers:1357",
+   "id": "ashby:hims-and-hers:117",
    "title": "Staff Software Engineer (Backend)",
    "company": "Hims & Hers",
    "location": "US - Remote",
@@ -497671,10 +497800,10 @@
    "employer_link_type": "employer_careers_board",
    "link_status": 200,
    "employer_link_status": 200,
-   "link_checked_at": "2026-12-22T04:58:12+00:00"
+   "link_checked_at": "2026-12-23T09:57:14+00:00"
   },
   {
-   "id": "ashby:hims-and-hers:1358",
+   "id": "ashby:hims-and-hers:118",
    "title": "Sr. Staff Engineer (Backend)",
    "company": "Hims & Hers",
    "location": "US - Remote",
@@ -497716,10 +497845,10 @@
    "employer_link_type": "employer_careers_board",
    "link_status": 200,
    "employer_link_status": 200,
-   "link_checked_at": "2026-12-22T04:58:12+00:00"
+   "link_checked_at": "2026-12-23T09:57:14+00:00"
   },
   {
-   "id": "ashby:hims-and-hers:1359",
+   "id": "ashby:hims-and-hers:119",
    "title": "Lead Fulfillment Ship Associate",
    "company": "Hims & Hers",
    "location": "New Albany, Ohio",
@@ -497755,7 +497884,7 @@
    "employer_link_type": "employer_careers_board",
    "link_status": 200,
    "employer_link_status": 200,
-   "link_checked_at": "2026-12-22T04:58:12+00:00"
+   "link_checked_at": "2026-12-23T09:57:14+00:00"
   },
   {
    "id": "greenhouse:five9:1333",
