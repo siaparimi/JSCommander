@@ -1,7 +1,7 @@
 {
  "meta": {
   "count": 12414,
-  "updated_at": "2026-12-24T08:24:42+00:00",
+  "updated_at": "2026-12-24T09:58:12+00:00",
   "scope_label": "EU+US employer-direct + aggregator tech/QA jobs; salary only if disclosed; visa only if explicitly stated."
  },
  "jobs": [
@@ -20190,7 +20190,7 @@
    "link_checked_at": "2026-12-24T08:23:56+00:00"
   },
   {
-   "id": "breezy:punch-cyber-analytics-group:27",
+   "id": "breezy:punch-cyber-analytics-group:3",
    "title": "Senior Software Engineer",
    "company": "PUNCH Cyber Analytics Group",
    "location": "United States Remote",
@@ -20226,7 +20226,7 @@
    "employer_link_type": "employer_careers_board",
    "link_status": 200,
    "employer_link_status": 200,
-   "link_checked_at": "2026-12-23T01:13:52+00:00"
+   "link_checked_at": "2026-12-24T09:57:42+00:00"
   },
   {
    "id": "smartrecruiters:NEXTON:55",
@@ -20715,7 +20715,7 @@
    "link_checked_at": "2026-12-24T03:58:08+00:00"
   },
   {
-   "id": "greenhouse:gitlab:52",
+   "id": "greenhouse:gitlab:7",
    "title": "Staff Software Engineer, Security Platform: Dependency Firewall and Build Security",
    "company": "GitLab",
    "location": "Remote, Poland",
@@ -20750,11 +20750,11 @@
    "employer_link": "https://job-boards.greenhouse.io/gitlab",
    "employer_link_type": "employer_careers_board",
    "link_status": 200,
-   "employer_link_status": 403,
-   "link_checked_at": "2026-12-23T02:57:22+00:00"
+   "employer_link_status": 200,
+   "link_checked_at": "2026-12-24T09:57:42+00:00"
   },
   {
-   "id": "greenhouse:gitlab:53",
+   "id": "greenhouse:gitlab:8",
    "title": "Staff Software Engineer (Go), Security Platform: Secrets Manager",
    "company": "GitLab",
    "location": "Remote, Poland",
@@ -20789,11 +20789,11 @@
    "employer_link": "https://job-boards.greenhouse.io/gitlab",
    "employer_link_type": "employer_careers_board",
    "link_status": 200,
-   "employer_link_status": 403,
-   "link_checked_at": "2026-12-23T02:57:22+00:00"
+   "employer_link_status": 200,
+   "link_checked_at": "2026-12-24T09:57:42+00:00"
   },
   {
-   "id": "greenhouse:gitlab:54",
+   "id": "greenhouse:gitlab:9",
    "title": "Senior Software Engineer (Go), Security Platform: Secrets Manager",
    "company": "GitLab",
    "location": "Remote, Poland",
@@ -20828,11 +20828,11 @@
    "employer_link": "https://job-boards.greenhouse.io/gitlab",
    "employer_link_type": "employer_careers_board",
    "link_status": 200,
-   "employer_link_status": 403,
-   "link_checked_at": "2026-12-23T02:57:22+00:00"
+   "employer_link_status": 200,
+   "link_checked_at": "2026-12-24T09:57:42+00:00"
   },
   {
-   "id": "greenhouse:gitlab:55",
+   "id": "greenhouse:gitlab:10",
    "title": "Principal Product Manager, AI Software Factory",
    "company": "GitLab",
    "location": "Remote Ireland; Remote, United Kingdom",
@@ -20867,8 +20867,8 @@
    "employer_link": "https://job-boards.greenhouse.io/gitlab",
    "employer_link_type": "employer_careers_board",
    "link_status": 200,
-   "employer_link_status": 403,
-   "link_checked_at": "2026-12-23T02:57:22+00:00"
+   "employer_link_status": 200,
+   "link_checked_at": "2026-12-24T09:57:42+00:00"
   },
   {
    "id": "ashby:block-labs:60",
@@ -21963,7 +21963,7 @@
    "link_checked_at": "2026-12-24T03:58:08+00:00"
   },
   {
-   "id": "greenhouse:portalspacesystems:28",
+   "id": "greenhouse:portalspacesystems:4",
    "title": "Senior Avionics Electrical Engineer",
    "company": "Portal Space Systems",
    "location": "Bothell, WA",
@@ -21998,8 +21998,8 @@
    "employer_link": "https://job-boards.greenhouse.io/portalspacesystems",
    "employer_link_type": "employer_careers_board",
    "link_status": 200,
-   "employer_link_status": 403,
-   "link_checked_at": "2026-12-23T01:13:52+00:00"
+   "employer_link_status": 200,
+   "link_checked_at": "2026-12-24T09:57:42+00:00"
   },
   {
    "id": "ashby:pennylane:35",
@@ -23988,7 +23988,7 @@
    "link_checked_at": "2026-12-24T07:15:38+00:00"
   },
   {
-   "id": "smartrecruiters:Travoom:30",
+   "id": "smartrecruiters:Travoom:1",
    "title": "UXUI senior mobile designers",
    "company": "Travoom",
    "location": "Austin, TX, United States",
@@ -24024,10 +24024,10 @@
    "employer_link_type": "employer_careers_board",
    "link_status": 200,
    "employer_link_status": 200,
-   "link_checked_at": "2026-12-23T03:58:23+00:00"
+   "link_checked_at": "2026-12-24T09:57:42+00:00"
   },
   {
-   "id": "smartrecruiters:Travoom:31",
+   "id": "smartrecruiters:Travoom:2",
    "title": "Principal Backend Architect \u2013 Rust & Distributed Systems",
    "company": "Travoom",
    "location": "Austin, TX, United States",
@@ -24063,7 +24063,7 @@
    "employer_link_type": "employer_careers_board",
    "link_status": 200,
    "employer_link_status": 200,
-   "link_checked_at": "2026-12-23T03:58:23+00:00"
+   "link_checked_at": "2026-12-24T09:57:42+00:00"
   },
   {
    "id": "greenhouse:stripe:54",
@@ -24261,7 +24261,7 @@
    "link_checked_at": "2026-12-24T08:23:56+00:00"
   },
   {
-   "id": "smartrecruiters:Iliad-Free:26",
+   "id": "smartrecruiters:Iliad-Free:6",
    "title": "Engineering Manager Mobile - Paris - H/F",
    "company": "Iliad - Free",
    "location": "Paris, IDF, France",
@@ -24297,10 +24297,10 @@
    "employer_link_type": "employer_careers_board",
    "link_status": 200,
    "employer_link_status": 200,
-   "link_checked_at": "2026-12-23T07:16:38+00:00"
+   "link_checked_at": "2026-12-24T09:57:42+00:00"
   },
   {
-   "id": "ashby:factory:57",
+   "id": "ashby:factory:11",
    "title": "Solutions Architect, Partnerships",
    "company": "Factory",
    "location": "San Francisco, CA",
@@ -24336,7 +24336,7 @@
    "employer_link_type": "employer_careers_board",
    "link_status": 200,
    "employer_link_status": 200,
-   "link_checked_at": "2026-12-23T02:57:22+00:00"
+   "link_checked_at": "2026-12-24T09:57:42+00:00"
   },
   {
    "id": "ashby:doctolib:166",
@@ -24792,7 +24792,7 @@
    "link_checked_at": "2026-12-24T01:11:19+00:00"
   },
   {
-   "id": "bamboohr:parser:25",
+   "id": "bamboohr:parser:5",
    "title": "Senior Applied AI Engineer (Spain)",
    "company": "Parser",
    "location": "Madrid, Madrid, Spain",
@@ -24828,7 +24828,7 @@
    "employer_link_type": "employer_careers_board",
    "link_status": 200,
    "employer_link_status": 200,
-   "link_checked_at": "2026-12-23T08:23:02+00:00"
+   "link_checked_at": "2026-12-24T09:57:42+00:00"
   },
   {
    "id": "greenhouse:newsela:57",
@@ -34654,7 +34654,7 @@
    "link_checked_at": "2026-12-24T08:23:56+00:00"
   },
   {
-   "id": "greenhouse:gitlab:83",
+   "id": "greenhouse:gitlab:12",
    "title": "Staff Backend Engineer (Python), AI Platform: Evaluations",
    "company": "GitLab",
    "location": "Remote, Canada; Remote, United States",
@@ -34695,11 +34695,11 @@
    "employer_link": "https://job-boards.greenhouse.io/gitlab",
    "employer_link_type": "employer_careers_board",
    "link_status": 200,
-   "employer_link_status": 403,
-   "link_checked_at": "2026-12-23T02:57:22+00:00"
+   "employer_link_status": 200,
+   "link_checked_at": "2026-12-24T09:57:42+00:00"
   },
   {
-   "id": "greenhouse:gitlab:84",
+   "id": "greenhouse:gitlab:13",
    "title": "Solutions Architect - ESP",
    "company": "GitLab",
    "location": "Remote, Spain",
@@ -34734,11 +34734,11 @@
    "employer_link": "https://job-boards.greenhouse.io/gitlab",
    "employer_link_type": "employer_careers_board",
    "link_status": 200,
-   "employer_link_status": 403,
-   "link_checked_at": "2026-12-23T02:57:22+00:00"
+   "employer_link_status": 200,
+   "link_checked_at": "2026-12-24T09:57:42+00:00"
   },
   {
-   "id": "greenhouse:gitlab:85",
+   "id": "greenhouse:gitlab:14",
    "title": "Intermediate Backend Engineer (Python), AI Platform: Evaluations",
    "company": "GitLab",
    "location": "Remote, Canada; Remote, United States",
@@ -34779,8 +34779,8 @@
    "employer_link": "https://job-boards.greenhouse.io/gitlab",
    "employer_link_type": "employer_careers_board",
    "link_status": 200,
-   "employer_link_status": 403,
-   "link_checked_at": "2026-12-23T02:57:22+00:00"
+   "employer_link_status": 200,
+   "link_checked_at": "2026-12-24T09:57:42+00:00"
   },
   {
    "id": "personio:f24:94",
@@ -38998,7 +38998,7 @@
    "link_checked_at": "2026-12-24T07:15:38+00:00"
   },
   {
-   "id": "greenhouse:shinvestmentsllc:82",
+   "id": "greenhouse:shinvestmentsllc:15",
    "title": "Sr. Software Engineer",
    "company": "Seneca Holdings",
    "location": "Washington, DC",
@@ -39034,7 +39034,7 @@
    "employer_link_type": "employer_website",
    "link_status": 200,
    "employer_link_status": 200,
-   "link_checked_at": "2026-12-23T01:13:52+00:00"
+   "link_checked_at": "2026-12-24T09:57:42+00:00"
   },
   {
    "id": "breezy:seasats:82",
@@ -43063,7 +43063,7 @@
    "link_checked_at": "2026-12-21T01:36:39+00:00"
   },
   {
-   "id": "greenhouse:gitlab:115",
+   "id": "greenhouse:gitlab:16",
    "title": "Solutions Architect - PubSec",
    "company": "GitLab",
    "location": "Remote, United States",
@@ -43104,11 +43104,11 @@
    "employer_link": "https://job-boards.greenhouse.io/gitlab",
    "employer_link_type": "employer_careers_board",
    "link_status": 200,
-   "employer_link_status": 403,
-   "link_checked_at": "2026-12-23T02:57:22+00:00"
+   "employer_link_status": 200,
+   "link_checked_at": "2026-12-24T09:57:42+00:00"
   },
   {
-   "id": "greenhouse:gitlab:116",
+   "id": "greenhouse:gitlab:17",
    "title": "Senior Backend Engineer (Python), AI Platform: AI Model Services",
    "company": "GitLab",
    "location": "Remote, Poland; Remote, United Kingdom",
@@ -43143,8 +43143,8 @@
    "employer_link": "https://job-boards.greenhouse.io/gitlab",
    "employer_link_type": "employer_careers_board",
    "link_status": 200,
-   "employer_link_status": 403,
-   "link_checked_at": "2026-12-23T02:57:22+00:00"
+   "employer_link_status": 200,
+   "link_checked_at": "2026-12-24T09:57:42+00:00"
   },
   {
    "id": "greenhouse:generalmatter:91",
@@ -47354,7 +47354,7 @@
    "link_checked_at": "2026-12-24T02:11:31+00:00"
   },
   {
-   "id": "bamboohr:parser:84",
+   "id": "bamboohr:parser:18",
    "title": "Senior Full-Stack AI Engineer",
    "company": "Parser",
    "location": "Spain#SP, Hybrid, Spain",
@@ -47390,7 +47390,7 @@
    "employer_link_type": "employer_careers_board",
    "link_status": 200,
    "employer_link_status": 200,
-   "link_checked_at": "2026-12-23T08:23:02+00:00"
+   "link_checked_at": "2026-12-24T09:57:42+00:00"
   },
   {
    "id": "ashby:openai:151",
@@ -50060,7 +50060,7 @@
    "link_checked_at": "2026-12-24T02:58:24+00:00"
   },
   {
-   "id": "breezy:cronoseuropa:143",
+   "id": "breezy:cronoseuropa:21",
    "title": "Senior Solution Architect",
    "company": "Cronos Europa",
    "location": "Brussels, Belgium Remote",
@@ -50096,7 +50096,7 @@
    "employer_link_type": "employer_careers_board",
    "link_status": 200,
    "employer_link_status": 200,
-   "link_checked_at": "2026-12-23T02:57:22+00:00"
+   "link_checked_at": "2026-12-24T09:57:42+00:00"
   },
   {
    "id": "greenhouse:coinbase:145",
@@ -52688,7 +52688,7 @@
    "link_checked_at": "2026-12-24T08:23:56+00:00"
   },
   {
-   "id": "greenhouse:gitlab:139",
+   "id": "greenhouse:gitlab:19",
    "title": "Senior Engineering Manager, GitLab Delivery",
    "company": "GitLab",
    "location": "Remote, Canada; Remote, United States",
@@ -52729,11 +52729,11 @@
    "employer_link": "https://job-boards.greenhouse.io/gitlab",
    "employer_link_type": "employer_careers_board",
    "link_status": 200,
-   "employer_link_status": 403,
-   "link_checked_at": "2026-12-23T02:57:22+00:00"
+   "employer_link_status": 200,
+   "link_checked_at": "2026-12-24T09:57:42+00:00"
   },
   {
-   "id": "greenhouse:gitlab:140",
+   "id": "greenhouse:gitlab:20",
    "title": "Senior Backend Engineer",
    "company": "GitLab",
    "location": "Remote, Poland",
@@ -52768,8 +52768,8 @@
    "employer_link": "https://job-boards.greenhouse.io/gitlab",
    "employer_link_type": "employer_careers_board",
    "link_status": 200,
-   "employer_link_status": 403,
-   "link_checked_at": "2026-12-23T02:57:22+00:00"
+   "employer_link_status": 200,
+   "link_checked_at": "2026-12-24T09:57:42+00:00"
   },
   {
    "id": "greenhouse:databento:111",
@@ -58961,7 +58961,7 @@
    "link_checked_at": "2026-12-24T07:15:38+00:00"
   },
   {
-   "id": "greenhouse:thrivemarket:247",
+   "id": "greenhouse:thrivemarket:22",
    "title": "Operations Manager, Fulfillment",
    "company": "Thrive Market",
    "location": "Reno, NV",
@@ -58997,7 +58997,7 @@
    "employer_link_type": "employer_website",
    "link_status": 200,
    "employer_link_status": 200,
-   "link_checked_at": "2026-12-23T05:56:18+00:00"
+   "link_checked_at": "2026-12-24T09:57:42+00:00"
   },
   {
    "id": "greenhouse:suki:127",
@@ -60251,7 +60251,7 @@
    "link_checked_at": "2026-12-24T05:00:05+00:00"
   },
   {
-   "id": "greenhouse:parachutehome:122",
+   "id": "greenhouse:parachutehome:23",
    "title": "Director of Logistics & Fulfillment",
    "company": "Parachute Home",
    "location": "Los Angeles, CA",
@@ -60286,8 +60286,8 @@
    "employer_link": "https://job-boards.greenhouse.io/parachutehome",
    "employer_link_type": "employer_careers_board",
    "link_status": 200,
-   "employer_link_status": 403,
-   "link_checked_at": "2026-12-23T02:11:09+00:00"
+   "employer_link_status": 200,
+   "link_checked_at": "2026-12-24T09:57:42+00:00"
   },
   {
    "id": "greenhouse:mongodb:133",
@@ -69921,7 +69921,7 @@
    "link_checked_at": "2026-12-24T05:00:05+00:00"
   },
   {
-   "id": "smartrecruiters:Travoom:167",
+   "id": "smartrecruiters:Travoom:24",
    "title": "Principal AI Architect \u2014 OleOle",
    "company": "Travoom",
    "location": "Austin, TX, United States",
@@ -69957,7 +69957,7 @@
    "employer_link_type": "employer_careers_board",
    "link_status": 200,
    "employer_link_status": 200,
-   "link_checked_at": "2026-12-23T03:58:23+00:00"
+   "link_checked_at": "2026-12-24T09:57:42+00:00"
   },
   {
    "id": "smartrecruiters:tipico:150",
@@ -83052,7 +83052,7 @@
    "link_checked_at": "2026-12-24T08:23:56+00:00"
   },
   {
-   "id": "smartrecruiters:Iliad-Free:168",
+   "id": "smartrecruiters:Iliad-Free:27",
    "title": "Senior Java Software Engineer - Payment - Paris - H/F",
    "company": "Iliad - Free",
    "location": "Paris, IDF, France",
@@ -83088,7 +83088,7 @@
    "employer_link_type": "employer_careers_board",
    "link_status": 200,
    "employer_link_status": 200,
-   "link_checked_at": "2026-12-23T07:16:38+00:00"
+   "link_checked_at": "2026-12-24T09:57:42+00:00"
   },
   {
    "id": "recruitee:gridscale:219",
@@ -88371,7 +88371,7 @@
    "link_checked_at": "2026-12-24T02:11:31+00:00"
   },
   {
-   "id": "ashby:kira:187",
+   "id": "ashby:kira:25",
    "title": "Staff Software Engineer (Infrastructure & Platform)",
    "company": "Kira",
    "location": "San Francisco",
@@ -88407,10 +88407,10 @@
    "employer_link_type": "employer_careers_board",
    "link_status": 200,
    "employer_link_status": 200,
-   "link_checked_at": "2026-12-23T01:13:52+00:00"
+   "link_checked_at": "2026-12-24T09:57:42+00:00"
   },
   {
-   "id": "ashby:kira:188",
+   "id": "ashby:kira:26",
    "title": "Senior Applied AI Engineer",
    "company": "Kira",
    "location": "New York",
@@ -88446,7 +88446,7 @@
    "employer_link_type": "employer_careers_board",
    "link_status": 200,
    "employer_link_status": 200,
-   "link_checked_at": "2026-12-23T01:13:52+00:00"
+   "link_checked_at": "2026-12-24T09:57:42+00:00"
   },
   {
    "id": "greenhouse:harnessinc:204",
@@ -88494,7 +88494,7 @@
    "link_checked_at": "2026-12-24T08:23:56+00:00"
   },
   {
-   "id": "greenhouse:gitlab:250",
+   "id": "greenhouse:gitlab:28",
    "title": "Staff Backend Engineer, Trusted Agentic Development",
    "company": "GitLab",
    "location": "Remote, Poland",
@@ -88529,11 +88529,11 @@
    "employer_link": "https://job-boards.greenhouse.io/gitlab",
    "employer_link_type": "employer_careers_board",
    "link_status": 200,
-   "employer_link_status": 403,
-   "link_checked_at": "2026-12-23T02:57:22+00:00"
+   "employer_link_status": 200,
+   "link_checked_at": "2026-12-24T09:57:42+00:00"
   },
   {
-   "id": "greenhouse:gitlab:251",
+   "id": "greenhouse:gitlab:29",
    "title": "Senior Backend Engineer",
    "company": "GitLab",
    "location": "Remote, United States",
@@ -88574,8 +88574,8 @@
    "employer_link": "https://job-boards.greenhouse.io/gitlab",
    "employer_link_type": "employer_careers_board",
    "link_status": 200,
-   "employer_link_status": 403,
-   "link_checked_at": "2026-12-23T02:57:22+00:00"
+   "employer_link_status": 200,
+   "link_checked_at": "2026-12-24T09:57:42+00:00"
   },
   {
    "id": "greenhouse:databricks:222",
@@ -90784,7 +90784,7 @@
    "link_checked_at": "2026-12-24T03:58:08+00:00"
   },
   {
-   "id": "smartrecruiters:Iliad-Free:185",
+   "id": "smartrecruiters:Iliad-Free:30",
    "title": "Engineering Manager PHP Symfony - Paris - H/F",
    "company": "Iliad - Free",
    "location": "Paris, IDF, France",
@@ -90820,7 +90820,7 @@
    "employer_link_type": "employer_careers_board",
    "link_status": 200,
    "employer_link_status": 200,
-   "link_checked_at": "2026-12-23T07:16:38+00:00"
+   "link_checked_at": "2026-12-24T09:57:42+00:00"
   },
   {
    "id": "ashby:iceye:299",
@@ -97000,7 +97000,7 @@
    "link_checked_at": "2026-12-24T05:00:05+00:00"
   },
   {
-   "id": "greenhouse:gitlab:275",
+   "id": "greenhouse:gitlab:31",
    "title": "Staff Backend Engineer, Unified Search and Query API",
    "company": "GitLab",
    "location": "Remote, United States",
@@ -97035,8 +97035,8 @@
    "employer_link": "https://job-boards.greenhouse.io/gitlab",
    "employer_link_type": "employer_careers_board",
    "link_status": 200,
-   "employer_link_status": 403,
-   "link_checked_at": "2026-12-23T02:57:22+00:00"
+   "employer_link_status": 200,
+   "link_checked_at": "2026-12-24T09:57:42+00:00"
   },
   {
    "id": "workable:european-dynamics:232",
@@ -99733,7 +99733,7 @@
    "link_checked_at": "2026-12-24T01:11:19+00:00"
   },
   {
-   "id": "greenhouse:gitlab:297",
+   "id": "greenhouse:gitlab:33",
    "title": "Solutions Architect - NL",
    "company": "GitLab",
    "location": "Remote, Netherlands",
@@ -99768,8 +99768,8 @@
    "employer_link": "https://job-boards.greenhouse.io/gitlab",
    "employer_link_type": "employer_careers_board",
    "link_status": 200,
-   "employer_link_status": 403,
-   "link_checked_at": "2026-12-23T02:57:22+00:00"
+   "employer_link_status": 200,
+   "link_checked_at": "2026-12-24T09:57:42+00:00"
   },
   {
    "id": "greenhouse:decathlontechnologyen:266",
@@ -101536,7 +101536,7 @@
    "link_checked_at": "2026-12-24T03:58:08+00:00"
   },
   {
-   "id": "ashby:bedrock-robotics:363",
+   "id": "ashby:bedrock-robotics:34",
    "title": "Product Manager, Robotics Products",
    "company": "Bedrock Robotics",
    "location": "San Francisco, CA",
@@ -101572,7 +101572,7 @@
    "employer_link_type": "employer_careers_board",
    "link_status": 200,
    "employer_link_status": 200,
-   "link_checked_at": "2026-12-23T05:56:18+00:00"
+   "link_checked_at": "2026-12-24T09:57:42+00:00"
   },
   {
    "id": "greenhouse:anthropic:414",
@@ -105346,7 +105346,7 @@
    "link_checked_at": "2026-12-24T08:23:56+00:00"
   },
   {
-   "id": "breezy:punch-cyber-analytics-group:225",
+   "id": "breezy:punch-cyber-analytics-group:32",
    "title": "Technical Lead/Senior Software Engineer",
    "company": "PUNCH Cyber Analytics Group",
    "location": "Reston, Virginia, United States Remote",
@@ -105382,7 +105382,7 @@
    "employer_link_type": "employer_careers_board",
    "link_status": 200,
    "employer_link_status": 200,
-   "link_checked_at": "2026-12-23T01:13:52+00:00"
+   "link_checked_at": "2026-12-24T09:57:42+00:00"
   },
   {
    "id": "greenhouse:xebiacee:279",
@@ -109042,7 +109042,7 @@
    "link_checked_at": "2026-12-24T02:11:31+00:00"
   },
   {
-   "id": "greenhouse:thrivemarket:368",
+   "id": "greenhouse:thrivemarket:35",
    "title": "Principal Software Engineer, Web",
    "company": "Thrive Market",
    "location": "Playa Vista, CA or Remote",
@@ -109078,7 +109078,7 @@
    "employer_link_type": "employer_website",
    "link_status": 200,
    "employer_link_status": 200,
-   "link_checked_at": "2026-12-23T05:56:18+00:00"
+   "link_checked_at": "2026-12-24T09:57:42+00:00"
   },
   {
    "id": "greenhouse:taskrabbit:328",
@@ -109417,7 +109417,7 @@
    "link_checked_at": "2026-12-24T05:00:05+00:00"
   },
   {
-   "id": "breezy:cronoseuropa:321",
+   "id": "breezy:cronoseuropa:37",
    "title": "Solution Architect Microsoft 365 / Sharepoint Online expert (part-time)",
    "company": "Cronos Europa",
    "location": "Brussels, Belgium",
@@ -109453,7 +109453,7 @@
    "employer_link_type": "employer_careers_board",
    "link_status": 200,
    "employer_link_status": 200,
-   "link_checked_at": "2026-12-23T02:57:22+00:00"
+   "link_checked_at": "2026-12-24T09:57:42+00:00"
   },
   {
    "id": "ashby:CloudZero:305",
@@ -111835,7 +111835,7 @@
    "link_checked_at": "2026-12-24T08:23:56+00:00"
   },
   {
-   "id": "greenhouse:gitlab:318",
+   "id": "greenhouse:gitlab:36",
    "title": "Staff Security Engineer, IAM",
    "company": "GitLab",
    "location": "Remote, Canada; Remote, United States",
@@ -111876,8 +111876,8 @@
    "employer_link": "https://job-boards.greenhouse.io/gitlab",
    "employer_link_type": "employer_careers_board",
    "link_status": 200,
-   "employer_link_status": 403,
-   "link_checked_at": "2026-12-23T02:57:22+00:00"
+   "employer_link_status": 200,
+   "link_checked_at": "2026-12-24T09:57:42+00:00"
   },
   {
    "id": "greenhouse:bvnk:324",
@@ -114352,7 +114352,7 @@
    "link_checked_at": "2026-12-24T03:58:08+00:00"
   },
   {
-   "id": "smartrecruiters:Iliad-Free:237",
+   "id": "smartrecruiters:Iliad-Free:38",
    "title": "Senior Fullstack Software Engineer ReactJS - Paris - H/F",
    "company": "Iliad - Free",
    "location": "Paris, IDF, France",
@@ -114388,7 +114388,7 @@
    "employer_link_type": "employer_careers_board",
    "link_status": 200,
    "employer_link_status": 200,
-   "link_checked_at": "2026-12-23T07:16:38+00:00"
+   "link_checked_at": "2026-12-24T09:57:42+00:00"
   },
   {
    "id": "greenhouse:horizontradingsolutions:347",
@@ -114430,7 +114430,7 @@
    "link_checked_at": "2026-12-24T03:58:08+00:00"
   },
   {
-   "id": "greenhouse:gitlab:345",
+   "id": "greenhouse:gitlab:39",
    "title": "Senior Solutions Architect",
    "company": "GitLab",
    "location": "Remote, Germany",
@@ -114465,8 +114465,8 @@
    "employer_link": "https://job-boards.greenhouse.io/gitlab",
    "employer_link_type": "employer_careers_board",
    "link_status": 200,
-   "employer_link_status": 403,
-   "link_checked_at": "2026-12-23T02:57:22+00:00"
+   "employer_link_status": 200,
+   "link_checked_at": "2026-12-24T09:57:42+00:00"
   },
   {
    "id": "personio:dymatrix:293",
@@ -122278,7 +122278,7 @@
    "link_checked_at": "2026-12-21T01:36:39+00:00"
   },
   {
-   "id": "greenhouse:gitlab:371",
+   "id": "greenhouse:gitlab:42",
    "title": "Senior Solutions Architect - SWE",
    "company": "GitLab",
    "location": "Remote, Sweden",
@@ -122313,11 +122313,11 @@
    "employer_link": "https://job-boards.greenhouse.io/gitlab",
    "employer_link_type": "employer_careers_board",
    "link_status": 200,
-   "employer_link_status": 403,
-   "link_checked_at": "2026-12-23T02:57:22+00:00"
+   "employer_link_status": 200,
+   "link_checked_at": "2026-12-24T09:57:42+00:00"
   },
   {
-   "id": "greenhouse:gitlab:373",
+   "id": "greenhouse:gitlab:44",
    "title": "Senior Solutions Architect - NL",
    "company": "GitLab",
    "location": "Remote, Netherlands",
@@ -122352,8 +122352,8 @@
    "employer_link": "https://job-boards.greenhouse.io/gitlab",
    "employer_link_type": "employer_careers_board",
    "link_status": 200,
-   "employer_link_status": 403,
-   "link_checked_at": "2026-12-23T02:57:22+00:00"
+   "employer_link_status": 200,
+   "link_checked_at": "2026-12-24T09:57:42+00:00"
   },
   {
    "id": "personio:gematik:468",
@@ -123583,7 +123583,7 @@
    "link_checked_at": "2026-12-24T03:58:08+00:00"
   },
   {
-   "id": "greenhouse:twinhealth:363",
+   "id": "greenhouse:twinhealth:40",
    "title": "Business Solutions Architect, Strategy and Execution",
    "company": "Twin Health",
    "location": "New York, NY",
@@ -123624,8 +123624,8 @@
    "employer_link": "https://job-boards.greenhouse.io/twinhealth",
    "employer_link_type": "employer_careers_board",
    "link_status": 200,
-   "employer_link_status": 403,
-   "link_checked_at": "2026-12-23T02:57:22+00:00"
+   "employer_link_status": 200,
+   "link_checked_at": "2026-12-24T09:57:42+00:00"
   },
   {
    "id": "greenhouse:trueanomalyinc:309",
@@ -124489,7 +124489,7 @@
    "link_checked_at": "2026-12-24T07:15:38+00:00"
   },
   {
-   "id": "greenhouse:thrivemarket:416",
+   "id": "greenhouse:thrivemarket:41",
    "title": "Facility Maintenance Manager, Fulfillment Operations",
    "company": "Thrive Market",
    "location": "Reno, NV",
@@ -124525,7 +124525,7 @@
    "employer_link_type": "employer_website",
    "link_status": 200,
    "employer_link_status": 200,
-   "link_checked_at": "2026-12-23T05:56:18+00:00"
+   "link_checked_at": "2026-12-24T09:57:42+00:00"
   },
   {
    "id": "greenhouse:taskrabbit:365",
@@ -127381,7 +127381,7 @@
    "link_checked_at": "2026-12-24T02:58:24+00:00"
   },
   {
-   "id": "greenhouse:gitlab:372",
+   "id": "greenhouse:gitlab:43",
    "title": "Senior Solutions Architect - PL",
    "company": "GitLab",
    "location": "Remote, Poland",
@@ -127416,8 +127416,8 @@
    "employer_link": "https://job-boards.greenhouse.io/gitlab",
    "employer_link_type": "employer_careers_board",
    "link_status": 200,
-   "employer_link_status": 403,
-   "link_checked_at": "2026-12-23T02:57:22+00:00"
+   "employer_link_status": 200,
+   "link_checked_at": "2026-12-24T09:57:42+00:00"
   },
   {
    "id": "ashby:e2b:331",
@@ -129802,7 +129802,7 @@
    "link_checked_at": "2026-12-24T03:58:08+00:00"
   },
   {
-   "id": "greenhouse:gitlab:405",
+   "id": "greenhouse:gitlab:45",
    "title": "Professional Services Technical Architect, EMEA",
    "company": "GitLab",
    "location": "Remote, France; Remote, Spain",
@@ -129837,8 +129837,8 @@
    "employer_link": "https://job-boards.greenhouse.io/gitlab",
    "employer_link_type": "employer_careers_board",
    "link_status": 200,
-   "employer_link_status": 403,
-   "link_checked_at": "2026-12-23T02:57:22+00:00"
+   "employer_link_status": 200,
+   "link_checked_at": "2026-12-24T09:57:42+00:00"
   },
   {
    "id": "greenhouse:eqtpartners:338",
@@ -149540,7 +149540,7 @@
    "link_checked_at": "2026-12-24T02:11:31+00:00"
   },
   {
-   "id": "ashby:strava:489",
+   "id": "ashby:strava:46",
    "title": "Engineering Manager",
    "company": "Strava",
    "location": "Strava Berlin",
@@ -149582,7 +149582,7 @@
    "employer_link_type": "employer_careers_board",
    "link_status": 200,
    "employer_link_status": 200,
-   "link_checked_at": "2026-12-23T05:56:18+00:00"
+   "link_checked_at": "2026-12-24T09:57:42+00:00"
   },
   {
    "id": "greenhouse:samsungsemiconductor:403",
@@ -158750,7 +158750,7 @@
    "link_checked_at": "2026-12-24T02:58:24+00:00"
   },
   {
-   "id": "ashby:patrianna:470",
+   "id": "ashby:patrianna:47",
    "title": "Staff Mobile Native Engineer",
    "company": "Patrianna",
    "location": "Poland",
@@ -158786,7 +158786,7 @@
    "employer_link_type": "employer_careers_board",
    "link_status": 200,
    "employer_link_status": 200,
-   "link_checked_at": "2026-12-23T03:58:23+00:00"
+   "link_checked_at": "2026-12-24T09:57:42+00:00"
   },
   {
    "id": "ashby:openai:547",
@@ -167744,7 +167744,7 @@
    "link_checked_at": "2026-12-24T08:23:56+00:00"
   },
   {
-   "id": "greenhouse:gitlab:487",
+   "id": "greenhouse:gitlab:48",
    "title": "Senior Threat Research Engineer, Security Factory: Threat Research",
    "company": "GitLab",
    "location": "Remote, Israel; Remote, Poland; Remote, United Kingdom",
@@ -167779,8 +167779,8 @@
    "employer_link": "https://job-boards.greenhouse.io/gitlab",
    "employer_link_type": "employer_careers_board",
    "link_status": 200,
-   "employer_link_status": 403,
-   "link_checked_at": "2026-12-23T02:57:22+00:00"
+   "employer_link_status": 200,
+   "link_checked_at": "2026-12-24T09:57:42+00:00"
   },
   {
    "id": "greenhouse:fanduel:427",
@@ -171141,7 +171141,7 @@
    "link_checked_at": "2026-12-24T03:58:08+00:00"
   },
   {
-   "id": "ashby:patrianna:499",
+   "id": "ashby:patrianna:49",
    "title": "Engineering Manager (Payments)",
    "company": "Patrianna",
    "location": "Poland",
@@ -171177,7 +171177,7 @@
    "employer_link_type": "employer_careers_board",
    "link_status": 200,
    "employer_link_status": 200,
-   "link_checked_at": "2026-12-23T03:58:23+00:00"
+   "link_checked_at": "2026-12-24T09:57:42+00:00"
   },
   {
    "id": "ashby:opensea:380",
@@ -186898,7 +186898,7 @@
    "link_checked_at": "2026-12-24T05:00:05+00:00"
   },
   {
-   "id": "ashby:junipersquare:589",
+   "id": "ashby:junipersquare:50",
    "title": "Senior Director, Security Engineering",
    "company": "Juniper Square",
    "location": "Americas (USA or Canada)",
@@ -186934,7 +186934,7 @@
    "employer_link_type": "employer_careers_board",
    "link_status": 200,
    "employer_link_status": 200,
-   "link_checked_at": "2026-12-23T05:56:18+00:00"
+   "link_checked_at": "2026-12-24T09:57:42+00:00"
   },
   {
    "id": "ashby:hadrian-automation:554",
@@ -193297,7 +193297,7 @@
    "link_checked_at": "2026-12-24T05:57:20+00:00"
   },
   {
-   "id": "smartrecruiters:ProMediaGroup:418",
+   "id": "smartrecruiters:ProMediaGroup:51",
    "title": "Senior Salesforce Developer",
    "company": "ProMedia Group",
    "location": "Torun, Kujawsko-Pomorskie, Poland",
@@ -193333,7 +193333,7 @@
    "employer_link_type": "employer_careers_board",
    "link_status": 200,
    "employer_link_status": 200,
-   "link_checked_at": "2026-12-23T07:16:38+00:00"
+   "link_checked_at": "2026-12-24T09:57:42+00:00"
   },
   {
    "id": "greenhouse:sonyinteractiveentertainmentglobal:659",
@@ -194377,7 +194377,7 @@
    "link_checked_at": "2026-12-24T07:15:38+00:00"
   },
   {
-   "id": "breezy:cronoseuropa:597",
+   "id": "breezy:cronoseuropa:53",
    "title": "Cloud Architect*",
    "company": "Cronos Europa",
    "location": "Brussels, Belgium",
@@ -194413,7 +194413,7 @@
    "employer_link_type": "employer_careers_board",
    "link_status": 200,
    "employer_link_status": 200,
-   "link_checked_at": "2026-12-23T02:57:22+00:00"
+   "link_checked_at": "2026-12-24T09:57:42+00:00"
   },
   {
    "id": "ashby:cribl:421",
@@ -196834,7 +196834,7 @@
    "link_checked_at": "2026-12-24T07:15:38+00:00"
   },
   {
-   "id": "greenhouse:gitlab:596",
+   "id": "greenhouse:gitlab:52",
    "title": "Solutions Architect - SLED (East)",
    "company": "GitLab",
    "location": "Remote, United States",
@@ -196869,8 +196869,8 @@
    "employer_link": "https://job-boards.greenhouse.io/gitlab",
    "employer_link_type": "employer_careers_board",
    "link_status": 200,
-   "employer_link_status": 403,
-   "link_checked_at": "2026-12-23T02:57:22+00:00"
+   "employer_link_status": 200,
+   "link_checked_at": "2026-12-24T09:57:42+00:00"
   },
   {
    "id": "greenhouse:databricks:545",
@@ -199144,7 +199144,7 @@
    "link_checked_at": "2026-12-24T03:58:08+00:00"
   },
   {
-   "id": "ashby:patrianna:595",
+   "id": "ashby:patrianna:54",
    "title": "Product Marketing Manager, Mobile Gaming",
    "company": "Patrianna",
    "location": "Poland",
@@ -199180,10 +199180,10 @@
    "employer_link_type": "employer_careers_board",
    "link_status": 200,
    "employer_link_status": 200,
-   "link_checked_at": "2026-12-23T03:58:23+00:00"
+   "link_checked_at": "2026-12-24T09:57:42+00:00"
   },
   {
-   "id": "ashby:patrianna:596",
+   "id": "ashby:patrianna:55",
    "title": "CRM & Economy Manager, Mobile Gaming",
    "company": "Patrianna",
    "location": "Poland",
@@ -199219,7 +199219,7 @@
    "employer_link_type": "employer_careers_board",
    "link_status": 200,
    "employer_link_status": 200,
-   "link_checked_at": "2026-12-23T03:58:23+00:00"
+   "link_checked_at": "2026-12-24T09:57:42+00:00"
   },
   {
    "id": "ashby:openai:699",
@@ -203593,7 +203593,7 @@
    "link_checked_at": "2026-12-24T07:15:38+00:00"
   },
   {
-   "id": "greenhouse:gitlab:620",
+   "id": "greenhouse:gitlab:56",
    "title": "Senior Staff SRE, Architecture Engineering: Hosted Runners",
    "company": "GitLab",
    "location": "Remote, United States",
@@ -203634,8 +203634,8 @@
    "employer_link": "https://job-boards.greenhouse.io/gitlab",
    "employer_link_type": "employer_careers_board",
    "link_status": 200,
-   "employer_link_status": 403,
-   "link_checked_at": "2026-12-23T02:57:22+00:00"
+   "employer_link_status": 200,
+   "link_checked_at": "2026-12-24T09:57:42+00:00"
   },
   {
    "id": "ashby:e2b:569",
@@ -207640,7 +207640,7 @@
    "link_checked_at": "2026-12-24T05:57:20+00:00"
   },
   {
-   "id": "ashby:bedrock-robotics:652",
+   "id": "ashby:bedrock-robotics:59",
    "title": "Product Engineering Lead",
    "company": "Bedrock Robotics",
    "location": "New York, NY",
@@ -207676,7 +207676,7 @@
    "employer_link_type": "employer_careers_board",
    "link_status": 200,
    "employer_link_status": 200,
-   "link_checked_at": "2026-12-23T05:56:18+00:00"
+   "link_checked_at": "2026-12-24T09:57:42+00:00"
   },
   {
    "id": "greenhouse:anthropic:704",
@@ -210970,7 +210970,7 @@
    "link_checked_at": "2026-12-24T08:23:56+00:00"
   },
   {
-   "id": "greenhouse:gitlab:634",
+   "id": "greenhouse:gitlab:57",
    "title": "Solutions Architect - Federal",
    "company": "GitLab",
    "location": "Remote, United States",
@@ -211011,11 +211011,11 @@
    "employer_link": "https://job-boards.greenhouse.io/gitlab",
    "employer_link_type": "employer_careers_board",
    "link_status": 200,
-   "employer_link_status": 403,
-   "link_checked_at": "2026-12-23T02:57:22+00:00"
+   "employer_link_status": 200,
+   "link_checked_at": "2026-12-24T09:57:42+00:00"
   },
   {
-   "id": "greenhouse:gitlab:635",
+   "id": "greenhouse:gitlab:58",
    "title": "Director, Professional Services Technical Architects",
    "company": "GitLab",
    "location": "Remote, United States",
@@ -211056,8 +211056,8 @@
    "employer_link": "https://job-boards.greenhouse.io/gitlab",
    "employer_link_type": "employer_careers_board",
    "link_status": 200,
-   "employer_link_status": 403,
-   "link_checked_at": "2026-12-23T02:57:22+00:00"
+   "employer_link_status": 200,
+   "link_checked_at": "2026-12-24T09:57:42+00:00"
   },
   {
    "id": "greenhouse:databricks:582",
@@ -221621,7 +221621,7 @@
    "link_checked_at": "2026-12-24T08:23:56+00:00"
   },
   {
-   "id": "breezy:cronoseuropa:687",
+   "id": "breezy:cronoseuropa:61",
    "title": "Senior Security Architect",
    "company": "Cronos Europa",
    "location": "Brussels, Belgium",
@@ -221657,7 +221657,7 @@
    "employer_link_type": "employer_careers_board",
    "link_status": 200,
    "employer_link_status": 200,
-   "link_checked_at": "2026-12-23T02:57:22+00:00"
+   "link_checked_at": "2026-12-24T09:57:42+00:00"
   },
   {
    "id": "lever:cfsenergy:730",
@@ -224186,7 +224186,7 @@
    "link_checked_at": "2026-12-24T01:11:19+00:00"
   },
   {
-   "id": "greenhouse:gitlab:681",
+   "id": "greenhouse:gitlab:60",
    "title": "Staff Backend Engineer, Performance Enablement",
    "company": "GitLab",
    "location": "Remote, Poland",
@@ -224221,8 +224221,8 @@
    "employer_link": "https://job-boards.greenhouse.io/gitlab",
    "employer_link_type": "employer_careers_board",
    "link_status": 200,
-   "employer_link_status": 403,
-   "link_checked_at": "2026-12-23T02:57:22+00:00"
+   "employer_link_status": 200,
+   "link_checked_at": "2026-12-24T09:57:42+00:00"
   },
   {
    "id": "ashby:dyna-robotics:664",
@@ -237312,7 +237312,7 @@
    "link_checked_at": "2026-12-24T03:58:08+00:00"
   },
   {
-   "id": "ashby:patrianna:693",
+   "id": "ashby:patrianna:62",
    "title": "Engineering Manager (with DevOps background)",
    "company": "Patrianna",
    "location": "Poland",
@@ -237348,7 +237348,7 @@
    "employer_link_type": "employer_careers_board",
    "link_status": 200,
    "employer_link_status": 200,
-   "link_checked_at": "2026-12-23T03:58:23+00:00"
+   "link_checked_at": "2026-12-24T09:57:42+00:00"
   },
   {
    "id": "ashby:NorthwoodSpace:524",
@@ -238221,7 +238221,7 @@
    "link_checked_at": "2026-12-24T05:57:20+00:00"
   },
   {
-   "id": "breezy:cronoseuropa:736",
+   "id": "breezy:cronoseuropa:63",
    "title": "Data Scientist \u2013 Text mining / NLP senior",
    "company": "Cronos Europa",
    "location": "Brussels, Belgium",
@@ -238257,7 +238257,7 @@
    "employer_link_type": "employer_careers_board",
    "link_status": 200,
    "employer_link_status": 200,
-   "link_checked_at": "2026-12-23T02:57:22+00:00"
+   "link_checked_at": "2026-12-24T09:57:42+00:00"
   },
   {
    "id": "greenhouse:coinbase:704",
@@ -243526,7 +243526,7 @@
    "link_checked_at": "2026-12-24T07:15:38+00:00"
   },
   {
-   "id": "ashby:formationbio:744",
+   "id": "ashby:formationbio:64",
    "title": "Manager, Cybersecurity",
    "company": "Formation Bio",
    "location": "Boston, Massachusetts",
@@ -243562,7 +243562,7 @@
    "employer_link_type": "employer_careers_board",
    "link_status": 200,
    "employer_link_status": 200,
-   "link_checked_at": "2026-12-23T05:56:18+00:00"
+   "link_checked_at": "2026-12-24T09:57:42+00:00"
   },
   {
    "id": "rippling:zap-energy-careers:605",
@@ -254759,7 +254759,7 @@
    "link_checked_at": "2026-12-24T08:23:56+00:00"
   },
   {
-   "id": "breezy:cronoseuropa:776",
+   "id": "breezy:cronoseuropa:65",
    "title": "Senior Cloud / DevOps Engineer (AWS)",
    "company": "Cronos Europa",
    "location": "Lisboa, Portugal",
@@ -254795,7 +254795,7 @@
    "employer_link_type": "employer_careers_board",
    "link_status": 200,
    "employer_link_status": 200,
-   "link_checked_at": "2026-12-23T02:57:22+00:00"
+   "link_checked_at": "2026-12-24T09:57:42+00:00"
   },
   {
    "id": "greenhouse:conga:615",
@@ -268265,7 +268265,7 @@
    "link_checked_at": "2026-12-24T05:57:20+00:00"
   },
   {
-   "id": "greenhouse:wirelesslogic:565",
+   "id": "greenhouse:wirelesslogic:66",
    "title": "Senior Software Engineer - Billing Automation - 12 Month FTC",
    "company": "Wireless Logic",
    "location": "Poland",
@@ -268300,8 +268300,8 @@
    "employer_link": "https://job-boards.greenhouse.io/wirelesslogic",
    "employer_link_type": "employer_careers_board",
    "link_status": 200,
-   "employer_link_status": 403,
-   "link_checked_at": "2026-12-23T07:16:38+00:00"
+   "employer_link_status": 200,
+   "link_checked_at": "2026-12-24T09:57:42+00:00"
   },
   {
    "id": "ashby:satispay:733",
@@ -270254,7 +270254,7 @@
    "link_checked_at": "2026-12-24T03:58:08+00:00"
   },
   {
-   "id": "greenhouse:twinhealth:808",
+   "id": "greenhouse:twinhealth:67",
    "title": "Lead Health Economics Analytics Engineer",
    "company": "Twin Health",
    "location": "New York, NY",
@@ -270295,8 +270295,8 @@
    "employer_link": "https://job-boards.greenhouse.io/twinhealth",
    "employer_link_type": "employer_careers_board",
    "link_status": 200,
-   "employer_link_status": 403,
-   "link_checked_at": "2026-12-23T02:57:22+00:00"
+   "employer_link_status": 200,
+   "link_checked_at": "2026-12-24T09:57:42+00:00"
   },
   {
    "id": "greenhouse:truveta:605",
@@ -273437,7 +273437,7 @@
    "link_checked_at": "2026-12-24T05:57:20+00:00"
   },
   {
-   "id": "greenhouse:gitlab:826",
+   "id": "greenhouse:gitlab:68",
    "title": "Senior Data Scientist, Enterprise Analytics",
    "company": "GitLab",
    "location": "Remote, Canada; Remote, United States",
@@ -273478,8 +273478,8 @@
    "employer_link": "https://job-boards.greenhouse.io/gitlab",
    "employer_link_type": "employer_careers_board",
    "link_status": 200,
-   "employer_link_status": 403,
-   "link_checked_at": "2026-12-23T02:57:22+00:00"
+   "employer_link_status": 200,
+   "link_checked_at": "2026-12-24T09:57:42+00:00"
   },
   {
    "id": "greenhouse:apptronik:742",
@@ -283428,7 +283428,7 @@
    "link_checked_at": "2026-12-24T05:57:20+00:00"
   },
   {
-   "id": "smartrecruiters:Travoom:816",
+   "id": "smartrecruiters:Travoom:69",
    "title": "Senior Android Engineer \u2014 Kotlin/Jetpack Compose | Social, Messaging & Video",
    "company": "Travoom",
    "location": "Austin, TX, United States",
@@ -283464,7 +283464,7 @@
    "employer_link_type": "employer_careers_board",
    "link_status": 200,
    "employer_link_status": 200,
-   "link_checked_at": "2026-12-23T03:58:23+00:00"
+   "link_checked_at": "2026-12-24T09:57:42+00:00"
   },
   {
    "id": "greenhouse:tenstorrent:776",
@@ -284178,7 +284178,7 @@
    "link_checked_at": "2026-12-24T07:15:38+00:00"
   },
   {
-   "id": "greenhouse:gitlab:874",
+   "id": "greenhouse:gitlab:70",
    "title": "Engineering Manager, Architecture Engineering: Async",
    "company": "GitLab",
    "location": "Remote, Poland; Remote, United Kingdom",
@@ -284213,8 +284213,8 @@
    "employer_link": "https://job-boards.greenhouse.io/gitlab",
    "employer_link_type": "employer_careers_board",
    "link_status": 200,
-   "employer_link_status": 403,
-   "link_checked_at": "2026-12-23T02:57:22+00:00"
+   "employer_link_status": 200,
+   "link_checked_at": "2026-12-24T09:57:42+00:00"
   },
   {
    "id": "greenhouse:databricks:784",
@@ -290467,7 +290467,7 @@
    "link_checked_at": "2026-12-24T01:11:19+00:00"
   },
   {
-   "id": "greenhouse:gitlab:887",
+   "id": "greenhouse:gitlab:71",
    "title": "Senior Solutions Architect - East Enterprise team",
    "company": "GitLab",
    "location": "Remote, United States",
@@ -290502,8 +290502,8 @@
    "employer_link": "https://job-boards.greenhouse.io/gitlab",
    "employer_link_type": "employer_careers_board",
    "link_status": 200,
-   "employer_link_status": 403,
-   "link_checked_at": "2026-12-23T02:57:22+00:00"
+   "employer_link_status": 200,
+   "link_checked_at": "2026-12-24T09:57:42+00:00"
   },
   {
    "id": "greenhouse:fanduel:704",
@@ -294433,7 +294433,7 @@
    "link_checked_at": "2026-12-23T01:13:52+00:00"
   },
   {
-   "id": "greenhouse:portalspacesystems:730",
+   "id": "greenhouse:portalspacesystems:72",
    "title": "Senior Vehicle Test Engineer",
    "company": "Portal Space Systems",
    "location": "Bothell, WA",
@@ -294468,8 +294468,8 @@
    "employer_link": "https://job-boards.greenhouse.io/portalspacesystems",
    "employer_link_type": "employer_careers_board",
    "link_status": 200,
-   "employer_link_status": 403,
-   "link_checked_at": "2026-12-23T01:13:52+00:00"
+   "employer_link_status": 200,
+   "link_checked_at": "2026-12-24T09:57:42+00:00"
   },
   {
    "id": "bamboohr:lunaroutpost:672",
@@ -310701,7 +310701,7 @@
    "link_checked_at": "2026-12-24T01:11:19+00:00"
   },
   {
-   "id": "ashby:reflectionai:889",
+   "id": "ashby:reflectionai:73",
    "title": "Member of Technical Staff - Engineering Lead, Data Acquisition",
    "company": "Reflection AI",
    "location": "San Francisco, CA",
@@ -310737,7 +310737,7 @@
    "employer_link_type": "employer_careers_board",
    "link_status": 200,
    "employer_link_status": 200,
-   "link_checked_at": "2026-12-23T03:58:23+00:00"
+   "link_checked_at": "2026-12-24T09:57:42+00:00"
   },
   {
    "id": "ashby:radai:847",
@@ -310830,7 +310830,7 @@
    "link_checked_at": "2026-12-24T08:23:56+00:00"
   },
   {
-   "id": "greenhouse:gitlab:939",
+   "id": "greenhouse:gitlab:74",
    "title": "Sr. Manager, Solutions Architect - SMB",
    "company": "GitLab",
    "location": "Remote, United States",
@@ -310865,8 +310865,8 @@
    "employer_link": "https://job-boards.greenhouse.io/gitlab",
    "employer_link_type": "employer_careers_board",
    "link_status": 200,
-   "employer_link_status": 403,
-   "link_checked_at": "2026-12-23T02:57:22+00:00"
+   "employer_link_status": 200,
+   "link_checked_at": "2026-12-24T09:57:42+00:00"
   },
   {
    "id": "greenhouse:freeformfuturecorp:850",
@@ -312000,7 +312000,7 @@
    "link_checked_at": "2026-12-24T02:58:24+00:00"
   },
   {
-   "id": "smartrecruiters:Iliad-Free:690",
+   "id": "smartrecruiters:Iliad-Free:76",
    "title": "Senior Software Engineer - Payment - Montpellier / Paris - H/F",
    "company": "Iliad - Free",
    "location": "Montpellier, Occitanie, France",
@@ -312036,7 +312036,7 @@
    "employer_link_type": "employer_careers_board",
    "link_status": 200,
    "employer_link_status": 200,
-   "link_checked_at": "2026-12-23T07:16:38+00:00"
+   "link_checked_at": "2026-12-24T09:57:42+00:00"
   },
   {
    "id": "recruitee:hyand:760",
@@ -315507,7 +315507,7 @@
    "link_checked_at": "2026-12-24T02:11:31+00:00"
   },
   {
-   "id": "greenhouse:taketwo:945",
+   "id": "greenhouse:taketwo:75",
    "title": "Principal Game AI Engineer",
    "company": "Take-Two Interactive Software, Inc.",
    "location": "Massachusetts, USA",
@@ -315542,8 +315542,8 @@
    "employer_link": "https://job-boards.greenhouse.io/taketwo",
    "employer_link_type": "employer_careers_board",
    "link_status": 200,
-   "employer_link_status": 403,
-   "link_checked_at": "2026-12-23T02:57:22+00:00"
+   "employer_link_status": 200,
+   "link_checked_at": "2026-12-24T09:57:42+00:00"
   },
   {
    "id": "greenhouse:stripe:1089",
@@ -321318,7 +321318,7 @@
    "link_checked_at": "2026-12-24T02:58:24+00:00"
   },
   {
-   "id": "greenhouse:gitlab:982",
+   "id": "greenhouse:gitlab:77",
    "title": "Staff Solutions Architect, AI Subject Matter Expert",
    "company": "GitLab",
    "location": "Remote, France; Remote, Germany; Remote, Netherlands; Remote, Spain; Remote, United Kingdom",
@@ -321352,9 +321352,9 @@
    "employer_careers_url": "https://job-boards.greenhouse.io/gitlab",
    "employer_link": "https://job-boards.greenhouse.io/gitlab",
    "employer_link_type": "employer_careers_board",
-   "link_status": 403,
-   "employer_link_status": 403,
-   "link_checked_at": "2026-12-23T02:57:22+00:00"
+   "link_status": 200,
+   "employer_link_status": 200,
+   "link_checked_at": "2026-12-24T09:57:42+00:00"
   },
   {
    "id": "workable:expereo:702",
@@ -322411,7 +322411,7 @@
    "link_checked_at": "2026-12-24T07:15:38+00:00"
   },
   {
-   "id": "ashby:bedrock-robotics:950",
+   "id": "ashby:bedrock-robotics:79",
    "title": "Cloud - Staff Site Reliability Engineer",
    "company": "Bedrock Robotics",
    "location": "New York, NY",
@@ -322447,7 +322447,7 @@
    "employer_link_type": "employer_careers_board",
    "link_status": 200,
    "employer_link_status": 200,
-   "link_checked_at": "2026-12-23T05:56:18+00:00"
+   "link_checked_at": "2026-12-24T09:57:42+00:00"
   },
   {
    "id": "greenhouse:anthropic:1001",
@@ -323896,7 +323896,7 @@
    "link_checked_at": "2026-12-24T08:23:56+00:00"
   },
   {
-   "id": "greenhouse:cooksys:826",
+   "id": "greenhouse:cooksys:78",
    "title": "Cybersecurity - Standard - Security Engineer Level: Senior",
    "company": "Cook Systems",
    "location": "San Antonio, Texas",
@@ -323931,8 +323931,8 @@
    "employer_link": "https://job-boards.greenhouse.io/cooksys",
    "employer_link_type": "employer_careers_board",
    "link_status": 200,
-   "employer_link_status": 403,
-   "link_checked_at": "2026-12-23T01:13:52+00:00"
+   "employer_link_status": 200,
+   "link_checked_at": "2026-12-24T09:57:42+00:00"
   },
   {
    "id": "ashby:cloaked:946",
@@ -335719,7 +335719,7 @@
    "link_checked_at": "2026-12-24T03:58:08+00:00"
   },
   {
-   "id": "smartrecruiters:Travoom:984",
+   "id": "smartrecruiters:Travoom:80",
    "title": "Principal Full Stack w/Travel tech experience",
    "company": "Travoom",
    "location": "Austin, TX, United States",
@@ -335755,7 +335755,7 @@
    "employer_link_type": "employer_careers_board",
    "link_status": 200,
    "employer_link_status": 200,
-   "link_checked_at": "2026-12-23T03:58:23+00:00"
+   "link_checked_at": "2026-12-24T09:57:42+00:00"
   },
   {
    "id": "greenhouse:spacex:1164",
@@ -343351,7 +343351,7 @@
    "link_checked_at": "2026-12-24T02:58:24+00:00"
   },
   {
-   "id": "greenhouse:gitlab:1033",
+   "id": "greenhouse:gitlab:81",
    "title": "Senior Software Engineer, Security Factory: Code Security",
    "company": "GitLab",
    "location": "Remote, Canada; Remote, United States",
@@ -343391,9 +343391,9 @@
    "employer_careers_url": "https://job-boards.greenhouse.io/gitlab",
    "employer_link": "https://job-boards.greenhouse.io/gitlab",
    "employer_link_type": "employer_careers_board",
-   "link_status": 403,
-   "employer_link_status": 403,
-   "link_checked_at": "2026-12-23T02:57:22+00:00"
+   "link_status": 200,
+   "employer_link_status": 200,
+   "link_checked_at": "2026-12-24T09:57:42+00:00"
   },
   {
    "id": "ashby:d-matrix:775",
@@ -350947,7 +350947,7 @@
    "link_checked_at": "2026-12-24T05:57:20+00:00"
   },
   {
-   "id": "greenhouse:gitlab:1059",
+   "id": "greenhouse:gitlab:82",
    "title": "Senior Backend Engineer, Core DevOps: Artifact Central",
    "company": "GitLab",
    "location": "Remote, United States",
@@ -350987,9 +350987,9 @@
    "employer_careers_url": "https://job-boards.greenhouse.io/gitlab",
    "employer_link": "https://job-boards.greenhouse.io/gitlab",
    "employer_link_type": "employer_careers_board",
-   "link_status": 403,
-   "employer_link_status": 403,
-   "link_checked_at": "2026-12-23T02:57:22+00:00"
+   "link_status": 200,
+   "employer_link_status": 200,
+   "link_checked_at": "2026-12-24T09:57:42+00:00"
   },
   {
    "id": "greenhouse:databricks:962",
@@ -352357,7 +352357,7 @@
    "link_checked_at": "2026-12-24T02:11:31+00:00"
   },
   {
-   "id": "ashby:bliro:1074",
+   "id": "ashby:bliro:84",
    "title": "Senior AI Engineer, Agents (Python) (f/m/d)",
    "company": "Bliro",
    "location": "Munich Office",
@@ -352393,7 +352393,7 @@
    "employer_link_type": "employer_careers_board",
    "link_status": 200,
    "employer_link_status": 200,
-   "link_checked_at": "2026-12-23T02:57:22+00:00"
+   "link_checked_at": "2026-12-24T09:57:42+00:00"
   },
   {
    "id": "greenhouse:bearingpoint:985",
@@ -354718,7 +354718,7 @@
    "link_checked_at": "2026-12-24T03:58:08+00:00"
   },
   {
-   "id": "breezy:cronoseuropa:1072",
+   "id": "breezy:cronoseuropa:83",
    "title": "Senior Java Software Engineer (Cloud)*",
    "company": "Cronos Europa",
    "location": "Luxembourg, Luxembourg",
@@ -354754,7 +354754,7 @@
    "employer_link_type": "employer_careers_board",
    "link_status": 200,
    "employer_link_status": 200,
-   "link_checked_at": "2026-12-23T02:57:22+00:00"
+   "link_checked_at": "2026-12-24T09:57:42+00:00"
   },
   {
    "id": "ashby:blissway:1098",
@@ -358987,7 +358987,7 @@
    "link_checked_at": "2026-12-24T03:58:08+00:00"
   },
   {
-   "id": "greenhouse:thrivemarket:1038",
+   "id": "greenhouse:thrivemarket:85",
    "title": "Staff Software Engineer, Fullstack",
    "company": "Thrive Market",
    "location": "Playa Vista, CA or Remote",
@@ -359023,7 +359023,7 @@
    "employer_link_type": "employer_website",
    "link_status": 200,
    "employer_link_status": 200,
-   "link_checked_at": "2026-12-23T05:56:18+00:00"
+   "link_checked_at": "2026-12-24T09:57:42+00:00"
   },
   {
    "id": "smartrecruiters:ScalableGmbH:995",
@@ -371723,7 +371723,7 @@
    "link_checked_at": "2026-12-22T03:57:24+00:00"
   },
   {
-   "id": "ashby:reflectionai:1077",
+   "id": "ashby:reflectionai:86",
    "title": "Member of Technical Staff - Engineering Lead, Data Platform",
    "company": "Reflection AI",
    "location": "San Francisco, CA",
@@ -371759,10 +371759,10 @@
    "employer_link_type": "employer_careers_board",
    "link_status": 200,
    "employer_link_status": 200,
-   "link_checked_at": "2026-12-23T03:58:23+00:00"
+   "link_checked_at": "2026-12-24T09:57:42+00:00"
   },
   {
-   "id": "ashby:reflectionai:1078",
+   "id": "ashby:reflectionai:87",
    "title": "Member of Technical Staff - Engineering Lead, Compute Platform",
    "company": "Reflection AI",
    "location": "San Francisco, CA",
@@ -371798,7 +371798,7 @@
    "employer_link_type": "employer_careers_board",
    "link_status": 200,
    "employer_link_status": 200,
-   "link_checked_at": "2026-12-23T03:58:23+00:00"
+   "link_checked_at": "2026-12-24T09:57:42+00:00"
   },
   {
    "id": "greenhouse:northpointtechnology:950",
@@ -373778,7 +373778,7 @@
    "link_checked_at": "2026-12-24T08:23:56+00:00"
   },
   {
-   "id": "greenhouse:twinhealth:1121",
+   "id": "greenhouse:twinhealth:88",
    "title": "Lead QA Engineer",
    "company": "Twin Health",
    "location": "Menlo Park, CA",
@@ -373819,8 +373819,8 @@
    "employer_link": "https://job-boards.greenhouse.io/twinhealth",
    "employer_link_type": "employer_careers_board",
    "link_status": 200,
-   "employer_link_status": 403,
-   "link_checked_at": "2026-12-23T02:57:22+00:00"
+   "employer_link_status": 200,
+   "link_checked_at": "2026-12-24T09:57:42+00:00"
   },
   {
    "id": "ashby:temporal:954",
@@ -374507,7 +374507,7 @@
    "link_checked_at": "2026-12-24T01:11:19+00:00"
   },
   {
-   "id": "breezy:cronoseuropa:1129",
+   "id": "breezy:cronoseuropa:90",
    "title": "AI / ML Engineer - Senior IT profile",
    "company": "Cronos Europa",
    "location": "Luxembourg, Luxembourg",
@@ -374543,7 +374543,7 @@
    "employer_link_type": "employer_careers_board",
    "link_status": 200,
    "employer_link_status": 200,
-   "link_checked_at": "2026-12-23T02:57:22+00:00"
+   "link_checked_at": "2026-12-24T09:57:42+00:00"
   },
   {
    "id": "greenhouse:coinbase:1116",
@@ -375707,7 +375707,7 @@
    "link_checked_at": "2026-12-24T08:23:56+00:00"
   },
   {
-   "id": "greenhouse:gitlab:1127",
+   "id": "greenhouse:gitlab:89",
    "title": "Director of Engineering, Database Excellence",
    "company": "GitLab",
    "location": "Remote, Canada; Remote, United States",
@@ -375747,9 +375747,9 @@
    "employer_careers_url": "https://job-boards.greenhouse.io/gitlab",
    "employer_link": "https://job-boards.greenhouse.io/gitlab",
    "employer_link_type": "employer_careers_board",
-   "link_status": 403,
-   "employer_link_status": 403,
-   "link_checked_at": "2026-12-23T02:57:22+00:00"
+   "link_status": 200,
+   "employer_link_status": 200,
+   "link_checked_at": "2026-12-24T09:57:42+00:00"
   },
   {
    "id": "greenhouse:databricks:1039",
@@ -377057,7 +377057,7 @@
    "link_checked_at": "2026-12-24T03:58:08+00:00"
   },
   {
-   "id": "bamboohr:parser:1064",
+   "id": "bamboohr:parser:92",
    "title": "Senior AI Engineer",
    "company": "Parser",
    "location": "Madrid, Madrid, Spain",
@@ -377093,7 +377093,7 @@
    "employer_link_type": "employer_careers_board",
    "link_status": 200,
    "employer_link_status": 200,
-   "link_checked_at": "2026-12-23T08:23:02+00:00"
+   "link_checked_at": "2026-12-24T09:57:42+00:00"
   },
   {
    "id": "ashby:openai:1358",
@@ -377276,7 +377276,7 @@
    "link_checked_at": "2026-12-24T08:23:56+00:00"
   },
   {
-   "id": "lever:viome:1100",
+   "id": "lever:viome:91",
    "title": "Full-Stack Software Engineer \u2014 PRO Team",
    "company": "Viome",
    "location": "Bellevue, WA",
@@ -377318,7 +377318,7 @@
    "employer_link_type": "employer_careers_board",
    "link_status": 200,
    "employer_link_status": 200,
-   "link_checked_at": "2026-12-23T05:56:18+00:00"
+   "link_checked_at": "2026-12-24T09:57:42+00:00"
   },
   {
    "id": "ashby:temporal:963",
@@ -382655,7 +382655,7 @@
    "link_checked_at": "2026-12-24T07:15:38+00:00"
   },
   {
-   "id": "lever:aeratechnology:1161",
+   "id": "lever:aeratechnology:93",
    "title": "Senior Engagement Principal | Software Delivery",
    "company": "Aera Technology",
    "location": "Remote US, USA",
@@ -382697,7 +382697,7 @@
    "employer_link_type": "employer_careers_board",
    "link_status": 200,
    "employer_link_status": 200,
-   "link_checked_at": "2026-12-23T02:57:22+00:00"
+   "link_checked_at": "2026-12-24T09:57:42+00:00"
   },
   {
    "id": "rippling:swoopishiring:1363",
@@ -383858,7 +383858,7 @@
    "link_checked_at": "2026-12-24T01:11:19+00:00"
   },
   {
-   "id": "smartrecruiters:Iliad-Free:852",
+   "id": "smartrecruiters:Iliad-Free:94",
    "title": "Manager Data Scientist - Network Products & Services - Paris - H/F",
    "company": "Iliad - Free",
    "location": "Paris, IDF, France",
@@ -383894,7 +383894,7 @@
    "employer_link_type": "employer_careers_board",
    "link_status": 200,
    "employer_link_status": 200,
-   "link_checked_at": "2026-12-23T07:16:38+00:00"
+   "link_checked_at": "2026-12-24T09:57:42+00:00"
   },
   {
    "id": "smartrecruiters:Hiflylabs:868",
@@ -389783,7 +389783,7 @@
    "link_checked_at": "2026-12-21T02:59:00+00:00"
   },
   {
-   "id": "greenhouse:gitlab:1176",
+   "id": "greenhouse:gitlab:95",
    "title": "Senior Developer Advocate",
    "company": "GitLab",
    "location": "Remote, Canada; Remote, United States",
@@ -389823,9 +389823,9 @@
    "employer_careers_url": "https://job-boards.greenhouse.io/gitlab",
    "employer_link": "https://job-boards.greenhouse.io/gitlab",
    "employer_link_type": "employer_careers_board",
-   "link_status": 403,
-   "employer_link_status": 403,
-   "link_checked_at": "2026-12-23T02:57:22+00:00"
+   "link_status": 200,
+   "employer_link_status": 200,
+   "link_checked_at": "2026-12-24T09:57:42+00:00"
   },
   {
    "id": "breezy:fairsquare:884",
@@ -397040,7 +397040,7 @@
    "link_checked_at": "2026-12-24T08:23:56+00:00"
   },
   {
-   "id": "bamboohr:compinghr:1157",
+   "id": "bamboohr:compinghr:96",
    "title": "ETL Specialist/Mid/Senior ETL Developer (m/\u017e)",
    "company": "Compinghr",
    "location": "Zagreb, Grad Zagreb, Croatia (Hrvatska)",
@@ -397076,7 +397076,7 @@
    "employer_link_type": "employer_careers_board",
    "link_status": 200,
    "employer_link_status": 200,
-   "link_checked_at": "2026-12-23T05:56:18+00:00"
+   "link_checked_at": "2026-12-24T09:57:42+00:00"
   },
   {
    "id": "lever:zoox:1164",
@@ -398228,7 +398228,7 @@
    "link_checked_at": "2026-12-24T02:58:24+00:00"
   },
   {
-   "id": "ashby:formationbio:1161",
+   "id": "ashby:formationbio:98",
    "title": "Senior Software Engineer",
    "company": "Formation Bio",
    "location": "Boston, Massachusetts",
@@ -398264,10 +398264,10 @@
    "employer_link_type": "employer_careers_board",
    "link_status": 200,
    "employer_link_status": 200,
-   "link_checked_at": "2026-12-23T05:56:18+00:00"
+   "link_checked_at": "2026-12-24T09:57:42+00:00"
   },
   {
-   "id": "ashby:formationbio:1162",
+   "id": "ashby:formationbio:99",
    "title": "Senior Site Reliability Engineer",
    "company": "Formation Bio",
    "location": "Boston, Massachusetts",
@@ -398303,10 +398303,10 @@
    "employer_link_type": "employer_careers_board",
    "link_status": 200,
    "employer_link_status": 200,
-   "link_checked_at": "2026-12-23T05:56:18+00:00"
+   "link_checked_at": "2026-12-24T09:57:42+00:00"
   },
   {
-   "id": "ashby:formationbio:1163",
+   "id": "ashby:formationbio:100",
    "title": "Senior Data Engineer",
    "company": "Formation Bio",
    "location": "Boston, Massachusetts",
@@ -398342,7 +398342,7 @@
    "employer_link_type": "employer_careers_board",
    "link_status": 200,
    "employer_link_status": 200,
-   "link_checked_at": "2026-12-23T05:56:18+00:00"
+   "link_checked_at": "2026-12-24T09:57:42+00:00"
   },
   {
    "id": "lever:artera:1079",
@@ -400223,7 +400223,7 @@
    "link_checked_at": "2026-12-24T07:15:38+00:00"
   },
   {
-   "id": "greenhouse:gitlab:1202",
+   "id": "greenhouse:gitlab:97",
    "title": "Staff Backend Engineer, Core DevOps: CI/CD Artifact Management (PST)",
    "company": "GitLab",
    "location": "Remote, United States",
@@ -400263,9 +400263,9 @@
    "employer_careers_url": "https://job-boards.greenhouse.io/gitlab",
    "employer_link": "https://job-boards.greenhouse.io/gitlab",
    "employer_link_type": "employer_careers_board",
-   "link_status": 403,
-   "employer_link_status": 403,
-   "link_checked_at": "2026-12-23T02:57:22+00:00"
+   "link_status": 200,
+   "employer_link_status": 200,
+   "link_checked_at": "2026-12-24T09:57:42+00:00"
   },
   {
    "id": "greenhouse:gitlab:1085",
@@ -401856,7 +401856,7 @@
    "link_checked_at": "2026-12-24T07:15:38+00:00"
   },
   {
-   "id": "greenhouse:shinvestmentsllc:1043",
+   "id": "greenhouse:shinvestmentsllc:101",
    "title": "Software Engineer (.NET, Cloud, Data Systems) - Intermediate",
    "company": "Seneca Holdings",
    "location": "Rock Island Arsenal, Illinois, United States",
@@ -401898,7 +401898,7 @@
    "employer_link_type": "employer_website",
    "link_status": 200,
    "employer_link_status": 200,
-   "link_checked_at": "2026-12-23T01:13:52+00:00"
+   "link_checked_at": "2026-12-24T09:57:42+00:00"
   },
   {
    "id": "greenhouse:riverlane:1103",
@@ -407085,7 +407085,7 @@
    "link_checked_at": "2026-12-24T02:11:31+00:00"
   },
   {
-   "id": "ashby:kira:1063",
+   "id": "ashby:kira:102",
    "title": "Senior Software Engineer (Frontend Focus)",
    "company": "Kira",
    "location": "New York",
@@ -407121,10 +407121,10 @@
    "employer_link_type": "employer_careers_board",
    "link_status": 200,
    "employer_link_status": 200,
-   "link_checked_at": "2026-12-23T01:13:52+00:00"
+   "link_checked_at": "2026-12-24T09:57:42+00:00"
   },
   {
-   "id": "ashby:kira:1064",
+   "id": "ashby:kira:103",
    "title": "Engineering Manager",
    "company": "Kira",
    "location": "New York or San Francisco",
@@ -407160,7 +407160,7 @@
    "employer_link_type": "employer_careers_board",
    "link_status": 200,
    "employer_link_status": 200,
-   "link_checked_at": "2026-12-23T01:13:52+00:00"
+   "link_checked_at": "2026-12-24T09:57:42+00:00"
   },
   {
    "id": "ashby:fomo-labs:1096",
@@ -412701,7 +412701,7 @@
    "link_checked_at": "2026-12-24T08:23:56+00:00"
   },
   {
-   "id": "lever:aeratechnology:1232",
+   "id": "lever:aeratechnology:104",
    "title": "Senior Software Engineer | Backend",
    "company": "Aera Technology",
    "location": "Mountain View, CA, USA",
@@ -412743,7 +412743,7 @@
    "employer_link_type": "employer_careers_board",
    "link_status": 200,
    "employer_link_status": 200,
-   "link_checked_at": "2026-12-23T02:57:22+00:00"
+   "link_checked_at": "2026-12-24T09:57:42+00:00"
   },
   {
    "id": "ashby:lambda:1037",
@@ -417232,7 +417232,7 @@
    "link_checked_at": "2026-12-24T01:11:19+00:00"
   },
   {
-   "id": "ashby:junipersquare:1210",
+   "id": "ashby:junipersquare:106",
    "title": "Senior Software Engineer, Platform",
    "company": "Juniper Square",
    "location": "Americas (USA or Canada)",
@@ -417268,7 +417268,7 @@
    "employer_link_type": "employer_careers_board",
    "link_status": 200,
    "employer_link_status": 200,
-   "link_checked_at": "2026-12-23T05:56:18+00:00"
+   "link_checked_at": "2026-12-24T09:57:42+00:00"
   },
   {
    "id": "rippling:aalo-atomics:1522",
@@ -419002,7 +419002,7 @@
    "link_checked_at": "2026-12-24T07:15:38+00:00"
   },
   {
-   "id": "ashby:kira:1092",
+   "id": "ashby:kira:105",
    "title": "Senior Software Engineer (Backend, Infrastructure Focus)",
    "company": "Kira",
    "location": "New York",
@@ -419038,7 +419038,7 @@
    "employer_link_type": "employer_careers_board",
    "link_status": 200,
    "employer_link_status": 200,
-   "link_checked_at": "2026-12-23T01:13:52+00:00"
+   "link_checked_at": "2026-12-24T09:57:42+00:00"
   },
   {
    "id": "lever:freedompay:1128",
@@ -421772,7 +421772,7 @@
    "link_checked_at": "2026-12-24T01:11:19+00:00"
   },
   {
-   "id": "greenhouse:gitlab:1262",
+   "id": "greenhouse:gitlab:107",
    "title": "Staff Backend Engineer, Database Automation (Go)",
    "company": "GitLab",
    "location": "Remote, Canada; Remote, United States",
@@ -421812,9 +421812,9 @@
    "employer_careers_url": "https://job-boards.greenhouse.io/gitlab",
    "employer_link": "https://job-boards.greenhouse.io/gitlab",
    "employer_link_type": "employer_careers_board",
-   "link_status": 403,
-   "employer_link_status": 403,
-   "link_checked_at": "2026-12-23T02:57:22+00:00"
+   "link_status": 200,
+   "employer_link_status": 200,
+   "link_checked_at": "2026-12-24T09:57:42+00:00"
   },
   {
    "id": "greenhouse:databricks:1145",
@@ -429508,7 +429508,7 @@
    "link_checked_at": "2026-12-24T05:57:20+00:00"
   },
   {
-   "id": "smartrecruiters:Iliad-Free:954",
+   "id": "smartrecruiters:Iliad-Free:108",
    "title": "Senior DevOps Engineer - Paris - H/F",
    "company": "Iliad - Free",
    "location": "Paris, IDF, France",
@@ -429544,10 +429544,10 @@
    "employer_link_type": "employer_careers_board",
    "link_status": 200,
    "employer_link_status": 200,
-   "link_checked_at": "2026-12-23T07:16:38+00:00"
+   "link_checked_at": "2026-12-24T09:57:42+00:00"
   },
   {
-   "id": "smartrecruiters:Iliad-Free:955",
+   "id": "smartrecruiters:Iliad-Free:109",
    "title": "D\u00e9veloppeur Backend (Python) Senior - Paris - H/F",
    "company": "Iliad - Free",
    "location": "Paris, IDF, France",
@@ -429583,7 +429583,7 @@
    "employer_link_type": "employer_careers_board",
    "link_status": 200,
    "employer_link_status": 200,
-   "link_checked_at": "2026-12-23T07:16:38+00:00"
+   "link_checked_at": "2026-12-24T09:57:42+00:00"
   },
   {
    "id": "recruitee:elockers:1049",
@@ -435115,7 +435115,7 @@
    "link_checked_at": "2026-12-24T07:15:38+00:00"
   },
   {
-   "id": "bamboohr:3dgsinc:1289",
+   "id": "bamboohr:3dgsinc:110",
    "title": "Electroplate Engineering Manager",
    "company": "3Dgsinc",
    "location": "Albuquerque, New Mexico, United States",
@@ -435151,7 +435151,7 @@
    "employer_link_type": "employer_careers_board",
    "link_status": 200,
    "employer_link_status": 200,
-   "link_checked_at": "2026-12-23T02:57:22+00:00"
+   "link_checked_at": "2026-12-24T09:57:42+00:00"
   },
   {
    "id": "rippling:aalyria-careers:1136",
@@ -439325,7 +439325,7 @@
    "link_checked_at": "2026-12-24T01:11:19+00:00"
   },
   {
-   "id": "ashby:formationbio:1260",
+   "id": "ashby:formationbio:111",
    "title": "Senior Software Engineer II, Trial Engine",
    "company": "Formation Bio",
    "location": "Boston, Massachusetts",
@@ -439361,10 +439361,10 @@
    "employer_link_type": "employer_careers_board",
    "link_status": 200,
    "employer_link_status": 200,
-   "link_checked_at": "2026-12-23T05:56:18+00:00"
+   "link_checked_at": "2026-12-24T09:57:42+00:00"
   },
   {
-   "id": "ashby:formationbio:1261",
+   "id": "ashby:formationbio:112",
    "title": "Engineering Manager, Infrastructure",
    "company": "Formation Bio",
    "location": "Boston, Massachusetts",
@@ -439400,10 +439400,10 @@
    "employer_link_type": "employer_careers_board",
    "link_status": 200,
    "employer_link_status": 200,
-   "link_checked_at": "2026-12-23T05:56:18+00:00"
+   "link_checked_at": "2026-12-24T09:57:42+00:00"
   },
   {
-   "id": "ashby:formationbio:1262",
+   "id": "ashby:formationbio:113",
    "title": "Associate Director, Data Engineering",
    "company": "Formation Bio",
    "location": "Boston, Massachusetts",
@@ -439439,7 +439439,7 @@
    "employer_link_type": "employer_careers_board",
    "link_status": 200,
    "employer_link_status": 200,
-   "link_checked_at": "2026-12-23T05:56:18+00:00"
+   "link_checked_at": "2026-12-24T09:57:42+00:00"
   },
   {
    "id": "greenhouse:axon:1199",
@@ -453373,7 +453373,7 @@
    "link_checked_at": "2026-12-24T08:23:56+00:00"
   },
   {
-   "id": "greenhouse:taketwo:1330",
+   "id": "greenhouse:taketwo:114",
    "title": "Engineering Manager",
    "company": "Take-Two Interactive Software, Inc.",
    "location": "Massachusetts, USA",
@@ -453408,8 +453408,8 @@
    "employer_link": "https://job-boards.greenhouse.io/taketwo",
    "employer_link_type": "employer_careers_board",
    "link_status": 200,
-   "employer_link_status": 403,
-   "link_checked_at": "2026-12-23T02:57:22+00:00"
+   "employer_link_status": 200,
+   "link_checked_at": "2026-12-24T09:57:42+00:00"
   },
   {
    "id": "greenhouse:ripple:1142",
@@ -471625,7 +471625,7 @@
    "link_checked_at": "2026-12-24T05:00:05+00:00"
   },
   {
-   "id": "bamboohr:3dgsinc:1371",
+   "id": "bamboohr:3dgsinc:115",
    "title": "Thin Film & Etch Engineering Manager",
    "company": "3Dgsinc",
    "location": "Albuquerque, New Mexico, United States",
@@ -471661,7 +471661,7 @@
    "employer_link_type": "employer_careers_board",
    "link_status": 200,
    "employer_link_status": 200,
-   "link_checked_at": "2026-12-23T02:57:22+00:00"
+   "link_checked_at": "2026-12-24T09:57:42+00:00"
   },
   {
    "id": "greenhouse:spacex:1691",
@@ -477472,7 +477472,7 @@
    "link_checked_at": "2026-12-24T02:11:31+00:00"
   },
   {
-   "id": "greenhouse:gitlab:1406",
+   "id": "greenhouse:gitlab:116",
    "title": "Staff Backend Engineer, Architecture Engineering: Nonlinear Productivity",
    "company": "GitLab",
    "location": "Remote, Canada; Remote, United States",
@@ -477512,9 +477512,9 @@
    "employer_careers_url": "https://job-boards.greenhouse.io/gitlab",
    "employer_link": "https://job-boards.greenhouse.io/gitlab",
    "employer_link_type": "employer_careers_board",
-   "link_status": 403,
-   "employer_link_status": 403,
-   "link_checked_at": "2026-12-23T02:57:22+00:00"
+   "link_status": 200,
+   "employer_link_status": 200,
+   "link_checked_at": "2026-12-24T09:57:42+00:00"
   },
   {
    "id": "greenhouse:dlrgroup:1308",
@@ -483616,7 +483616,7 @@
    "link_checked_at": "2026-12-24T01:11:19+00:00"
   },
   {
-   "id": "greenhouse:portalspacesystems:1273",
+   "id": "greenhouse:portalspacesystems:117",
    "title": "Senior Software Integration and Test Engineer",
    "company": "Portal Space Systems",
    "location": "Bothell, WA",
@@ -483651,8 +483651,8 @@
    "employer_link": "https://job-boards.greenhouse.io/portalspacesystems",
    "employer_link_type": "employer_careers_board",
    "link_status": 200,
-   "employer_link_status": 403,
-   "link_checked_at": "2026-12-23T01:13:52+00:00"
+   "employer_link_status": 200,
+   "link_checked_at": "2026-12-24T09:57:42+00:00"
   },
   {
    "id": "greenhouse:dkbcodefactory:1415",
@@ -483778,7 +483778,7 @@
    "link_checked_at": "2026-12-24T03:58:08+00:00"
   },
   {
-   "id": "ashby:kira:1274",
+   "id": "ashby:kira:118",
    "title": "Senior Software Engineer (Backend, Infrastructure Focus)",
    "company": "Kira",
    "location": "San Francisco",
@@ -483814,7 +483814,7 @@
    "employer_link_type": "employer_careers_board",
    "link_status": 200,
    "employer_link_status": 200,
-   "link_checked_at": "2026-12-23T01:13:52+00:00"
+   "link_checked_at": "2026-12-24T09:57:42+00:00"
   },
   {
    "id": "ashby:foundry-robotics:1205",
@@ -485440,7 +485440,7 @@
    "link_checked_at": "2026-12-24T02:58:24+00:00"
   },
   {
-   "id": "ashby:kira:1278",
+   "id": "ashby:kira:119",
    "title": "QA Automation Lead",
    "company": "Kira",
    "location": "New York",
@@ -485476,7 +485476,7 @@
    "employer_link_type": "employer_careers_board",
    "link_status": 200,
    "employer_link_status": 200,
-   "link_checked_at": "2026-12-23T01:13:52+00:00"
+   "link_checked_at": "2026-12-24T09:57:42+00:00"
   },
   {
    "id": "ashby:tandem-health:1106",
@@ -492883,7 +492883,7 @@
    "link_checked_at": "2026-12-24T05:00:05+00:00"
   },
   {
-   "id": "smartrecruiters:ProMediaGroup:1127",
+   "id": "smartrecruiters:ProMediaGroup:120",
    "title": "Senior Frontend Engineer (React / TypeScript)",
    "company": "ProMedia Group",
    "location": "Torun, Kujawsko-Pomorskie, Poland",
@@ -492919,7 +492919,7 @@
    "employer_link_type": "employer_careers_board",
    "link_status": 200,
    "employer_link_status": 200,
-   "link_checked_at": "2026-12-23T07:16:38+00:00"
+   "link_checked_at": "2026-12-24T09:57:42+00:00"
   },
   {
    "id": "personio:otto-group-solution-provider-spain-sl-1:1231",
@@ -494998,7 +494998,7 @@
    "link_checked_at": "2026-12-24T01:11:19+00:00"
   },
   {
-   "id": "rippling:glasspoint:1394",
+   "id": "rippling:glasspoint:121",
    "title": "Senior Electrical Systems Engineer (all genders)",
    "company": "GlassPoint",
    "location": "Stuttgart, Germany",
@@ -495034,7 +495034,7 @@
    "employer_link_type": "employer_careers_board",
    "link_status": 200,
    "employer_link_status": 200,
-   "link_checked_at": "2026-12-23T08:23:02+00:00"
+   "link_checked_at": "2026-12-24T09:57:42+00:00"
   },
   {
    "id": "teamtailor:encoway:1289",
@@ -501547,7 +501547,7 @@
    "link_checked_at": "2026-12-24T03:58:08+00:00"
   },
   {
-   "id": "ashby:reflectionai:1459",
+   "id": "ashby:reflectionai:122",
    "title": "Member of Technical Staff - Engineering Lead, Shared Services",
    "company": "Reflection AI",
    "location": "San Francisco, CA",
@@ -501583,10 +501583,10 @@
    "employer_link_type": "employer_careers_board",
    "link_status": 200,
    "employer_link_status": 200,
-   "link_checked_at": "2026-12-23T03:58:23+00:00"
+   "link_checked_at": "2026-12-24T09:57:42+00:00"
   },
   {
-   "id": "ashby:reflectionai:1460",
+   "id": "ashby:reflectionai:123",
    "title": "Member of Technical Staff - Engineering Lead, Platform Foundations",
    "company": "Reflection AI",
    "location": "San Francisco, CA",
@@ -501622,7 +501622,7 @@
    "employer_link_type": "employer_careers_board",
    "link_status": 200,
    "employer_link_status": 200,
-   "link_checked_at": "2026-12-23T03:58:23+00:00"
+   "link_checked_at": "2026-12-24T09:57:42+00:00"
   },
   {
    "id": "greenhouse:databricks:1371",
@@ -502291,7 +502291,7 @@
    "link_checked_at": "2026-12-24T02:58:24+00:00"
   },
   {
-   "id": "bamboohr:parser:1418",
+   "id": "bamboohr:parser:125",
    "title": "Senior Software Engineer (Java/Kotlin + Javascript)",
    "company": "Parser",
    "location": "Madrid, Madrid, Spain",
@@ -502327,7 +502327,7 @@
    "employer_link_type": "employer_careers_board",
    "link_status": 200,
    "employer_link_status": 200,
-   "link_checked_at": "2026-12-23T08:23:02+00:00"
+   "link_checked_at": "2026-12-24T09:57:42+00:00"
   },
   {
    "id": "ashby:openai:1790",
@@ -503215,7 +503215,7 @@
    "link_checked_at": "2026-12-24T03:58:08+00:00"
   },
   {
-   "id": "ashby:reflectionai:1466",
+   "id": "ashby:reflectionai:124",
    "title": "MTS Lead, Technology & Security Engineering",
    "company": "Reflection AI",
    "location": "New York, NY",
@@ -503251,7 +503251,7 @@
    "employer_link_type": "employer_careers_board",
    "link_status": 200,
    "employer_link_status": 200,
-   "link_checked_at": "2026-12-23T03:58:23+00:00"
+   "link_checked_at": "2026-12-24T09:57:42+00:00"
   },
   {
    "id": "workable:matternet:1472",
@@ -505018,7 +505018,7 @@
    "link_checked_at": "2026-12-24T05:00:05+00:00"
   },
   {
-   "id": "smartrecruiters:Iliad-Free:1165",
+   "id": "smartrecruiters:Iliad-Free:126",
    "title": "Lead D\u00e9veloppeur Android - Paris - H/F",
    "company": "Iliad - Free",
    "location": "Paris, IDF, France",
@@ -505054,7 +505054,7 @@
    "employer_link_type": "employer_careers_board",
    "link_status": 200,
    "employer_link_status": 200,
-   "link_checked_at": "2026-12-23T07:16:38+00:00"
+   "link_checked_at": "2026-12-24T09:57:42+00:00"
   },
   {
    "id": "greenhouse:helsing:1582",
@@ -507013,7 +507013,7 @@
    "link_checked_at": "2026-12-24T01:11:19+00:00"
   },
   {
-   "id": "smartrecruiters:ProMediaGroup:1166",
+   "id": "smartrecruiters:ProMediaGroup:127",
    "title": "Senior Backend Engineer (Java / Kotlin / AWS)",
    "company": "ProMedia Group",
    "location": "Torun, Kujawsko-Pomorskie, Poland",
@@ -507049,10 +507049,10 @@
    "employer_link_type": "employer_careers_board",
    "link_status": 200,
    "employer_link_status": 200,
-   "link_checked_at": "2026-12-23T07:16:38+00:00"
+   "link_checked_at": "2026-12-24T09:57:42+00:00"
   },
   {
-   "id": "smartrecruiters:ProMediaGroup:1167",
+   "id": "smartrecruiters:ProMediaGroup:128",
    "title": "Senior Backend Engineer (.NET / C# / Azure)",
    "company": "ProMedia Group",
    "location": "Torun, Kujawsko-Pomorskie, Poland",
@@ -507088,7 +507088,7 @@
    "employer_link_type": "employer_careers_board",
    "link_status": 200,
    "employer_link_status": 200,
-   "link_checked_at": "2026-12-23T07:16:38+00:00"
+   "link_checked_at": "2026-12-24T09:57:42+00:00"
   },
   {
    "id": "greenhouse:lilasciences:1342",
@@ -508820,7 +508820,7 @@
    "link_checked_at": "2026-12-24T08:23:56+00:00"
   },
   {
-   "id": "ashby:junipersquare:1422",
+   "id": "ashby:junipersquare:129",
    "title": "Senior Staff Software Engineer (AI)",
    "company": "Juniper Square",
    "location": "Americas (USA or Canada)",
@@ -508856,7 +508856,7 @@
    "employer_link_type": "employer_careers_board",
    "link_status": 200,
    "employer_link_status": 200,
-   "link_checked_at": "2026-12-23T05:56:18+00:00"
+   "link_checked_at": "2026-12-24T09:57:42+00:00"
   },
   {
    "id": "greenhouse:prove:1169",
@@ -509513,7 +509513,7 @@
    "link_checked_at": "2026-12-24T02:11:31+00:00"
   },
   {
-   "id": "lever:aeratechnology:1534",
+   "id": "lever:aeratechnology:130",
    "title": "Senior Software Engineer (CALC engine)",
    "company": "Aera Technology",
    "location": "San Francisco or Mountain View, CA, USA",
@@ -509555,7 +509555,7 @@
    "employer_link_type": "employer_careers_board",
    "link_status": 200,
    "employer_link_status": 200,
-   "link_checked_at": "2026-12-23T02:57:22+00:00"
+   "link_checked_at": "2026-12-24T09:57:42+00:00"
   },
   {
    "id": "greenhouse:coreweaveu:1391",
@@ -510314,7 +510314,7 @@
    "link_checked_at": "2026-12-24T05:57:20+00:00"
   },
   {
-   "id": "smartrecruiters:ProMediaGroup:1175",
+   "id": "smartrecruiters:ProMediaGroup:131",
    "title": "Senior Frontend Engineer (Angular)",
    "company": "ProMedia Group",
    "location": "Torun, Kujawsko-Pomorskie, Poland",
@@ -510350,7 +510350,7 @@
    "employer_link_type": "employer_careers_board",
    "link_status": 200,
    "employer_link_status": 200,
-   "link_checked_at": "2026-12-23T07:16:38+00:00"
+   "link_checked_at": "2026-12-24T09:57:42+00:00"
   },
   {
    "id": "greenhouse:sonyinteractiveentertainmentglobal:1594",
@@ -515397,7 +515397,7 @@
    "link_checked_at": "2026-12-24T05:57:20+00:00"
   },
   {
-   "id": "greenhouse:thrivemarket:1439",
+   "id": "greenhouse:thrivemarket:132",
    "title": "Senior Software Engineer, iOS",
    "company": "Thrive Market",
    "location": "Playa Vista, CA or Remote",
@@ -515433,7 +515433,7 @@
    "employer_link_type": "employer_website",
    "link_status": 200,
    "employer_link_status": 200,
-   "link_checked_at": "2026-12-23T05:56:18+00:00"
+   "link_checked_at": "2026-12-24T09:57:42+00:00"
   },
   {
    "id": "greenhouse:brex:1619",
@@ -517728,7 +517728,7 @@
    "link_checked_at": "2026-12-24T07:15:38+00:00"
   },
   {
-   "id": "smartrecruiters:Iliad-Free:1197",
+   "id": "smartrecruiters:Iliad-Free:133",
    "title": "Tech Lead Terminaux Mobiles & R\u00e9seaux 4G/5G - Paris - H/F",
    "company": "Iliad - Free",
    "location": "Paris, IDF, France",
@@ -517764,7 +517764,7 @@
    "employer_link_type": "employer_careers_board",
    "link_status": 200,
    "employer_link_status": 200,
-   "link_checked_at": "2026-12-23T07:16:38+00:00"
+   "link_checked_at": "2026-12-24T09:57:42+00:00"
   },
   {
    "id": "greenhouse:grafanalabs:1779",
