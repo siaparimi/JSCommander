@@ -1,7 +1,7 @@
 {
  "meta": {
   "count": 12431,
-  "updated_at": "2026-12-26T08:00:54+00:00",
+  "updated_at": "2026-12-26T08:51:16+00:00",
   "scope_label": "EU+US employer-direct + aggregator tech/QA jobs; salary only if disclosed; visa only if explicitly stated."
  },
  "jobs": [
@@ -13548,7 +13548,7 @@
    "link_checked_at": "2026-12-26T07:05:34+00:00"
   },
   {
-   "id": "workable:devpro:47",
+   "id": "workable:devpro:2",
    "title": "Principal Software Engineer (Blockchain) Career Opportunities at Dev.Pro",
    "company": "Dev.Pro",
    "location": "Sofia, Sofia City Province, Bulgaria",
@@ -13584,10 +13584,10 @@
    "employer_link_type": "employer_careers_board",
    "link_status": 200,
    "employer_link_status": 200,
-   "link_checked_at": "2026-12-25T01:13:01+00:00"
+   "link_checked_at": "2026-12-26T08:51:08+00:00"
   },
   {
-   "id": "workable:devpro:48",
+   "id": "workable:devpro:3",
    "title": "Principal Software Engineer (AI) Career Opportunities at Dev.Pro",
    "company": "Dev.Pro",
    "location": "Sofia, Sofia City Province, Bulgaria",
@@ -13623,7 +13623,7 @@
    "employer_link_type": "employer_careers_board",
    "link_status": 200,
    "employer_link_status": 200,
-   "link_checked_at": "2026-12-25T01:13:01+00:00"
+   "link_checked_at": "2026-12-26T08:51:08+00:00"
   },
   {
    "id": "greenhouse:coinbase:41",
@@ -15660,7 +15660,7 @@
    "link_checked_at": "2026-12-26T02:03:07+00:00"
   },
   {
-   "id": "personio:proliance:42",
+   "id": "personio:proliance:1",
    "title": "Junior Information Security Manager (m/w/d)",
    "company": "PROLIANCE GmbH",
    "location": "M\u00fcnchen",
@@ -15696,7 +15696,7 @@
    "employer_link_type": "employer_careers_board",
    "link_status": 200,
    "employer_link_status": 200,
-   "link_checked_at": "2026-12-25T08:21:09+00:00"
+   "link_checked_at": "2026-12-26T08:51:08+00:00"
   },
   {
    "id": "greenhouse:nearform:64",
@@ -28080,7 +28080,7 @@
    "link_checked_at": "2026-12-26T03:54:18+00:00"
   },
   {
-   "id": "workable:workmotion:56",
+   "id": "workable:workmotion:4",
    "title": "Staff Security Engineer",
    "company": "WorkMotion",
    "location": "Romania",
@@ -28116,7 +28116,7 @@
    "employer_link_type": "employer_careers_board",
    "link_status": 200,
    "employer_link_status": 200,
-   "link_checked_at": "2026-12-25T02:57:57+00:00"
+   "link_checked_at": "2026-12-26T08:51:08+00:00"
   },
   {
    "id": "greenhouse:isaraerospace:49",
@@ -28506,7 +28506,7 @@
    "link_checked_at": "2026-12-26T02:03:07+00:00"
   },
   {
-   "id": "smartrecruiters:CDPROJEKTRED:4",
+   "id": "smartrecruiters:CDPROJEKTRED:5",
    "title": "Senior Tech QA Analyst - Audio",
    "company": "CD PROJEKT RED",
    "location": "Warsaw, Masovian Voivodeship, Poland",
@@ -28542,7 +28542,7 @@
    "employer_link_type": "employer_careers_board",
    "link_status": 200,
    "employer_link_status": 200,
-   "link_checked_at": "2026-12-25T09:54:44+00:00"
+   "link_checked_at": "2026-12-26T08:51:08+00:00"
   },
   {
    "id": "ashby:servicetitan:1",
@@ -33883,7 +33883,7 @@
    "link_checked_at": "2026-12-26T02:03:07+00:00"
   },
   {
-   "id": "ashby:teleo:57",
+   "id": "ashby:teleo:6",
    "title": "Senior Electrical Engineer",
    "company": "Teleo",
    "location": "Palo Alto, Ca",
@@ -33925,7 +33925,7 @@
    "employer_link_type": "employer_careers_board",
    "link_status": 200,
    "employer_link_status": 200,
-   "link_checked_at": "2026-12-25T05:59:10+00:00"
+   "link_checked_at": "2026-12-26T08:51:08+00:00"
   },
   {
    "id": "greenhouse:tailscale:66",
@@ -36607,7 +36607,7 @@
    "link_checked_at": "2026-12-26T03:54:18+00:00"
   },
   {
-   "id": "smartrecruiters:CDPROJEKTRED:6",
+   "id": "smartrecruiters:CDPROJEKTRED:7",
    "title": "Engineering Manager, Gameplay",
    "company": "CD PROJEKT RED",
    "location": "Warsaw, Masovian Voivodeship, Poland",
@@ -36643,7 +36643,7 @@
    "employer_link_type": "employer_careers_board",
    "link_status": 200,
    "employer_link_status": 200,
-   "link_checked_at": "2026-12-25T09:54:44+00:00"
+   "link_checked_at": "2026-12-26T08:51:08+00:00"
   },
   {
    "id": "greenhouse:armstrongtransportgroup:101",
@@ -38536,7 +38536,7 @@
    "link_checked_at": "2026-12-26T04:54:46+00:00"
   },
   {
-   "id": "workable:workmotion:71",
+   "id": "workable:workmotion:8",
    "title": "Engineering Manager, Enterprise Delivery",
    "company": "WorkMotion",
    "location": "Germany",
@@ -38572,7 +38572,7 @@
    "employer_link_type": "employer_careers_board",
    "link_status": 200,
    "employer_link_status": 200,
-   "link_checked_at": "2026-12-25T02:57:57+00:00"
+   "link_checked_at": "2026-12-26T08:51:08+00:00"
   },
   {
    "id": "ashby:the-exploration-company:96",
@@ -44725,7 +44725,7 @@
    "link_checked_at": "2026-12-26T07:59:52+00:00"
   },
   {
-   "id": "smartrecruiters:CDPROJEKTRED:10",
+   "id": "smartrecruiters:CDPROJEKTRED:9",
    "title": "Tech QA Lead",
    "company": "CD PROJEKT RED",
    "location": "Warsaw, Masovian Voivodeship, Poland",
@@ -44761,10 +44761,10 @@
    "employer_link_type": "employer_careers_board",
    "link_status": 200,
    "employer_link_status": 200,
-   "link_checked_at": "2026-12-25T09:54:44+00:00"
+   "link_checked_at": "2026-12-26T08:51:08+00:00"
   },
   {
-   "id": "smartrecruiters:CDPROJEKTRED:11",
+   "id": "smartrecruiters:CDPROJEKTRED:10",
    "title": "Shared Tech QA Lead",
    "company": "CD PROJEKT RED",
    "location": "Warsaw, Masovian Voivodeship, Poland",
@@ -44800,10 +44800,10 @@
    "employer_link_type": "employer_careers_board",
    "link_status": 200,
    "employer_link_status": 200,
-   "link_checked_at": "2026-12-25T09:54:44+00:00"
+   "link_checked_at": "2026-12-26T08:51:08+00:00"
   },
   {
-   "id": "smartrecruiters:CDPROJEKTRED:12",
+   "id": "smartrecruiters:CDPROJEKTRED:11",
    "title": "Senior Technical QA Analyst (Publishing)",
    "company": "CD PROJEKT RED",
    "location": "Warsaw, Masovian Voivodeship, Poland",
@@ -44839,10 +44839,10 @@
    "employer_link_type": "employer_careers_board",
    "link_status": 200,
    "employer_link_status": 200,
-   "link_checked_at": "2026-12-25T09:54:44+00:00"
+   "link_checked_at": "2026-12-26T08:51:08+00:00"
   },
   {
-   "id": "smartrecruiters:CDPROJEKTRED:13",
+   "id": "smartrecruiters:CDPROJEKTRED:12",
    "title": "Senior Tech QA Analyst",
    "company": "CD PROJEKT RED",
    "location": "Warsaw, Masovian Voivodeship, Poland",
@@ -44878,10 +44878,10 @@
    "employer_link_type": "employer_careers_board",
    "link_status": 200,
    "employer_link_status": 200,
-   "link_checked_at": "2026-12-25T09:54:44+00:00"
+   "link_checked_at": "2026-12-26T08:51:08+00:00"
   },
   {
-   "id": "smartrecruiters:CDPROJEKTRED:14",
+   "id": "smartrecruiters:CDPROJEKTRED:13",
    "title": "Senior QA Engineer",
    "company": "CD PROJEKT RED",
    "location": "Warsaw, Masovian Voivodeship, Poland",
@@ -44917,10 +44917,10 @@
    "employer_link_type": "employer_careers_board",
    "link_status": 200,
    "employer_link_status": 200,
-   "link_checked_at": "2026-12-25T09:54:44+00:00"
+   "link_checked_at": "2026-12-26T08:51:08+00:00"
   },
   {
-   "id": "smartrecruiters:CDPROJEKTRED:15",
+   "id": "smartrecruiters:CDPROJEKTRED:14",
    "title": "Senior Power BI Developer",
    "company": "CD PROJEKT RED",
    "location": "Warsaw, Masovian Voivodeship, Poland",
@@ -44956,10 +44956,10 @@
    "employer_link_type": "employer_careers_board",
    "link_status": 200,
    "employer_link_status": 200,
-   "link_checked_at": "2026-12-25T09:54:44+00:00"
+   "link_checked_at": "2026-12-26T08:51:08+00:00"
   },
   {
-   "id": "smartrecruiters:CDPROJEKTRED:16",
+   "id": "smartrecruiters:CDPROJEKTRED:15",
    "title": "QA Lead",
    "company": "CD PROJEKT RED",
    "location": "Boston, MA, United States",
@@ -44995,10 +44995,10 @@
    "employer_link_type": "employer_careers_board",
    "link_status": 200,
    "employer_link_status": 200,
-   "link_checked_at": "2026-12-25T09:54:44+00:00"
+   "link_checked_at": "2026-12-26T08:51:08+00:00"
   },
   {
-   "id": "smartrecruiters:CDPROJEKTRED:17",
+   "id": "smartrecruiters:CDPROJEKTRED:16",
    "title": "Localization QA Lead",
    "company": "CD PROJEKT RED",
    "location": "Warsaw, Masovian Voivodeship, Poland",
@@ -45034,10 +45034,10 @@
    "employer_link_type": "employer_careers_board",
    "link_status": 200,
    "employer_link_status": 200,
-   "link_checked_at": "2026-12-25T09:54:44+00:00"
+   "link_checked_at": "2026-12-26T08:51:08+00:00"
   },
   {
-   "id": "smartrecruiters:CDPROJEKTRED:18",
+   "id": "smartrecruiters:CDPROJEKTRED:17",
    "title": "Audio QA Lead",
    "company": "CD PROJEKT RED",
    "location": "Warsaw, Masovian Voivodeship, Poland",
@@ -45073,10 +45073,10 @@
    "employer_link_type": "employer_careers_board",
    "link_status": 200,
    "employer_link_status": 200,
-   "link_checked_at": "2026-12-25T09:54:44+00:00"
+   "link_checked_at": "2026-12-26T08:51:08+00:00"
   },
   {
-   "id": "smartrecruiters:CDPROJEKTRED:19",
+   "id": "smartrecruiters:CDPROJEKTRED:18",
    "title": "Art QA Lead",
    "company": "CD PROJEKT RED",
    "location": "Warsaw, Masovian Voivodeship, Poland",
@@ -45112,7 +45112,7 @@
    "employer_link_type": "employer_careers_board",
    "link_status": 200,
    "employer_link_status": 200,
-   "link_checked_at": "2026-12-25T09:54:44+00:00"
+   "link_checked_at": "2026-12-26T08:51:08+00:00"
   },
   {
    "id": "greenhouse:apptronik:115",
@@ -64970,7 +64970,7 @@
    "link_checked_at": "2026-12-26T07:59:52+00:00"
   },
   {
-   "id": "ashby:NormalComputing:181",
+   "id": "ashby:NormalComputing:19",
    "title": "Hardware Engineer, Analog Design",
    "company": "Normalcomputing",
    "location": "Mountain View, CA",
@@ -65012,7 +65012,7 @@
    "employer_link_type": "employer_careers_board",
    "link_status": 200,
    "employer_link_status": 200,
-   "link_checked_at": "2026-12-25T07:16:37+00:00"
+   "link_checked_at": "2026-12-26T08:51:08+00:00"
   },
   {
    "id": "ashby:legora:161",
@@ -67290,7 +67290,7 @@
    "link_checked_at": "2026-12-26T03:54:18+00:00"
   },
   {
-   "id": "rippling:beehive-industries:221",
+   "id": "rippling:beehive-industries:20",
    "title": "Lead Quality Engineer",
    "company": "Beehive Industries, LLC",
    "location": "Loveland, OH",
@@ -67326,7 +67326,7 @@
    "employer_link_type": "employer_careers_board",
    "link_status": 200,
    "employer_link_status": 200,
-   "link_checked_at": "2026-12-25T02:11:37+00:00"
+   "link_checked_at": "2026-12-26T08:51:08+00:00"
   },
   {
    "id": "greenhouse:atoms:186",
@@ -73101,7 +73101,7 @@
    "link_checked_at": "2026-12-26T02:54:00+00:00"
   },
   {
-   "id": "ashby:abacum:190",
+   "id": "ashby:abacum:21",
    "title": "IT Lead",
    "company": "Abacum",
    "location": "Barcelona",
@@ -73137,7 +73137,7 @@
    "employer_link_type": "employer_careers_board",
    "link_status": 200,
    "employer_link_status": 200,
-   "link_checked_at": "2026-12-25T03:59:03+00:00"
+   "link_checked_at": "2026-12-26T08:51:08+00:00"
   },
   {
    "id": "ashby:wheel:170",
@@ -75849,7 +75849,7 @@
    "link_checked_at": "2026-12-23T08:23:02+00:00"
   },
   {
-   "id": "greenhouse:axogen:135",
+   "id": "greenhouse:axogen:22",
    "title": "Azure DevOps AI Infrastructure Engineer",
    "company": "Axogen",
    "location": "Tampa, Florida, United States",
@@ -75891,7 +75891,7 @@
    "employer_link_type": "employer_website",
    "link_status": 200,
    "employer_link_status": 200,
-   "link_checked_at": "2026-12-25T05:59:10+00:00"
+   "link_checked_at": "2026-12-26T08:51:08+00:00"
   },
   {
    "id": "greenhouse:waymo:181",
@@ -76197,7 +76197,7 @@
    "link_checked_at": "2026-12-26T04:54:46+00:00"
   },
   {
-   "id": "rippling:beehive-industries:225",
+   "id": "rippling:beehive-industries:23",
    "title": "Senior Quality Engineer",
    "company": "Beehive Industries, LLC",
    "location": "Blue Ash, OH",
@@ -76233,10 +76233,10 @@
    "employer_link_type": "employer_careers_board",
    "link_status": 200,
    "employer_link_status": 200,
-   "link_checked_at": "2026-12-25T02:11:37+00:00"
+   "link_checked_at": "2026-12-26T08:51:08+00:00"
   },
   {
-   "id": "rippling:beehive-industries:226",
+   "id": "rippling:beehive-industries:24",
    "title": "Senior Quality Engineer",
    "company": "Beehive Industries, LLC",
    "location": "Centennial, CO",
@@ -76272,7 +76272,7 @@
    "employer_link_type": "employer_careers_board",
    "link_status": 200,
    "employer_link_status": 200,
-   "link_checked_at": "2026-12-25T02:11:37+00:00"
+   "link_checked_at": "2026-12-26T08:51:08+00:00"
   },
   {
    "id": "ashby:wayve:178",
@@ -84513,7 +84513,7 @@
    "link_checked_at": "2026-12-26T02:03:07+00:00"
   },
   {
-   "id": "smartrecruiters:DeltaElectronics:218",
+   "id": "smartrecruiters:DeltaElectronics:25",
    "title": "Datacenter Solution Bid Management Solutions Architect - Cooling",
    "company": "Delta Electronics",
    "location": "Hoofddorp, NH, Netherlands",
@@ -84549,7 +84549,7 @@
    "employer_link_type": "employer_careers_board",
    "link_status": 200,
    "employer_link_status": 200,
-   "link_checked_at": "2026-12-25T02:57:57+00:00"
+   "link_checked_at": "2026-12-26T08:51:08+00:00"
   },
   {
    "id": "smartrecruiters:CITECH:225",
@@ -95257,7 +95257,7 @@
    "link_checked_at": "2026-12-26T01:09:42+00:00"
   },
   {
-   "id": "ashby:makai-labs:170",
+   "id": "ashby:makai-labs:26",
    "title": "Senior QA Engineer",
    "company": "Makai Labs",
    "location": "Romania",
@@ -95293,7 +95293,7 @@
    "employer_link_type": "employer_careers_board",
    "link_status": 200,
    "employer_link_status": 200,
-   "link_checked_at": "2026-12-25T05:59:10+00:00"
+   "link_checked_at": "2026-12-26T08:51:08+00:00"
   },
   {
    "id": "personio:pasiona:226",
@@ -133329,7 +133329,7 @@
    "link_checked_at": "2026-12-26T02:54:00+00:00"
   },
   {
-   "id": "greenhouse:axogen:256",
+   "id": "greenhouse:axogen:27",
    "title": "Manager, Quality Assurance",
    "company": "Axogen",
    "location": "Vandalia, Ohio, United States",
@@ -133371,7 +133371,7 @@
    "employer_link_type": "employer_website",
    "link_status": 200,
    "employer_link_status": 200,
-   "link_checked_at": "2026-12-25T05:59:10+00:00"
+   "link_checked_at": "2026-12-26T08:51:08+00:00"
   },
   {
    "id": "greenhouse:anthropic:395",
@@ -150002,7 +150002,7 @@
    "link_checked_at": "2026-12-26T07:59:52+00:00"
   },
   {
-   "id": "greenhouse:axogen:289",
+   "id": "greenhouse:axogen:30",
    "title": "IT Test Automation Engineer",
    "company": "Axogen",
    "location": "Tampa, Florida, United States",
@@ -150044,7 +150044,7 @@
    "employer_link_type": "employer_website",
    "link_status": 200,
    "employer_link_status": 200,
-   "link_checked_at": "2026-12-25T05:59:10+00:00"
+   "link_checked_at": "2026-12-26T08:51:08+00:00"
   },
   {
    "id": "greenhouse:anthropic:439",
@@ -150827,7 +150827,7 @@
    "link_checked_at": "2026-12-26T07:59:52+00:00"
   },
   {
-   "id": "ashby:teleo:280",
+   "id": "ashby:teleo:28",
    "title": "Senior Software Integration Engineer",
    "company": "Teleo",
    "location": "Palo Alto, Ca",
@@ -150869,10 +150869,10 @@
    "employer_link_type": "employer_careers_board",
    "link_status": 200,
    "employer_link_status": 200,
-   "link_checked_at": "2026-12-25T05:59:10+00:00"
+   "link_checked_at": "2026-12-26T08:51:08+00:00"
   },
   {
-   "id": "ashby:teleo:281",
+   "id": "ashby:teleo:29",
    "title": "Senior Full Stack Engineer",
    "company": "Teleo",
    "location": "Palo Alto, Ca",
@@ -150914,7 +150914,7 @@
    "employer_link_type": "employer_careers_board",
    "link_status": 200,
    "employer_link_status": 200,
-   "link_checked_at": "2026-12-25T05:59:10+00:00"
+   "link_checked_at": "2026-12-26T08:51:08+00:00"
   },
   {
    "id": "ashby:suno:420",
@@ -167738,7 +167738,7 @@
    "link_checked_at": "2026-12-26T05:49:45+00:00"
   },
   {
-   "id": "ashby:lancedb:417",
+   "id": "ashby:lancedb:31",
    "title": "Senior Developer Advocate",
    "company": "LanceDB",
    "location": "USA",
@@ -167780,7 +167780,7 @@
    "employer_link_type": "employer_careers_board",
    "link_status": 200,
    "employer_link_status": 200,
-   "link_checked_at": "2026-12-25T02:57:57+00:00"
+   "link_checked_at": "2026-12-26T08:51:08+00:00"
   },
   {
    "id": "greenhouse:kapitus:386",
@@ -168560,7 +168560,7 @@
    "link_checked_at": "2026-12-26T02:54:00+00:00"
   },
   {
-   "id": "rippling:anaconda:415",
+   "id": "rippling:anaconda:32",
    "title": "Senior GTM Systems Administrator",
    "company": "Anaconda, Inc.",
    "location": "Remote (United States)",
@@ -168596,7 +168596,7 @@
    "employer_link_type": "employer_careers_board",
    "link_status": 200,
    "employer_link_status": 200,
-   "link_checked_at": "2026-12-25T08:21:09+00:00"
+   "link_checked_at": "2026-12-26T08:51:08+00:00"
   },
   {
    "id": "ashby:amenitiz:485",
@@ -181015,7 +181015,7 @@
    "link_checked_at": "2026-12-26T03:54:18+00:00"
   },
   {
-   "id": "ashby:litellm:569",
+   "id": "ashby:litellm:33",
    "title": "Staff Backend Engineer",
    "company": "LiteLLM",
    "location": "San Francisco",
@@ -181057,10 +181057,10 @@
    "employer_link_type": "employer_careers_board",
    "link_status": 200,
    "employer_link_status": 200,
-   "link_checked_at": "2026-12-25T05:03:18+00:00"
+   "link_checked_at": "2026-12-26T08:51:08+00:00"
   },
   {
-   "id": "ashby:litellm:570",
+   "id": "ashby:litellm:34",
    "title": "Senior Backend Engineer",
    "company": "LiteLLM",
    "location": "San Francisco",
@@ -181102,7 +181102,7 @@
    "employer_link_type": "employer_careers_board",
    "link_status": 200,
    "employer_link_status": 200,
-   "link_checked_at": "2026-12-25T05:03:18+00:00"
+   "link_checked_at": "2026-12-26T08:51:08+00:00"
   },
   {
    "id": "bamboohr:legato:553",
@@ -195961,7 +195961,7 @@
    "link_checked_at": "2026-12-26T02:03:07+00:00"
   },
   {
-   "id": "greenhouse:awardco:358",
+   "id": "greenhouse:awardco:36",
    "title": "Senior Systems Engineer, Finance & Revenue",
    "company": "Awardco",
    "location": "Lindon, Utah",
@@ -195997,7 +195997,7 @@
    "employer_link_type": "employer_website",
    "link_status": 200,
    "employer_link_status": 200,
-   "link_checked_at": "2026-12-25T05:59:10+00:00"
+   "link_checked_at": "2026-12-26T08:51:08+00:00"
   },
   {
    "id": "greenhouse:valaratomics:460",
@@ -198643,7 +198643,7 @@
    "link_checked_at": "2026-12-26T03:54:18+00:00"
   },
   {
-   "id": "personio:certivity:642",
+   "id": "personio:certivity:35",
    "title": "IT Manager (m/f/d)",
    "company": "Certivity GmbH",
    "location": "M\u00fcnchen - HQ",
@@ -198679,7 +198679,7 @@
    "employer_link_type": "employer_careers_board",
    "link_status": 200,
    "employer_link_status": 200,
-   "link_checked_at": "2026-12-25T01:13:01+00:00"
+   "link_checked_at": "2026-12-26T08:51:08+00:00"
   },
   {
    "id": "greenhouse:blinkhealth:545",
@@ -206170,7 +206170,7 @@
    "link_checked_at": "2026-12-26T07:59:52+00:00"
   },
   {
-   "id": "ashby:NormalComputing:610",
+   "id": "ashby:NormalComputing:37",
    "title": "Hardware Engineer, Design Verification",
    "company": "Normalcomputing",
    "location": "New York, NY",
@@ -206212,7 +206212,7 @@
    "employer_link_type": "employer_careers_board",
    "link_status": 200,
    "employer_link_status": 200,
-   "link_checked_at": "2026-12-25T07:16:37+00:00"
+   "link_checked_at": "2026-12-26T08:51:08+00:00"
   },
   {
    "id": "smartrecruiters:KanadeviaInova:558",
@@ -208642,7 +208642,7 @@
    "link_checked_at": "2026-12-26T07:59:52+00:00"
   },
   {
-   "id": "rippling:beehive-industries:687",
+   "id": "rippling:beehive-industries:39",
    "title": "Senior Data Scientist",
    "company": "Beehive Industries, LLC",
    "location": "Loveland, OH",
@@ -208678,7 +208678,7 @@
    "employer_link_type": "employer_careers_board",
    "link_status": 200,
    "employer_link_status": 200,
-   "link_checked_at": "2026-12-25T02:11:37+00:00"
+   "link_checked_at": "2026-12-26T08:51:08+00:00"
   },
   {
    "id": "ashby:basecamp-research:605",
@@ -211528,7 +211528,7 @@
    "link_checked_at": "2026-12-26T02:54:00+00:00"
   },
   {
-   "id": "greenhouse:kikoff:508",
+   "id": "greenhouse:kikoff:38",
    "title": "Senior Software Engineer",
    "company": "Kikoff",
    "location": "San Francisco",
@@ -211569,8 +211569,8 @@
    "employer_link": "https://job-boards.greenhouse.io/kikoff",
    "employer_link_type": "employer_careers_board",
    "link_status": 200,
-   "employer_link_status": 403,
-   "link_checked_at": "2026-12-25T08:21:09+00:00"
+   "employer_link_status": 200,
+   "link_checked_at": "2026-12-26T08:51:08+00:00"
   },
   {
    "id": "greenhouse:gusto:498",
@@ -228704,7 +228704,7 @@
    "link_checked_at": "2026-12-26T05:49:45+00:00"
   },
   {
-   "id": "ashby:litellm:732",
+   "id": "ashby:litellm:40",
    "title": "ML Engineer",
    "company": "LiteLLM",
    "location": "San Francisco",
@@ -228746,7 +228746,7 @@
    "employer_link_type": "employer_careers_board",
    "link_status": 200,
    "employer_link_status": 200,
-   "link_checked_at": "2026-12-25T05:03:18+00:00"
+   "link_checked_at": "2026-12-26T08:51:08+00:00"
   },
   {
    "id": "personio:glassdollar:756",
@@ -266771,7 +266771,7 @@
    "link_checked_at": "2026-12-26T05:49:45+00:00"
   },
   {
-   "id": "rippling:beehive-industries:868",
+   "id": "rippling:beehive-industries:41",
    "title": "Senior Quality Engineer",
    "company": "Beehive Industries, LLC",
    "location": "Knoxville, TN",
@@ -266807,7 +266807,7 @@
    "employer_link_type": "employer_careers_board",
    "link_status": 200,
    "employer_link_status": 200,
-   "link_checked_at": "2026-12-25T02:11:37+00:00"
+   "link_checked_at": "2026-12-26T08:51:08+00:00"
   },
   {
    "id": "greenhouse:axon:804",
@@ -270620,7 +270620,7 @@
    "link_checked_at": "2026-12-26T01:09:42+00:00"
   },
   {
-   "id": "ashby:litellm:871",
+   "id": "ashby:litellm:42",
    "title": "Security Engineer",
    "company": "LiteLLM",
    "location": "San Francisco",
@@ -270662,7 +270662,7 @@
    "employer_link_type": "employer_careers_board",
    "link_status": 200,
    "employer_link_status": 200,
-   "link_checked_at": "2026-12-25T05:03:18+00:00"
+   "link_checked_at": "2026-12-26T08:51:08+00:00"
   },
   {
    "id": "ashby:eightsleep:678",
@@ -280518,7 +280518,7 @@
    "link_checked_at": "2026-12-26T07:59:52+00:00"
   },
   {
-   "id": "ashby:NormalComputing:867",
+   "id": "ashby:NormalComputing:43",
    "title": "RTL Technical Lead",
    "company": "Normalcomputing",
    "location": "Mountain View, CA",
@@ -280560,7 +280560,7 @@
    "employer_link_type": "employer_careers_board",
    "link_status": 200,
    "employer_link_status": 200,
-   "link_checked_at": "2026-12-25T07:16:37+00:00"
+   "link_checked_at": "2026-12-26T08:51:08+00:00"
   },
   {
    "id": "ashby:legora:809",
@@ -292864,7 +292864,7 @@
    "link_checked_at": "2026-12-23T03:58:23+00:00"
   },
   {
-   "id": "ashby:medraai:535",
+   "id": "ashby:medraai:44",
    "title": "Forward Deployed Robotics Engineer",
    "company": "Medraai",
    "location": "San Francisco",
@@ -292906,7 +292906,7 @@
    "employer_link_type": "employer_careers_board",
    "link_status": 200,
    "employer_link_status": 200,
-   "link_checked_at": "2026-12-25T05:59:10+00:00"
+   "link_checked_at": "2026-12-26T08:51:08+00:00"
   },
   {
    "id": "greenhouse:insurify:846",
@@ -298978,7 +298978,7 @@
    "link_checked_at": "2026-12-26T03:54:18+00:00"
   },
   {
-   "id": "ashby:makai-labs:564",
+   "id": "ashby:makai-labs:46",
    "title": "AI Engineer",
    "company": "Makai Labs",
    "location": "New York",
@@ -299020,7 +299020,7 @@
    "employer_link_type": "employer_careers_board",
    "link_status": 200,
    "employer_link_status": 200,
-   "link_checked_at": "2026-12-25T05:59:10+00:00"
+   "link_checked_at": "2026-12-26T08:51:08+00:00"
   },
   {
    "id": "greenhouse:divergent:801",
@@ -300304,7 +300304,7 @@
    "link_checked_at": "2026-12-26T01:09:42+00:00"
   },
   {
-   "id": "ashby:NormalComputing:927",
+   "id": "ashby:NormalComputing:45",
    "title": "Engineering Manager, Compiler & Runtime",
    "company": "Normalcomputing",
    "location": "Mountain View, CA",
@@ -300346,7 +300346,7 @@
    "employer_link_type": "employer_careers_board",
    "link_status": 200,
    "employer_link_status": 200,
-   "link_checked_at": "2026-12-25T07:16:37+00:00"
+   "link_checked_at": "2026-12-26T08:51:08+00:00"
   },
   {
    "id": "teamtailor:luminorbank:743",
@@ -307021,7 +307021,7 @@
    "link_checked_at": "2026-12-26T01:09:42+00:00"
   },
   {
-   "id": "ashby:NormalComputing:953",
+   "id": "ashby:NormalComputing:47",
    "title": "Hardware Engineer, Performance Modeling",
    "company": "Normalcomputing",
    "location": "Mountain View, CA",
@@ -307063,10 +307063,10 @@
    "employer_link_type": "employer_careers_board",
    "link_status": 200,
    "employer_link_status": 200,
-   "link_checked_at": "2026-12-25T07:16:37+00:00"
+   "link_checked_at": "2026-12-26T08:51:08+00:00"
   },
   {
-   "id": "ashby:NormalComputing:954",
+   "id": "ashby:NormalComputing:48",
    "title": "Hardware Engineer, DFT",
    "company": "Normalcomputing",
    "location": "Mountain View, CA",
@@ -307108,10 +307108,10 @@
    "employer_link_type": "employer_careers_board",
    "link_status": 200,
    "employer_link_status": 200,
-   "link_checked_at": "2026-12-25T07:16:37+00:00"
+   "link_checked_at": "2026-12-26T08:51:08+00:00"
   },
   {
-   "id": "ashby:NormalComputing:955",
+   "id": "ashby:NormalComputing:49",
    "title": "Firmware Engineer",
    "company": "Normalcomputing",
    "location": "Mountain View, CA",
@@ -307153,10 +307153,10 @@
    "employer_link_type": "employer_careers_board",
    "link_status": 200,
    "employer_link_status": 200,
-   "link_checked_at": "2026-12-25T07:16:37+00:00"
+   "link_checked_at": "2026-12-26T08:51:08+00:00"
   },
   {
-   "id": "ashby:NormalComputing:956",
+   "id": "ashby:NormalComputing:50",
    "title": "Compiler Frontend Engineer",
    "company": "Normalcomputing",
    "location": "Mountain View, CA",
@@ -307198,7 +307198,7 @@
    "employer_link_type": "employer_careers_board",
    "link_status": 200,
    "employer_link_status": 200,
-   "link_checked_at": "2026-12-25T07:16:37+00:00"
+   "link_checked_at": "2026-12-26T08:51:08+00:00"
   },
   {
    "id": "greenhouse:lightmatter:752",
@@ -317454,7 +317454,7 @@
    "link_checked_at": "2026-12-26T07:59:52+00:00"
   },
   {
-   "id": "ashby:NormalComputing:988",
+   "id": "ashby:NormalComputing:51",
    "title": "Compiler Backend Engineer",
    "company": "Normalcomputing",
    "location": "Mountain View, CA",
@@ -317496,7 +317496,7 @@
    "employer_link_type": "employer_careers_board",
    "link_status": 200,
    "employer_link_status": 200,
-   "link_checked_at": "2026-12-25T07:16:37+00:00"
+   "link_checked_at": "2026-12-26T08:51:08+00:00"
   },
   {
    "id": "bamboohr:lifelenstechnologies:1016",
@@ -318387,7 +318387,7 @@
    "link_checked_at": "2026-12-26T07:05:34+00:00"
   },
   {
-   "id": "smartrecruiters:DeltaElectronics:817",
+   "id": "smartrecruiters:DeltaElectronics:53",
    "title": "Solution Architect",
    "company": "Delta Electronics",
    "location": "Helmond, NB, Netherlands",
@@ -318423,7 +318423,7 @@
    "employer_link_type": "employer_careers_board",
    "link_status": 200,
    "employer_link_status": 200,
-   "link_checked_at": "2026-12-25T02:57:57+00:00"
+   "link_checked_at": "2026-12-26T08:51:08+00:00"
   },
   {
    "id": "ashby:snowflake:874",
@@ -319503,7 +319503,7 @@
    "link_checked_at": "2026-12-21T06:06:42+00:00"
   },
   {
-   "id": "ashby:mural:1001",
+   "id": "ashby:mural:52",
    "title": "Engineering Manager, Compose",
    "company": "Mural",
    "location": "United States Remote",
@@ -319545,7 +319545,7 @@
    "employer_link_type": "employer_careers_board",
    "link_status": 200,
    "employer_link_status": 200,
-   "link_checked_at": "2026-12-25T05:03:18+00:00"
+   "link_checked_at": "2026-12-26T08:51:08+00:00"
   },
   {
    "id": "personio:meierhofer:1032",
@@ -322422,7 +322422,7 @@
    "link_checked_at": "2026-12-26T05:49:45+00:00"
   },
   {
-   "id": "ashby:NormalComputing:1006",
+   "id": "ashby:NormalComputing:54",
    "title": "Hardware Engineer, Physical Design",
    "company": "Normalcomputing",
    "location": "Mountain View, CA",
@@ -322464,7 +322464,7 @@
    "employer_link_type": "employer_careers_board",
    "link_status": 200,
    "employer_link_status": 200,
-   "link_checked_at": "2026-12-25T07:16:37+00:00"
+   "link_checked_at": "2026-12-26T08:51:08+00:00"
   },
   {
    "id": "greenhouse:workwize:916",
@@ -336652,7 +336652,7 @@
    "link_checked_at": "2026-12-26T03:54:18+00:00"
   },
   {
-   "id": "ashby:lancedb:858",
+   "id": "ashby:lancedb:55",
    "title": "Senior System Test Engineer",
    "company": "LanceDB",
    "location": "United States | Canada",
@@ -336694,7 +336694,7 @@
    "employer_link_type": "employer_careers_board",
    "link_status": 200,
    "employer_link_status": 200,
-   "link_checked_at": "2026-12-25T02:57:57+00:00"
+   "link_checked_at": "2026-12-26T08:51:08+00:00"
   },
   {
    "id": "ashby:hinge-health:1009",
@@ -337690,7 +337690,7 @@
    "link_checked_at": "2026-12-26T05:49:45+00:00"
   },
   {
-   "id": "workable:enjins:820",
+   "id": "workable:enjins:56",
    "title": "Lead AI Engineer",
    "company": "Enjins",
    "location": "Amsterdam, North Holland, Netherlands",
@@ -337726,7 +337726,7 @@
    "employer_link_type": "employer_careers_board",
    "link_status": 200,
    "employer_link_status": 200,
-   "link_checked_at": "2026-12-25T03:59:03+00:00"
+   "link_checked_at": "2026-12-26T08:51:08+00:00"
   },
   {
    "id": "ashby:dodo:851",
@@ -365245,7 +365245,7 @@
    "link_checked_at": "2026-12-26T07:59:52+00:00"
   },
   {
-   "id": "recruitee:getnuvo:688",
+   "id": "recruitee:getnuvo:57",
    "title": "Senior Frontend Engineer (gn)",
    "company": "Ingestro",
    "location": "Berlin, Berlin, Germany",
@@ -365281,7 +365281,7 @@
    "employer_link_type": "employer_careers_board",
    "link_status": 200,
    "employer_link_status": 200,
-   "link_checked_at": "2026-12-25T05:59:10+00:00"
+   "link_checked_at": "2026-12-26T08:51:08+00:00"
   },
   {
    "id": "lever:hhaexchange:887",
@@ -370226,7 +370226,7 @@
    "link_checked_at": "2026-12-25T05:59:10+00:00"
   },
   {
-   "id": "ashby:medraai:698",
+   "id": "ashby:medraai:58",
    "title": "Research Engineer, Post-training",
    "company": "Medraai",
    "location": "San Francisco",
@@ -370268,7 +370268,7 @@
    "employer_link_type": "employer_careers_board",
    "link_status": 200,
    "employer_link_status": 200,
-   "link_checked_at": "2026-12-25T05:59:10+00:00"
+   "link_checked_at": "2026-12-26T08:51:08+00:00"
   },
   {
    "id": "ashby:exa:926",
@@ -372995,7 +372995,7 @@
    "link_checked_at": "2026-12-26T02:03:07+00:00"
   },
   {
-   "id": "greenhouse:kikoff:901",
+   "id": "greenhouse:kikoff:59",
    "title": "Senior Data Scientist",
    "company": "Kikoff",
    "location": "San Francisco",
@@ -373036,8 +373036,8 @@
    "employer_link": "https://job-boards.greenhouse.io/kikoff",
    "employer_link_type": "employer_careers_board",
    "link_status": 200,
-   "employer_link_status": 403,
-   "link_checked_at": "2026-12-25T08:21:09+00:00"
+   "employer_link_status": 200,
+   "link_checked_at": "2026-12-26T08:51:08+00:00"
   },
   {
    "id": "greenhouse:justworks:946",
@@ -374528,7 +374528,7 @@
    "link_checked_at": "2026-12-26T07:59:52+00:00"
   },
   {
-   "id": "ashby:palo-it:1205",
+   "id": "ashby:palo-it:60",
    "title": "Head of Engineering",
    "company": "Palo IT",
    "location": "PALO IT France",
@@ -374564,7 +374564,7 @@
    "employer_link_type": "employer_careers_board",
    "link_status": 200,
    "employer_link_status": 200,
-   "link_checked_at": "2026-12-25T01:13:01+00:00"
+   "link_checked_at": "2026-12-26T08:51:08+00:00"
   },
   {
    "id": "greenhouse:ddome:1014",
@@ -384038,7 +384038,7 @@
    "link_checked_at": "2026-12-26T03:54:18+00:00"
   },
   {
-   "id": "greenhouse:kikoff:926",
+   "id": "greenhouse:kikoff:61",
    "title": "Staff Data Scientist",
    "company": "Kikoff",
    "location": "San Francisco",
@@ -384079,8 +384079,8 @@
    "employer_link": "https://job-boards.greenhouse.io/kikoff",
    "employer_link_type": "employer_careers_board",
    "link_status": 200,
-   "employer_link_status": 403,
-   "link_checked_at": "2026-12-25T08:21:09+00:00"
+   "employer_link_status": 200,
+   "link_checked_at": "2026-12-26T08:51:08+00:00"
   },
   {
    "id": "greenhouse:gusto:925",
@@ -393935,7 +393935,7 @@
    "link_checked_at": "2026-12-26T01:09:42+00:00"
   },
   {
-   "id": "bamboohr:5icloudsolutions:749",
+   "id": "bamboohr:5icloudsolutions:62",
    "title": "Sr. ServiceNow Developer/Engineer (CI Poly)",
    "company": "5i Cloud Solutions",
    "location": "Sterling, Virginia, United States",
@@ -393971,7 +393971,7 @@
    "employer_link_type": "employer_careers_board",
    "link_status": 200,
    "employer_link_status": 200,
-   "link_checked_at": "2026-12-25T05:59:10+00:00"
+   "link_checked_at": "2026-12-26T08:51:08+00:00"
   },
   {
    "id": "ashby:standardbots:1242",
@@ -410832,7 +410832,7 @@
    "link_checked_at": "2026-12-26T03:54:18+00:00"
   },
   {
-   "id": "ashby:pika:1328",
+   "id": "ashby:pika:63",
    "title": "Senior/Staff Software Engineer, Product",
    "company": "Pika",
    "location": "US remote",
@@ -410868,10 +410868,10 @@
    "employer_link_type": "employer_careers_board",
    "link_status": 200,
    "employer_link_status": 200,
-   "link_checked_at": "2026-12-25T02:11:37+00:00"
+   "link_checked_at": "2026-12-26T08:51:08+00:00"
   },
   {
-   "id": "ashby:pika:1329",
+   "id": "ashby:pika:64",
    "title": "Principal Software Engineer, Product",
    "company": "Pika",
    "location": "US remote",
@@ -410907,7 +410907,7 @@
    "employer_link_type": "employer_careers_board",
    "link_status": 200,
    "employer_link_status": 200,
-   "link_checked_at": "2026-12-25T02:11:37+00:00"
+   "link_checked_at": "2026-12-26T08:51:08+00:00"
   },
   {
    "id": "ashby:overstory:1203",
@@ -413514,7 +413514,7 @@
    "link_checked_at": "2026-12-26T07:59:52+00:00"
   },
   {
-   "id": "ashby:lancedb:1067",
+   "id": "ashby:lancedb:65",
    "title": "AI Research Engineer",
    "company": "LanceDB",
    "location": "United States",
@@ -413556,7 +413556,7 @@
    "employer_link_type": "employer_careers_board",
    "link_status": 200,
    "employer_link_status": 200,
-   "link_checked_at": "2026-12-25T02:57:57+00:00"
+   "link_checked_at": "2026-12-26T08:51:08+00:00"
   },
   {
    "id": "rippling:conductor:1304",
@@ -416560,7 +416560,7 @@
    "link_checked_at": "2026-12-26T05:49:45+00:00"
   },
   {
-   "id": "ashby:basis-research:1279",
+   "id": "ashby:basis-research:66",
    "title": "Postdoctoral Fellow, MARA & Robotics",
    "company": "Basis Research",
    "location": "New York Office",
@@ -416602,7 +416602,7 @@
    "employer_link_type": "employer_careers_board",
    "link_status": 200,
    "employer_link_status": 200,
-   "link_checked_at": "2026-12-25T07:16:37+00:00"
+   "link_checked_at": "2026-12-26T08:51:08+00:00"
   },
   {
    "id": "ashby:amplitude:1044",
@@ -422852,7 +422852,7 @@
    "link_checked_at": "2026-12-26T05:49:45+00:00"
   },
   {
-   "id": "greenhouse:kikoff:1021",
+   "id": "greenhouse:kikoff:67",
    "title": "Senior Security Engineer, Data Security",
    "company": "Kikoff",
    "location": "San Francisco",
@@ -422893,8 +422893,8 @@
    "employer_link": "https://job-boards.greenhouse.io/kikoff",
    "employer_link_type": "employer_careers_board",
    "link_status": 200,
-   "employer_link_status": 403,
-   "link_checked_at": "2026-12-25T08:21:09+00:00"
+   "employer_link_status": 200,
+   "link_checked_at": "2026-12-26T08:51:08+00:00"
   },
   {
    "id": "lever:field-ai:1330",
@@ -423863,7 +423863,7 @@
    "link_checked_at": "2026-12-26T01:09:42+00:00"
   },
   {
-   "id": "rippling:anaconda:1028",
+   "id": "rippling:anaconda:68",
    "title": "Staff Software Engineer",
    "company": "Anaconda, Inc.",
    "location": "Germany",
@@ -423899,7 +423899,7 @@
    "employer_link_type": "employer_careers_board",
    "link_status": 200,
    "employer_link_status": 200,
-   "link_checked_at": "2026-12-25T08:21:09+00:00"
+   "link_checked_at": "2026-12-26T08:51:08+00:00"
   },
   {
    "id": "greenhouse:schubergphilis:1064",
@@ -429496,7 +429496,7 @@
    "link_checked_at": "2026-12-26T03:54:18+00:00"
   },
   {
-   "id": "greenhouse:kikoff:1040",
+   "id": "greenhouse:kikoff:69",
    "title": "Staff Machine Learning Engineer",
    "company": "Kikoff",
    "location": "San Francisco",
@@ -429537,8 +429537,8 @@
    "employer_link": "https://job-boards.greenhouse.io/kikoff",
    "employer_link_type": "employer_careers_board",
    "link_status": 200,
-   "employer_link_status": 403,
-   "link_checked_at": "2026-12-25T08:21:09+00:00"
+   "employer_link_status": 200,
+   "link_checked_at": "2026-12-26T08:51:08+00:00"
   },
   {
    "id": "greenhouse:jetbrains:1258",
@@ -431530,7 +431530,7 @@
    "link_checked_at": "2026-12-26T05:49:45+00:00"
   },
   {
-   "id": "rippling:beehive-industries:1403",
+   "id": "rippling:beehive-industries:70",
    "title": "Lead Engineer, Controls Software",
    "company": "Beehive Industries, LLC",
    "location": "Centennial, CO; Loveland, OH",
@@ -431566,7 +431566,7 @@
    "employer_link_type": "employer_careers_board",
    "link_status": 200,
    "employer_link_status": 200,
-   "link_checked_at": "2026-12-25T02:11:37+00:00"
+   "link_checked_at": "2026-12-26T08:51:08+00:00"
   },
   {
    "id": "greenhouse:trueanomalyinc:1319",
@@ -458985,7 +458985,7 @@
    "link_checked_at": "2026-12-26T07:05:34+00:00"
   },
   {
-   "id": "ashby:wetravel:1181",
+   "id": "ashby:wetravel:71",
    "title": "Senior Software Engineer, Developer Experience (Platform Team)",
    "company": "Wetravel",
    "location": "Amsterdam",
@@ -459021,7 +459021,7 @@
    "employer_link_type": "employer_careers_board",
    "link_status": 200,
    "employer_link_status": 200,
-   "link_checked_at": "2026-12-25T02:57:57+00:00"
+   "link_checked_at": "2026-12-26T08:51:08+00:00"
   },
   {
    "id": "greenhouse:gongio:1116",
@@ -470407,7 +470407,7 @@
    "link_checked_at": "2026-12-21T04:00:34+00:00"
   },
   {
-   "id": "greenhouse:kikoff:1183",
+   "id": "greenhouse:kikoff:72",
    "title": "Engineering Manager, Infrastructure",
    "company": "Kikoff",
    "location": "San Francisco",
@@ -470448,8 +470448,8 @@
    "employer_link": "https://job-boards.greenhouse.io/kikoff",
    "employer_link_type": "employer_careers_board",
    "link_status": 200,
-   "employer_link_status": 403,
-   "link_checked_at": "2026-12-25T08:21:09+00:00"
+   "employer_link_status": 200,
+   "link_checked_at": "2026-12-26T08:51:08+00:00"
   },
   {
    "id": "greenhouse:garnerhealth:1200",
@@ -472639,7 +472639,7 @@
    "link_checked_at": "2026-12-26T01:09:42+00:00"
   },
   {
-   "id": "ashby:NormalComputing:1440",
+   "id": "ashby:NormalComputing:73",
    "title": "Hardware Engineer, RTL",
    "company": "Normalcomputing",
    "location": "Mountain View, CA",
@@ -472681,7 +472681,7 @@
    "employer_link_type": "employer_careers_board",
    "link_status": 200,
    "employer_link_status": 200,
-   "link_checked_at": "2026-12-25T07:16:37+00:00"
+   "link_checked_at": "2026-12-26T08:51:08+00:00"
   },
   {
    "id": "greenhouse:freedomconsulting:1452",
@@ -476869,7 +476869,7 @@
    "link_checked_at": "2026-12-26T02:54:00+00:00"
   },
   {
-   "id": "personio:certivity:1505",
+   "id": "personio:certivity:74",
    "title": "Senior Software Engineer \u2013 Document Ingestion & Extraction (m/f/d)",
    "company": "Certivity GmbH",
    "location": "M\u00fcnchen - HQ",
@@ -476905,7 +476905,7 @@
    "employer_link_type": "employer_careers_board",
    "link_status": 200,
    "employer_link_status": 200,
-   "link_checked_at": "2026-12-25T01:13:01+00:00"
+   "link_checked_at": "2026-12-26T08:51:08+00:00"
   },
   {
    "id": "greenhouse:beyondfinance:1421",
@@ -484702,7 +484702,7 @@
    "link_checked_at": "2026-12-26T01:09:42+00:00"
   },
   {
-   "id": "ashby:litellm:1547",
+   "id": "ashby:litellm:75",
    "title": "Founding Developer Relations",
    "company": "LiteLLM",
    "location": "San Francisco",
@@ -484744,10 +484744,10 @@
    "employer_link_type": "employer_careers_board",
    "link_status": 200,
    "employer_link_status": 200,
-   "link_checked_at": "2026-12-25T05:03:18+00:00"
+   "link_checked_at": "2026-12-26T08:51:08+00:00"
   },
   {
-   "id": "ashby:litellm:1548",
+   "id": "ashby:litellm:76",
    "title": "AI Engineer",
    "company": "LiteLLM",
    "location": "San Francisco",
@@ -484789,7 +484789,7 @@
    "employer_link_type": "employer_careers_board",
    "link_status": 200,
    "employer_link_status": 200,
-   "link_checked_at": "2026-12-25T05:03:18+00:00"
+   "link_checked_at": "2026-12-26T08:51:08+00:00"
   },
   {
    "id": "ashby:mudflap:1263",
@@ -486952,7 +486952,7 @@
    "link_checked_at": "2026-12-26T07:05:34+00:00"
   },
   {
-   "id": "ashby:NormalComputing:1476",
+   "id": "ashby:NormalComputing:77",
    "title": "Hardware Engineer, PCB",
    "company": "Normalcomputing",
    "location": "New York, NY",
@@ -486994,7 +486994,7 @@
    "employer_link_type": "employer_careers_board",
    "link_status": 200,
    "employer_link_status": 200,
-   "link_checked_at": "2026-12-25T07:16:37+00:00"
+   "link_checked_at": "2026-12-26T08:51:08+00:00"
   },
   {
    "id": "lever:matchgroup:1375",
@@ -490513,7 +490513,7 @@
    "link_checked_at": "2026-12-26T05:49:45+00:00"
   },
   {
-   "id": "ashby:medraai:921",
+   "id": "ashby:medraai:78",
    "title": "Systems Test Engineer",
    "company": "Medraai",
    "location": "San Francisco",
@@ -490555,7 +490555,7 @@
    "employer_link_type": "employer_careers_board",
    "link_status": 200,
    "employer_link_status": 200,
-   "link_checked_at": "2026-12-25T05:59:10+00:00"
+   "link_checked_at": "2026-12-26T08:51:08+00:00"
   },
   {
    "id": "greenhouse:gotion:1276",
@@ -492631,7 +492631,7 @@
    "link_checked_at": "2026-12-26T04:54:46+00:00"
   },
   {
-   "id": "rippling:anaconda:1265",
+   "id": "rippling:anaconda:79",
    "title": "Staff Software Engineer",
    "company": "Anaconda, Inc.",
    "location": "Remote (United States)",
@@ -492667,7 +492667,7 @@
    "employer_link_type": "employer_careers_board",
    "link_status": 200,
    "employer_link_status": 200,
-   "link_checked_at": "2026-12-25T08:21:09+00:00"
+   "link_checked_at": "2026-12-26T08:51:08+00:00"
   },
   {
    "id": "personio:westwing:1259",
@@ -500395,7 +500395,7 @@
    "link_checked_at": "2026-12-26T07:05:34+00:00"
   },
   {
-   "id": "workable:enjins:1267",
+   "id": "workable:enjins:80",
    "title": "Senior Forward Deployed AI Engineer",
    "company": "Enjins",
    "location": "Amsterdam, North Holland, Netherlands",
@@ -500431,7 +500431,7 @@
    "employer_link_type": "employer_careers_board",
    "link_status": 200,
    "employer_link_status": 200,
-   "link_checked_at": "2026-12-25T03:59:03+00:00"
+   "link_checked_at": "2026-12-26T08:51:08+00:00"
   },
   {
    "id": "ashby:e2b:1231",
@@ -505036,7 +505036,7 @@
    "link_checked_at": "2026-12-26T07:59:52+00:00"
   },
   {
-   "id": "ashby:medraai:955",
+   "id": "ashby:medraai:81",
    "title": "Robotics Software Engineer",
    "company": "Medraai",
    "location": "San Francisco",
@@ -505078,7 +505078,7 @@
    "employer_link_type": "employer_careers_board",
    "link_status": 200,
    "employer_link_status": 200,
-   "link_checked_at": "2026-12-25T05:59:10+00:00"
+   "link_checked_at": "2026-12-26T08:51:08+00:00"
   },
   {
    "id": "greenhouse:ionq:1561",
