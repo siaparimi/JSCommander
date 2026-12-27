@@ -1,7 +1,7 @@
 {
  "meta": {
   "count": 12412,
-  "updated_at": "2026-12-27T07:59:36+00:00",
+  "updated_at": "2026-12-27T08:51:58+00:00",
   "scope_label": "EU+US employer-direct + aggregator tech/QA jobs; salary only if disclosed; visa only if explicitly stated."
  },
  "jobs": [
@@ -16479,7 +16479,7 @@
    "link_checked_at": "2026-12-27T02:03:16+00:00"
   },
   {
-   "id": "ashby:lilt-corporate:37",
+   "id": "ashby:lilt-corporate:2",
    "title": "Fullstack Software Engineer",
    "company": "LILT",
    "location": "Indianapolis, IN",
@@ -16521,7 +16521,7 @@
    "employer_link_type": "employer_careers_board",
    "link_status": 200,
    "employer_link_status": 200,
-   "link_checked_at": "2026-12-26T05:49:45+00:00"
+   "link_checked_at": "2026-12-27T08:51:50+00:00"
   },
   {
    "id": "greenhouse:isaraerospace:32",
@@ -17139,7 +17139,7 @@
    "link_checked_at": "2026-12-27T07:58:42+00:00"
   },
   {
-   "id": "ashby:norm:30",
+   "id": "ashby:norm:1",
    "title": "Staff Software Engineer, Improvement Loop",
    "company": "Norm Ai",
    "location": "New York City",
@@ -17181,7 +17181,7 @@
    "employer_link_type": "employer_careers_board",
    "link_status": 200,
    "employer_link_status": 200,
-   "link_checked_at": "2026-12-26T01:09:42+00:00"
+   "link_checked_at": "2026-12-27T08:51:50+00:00"
   },
   {
    "id": "ashby:lovable:39",
@@ -34216,7 +34216,7 @@
    "link_checked_at": "2026-12-27T03:57:48+00:00"
   },
   {
-   "id": "greenhouse:twitch:70",
+   "id": "greenhouse:twitch:3",
    "title": "Software Engineer I, Product Engineering - Discovery & Recommendations",
    "company": "Twitch",
    "location": "San Francisco, CA",
@@ -34257,8 +34257,8 @@
    "employer_link": "https://job-boards.greenhouse.io/twitch",
    "employer_link_type": "employer_careers_board",
    "link_status": 200,
-   "employer_link_status": 403,
-   "link_checked_at": "2026-12-26T04:54:46+00:00"
+   "employer_link_status": 200,
+   "link_checked_at": "2026-12-27T08:51:50+00:00"
   },
   {
    "id": "greenhouse:turing:64",
@@ -43351,7 +43351,7 @@
    "link_checked_at": "2026-12-27T01:10:19+00:00"
   },
   {
-   "id": "greenhouse:twitch:93",
+   "id": "greenhouse:twitch:4",
    "title": "Software Engineer I, Creator Monetization",
    "company": "Twitch",
    "location": "San Francisco, CA",
@@ -43392,8 +43392,8 @@
    "employer_link": "https://job-boards.greenhouse.io/twitch",
    "employer_link_type": "employer_careers_board",
    "link_status": 200,
-   "employer_link_status": 403,
-   "link_checked_at": "2026-12-26T04:54:46+00:00"
+   "employer_link_status": 200,
+   "link_checked_at": "2026-12-27T08:51:50+00:00"
   },
   {
    "id": "smartrecruiters:softwaremind:260",
@@ -43597,7 +43597,7 @@
    "link_checked_at": "2026-12-27T04:57:16+00:00"
   },
   {
-   "id": "personio:knime:111",
+   "id": "personio:knime:7",
    "title": "Senior Software Engineer (m/f/d) in Berlin or Konstanz",
    "company": "KNIME GmbH",
    "location": "Berlin",
@@ -43633,7 +43633,7 @@
    "employer_link_type": "employer_careers_board",
    "link_status": 200,
    "employer_link_status": 200,
-   "link_checked_at": "2026-12-26T02:54:00+00:00"
+   "link_checked_at": "2026-12-27T08:51:50+00:00"
   },
   {
    "id": "bamboohr:jmaresources:125",
@@ -45265,7 +45265,7 @@
    "link_checked_at": "2026-12-27T03:57:48+00:00"
   },
   {
-   "id": "ashby:fomo-labs:109",
+   "id": "ashby:fomo-labs:8",
    "title": "Staff Data Scientist",
    "company": "FOMO Labs",
    "location": "New York City",
@@ -45307,7 +45307,7 @@
    "employer_link_type": "employer_careers_board",
    "link_status": 200,
    "employer_link_status": 200,
-   "link_checked_at": "2026-12-26T01:09:42+00:00"
+   "link_checked_at": "2026-12-27T08:51:50+00:00"
   },
   {
    "id": "greenhouse:fanduel:132",
@@ -48166,7 +48166,7 @@
    "link_checked_at": "2026-12-27T02:56:38+00:00"
   },
   {
-   "id": "ashby:norm:103",
+   "id": "ashby:norm:6",
    "title": "Staff/Senior Software Engineer, Applied AI",
    "company": "Norm Ai",
    "location": "New York City",
@@ -48208,10 +48208,10 @@
    "employer_link_type": "employer_careers_board",
    "link_status": 200,
    "employer_link_status": 200,
-   "link_checked_at": "2026-12-26T01:09:42+00:00"
+   "link_checked_at": "2026-12-27T08:51:50+00:00"
   },
   {
-   "id": "teamtailor:qocosystems:98",
+   "id": "teamtailor:qocosystems:5",
    "title": "Senior Cyber Security Engineer (DevSecOps)",
    "company": "QOCO Systems",
    "location": "Espoo, FI",
@@ -48247,7 +48247,7 @@
    "employer_link_type": "employer_careers_board",
    "link_status": 200,
    "employer_link_status": 200,
-   "link_checked_at": "2026-12-26T02:54:00+00:00"
+   "link_checked_at": "2026-12-27T08:51:50+00:00"
   },
   {
    "id": "lever:vestiairecollective:101",
@@ -54677,7 +54677,7 @@
    "link_checked_at": "2026-12-27T02:03:16+00:00"
   },
   {
-   "id": "bamboohr:morristechnology:105",
+   "id": "bamboohr:morristechnology:9",
    "title": "Cybersecurity Manager",
    "company": "Morristechnology",
    "location": "Springfield, Illinois, United States",
@@ -54719,7 +54719,7 @@
    "employer_link_type": "employer_careers_board",
    "link_status": 200,
    "employer_link_status": 200,
-   "link_checked_at": "2026-12-26T07:05:34+00:00"
+   "link_checked_at": "2026-12-27T08:51:50+00:00"
   },
   {
    "id": "ashby:lambda:132",
@@ -66578,7 +66578,7 @@
    "link_checked_at": "2026-12-27T04:57:16+00:00"
   },
   {
-   "id": "ashby:seon:165",
+   "id": "ashby:seon:10",
    "title": "Staff Software Engineer (Data Enrichment Team)",
    "company": "SEON",
    "location": "Budapest",
@@ -66620,7 +66620,7 @@
    "employer_link_type": "employer_careers_board",
    "link_status": 200,
    "employer_link_status": 200,
-   "link_checked_at": "2026-12-26T02:03:07+00:00"
+   "link_checked_at": "2026-12-27T08:51:50+00:00"
   },
   {
    "id": "ashby:joko:172",
@@ -67503,7 +67503,7 @@
    "link_checked_at": "2026-12-27T05:51:05+00:00"
   },
   {
-   "id": "ashby:NorthwoodSpace:170",
+   "id": "ashby:NorthwoodSpace:11",
    "title": "Senior RF Electrical Engineer, Amplifiers (Prism)",
    "company": "Northwood Space",
    "location": "Torrance, CA",
@@ -67545,10 +67545,10 @@
    "employer_link_type": "employer_careers_board",
    "link_status": 200,
    "employer_link_status": 200,
-   "link_checked_at": "2026-12-26T04:54:46+00:00"
+   "link_checked_at": "2026-12-27T08:51:50+00:00"
   },
   {
-   "id": "ashby:NorthwoodSpace:171",
+   "id": "ashby:NorthwoodSpace:12",
    "title": "Senior RF Electrical Engineer (Prism)",
    "company": "Northwood Space",
    "location": "Torrance, CA",
@@ -67590,10 +67590,10 @@
    "employer_link_type": "employer_careers_board",
    "link_status": 200,
    "employer_link_status": 200,
-   "link_checked_at": "2026-12-26T04:54:46+00:00"
+   "link_checked_at": "2026-12-27T08:51:50+00:00"
   },
   {
-   "id": "ashby:NorthwoodSpace:172",
+   "id": "ashby:NorthwoodSpace:13",
    "title": "Senior Electrical Engineer (Prism)",
    "company": "Northwood Space",
    "location": "Torrance, CA",
@@ -67635,10 +67635,10 @@
    "employer_link_type": "employer_careers_board",
    "link_status": 200,
    "employer_link_status": 200,
-   "link_checked_at": "2026-12-26T04:54:46+00:00"
+   "link_checked_at": "2026-12-27T08:51:50+00:00"
   },
   {
-   "id": "ashby:NorthwoodSpace:173",
+   "id": "ashby:NorthwoodSpace:14",
    "title": "Electrical Engineer, Fleet Operations",
    "company": "Northwood Space",
    "location": "Torrance, CA",
@@ -67680,10 +67680,10 @@
    "employer_link_type": "employer_careers_board",
    "link_status": 200,
    "employer_link_status": 200,
-   "link_checked_at": "2026-12-26T04:54:46+00:00"
+   "link_checked_at": "2026-12-27T08:51:50+00:00"
   },
   {
-   "id": "ashby:NorthwoodSpace:174",
+   "id": "ashby:NorthwoodSpace:15",
    "title": "Electrical Engineer (Prism)",
    "company": "Northwood Space",
    "location": "Torrance, CA",
@@ -67725,10 +67725,10 @@
    "employer_link_type": "employer_careers_board",
    "link_status": 200,
    "employer_link_status": 200,
-   "link_checked_at": "2026-12-26T04:54:46+00:00"
+   "link_checked_at": "2026-12-27T08:51:50+00:00"
   },
   {
-   "id": "ashby:NorthwoodSpace:175",
+   "id": "ashby:NorthwoodSpace:16",
    "title": "Development Test Engineer (Prism)",
    "company": "Northwood Space",
    "location": "Torrance, CA",
@@ -67770,7 +67770,7 @@
    "employer_link_type": "employer_careers_board",
    "link_status": 200,
    "employer_link_status": 200,
-   "link_checked_at": "2026-12-26T04:54:46+00:00"
+   "link_checked_at": "2026-12-27T08:51:50+00:00"
   },
   {
    "id": "ashby:harvey:175",
@@ -78072,7 +78072,7 @@
    "link_checked_at": "2026-12-27T07:58:42+00:00"
   },
   {
-   "id": "ashby:terrestrialbio:202",
+   "id": "ashby:terrestrialbio:19",
    "title": "Sr / Lead QA Specialist, Device Quality",
    "company": "Terrestrial Bio",
    "location": "Woburn, MA",
@@ -78108,7 +78108,7 @@
    "employer_link_type": "employer_careers_board",
    "link_status": 200,
    "employer_link_status": 200,
-   "link_checked_at": "2026-12-26T01:09:42+00:00"
+   "link_checked_at": "2026-12-27T08:51:50+00:00"
   },
   {
    "id": "greenhouse:reddit:189",
@@ -78420,7 +78420,7 @@
    "link_checked_at": "2026-12-27T05:51:05+00:00"
   },
   {
-   "id": "ashby:NorthwoodSpace:192",
+   "id": "ashby:NorthwoodSpace:22",
    "title": "Software Engineer, Network (Platform)",
    "company": "Northwood Space",
    "location": "Washington D.C.",
@@ -78462,10 +78462,10 @@
    "employer_link_type": "employer_careers_board",
    "link_status": 200,
    "employer_link_status": 200,
-   "link_checked_at": "2026-12-26T04:54:46+00:00"
+   "link_checked_at": "2026-12-27T08:51:50+00:00"
   },
   {
-   "id": "ashby:NorthwoodSpace:193",
+   "id": "ashby:NorthwoodSpace:23",
    "title": "Network Engineer (Platform)",
    "company": "Northwood Space",
    "location": "Torrance, CA",
@@ -78507,10 +78507,10 @@
    "employer_link_type": "employer_careers_board",
    "link_status": 200,
    "employer_link_status": 200,
-   "link_checked_at": "2026-12-26T04:54:46+00:00"
+   "link_checked_at": "2026-12-27T08:51:50+00:00"
   },
   {
-   "id": "ashby:NorthwoodSpace:194",
+   "id": "ashby:NorthwoodSpace:24",
    "title": "Infrastructure Engineer, Edge/Onprem (Platform)",
    "company": "Northwood Space",
    "location": "Washington D.C.",
@@ -78552,10 +78552,10 @@
    "employer_link_type": "employer_careers_board",
    "link_status": 200,
    "employer_link_status": 200,
-   "link_checked_at": "2026-12-26T04:54:46+00:00"
+   "link_checked_at": "2026-12-27T08:51:50+00:00"
   },
   {
-   "id": "ashby:NorthwoodSpace:195",
+   "id": "ashby:NorthwoodSpace:25",
    "title": "Infrastructure Engineer, Cloud (Platform)",
    "company": "Northwood Space",
    "location": "Torrance, CA",
@@ -78597,7 +78597,7 @@
    "employer_link_type": "employer_careers_board",
    "link_status": 200,
    "employer_link_status": 200,
-   "link_checked_at": "2026-12-26T04:54:46+00:00"
+   "link_checked_at": "2026-12-27T08:51:50+00:00"
   },
   {
    "id": "greenhouse:lucidmotors:189",
@@ -79572,7 +79572,7 @@
    "link_checked_at": "2026-12-27T01:10:19+00:00"
   },
   {
-   "id": "rippling:opiniion:190",
+   "id": "rippling:opiniion:20",
    "title": "Senior Full Stack Software Engineer",
    "company": "Opiniion",
    "location": "Lehi, UT",
@@ -79608,10 +79608,10 @@
    "employer_link_type": "employer_careers_board",
    "link_status": 200,
    "employer_link_status": 200,
-   "link_checked_at": "2026-12-26T02:54:00+00:00"
+   "link_checked_at": "2026-12-27T08:51:50+00:00"
   },
   {
-   "id": "rippling:opiniion:191",
+   "id": "rippling:opiniion:21",
    "title": "Senior Data Engineer",
    "company": "Opiniion",
    "location": "Lehi, UT",
@@ -79647,7 +79647,7 @@
    "employer_link_type": "employer_careers_board",
    "link_status": 200,
    "employer_link_status": 200,
-   "link_checked_at": "2026-12-26T02:54:00+00:00"
+   "link_checked_at": "2026-12-27T08:51:50+00:00"
   },
   {
    "id": "greenhouse:nttdatausa:169",
@@ -82710,7 +82710,7 @@
    "link_checked_at": "2026-12-27T02:56:38+00:00"
   },
   {
-   "id": "teamtailor:themissiongroup:216",
+   "id": "teamtailor:themissiongroup:18",
    "title": "Lead .NET Developer",
    "company": "The MISSION Group",
    "location": "Pune, IN",
@@ -82746,7 +82746,7 @@
    "employer_link_type": "employer_careers_board",
    "link_status": 200,
    "employer_link_status": 200,
-   "link_checked_at": "2026-12-26T07:59:52+00:00"
+   "link_checked_at": "2026-12-27T08:51:50+00:00"
   },
   {
    "id": "greenhouse:stripe:191",
@@ -84216,7 +84216,7 @@
    "link_checked_at": "2026-12-27T04:57:16+00:00"
   },
   {
-   "id": "workable:winthrop-technologies:200",
+   "id": "workable:winthrop-technologies:17",
    "title": "Senior Electrical Engineer - Bertonico",
    "company": "Winthrop Technologies",
    "location": "Bertonico, Province of Lodi, Italy",
@@ -84252,7 +84252,7 @@
    "employer_link_type": "employer_careers_board",
    "link_status": 200,
    "employer_link_status": 200,
-   "link_checked_at": "2026-12-26T03:54:18+00:00"
+   "link_checked_at": "2026-12-27T08:51:50+00:00"
   },
   {
    "id": "greenhouse:trace3:170",
@@ -93955,7 +93955,7 @@
    "link_checked_at": "2026-12-27T05:51:05+00:00"
   },
   {
-   "id": "ashby:NorthwoodSpace:239",
+   "id": "ashby:NorthwoodSpace:26",
    "title": "Senior RF Systems Engineer (Prism)",
    "company": "Northwood Space",
    "location": "Torrance, CA",
@@ -93997,7 +93997,7 @@
    "employer_link_type": "employer_careers_board",
    "link_status": 200,
    "employer_link_status": 200,
-   "link_checked_at": "2026-12-26T04:54:46+00:00"
+   "link_checked_at": "2026-12-27T08:51:50+00:00"
   },
   {
    "id": "ashby:irissoftwaregroup:260",
@@ -103066,7 +103066,7 @@
    "link_checked_at": "2026-12-27T02:03:16+00:00"
   },
   {
-   "id": "ashby:NorthwoodSpace:253",
+   "id": "ashby:NorthwoodSpace:27",
    "title": "Software Engineer (Prism)",
    "company": "Northwood Space",
    "location": "Torrance, CA",
@@ -103108,7 +103108,7 @@
    "employer_link_type": "employer_careers_board",
    "link_status": 200,
    "employer_link_status": 200,
-   "link_checked_at": "2026-12-26T04:54:46+00:00"
+   "link_checked_at": "2026-12-27T08:51:50+00:00"
   },
   {
    "id": "ashby:gen-digital:462",
@@ -111412,7 +111412,7 @@
    "link_checked_at": "2026-12-27T01:10:19+00:00"
   },
   {
-   "id": "personio:einhundert-energie-gmbh:332",
+   "id": "personio:einhundert-energie-gmbh:28",
    "title": "Senior (Python) Developer (m/w/d)",
    "company": "einhundert Energie GmbH",
    "location": "K\u00f6ln",
@@ -111448,7 +111448,7 @@
    "employer_link_type": "employer_careers_board",
    "link_status": 200,
    "employer_link_status": 200,
-   "link_checked_at": "2026-12-26T01:09:42+00:00"
+   "link_checked_at": "2026-12-27T08:51:50+00:00"
   },
   {
    "id": "ashby:decagon:309",
@@ -118918,7 +118918,7 @@
    "link_checked_at": "2026-12-27T03:57:48+00:00"
   },
   {
-   "id": "greenhouse:twitch:269",
+   "id": "greenhouse:twitch:29",
    "title": "Software Engineer I, Ads",
    "company": "Twitch",
    "location": "San Francisco, CA",
@@ -118959,11 +118959,11 @@
    "employer_link": "https://job-boards.greenhouse.io/twitch",
    "employer_link_type": "employer_careers_board",
    "link_status": 200,
-   "employer_link_status": 403,
-   "link_checked_at": "2026-12-26T04:54:46+00:00"
+   "employer_link_status": 200,
+   "link_checked_at": "2026-12-27T08:51:50+00:00"
   },
   {
-   "id": "greenhouse:twitch:270",
+   "id": "greenhouse:twitch:30",
    "title": "Applied Scientist II, Community",
    "company": "Twitch",
    "location": "San Francisco, CA",
@@ -119004,8 +119004,8 @@
    "employer_link": "https://job-boards.greenhouse.io/twitch",
    "employer_link_type": "employer_careers_board",
    "link_status": 200,
-   "employer_link_status": 403,
-   "link_checked_at": "2026-12-26T04:54:46+00:00"
+   "employer_link_status": 200,
+   "link_checked_at": "2026-12-27T08:51:50+00:00"
   },
   {
    "id": "greenhouse:thetradedesk:485",
@@ -120229,7 +120229,7 @@
    "link_checked_at": "2026-12-27T03:57:48+00:00"
   },
   {
-   "id": "ashby:lilt-corporate:311",
+   "id": "ashby:lilt-corporate:31",
    "title": "Senior Full Stack Engineer",
    "company": "LILT",
    "location": "USA",
@@ -120271,10 +120271,10 @@
    "employer_link_type": "employer_careers_board",
    "link_status": 200,
    "employer_link_status": 200,
-   "link_checked_at": "2026-12-26T05:49:45+00:00"
+   "link_checked_at": "2026-12-27T08:51:50+00:00"
   },
   {
-   "id": "ashby:lilt-corporate:312",
+   "id": "ashby:lilt-corporate:32",
    "title": "Machine Learning Engineer (Real-Time Speech Translation)",
    "company": "LILT",
    "location": "USA",
@@ -120316,10 +120316,10 @@
    "employer_link_type": "employer_careers_board",
    "link_status": 200,
    "employer_link_status": 200,
-   "link_checked_at": "2026-12-26T05:49:45+00:00"
+   "link_checked_at": "2026-12-27T08:51:50+00:00"
   },
   {
-   "id": "ashby:lilt-corporate:313",
+   "id": "ashby:lilt-corporate:33",
    "title": "Backend Engineer",
    "company": "LILT",
    "location": "USA",
@@ -120361,7 +120361,7 @@
    "employer_link_type": "employer_careers_board",
    "link_status": 200,
    "employer_link_status": 200,
-   "link_checked_at": "2026-12-26T05:49:45+00:00"
+   "link_checked_at": "2026-12-27T08:51:50+00:00"
   },
   {
    "id": "ashby:headway:337",
@@ -120448,7 +120448,7 @@
    "link_checked_at": "2026-12-21T01:36:39+00:00"
   },
   {
-   "id": "ashby:david-ai:317",
+   "id": "ashby:david-ai:34",
    "title": "Senior IT Systems Engineer",
    "company": "David AI",
    "location": "San Francisco",
@@ -120490,7 +120490,7 @@
    "employer_link_type": "employer_careers_board",
    "link_status": 200,
    "employer_link_status": 200,
-   "link_checked_at": "2026-12-26T05:49:45+00:00"
+   "link_checked_at": "2026-12-27T08:51:50+00:00"
   },
   {
    "id": "lever:bounteous:513",
@@ -125281,7 +125281,7 @@
    "link_checked_at": "2026-12-27T05:51:05+00:00"
   },
   {
-   "id": "ashby:NorthwoodSpace:294",
+   "id": "ashby:NorthwoodSpace:35",
    "title": "Product Security Engineer",
    "company": "Northwood Space",
    "location": "Torrance, CA",
@@ -125323,7 +125323,7 @@
    "employer_link_type": "employer_careers_board",
    "link_status": 200,
    "employer_link_status": 200,
-   "link_checked_at": "2026-12-26T04:54:46+00:00"
+   "link_checked_at": "2026-12-27T08:51:50+00:00"
   },
   {
    "id": "greenhouse:lucidmotors:351",
@@ -131770,7 +131770,7 @@
    "link_checked_at": "2026-12-27T05:51:05+00:00"
   },
   {
-   "id": "greenhouse:mentimeter:314",
+   "id": "greenhouse:mentimeter:36",
    "title": "Chief Information Security Officer (CISO) and Head of Internal IT",
    "company": "Mentimeter",
    "location": "Stockholm",
@@ -131805,8 +131805,8 @@
    "employer_link": "https://job-boards.greenhouse.io/mentimeter",
    "employer_link_type": "employer_careers_board",
    "link_status": 200,
-   "employer_link_status": 403,
-   "link_checked_at": "2026-12-26T07:05:34+00:00"
+   "employer_link_status": 200,
+   "link_checked_at": "2026-12-27T08:51:50+00:00"
   },
   {
    "id": "greenhouse:grafanalabs:322",
@@ -148127,7 +148127,7 @@
    "link_checked_at": "2026-12-27T01:10:19+00:00"
   },
   {
-   "id": "workable:winthrop-technologies:382",
+   "id": "workable:winthrop-technologies:37",
    "title": "Senior Electrical Engineer",
    "company": "Winthrop Technologies",
    "location": "Sines, Setubal, Portugal",
@@ -148163,7 +148163,7 @@
    "employer_link_type": "employer_careers_board",
    "link_status": 200,
    "employer_link_status": 200,
-   "link_checked_at": "2026-12-26T03:54:18+00:00"
+   "link_checked_at": "2026-12-27T08:51:50+00:00"
   },
   {
    "id": "greenhouse:tines:546",
@@ -161042,7 +161042,7 @@
    "link_checked_at": "2026-12-27T05:51:05+00:00"
   },
   {
-   "id": "ashby:NorthwoodSpace:363",
+   "id": "ashby:NorthwoodSpace:38",
    "title": "Senior Embedded Software Engineer",
    "company": "Northwood Space",
    "location": "Torrance, CA",
@@ -161084,7 +161084,7 @@
    "employer_link_type": "employer_careers_board",
    "link_status": 200,
    "employer_link_status": 200,
-   "link_checked_at": "2026-12-26T04:54:46+00:00"
+   "link_checked_at": "2026-12-27T08:51:50+00:00"
   },
   {
    "id": "greenhouse:lithic:443",
@@ -168176,7 +168176,7 @@
    "link_checked_at": "2026-12-27T03:57:48+00:00"
   },
   {
-   "id": "greenhouse:twitch:372",
+   "id": "greenhouse:twitch:39",
    "title": "Data Scientist, Discovery & Recommendations",
    "company": "Twitch",
    "location": "San Francisco, CA",
@@ -168217,8 +168217,8 @@
    "employer_link": "https://job-boards.greenhouse.io/twitch",
    "employer_link_type": "employer_careers_board",
    "link_status": 200,
-   "employer_link_status": 403,
-   "link_checked_at": "2026-12-26T04:54:46+00:00"
+   "employer_link_status": 200,
+   "link_checked_at": "2026-12-27T08:51:50+00:00"
   },
   {
    "id": "greenhouse:thetradedesk:607",
@@ -168971,7 +168971,7 @@
    "link_checked_at": "2026-12-27T02:56:38+00:00"
   },
   {
-   "id": "ashby:norm:476",
+   "id": "ashby:norm:40",
    "title": "Engineering Manager, Applied AI",
    "company": "Norm Ai",
    "location": "New York City",
@@ -169013,7 +169013,7 @@
    "employer_link_type": "employer_careers_board",
    "link_status": 200,
    "employer_link_status": 200,
-   "link_checked_at": "2026-12-26T01:09:42+00:00"
+   "link_checked_at": "2026-12-27T08:51:50+00:00"
   },
   {
    "id": "greenhouse:mariadbplc:466",
@@ -172343,7 +172343,7 @@
    "link_checked_at": "2026-12-27T07:03:07+00:00"
   },
   {
-   "id": "ashby:seon:453",
+   "id": "ashby:seon:41",
    "title": "Engineering Manager, Performance Engineering",
    "company": "SEON",
    "location": "Budapest",
@@ -172385,7 +172385,7 @@
    "employer_link_type": "employer_careers_board",
    "link_status": 200,
    "employer_link_status": 200,
-   "link_checked_at": "2026-12-26T02:03:07+00:00"
+   "link_checked_at": "2026-12-27T08:51:50+00:00"
   },
   {
    "id": "smartrecruiters:REWEInternationalDienstleistungsgesellschaftmbH:637",
@@ -174642,7 +174642,7 @@
    "link_checked_at": "2026-12-27T01:10:19+00:00"
   },
   {
-   "id": "ashby:bicara-therapeutics:506",
+   "id": "ashby:bicara-therapeutics:42",
    "title": "Director, Biostatistics",
    "company": "Bicara Therapeutics",
    "location": "Boston",
@@ -174684,7 +174684,7 @@
    "employer_link_type": "employer_careers_board",
    "link_status": 200,
    "employer_link_status": 200,
-   "link_checked_at": "2026-12-26T01:09:42+00:00"
+   "link_checked_at": "2026-12-27T08:51:50+00:00"
   },
   {
    "id": "ashby:wearebeyondsports:498",
@@ -187495,7 +187495,7 @@
    "link_checked_at": "2026-12-27T07:58:42+00:00"
   },
   {
-   "id": "ashby:usekernel:493",
+   "id": "ashby:usekernel:43",
    "title": "Security Software Engineer",
    "company": "Usekernel",
    "location": "San Francisco",
@@ -187537,10 +187537,10 @@
    "employer_link_type": "employer_careers_board",
    "link_status": 200,
    "employer_link_status": 200,
-   "link_checked_at": "2026-12-26T02:03:07+00:00"
+   "link_checked_at": "2026-12-27T08:51:50+00:00"
   },
   {
-   "id": "ashby:terrestrialbio:528",
+   "id": "ashby:terrestrialbio:44",
    "title": "Sr Systems Engineer, Information Technology",
    "company": "Terrestrial Bio",
    "location": "Allston, MA",
@@ -187576,7 +187576,7 @@
    "employer_link_type": "employer_careers_board",
    "link_status": 200,
    "employer_link_status": 200,
-   "link_checked_at": "2026-12-26T01:09:42+00:00"
+   "link_checked_at": "2026-12-27T08:51:50+00:00"
   },
   {
    "id": "greenhouse:reddit:455",
@@ -194200,7 +194200,7 @@
    "link_checked_at": "2026-12-27T05:51:05+00:00"
   },
   {
-   "id": "recruitee:myflexbox:460",
+   "id": "recruitee:myflexbox:45",
    "title": "Senior Java Backend Developer (f/m/d)",
    "company": "MYFLEXBOX Austria GmbH",
    "location": "Salzburg, Salzburg, \u00d6sterreich",
@@ -194236,7 +194236,7 @@
    "employer_link_type": "employer_careers_board",
    "link_status": 200,
    "employer_link_status": 200,
-   "link_checked_at": "2026-12-26T04:54:46+00:00"
+   "link_checked_at": "2026-12-27T08:51:50+00:00"
   },
   {
    "id": "greenhouse:mozilla:705",
@@ -201571,7 +201571,7 @@
    "link_checked_at": "2026-12-27T05:51:05+00:00"
   },
   {
-   "id": "ashby:NorthwoodSpace:481",
+   "id": "ashby:NorthwoodSpace:47",
    "title": "Senior Software Engineer (Platform)",
    "company": "Northwood Space",
    "location": "Torrance, CA",
@@ -201613,7 +201613,7 @@
    "employer_link_type": "employer_careers_board",
    "link_status": 200,
    "employer_link_status": 200,
-   "link_checked_at": "2026-12-26T04:54:46+00:00"
+   "link_checked_at": "2026-12-27T08:51:50+00:00"
   },
   {
    "id": "greenhouse:monsterenergy:581",
@@ -203986,7 +203986,7 @@
    "link_checked_at": "2026-12-27T01:10:19+00:00"
   },
   {
-   "id": "greenhouse:twitch:470",
+   "id": "greenhouse:twitch:46",
    "title": "Software Engineer I, Commerce",
    "company": "Twitch",
    "location": "Seattle, WA",
@@ -204027,8 +204027,8 @@
    "employer_link": "https://job-boards.greenhouse.io/twitch",
    "employer_link_type": "employer_careers_board",
    "link_status": 200,
-   "employer_link_status": 403,
-   "link_checked_at": "2026-12-26T04:54:46+00:00"
+   "employer_link_status": 200,
+   "link_checked_at": "2026-12-27T08:51:50+00:00"
   },
   {
    "id": "greenhouse:thetradedesk:718",
@@ -212050,7 +212050,7 @@
    "link_checked_at": "2026-12-27T02:56:38+00:00"
   },
   {
-   "id": "ashby:norm:574",
+   "id": "ashby:norm:48",
    "title": "Technical Lead, Norm Compliance",
    "company": "Norm Ai",
    "location": "US - Remote",
@@ -212092,10 +212092,10 @@
    "employer_link_type": "employer_careers_board",
    "link_status": 200,
    "employer_link_status": 200,
-   "link_checked_at": "2026-12-26T01:09:42+00:00"
+   "link_checked_at": "2026-12-27T08:51:50+00:00"
   },
   {
-   "id": "ashby:norm:575",
+   "id": "ashby:norm:49",
    "title": "Staff Software Engineer, Norm Compliance",
    "company": "Norm Ai",
    "location": "US - Remote",
@@ -212137,10 +212137,10 @@
    "employer_link_type": "employer_careers_board",
    "link_status": 200,
    "employer_link_status": 200,
-   "link_checked_at": "2026-12-26T01:09:42+00:00"
+   "link_checked_at": "2026-12-27T08:51:50+00:00"
   },
   {
-   "id": "ashby:norm:576",
+   "id": "ashby:norm:50",
    "title": "Senior Software Engineer, Norm Compliance",
    "company": "Norm Ai",
    "location": "US - Remote",
@@ -212182,7 +212182,7 @@
    "employer_link_type": "employer_careers_board",
    "link_status": 200,
    "employer_link_status": 200,
-   "link_checked_at": "2026-12-26T01:09:42+00:00"
+   "link_checked_at": "2026-12-27T08:51:50+00:00"
   },
   {
    "id": "greenhouse:ninjaone:501",
@@ -216248,7 +216248,7 @@
    "link_checked_at": "2026-12-27T05:51:05+00:00"
   },
   {
-   "id": "ashby:NorthwoodSpace:522",
+   "id": "ashby:NorthwoodSpace:51",
    "title": "Principal Electrical Engineer (Portal)",
    "company": "Northwood Space",
    "location": "Torrance, CA",
@@ -216290,7 +216290,7 @@
    "employer_link_type": "employer_careers_board",
    "link_status": 200,
    "employer_link_status": 200,
-   "link_checked_at": "2026-12-26T04:54:46+00:00"
+   "link_checked_at": "2026-12-27T08:51:50+00:00"
   },
   {
    "id": "ashby:mindrobotics:705",
@@ -218066,7 +218066,7 @@
    "link_checked_at": "2026-12-27T07:58:42+00:00"
   },
   {
-   "id": "personio:knime:517",
+   "id": "personio:knime:52",
    "title": "Team Lead Site Reliability Engineering (m/f/d) in Berlin or Konstanz",
    "company": "KNIME GmbH",
    "location": "Berlin",
@@ -218102,7 +218102,7 @@
    "employer_link_type": "employer_careers_board",
    "link_status": 200,
    "employer_link_status": 200,
-   "link_checked_at": "2026-12-26T02:54:00+00:00"
+   "link_checked_at": "2026-12-27T08:51:50+00:00"
   },
   {
    "id": "greenhouse:fanaticsfbg:532",
@@ -222113,7 +222113,7 @@
    "link_checked_at": "2026-12-27T05:51:05+00:00"
   },
   {
-   "id": "ashby:NorthwoodSpace:535",
+   "id": "ashby:NorthwoodSpace:53",
    "title": "Senior Infrastructure Engineer (Platform)",
    "company": "Northwood Space",
    "location": "Washington D.C.",
@@ -222155,7 +222155,7 @@
    "employer_link_type": "employer_careers_board",
    "link_status": 200,
    "employer_link_status": 200,
-   "link_checked_at": "2026-12-26T04:54:46+00:00"
+   "link_checked_at": "2026-12-27T08:51:50+00:00"
   },
   {
    "id": "greenhouse:lucidmotors:636",
@@ -228404,7 +228404,7 @@
    "link_checked_at": "2026-12-27T07:03:07+00:00"
   },
   {
-   "id": "personio:real-digital:554",
+   "id": "personio:real-digital:56",
    "title": "Engineering Manager (all genders) | Mobile Engineering",
    "company": "Kaufland e-commerce Services GmbH & Co. KG",
    "location": "Remote oder K\u00f6ln / Darmstadt / D\u00fcsseldorf / Berlin",
@@ -228440,7 +228440,7 @@
    "employer_link_type": "employer_careers_board",
    "link_status": 200,
    "employer_link_status": 200,
-   "link_checked_at": "2026-12-26T02:54:00+00:00"
+   "link_checked_at": "2026-12-27T08:51:50+00:00"
   },
   {
    "id": "ashby:iceye:787",
@@ -228941,7 +228941,7 @@
    "link_checked_at": "2026-12-27T05:51:05+00:00"
   },
   {
-   "id": "ashby:NorthwoodSpace:547",
+   "id": "ashby:NorthwoodSpace:55",
    "title": "Senior Software Engineer (Prism)",
    "company": "Northwood Space",
    "location": "Torrance, CA",
@@ -228983,7 +228983,7 @@
    "employer_link_type": "employer_careers_board",
    "link_status": 200,
    "employer_link_status": 200,
-   "link_checked_at": "2026-12-26T04:54:46+00:00"
+   "link_checked_at": "2026-12-27T08:51:50+00:00"
   },
   {
    "id": "rippling:kevel-careers:659",
@@ -229949,7 +229949,7 @@
    "link_checked_at": "2026-12-27T02:56:38+00:00"
   },
   {
-   "id": "greenhouse:twitch:544",
+   "id": "greenhouse:twitch:54",
    "title": "Software Engineer I, Commerce",
    "company": "Twitch",
    "location": "San Francisco, CA",
@@ -229990,8 +229990,8 @@
    "employer_link": "https://job-boards.greenhouse.io/twitch",
    "employer_link_type": "employer_careers_board",
    "link_status": 200,
-   "employer_link_status": 403,
-   "link_checked_at": "2026-12-26T04:54:46+00:00"
+   "employer_link_status": 200,
+   "link_checked_at": "2026-12-27T08:51:50+00:00"
   },
   {
    "id": "greenhouse:samsungsemiconductor:783",
@@ -234915,7 +234915,7 @@
    "link_checked_at": "2026-12-21T10:08:04+00:00"
   },
   {
-   "id": "greenhouse:twitch:559",
+   "id": "greenhouse:twitch:57",
    "title": "Software Engineer II, Fintech",
    "company": "Twitch",
    "location": "San Francisco, CA",
@@ -234956,8 +234956,8 @@
    "employer_link": "https://job-boards.greenhouse.io/twitch",
    "employer_link_type": "employer_careers_board",
    "link_status": 200,
-   "employer_link_status": 403,
-   "link_checked_at": "2026-12-26T04:54:46+00:00"
+   "employer_link_status": 200,
+   "link_checked_at": "2026-12-27T08:51:50+00:00"
   },
   {
    "id": "ashby:suno:747",
@@ -235005,7 +235005,7 @@
    "link_checked_at": "2026-12-27T02:56:38+00:00"
   },
   {
-   "id": "greenhouse:salsify:561",
+   "id": "greenhouse:salsify:58",
    "title": "Engineering Manager - Core & Ecosystem",
    "company": "Salsify",
    "location": "Portugal",
@@ -235047,7 +235047,7 @@
    "employer_link_type": "employer_website",
    "link_status": 200,
    "employer_link_status": 200,
-   "link_checked_at": "2026-12-26T04:54:46+00:00"
+   "link_checked_at": "2026-12-27T08:51:50+00:00"
   },
   {
    "id": "greenhouse:rocketlab:755",
@@ -239520,7 +239520,7 @@
    "link_checked_at": "2026-12-27T04:57:16+00:00"
   },
   {
-   "id": "ashby:NorthwoodSpace:573",
+   "id": "ashby:NorthwoodSpace:59",
    "title": "Software Engineer (Portal)",
    "company": "Northwood Space",
    "location": "Torrance, CA",
@@ -239562,7 +239562,7 @@
    "employer_link_type": "employer_careers_board",
    "link_status": 200,
    "employer_link_status": 200,
-   "link_checked_at": "2026-12-26T04:54:46+00:00"
+   "link_checked_at": "2026-12-27T08:51:50+00:00"
   },
   {
    "id": "ashby:irissoftwaregroup:696",
@@ -257309,7 +257309,7 @@
    "link_checked_at": "2026-12-27T02:03:16+00:00"
   },
   {
-   "id": "greenhouse:twitch:608",
+   "id": "greenhouse:twitch:60",
    "title": "Software Dev Engineer I - Security Platform",
    "company": "Twitch",
    "location": "San Francisco, CA",
@@ -257350,11 +257350,11 @@
    "employer_link": "https://job-boards.greenhouse.io/twitch",
    "employer_link_type": "employer_careers_board",
    "link_status": 200,
-   "employer_link_status": 403,
-   "link_checked_at": "2026-12-26T04:54:46+00:00"
+   "employer_link_status": 200,
+   "link_checked_at": "2026-12-27T08:51:50+00:00"
   },
   {
-   "id": "greenhouse:twitch:610",
+   "id": "greenhouse:twitch:62",
    "title": "Software Dev Engineer I - Security Platform",
    "company": "Twitch",
    "location": "Seattle, WA",
@@ -257395,11 +257395,11 @@
    "employer_link": "https://job-boards.greenhouse.io/twitch",
    "employer_link_type": "employer_careers_board",
    "link_status": 200,
-   "employer_link_status": 403,
-   "link_checked_at": "2026-12-26T04:54:46+00:00"
+   "employer_link_status": 200,
+   "link_checked_at": "2026-12-27T08:51:50+00:00"
   },
   {
-   "id": "greenhouse:twitch:609",
+   "id": "greenhouse:twitch:61",
    "title": "Software Dev Engineer I - Security Platform",
    "company": "Twitch",
    "location": "Irvine, CA",
@@ -257440,8 +257440,8 @@
    "employer_link": "https://job-boards.greenhouse.io/twitch",
    "employer_link_type": "employer_careers_board",
    "link_status": 200,
-   "employer_link_status": 403,
-   "link_checked_at": "2026-12-26T04:54:46+00:00"
+   "employer_link_status": 200,
+   "link_checked_at": "2026-12-27T08:51:50+00:00"
   },
   {
    "id": "greenhouse:roblox:609",
@@ -264029,7 +264029,7 @@
    "link_checked_at": "2026-12-27T04:57:16+00:00"
   },
   {
-   "id": "ashby:david-ai:877",
+   "id": "ashby:david-ai:63",
    "title": "Data Scientist",
    "company": "David AI",
    "location": "San Francisco",
@@ -264071,7 +264071,7 @@
    "employer_link_type": "employer_careers_board",
    "link_status": 200,
    "employer_link_status": 200,
-   "link_checked_at": "2026-12-26T05:49:45+00:00"
+   "link_checked_at": "2026-12-27T08:51:50+00:00"
   },
   {
    "id": "ashby:confido:854",
@@ -277818,7 +277818,7 @@
    "link_checked_at": "2026-12-27T05:51:05+00:00"
   },
   {
-   "id": "ashby:NorthwoodSpace:663",
+   "id": "ashby:NorthwoodSpace:64",
    "title": "Software Engineer- Early Career (Platform)",
    "company": "Northwood Space",
    "location": "Torrance, CA",
@@ -277860,10 +277860,10 @@
    "employer_link_type": "employer_careers_board",
    "link_status": 200,
    "employer_link_status": 200,
-   "link_checked_at": "2026-12-26T04:54:46+00:00"
+   "link_checked_at": "2026-12-27T08:51:50+00:00"
   },
   {
-   "id": "ashby:NorthwoodSpace:664",
+   "id": "ashby:NorthwoodSpace:65",
    "title": "Fullstack Software Engineer (Platform)",
    "company": "Northwood Space",
    "location": "Torrance, CA",
@@ -277905,10 +277905,10 @@
    "employer_link_type": "employer_careers_board",
    "link_status": 200,
    "employer_link_status": 200,
-   "link_checked_at": "2026-12-26T04:54:46+00:00"
+   "link_checked_at": "2026-12-27T08:51:50+00:00"
   },
   {
-   "id": "ashby:NorthwoodSpace:665",
+   "id": "ashby:NorthwoodSpace:66",
    "title": "Development Test Engineer (Portal)",
    "company": "Northwood Space",
    "location": "Torrance, CA",
@@ -277950,7 +277950,7 @@
    "employer_link_type": "employer_careers_board",
    "link_status": 200,
    "employer_link_status": 200,
-   "link_checked_at": "2026-12-26T04:54:46+00:00"
+   "link_checked_at": "2026-12-27T08:51:50+00:00"
   },
   {
    "id": "breezy:lufco:797",
@@ -288331,7 +288331,7 @@
    "link_checked_at": "2026-12-27T03:57:48+00:00"
   },
   {
-   "id": "rippling:decision-technologies-inc:959",
+   "id": "rippling:decision-technologies-inc:68",
    "title": "Electrical Engineer (EMI/EMC)",
    "company": "Decision Technologies, Inc.",
    "location": "Dahlgren, VA",
@@ -288373,7 +288373,7 @@
    "employer_link_type": "employer_careers_board",
    "link_status": 200,
    "employer_link_status": 200,
-   "link_checked_at": "2026-12-26T05:49:45+00:00"
+   "link_checked_at": "2026-12-27T08:51:50+00:00"
   },
   {
    "id": "greenhouse:charliehealthepd:837",
@@ -290653,7 +290653,7 @@
    "link_checked_at": "2026-12-27T01:10:19+00:00"
   },
   {
-   "id": "ashby:Rox-Data-Corp:836",
+   "id": "ashby:Rox-Data-Corp:67",
    "title": "Staff Security Engineer",
    "company": "Rox",
    "location": "San Francisco",
@@ -290689,7 +290689,7 @@
    "employer_link_type": "employer_careers_board",
    "link_status": 200,
    "employer_link_status": 200,
-   "link_checked_at": "2026-12-26T03:54:18+00:00"
+   "link_checked_at": "2026-12-27T08:51:50+00:00"
   },
   {
    "id": "greenhouse:rocketlab:933",
@@ -295789,7 +295789,7 @@
    "link_checked_at": "2026-12-27T01:10:19+00:00"
   },
   {
-   "id": "greenhouse:twitch:705",
+   "id": "greenhouse:twitch:69",
    "title": "Software Engineer I - Engagement Growth",
    "company": "Twitch",
    "location": "San Francisco, CA",
@@ -295830,8 +295830,8 @@
    "employer_link": "https://job-boards.greenhouse.io/twitch",
    "employer_link_type": "employer_careers_board",
    "link_status": 200,
-   "employer_link_status": 403,
-   "link_checked_at": "2026-12-26T04:54:46+00:00"
+   "employer_link_status": 200,
+   "link_checked_at": "2026-12-27T08:51:50+00:00"
   },
   {
    "id": "greenhouse:thetradedesk:940",
@@ -300313,7 +300313,7 @@
    "link_checked_at": "2026-12-27T02:56:38+00:00"
   },
   {
-   "id": "ashby:david-ai:982",
+   "id": "ashby:david-ai:70",
    "title": "Research Engineer",
    "company": "David AI",
    "location": "San Francisco",
@@ -300355,7 +300355,7 @@
    "employer_link_type": "employer_careers_board",
    "link_status": 200,
    "employer_link_status": 200,
-   "link_checked_at": "2026-12-26T05:49:45+00:00"
+   "link_checked_at": "2026-12-27T08:51:50+00:00"
   },
   {
    "id": "bamboohr:contextlabs:863",
@@ -303550,7 +303550,7 @@
    "link_checked_at": "2026-12-27T05:51:05+00:00"
   },
   {
-   "id": "ashby:NorthwoodSpace:739",
+   "id": "ashby:NorthwoodSpace:71",
    "title": "Senior Software Engineer (Portal)",
    "company": "Northwood Space",
    "location": "Torrance, CA",
@@ -303592,10 +303592,10 @@
    "employer_link_type": "employer_careers_board",
    "link_status": 200,
    "employer_link_status": 200,
-   "link_checked_at": "2026-12-26T04:54:46+00:00"
+   "link_checked_at": "2026-12-27T08:51:50+00:00"
   },
   {
-   "id": "ashby:NorthwoodSpace:740",
+   "id": "ashby:NorthwoodSpace:72",
    "title": "Electrical Engineer (Portal)",
    "company": "Northwood Space",
    "location": "Torrance, CA",
@@ -303637,7 +303637,7 @@
    "employer_link_type": "employer_careers_board",
    "link_status": 200,
    "employer_link_status": 200,
-   "link_checked_at": "2026-12-26T04:54:46+00:00"
+   "link_checked_at": "2026-12-27T08:51:50+00:00"
   },
   {
    "id": "greenhouse:formlabs:677",
@@ -311607,7 +311607,7 @@
    "link_checked_at": "2026-12-27T07:58:42+00:00"
   },
   {
-   "id": "greenhouse:twitch:749",
+   "id": "greenhouse:twitch:73",
    "title": "Software Engineer I - Engagement Growth",
    "company": "Twitch",
    "location": "Seattle, WA",
@@ -311648,8 +311648,8 @@
    "employer_link": "https://job-boards.greenhouse.io/twitch",
    "employer_link_type": "employer_careers_board",
    "link_status": 200,
-   "employer_link_status": 403,
-   "link_checked_at": "2026-12-26T04:54:46+00:00"
+   "employer_link_status": 200,
+   "link_checked_at": "2026-12-27T08:51:50+00:00"
   },
   {
    "id": "greenhouse:sapienceaicorporation:761",
@@ -314712,7 +314712,7 @@
    "link_checked_at": "2026-12-22T03:57:24+00:00"
   },
   {
-   "id": "ashby:NorthwoodSpace:772",
+   "id": "ashby:NorthwoodSpace:74",
    "title": "Senior Electrical Engineer (Portal)",
    "company": "Northwood Space",
    "location": "Torrance, CA",
@@ -314754,7 +314754,7 @@
    "employer_link_type": "employer_careers_board",
    "link_status": 200,
    "employer_link_status": 200,
-   "link_checked_at": "2026-12-26T04:54:46+00:00"
+   "link_checked_at": "2026-12-27T08:51:50+00:00"
   },
   {
    "id": "workable:motork:1095",
@@ -323403,7 +323403,7 @@
    "link_checked_at": "2026-12-27T03:57:48+00:00"
   },
   {
-   "id": "ashby:seon:865",
+   "id": "ashby:seon:75",
    "title": "Staff Software Architect",
    "company": "SEON",
    "location": "Budapest",
@@ -323445,7 +323445,7 @@
    "employer_link_type": "employer_careers_board",
    "link_status": 200,
    "employer_link_status": 200,
-   "link_checked_at": "2026-12-26T02:03:07+00:00"
+   "link_checked_at": "2026-12-27T08:51:50+00:00"
   },
   {
    "id": "greenhouse:rocketfactoryaugsburgag:797",
@@ -348718,7 +348718,7 @@
    "link_checked_at": "2026-12-27T01:10:19+00:00"
   },
   {
-   "id": "greenhouse:twitch:842",
+   "id": "greenhouse:twitch:76",
    "title": "Software Engineer I - Community Growth",
    "company": "Twitch",
    "location": "San Francisco, CA",
@@ -348759,11 +348759,11 @@
    "employer_link": "https://job-boards.greenhouse.io/twitch",
    "employer_link_type": "employer_careers_board",
    "link_status": 200,
-   "employer_link_status": 403,
-   "link_checked_at": "2026-12-26T04:54:46+00:00"
+   "employer_link_status": 200,
+   "link_checked_at": "2026-12-27T08:51:50+00:00"
   },
   {
-   "id": "greenhouse:twitch:843",
+   "id": "greenhouse:twitch:77",
    "title": "Applied Scientist",
    "company": "Twitch",
    "location": "San Francisco, CA",
@@ -348804,8 +348804,8 @@
    "employer_link": "https://job-boards.greenhouse.io/twitch",
    "employer_link_type": "employer_careers_board",
    "link_status": 200,
-   "employer_link_status": 403,
-   "link_checked_at": "2026-12-26T04:54:46+00:00"
+   "employer_link_status": 200,
+   "link_checked_at": "2026-12-27T08:51:50+00:00"
   },
   {
    "id": "greenhouse:rocketlab:1044",
@@ -351379,7 +351379,7 @@
    "link_checked_at": "2026-12-27T02:56:38+00:00"
   },
   {
-   "id": "rippling:opiniion:879",
+   "id": "rippling:opiniion:79",
    "title": "Senior DevOps Engineer",
    "company": "Opiniion",
    "location": "Lehi, UT",
@@ -351415,7 +351415,7 @@
    "employer_link_type": "employer_careers_board",
    "link_status": 200,
    "employer_link_status": 200,
-   "link_checked_at": "2026-12-26T02:54:00+00:00"
+   "link_checked_at": "2026-12-27T08:51:50+00:00"
   },
   {
    "id": "rippling:malwarebytes:1106",
@@ -353464,7 +353464,7 @@
    "link_checked_at": "2026-12-27T02:03:16+00:00"
   },
   {
-   "id": "teamtailor:qocosystems:878",
+   "id": "teamtailor:qocosystems:78",
    "title": "Engineering Manager",
    "company": "QOCO Systems",
    "location": "Espoo, FI",
@@ -353500,7 +353500,7 @@
    "employer_link_type": "employer_careers_board",
    "link_status": 200,
    "employer_link_status": 200,
-   "link_checked_at": "2026-12-26T02:54:00+00:00"
+   "link_checked_at": "2026-12-27T08:51:50+00:00"
   },
   {
    "id": "ashby:legora:864",
@@ -360286,7 +360286,7 @@
    "link_checked_at": "2026-12-27T03:57:48+00:00"
   },
   {
-   "id": "rippling:decision-technologies-inc:1150",
+   "id": "rippling:decision-technologies-inc:80",
    "title": "Information Security Support Officer (ISSO)",
    "company": "Decision Technologies, Inc.",
    "location": "VIrginia Beach, VA",
@@ -360328,7 +360328,7 @@
    "employer_link_type": "employer_careers_board",
    "link_status": 200,
    "employer_link_status": 200,
-   "link_checked_at": "2026-12-26T05:49:45+00:00"
+   "link_checked_at": "2026-12-27T08:51:50+00:00"
   },
   {
    "id": "ashby:backmarket:1008",
@@ -371969,7 +371969,7 @@
    "link_checked_at": "2026-12-27T04:57:16+00:00"
   },
   {
-   "id": "ashby:NorthwoodSpace:901",
+   "id": "ashby:NorthwoodSpace:81",
    "title": "Senior RF Systems Engineer (Portal)",
    "company": "Northwood Space",
    "location": "Torrance, CA",
@@ -372011,7 +372011,7 @@
    "employer_link_type": "employer_careers_board",
    "link_status": 200,
    "employer_link_status": 200,
-   "link_checked_at": "2026-12-26T04:54:46+00:00"
+   "link_checked_at": "2026-12-27T08:51:50+00:00"
   },
   {
    "id": "smartrecruiters:mattelinc:811",
@@ -375269,7 +375269,7 @@
    "link_checked_at": "2026-12-27T07:58:42+00:00"
   },
   {
-   "id": "greenhouse:ddome:1014",
+   "id": "greenhouse:ddome:82",
    "title": "Senior Frontend Engineer (Full Stack growth path)",
    "company": "DataDome",
    "location": "France - Remote",
@@ -375304,8 +375304,8 @@
    "employer_link": "https://job-boards.greenhouse.io/ddome",
    "employer_link_type": "employer_careers_board",
    "link_status": 200,
-   "employer_link_status": 403,
-   "link_checked_at": "2026-12-26T01:09:42+00:00"
+   "employer_link_status": 200,
+   "link_checked_at": "2026-12-27T08:51:50+00:00"
   },
   {
    "id": "greenhouse:toshibaglobalcommercesolutions:1175",
@@ -386672,7 +386672,7 @@
    "link_checked_at": "2026-12-27T03:57:48+00:00"
   },
   {
-   "id": "rippling:decision-technologies-inc:1226",
+   "id": "rippling:decision-technologies-inc:83",
    "title": "Air Defense/AAW Senior Systems Engineer",
    "company": "Decision Technologies, Inc.",
    "location": "Arlington, VA",
@@ -386714,7 +386714,7 @@
    "employer_link_type": "employer_careers_board",
    "link_status": 200,
    "employer_link_status": 200,
-   "link_checked_at": "2026-12-26T05:49:45+00:00"
+   "link_checked_at": "2026-12-27T08:51:50+00:00"
   },
   {
    "id": "ashby:cobot:1201",
@@ -404886,7 +404886,7 @@
    "link_checked_at": "2026-12-27T03:57:48+00:00"
   },
   {
-   "id": "greenhouse:twitch:970",
+   "id": "greenhouse:twitch:84",
    "title": "Product Engineering Manager",
    "company": "Twitch",
    "location": "San Francisco, CA",
@@ -404927,11 +404927,11 @@
    "employer_link": "https://job-boards.greenhouse.io/twitch",
    "employer_link_type": "employer_careers_board",
    "link_status": 200,
-   "employer_link_status": 403,
-   "link_checked_at": "2026-12-26T04:54:46+00:00"
+   "employer_link_status": 200,
+   "link_checked_at": "2026-12-27T08:51:50+00:00"
   },
   {
-   "id": "greenhouse:twitch:971",
+   "id": "greenhouse:twitch:85",
    "title": "Product Engineering Manager",
    "company": "Twitch",
    "location": "Seattle, WA",
@@ -404972,8 +404972,8 @@
    "employer_link": "https://job-boards.greenhouse.io/twitch",
    "employer_link_type": "employer_careers_board",
    "link_status": 200,
-   "employer_link_status": 403,
-   "link_checked_at": "2026-12-26T04:54:46+00:00"
+   "employer_link_status": 200,
+   "link_checked_at": "2026-12-27T08:51:50+00:00"
   },
   {
    "id": "ashby:sydecar:1164",
@@ -409299,7 +409299,7 @@
    "link_checked_at": "2026-12-27T02:03:16+00:00"
   },
   {
-   "id": "ashby:fomo-labs:1113",
+   "id": "ashby:fomo-labs:86",
    "title": "Staff Security Engineer, Application Security",
    "company": "FOMO Labs",
    "location": "New York City",
@@ -409341,10 +409341,10 @@
    "employer_link_type": "employer_careers_board",
    "link_status": 200,
    "employer_link_status": 200,
-   "link_checked_at": "2026-12-26T01:09:42+00:00"
+   "link_checked_at": "2026-12-27T08:51:50+00:00"
   },
   {
-   "id": "ashby:fomo-labs:1114",
+   "id": "ashby:fomo-labs:87",
    "title": "Staff Frontend Engineer",
    "company": "FOMO Labs",
    "location": "New York City",
@@ -409386,7 +409386,7 @@
    "employer_link_type": "employer_careers_board",
    "link_status": 200,
    "employer_link_status": 200,
-   "link_checked_at": "2026-12-26T01:09:42+00:00"
+   "link_checked_at": "2026-12-27T08:51:50+00:00"
   },
   {
    "id": "greenhouse:databricks:1100",
@@ -412302,7 +412302,7 @@
    "link_checked_at": "2026-12-27T02:03:16+00:00"
   },
   {
-   "id": "ashby:american-turbines:1120",
+   "id": "ashby:american-turbines:88",
    "title": "Test Engineer",
    "company": "American Turbines",
    "location": "San Francisco",
@@ -412344,7 +412344,7 @@
    "employer_link_type": "employer_careers_board",
    "link_status": 200,
    "employer_link_status": 200,
-   "link_checked_at": "2026-12-26T02:03:07+00:00"
+   "link_checked_at": "2026-12-27T08:51:50+00:00"
   },
   {
    "id": "greenhouse:alnylampharmaceuticals:1250",
@@ -414966,7 +414966,7 @@
    "link_checked_at": "2026-12-27T03:57:48+00:00"
   },
   {
-   "id": "ashby:fomo-labs:1129",
+   "id": "ashby:fomo-labs:89",
    "title": "Staff Backend Engineer",
    "company": "FOMO Labs",
    "location": "New York City",
@@ -415008,7 +415008,7 @@
    "employer_link_type": "employer_careers_board",
    "link_status": 200,
    "employer_link_status": 200,
-   "link_checked_at": "2026-12-26T01:09:42+00:00"
+   "link_checked_at": "2026-12-27T08:51:50+00:00"
   },
   {
    "id": "greenhouse:intercom:1123",
@@ -423509,7 +423509,7 @@
    "link_checked_at": "2026-12-27T02:03:16+00:00"
   },
   {
-   "id": "ashby:lilt-corporate:1327",
+   "id": "ashby:lilt-corporate:90",
    "title": "Senior DevOps Engineer",
    "company": "LILT",
    "location": "Washington D.C.",
@@ -423551,7 +423551,7 @@
    "employer_link_type": "employer_careers_board",
    "link_status": 200,
    "employer_link_status": 200,
-   "link_checked_at": "2026-12-26T05:49:45+00:00"
+   "link_checked_at": "2026-12-27T08:51:50+00:00"
   },
   {
    "id": "greenhouse:kikoff:1052",
@@ -439769,7 +439769,7 @@
    "link_checked_at": "2026-12-27T04:57:16+00:00"
   },
   {
-   "id": "ashby:lilt-corporate:1378",
+   "id": "ashby:lilt-corporate:91",
    "title": "Senior Quality Manager, Applied AI",
    "company": "LILT",
    "location": "Boston, MA",
@@ -439811,7 +439811,7 @@
    "employer_link_type": "employer_careers_board",
    "link_status": 200,
    "employer_link_status": 200,
-   "link_checked_at": "2026-12-26T05:49:45+00:00"
+   "link_checked_at": "2026-12-27T08:51:50+00:00"
   },
   {
    "id": "greenhouse:grvty:1264",
@@ -441062,7 +441062,7 @@
    "link_checked_at": "2026-12-27T03:57:48+00:00"
   },
   {
-   "id": "personio:real-digital:1120",
+   "id": "personio:real-digital:92",
    "title": "Senior DevOps Engineer (all genders) | Data Platform",
    "company": "Kaufland e-commerce Services GmbH & Co. KG",
    "location": "Remote oder K\u00f6ln / Darmstadt / D\u00fcsseldorf / Berlin",
@@ -441098,7 +441098,7 @@
    "employer_link_type": "employer_careers_board",
    "link_status": 200,
    "employer_link_status": 200,
-   "link_checked_at": "2026-12-26T02:54:00+00:00"
+   "link_checked_at": "2026-12-27T08:51:50+00:00"
   },
   {
    "id": "bamboohr:specteraerospace:1322",
@@ -442733,7 +442733,7 @@
    "link_checked_at": "2026-12-27T03:57:48+00:00"
   },
   {
-   "id": "ashby:fomo-labs:1198",
+   "id": "ashby:fomo-labs:93",
    "title": "Staff Distributed Systems Engineer",
    "company": "FOMO Labs",
    "location": "New York City",
@@ -442775,7 +442775,7 @@
    "employer_link_type": "employer_careers_board",
    "link_status": 200,
    "employer_link_status": 200,
-   "link_checked_at": "2026-12-26T01:09:42+00:00"
+   "link_checked_at": "2026-12-27T08:51:50+00:00"
   },
   {
    "id": "greenhouse:databricks:1202",
@@ -453799,7 +453799,7 @@
    "link_checked_at": "2026-12-27T05:51:05+00:00"
   },
   {
-   "id": "workable:winthrop-technologies:1319",
+   "id": "workable:winthrop-technologies:94",
    "title": "Senior Electrical Engineers",
    "company": "Winthrop Technologies",
    "location": "Eskilstuna, S\u00f6dermanland County, Sweden",
@@ -453835,7 +453835,7 @@
    "employer_link_type": "employer_careers_board",
    "link_status": 200,
    "employer_link_status": 200,
-   "link_checked_at": "2026-12-26T03:54:18+00:00"
+   "link_checked_at": "2026-12-27T08:51:50+00:00"
   },
   {
    "id": "greenhouse:trace3:972",
@@ -464310,7 +464310,7 @@
    "link_checked_at": "2026-12-27T03:57:48+00:00"
   },
   {
-   "id": "personio:einhundert-energie-gmbh:1271",
+   "id": "personio:einhundert-energie-gmbh:96",
    "title": "Senior IT Administrator:in (m/w/d) - Compliance",
    "company": "einhundert Energie GmbH",
    "location": "K\u00f6ln",
@@ -464346,7 +464346,7 @@
    "employer_link_type": "employer_careers_board",
    "link_status": 200,
    "employer_link_status": 200,
-   "link_checked_at": "2026-12-26T01:09:42+00:00"
+   "link_checked_at": "2026-12-27T08:51:50+00:00"
   },
   {
    "id": "greenhouse:affirm:1423",
@@ -464388,7 +464388,7 @@
    "link_checked_at": "2026-12-27T03:57:48+00:00"
   },
   {
-   "id": "greenhouse:twitch:1122",
+   "id": "greenhouse:twitch:95",
    "title": "Software Engineer I, Payments",
    "company": "Twitch",
    "location": "San Francisco, CA",
@@ -464429,8 +464429,8 @@
    "employer_link": "https://job-boards.greenhouse.io/twitch",
    "employer_link_type": "employer_careers_board",
    "link_status": 200,
-   "employer_link_status": 403,
-   "link_checked_at": "2026-12-26T04:54:46+00:00"
+   "employer_link_status": 200,
+   "link_checked_at": "2026-12-27T08:51:50+00:00"
   },
   {
    "id": "greenhouse:nerostechnologies:1162",
@@ -492100,7 +492100,7 @@
    "link_checked_at": "2026-12-27T03:57:48+00:00"
   },
   {
-   "id": "ashby:NorthwoodSpace:1212",
+   "id": "ashby:NorthwoodSpace:97",
    "title": "Identity & Endpoint Security Engineer",
    "company": "Northwood Space",
    "location": "Torrance, CA",
@@ -492142,7 +492142,7 @@
    "employer_link_type": "employer_careers_board",
    "link_status": 200,
    "employer_link_status": 200,
-   "link_checked_at": "2026-12-26T04:54:46+00:00"
+   "link_checked_at": "2026-12-27T08:51:50+00:00"
   },
   {
    "id": "greenhouse:charliehealthepd:1438",
@@ -494458,7 +494458,7 @@
    "link_checked_at": "2026-12-27T01:10:19+00:00"
   },
   {
-   "id": "ashby:american-turbines:1294",
+   "id": "ashby:american-turbines:98",
    "title": "Lead Test Engineer",
    "company": "American Turbines",
    "location": "San Francisco",
@@ -494500,7 +494500,7 @@
    "employer_link_type": "employer_careers_board",
    "link_status": 200,
    "employer_link_status": 200,
-   "link_checked_at": "2026-12-26T02:03:07+00:00"
+   "link_checked_at": "2026-12-27T08:51:50+00:00"
   },
   {
    "id": "greenhouse:aircallioinc:1227",
@@ -496114,7 +496114,7 @@
    "link_checked_at": "2026-12-27T05:51:05+00:00"
   },
   {
-   "id": "ashby:american-turbines:1297",
+   "id": "ashby:american-turbines:99",
    "title": "Turbomachinery Design & Systems Engineer",
    "company": "American Turbines",
    "location": "San Francisco",
@@ -496156,7 +496156,7 @@
    "employer_link_type": "employer_careers_board",
    "link_status": 200,
    "employer_link_status": 200,
-   "link_checked_at": "2026-12-26T02:03:07+00:00"
+   "link_checked_at": "2026-12-27T08:51:50+00:00"
   },
   {
    "id": "rippling:accelerant:1511",
