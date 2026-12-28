@@ -1,14 +1,14 @@
 {
- "count": 12385,
+ "count": 12386,
  "companies": 2151,
  "visa_true": 352,
- "salary_disclosed": 5961,
+ "salary_disclosed": 5962,
  "categories": {
-  "engineering_tech": 11758,
+  "engineering_tech": 11759,
   "qa_ai_qa": 627
  },
  "regions": {
-  "US": 9124,
+  "US": 9125,
   "EU": 3225,
   "eu_location": 36
  },
