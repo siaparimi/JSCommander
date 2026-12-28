@@ -1,7 +1,7 @@
 {
  "meta": {
-  "count": 12386,
-  "updated_at": "2026-12-28T11:01:44+00:00",
+  "count": 12388,
+  "updated_at": "2026-12-28T11:55:39+00:00",
   "scope_label": "EU+US employer-direct + aggregator tech/QA jobs; salary only if disclosed; visa only if explicitly stated."
  },
  "jobs": [
@@ -277,6 +277,84 @@
    "link_status": 200,
    "employer_link_status": 403,
    "link_checked_at": "2026-12-28T10:11:34+00:00"
+  },
+  {
+   "id": "smartrecruiters:redcare-pharmacy:1",
+   "title": "Senior Android Developer (m/f/d)",
+   "company": "Redcare Pharmacy",
+   "location": "K\u00f6ln, NRW, Germany",
+   "remote": "hybrid",
+   "department": null,
+   "employment_type": "Full-time",
+   "date_posted": "2026-12-28",
+   "date_field": "releasedDate",
+   "category": "engineering_tech",
+   "ats": "smartrecruiters",
+   "eu_country": "Germany",
+   "location_scope": "eu_location",
+   "region": "EU",
+   "country": "Germany",
+   "source_type": "employer_career_site",
+   "source_board": "redcare-pharmacy",
+   "salary": null,
+   "salary_text": null,
+   "salary_label": "salary not disclosed",
+   "pay_basis": "undisclosed_senior_highpay_eu_market",
+   "salary_min_eur_annual": null,
+   "salary_max_eur_annual": null,
+   "linkedin_status": "not checked",
+   "visa_sponsorship": "not stated",
+   "visa_evidence": null,
+   "visa_evidence_type": "none",
+   "visa_evidence_source": null,
+   "job_url": "https://jobs.smartrecruiters.com/redcare-pharmacy/744000169095369",
+   "apply_url": "https://jobs.smartrecruiters.com/redcare-pharmacy/744000169095369",
+   "employer_website_url": null,
+   "employer_careers_url": "https://jobs.smartrecruiters.com/redcare-pharmacy",
+   "employer_link": "https://jobs.smartrecruiters.com/redcare-pharmacy",
+   "employer_link_type": "employer_careers_board",
+   "link_status": 200,
+   "employer_link_status": 200,
+   "link_checked_at": "2026-12-28T11:55:25+00:00"
+  },
+  {
+   "id": "smartrecruiters:redcare-pharmacy:2",
+   "title": "Senior Android Developer (m/f/d)",
+   "company": "Redcare Pharmacy",
+   "location": "Berlin, BE, Germany",
+   "remote": "hybrid",
+   "department": null,
+   "employment_type": "Full-time",
+   "date_posted": "2026-12-28",
+   "date_field": "releasedDate",
+   "category": "engineering_tech",
+   "ats": "smartrecruiters",
+   "eu_country": "Germany",
+   "location_scope": "eu_location",
+   "region": "EU",
+   "country": "Germany",
+   "source_type": "employer_career_site",
+   "source_board": "redcare-pharmacy",
+   "salary": null,
+   "salary_text": null,
+   "salary_label": "salary not disclosed",
+   "pay_basis": "undisclosed_senior_highpay_eu_market",
+   "salary_min_eur_annual": null,
+   "salary_max_eur_annual": null,
+   "linkedin_status": "not checked",
+   "visa_sponsorship": "not stated",
+   "visa_evidence": null,
+   "visa_evidence_type": "none",
+   "visa_evidence_source": null,
+   "job_url": "https://jobs.smartrecruiters.com/redcare-pharmacy/744000169095056",
+   "apply_url": "https://jobs.smartrecruiters.com/redcare-pharmacy/744000169095056",
+   "employer_website_url": null,
+   "employer_careers_url": "https://jobs.smartrecruiters.com/redcare-pharmacy",
+   "employer_link": "https://jobs.smartrecruiters.com/redcare-pharmacy",
+   "employer_link_type": "employer_careers_board",
+   "link_status": 200,
+   "employer_link_status": 200,
+   "link_checked_at": "2026-12-28T11:55:25+00:00"
   },
   {
    "id": "ashby:langchain:1",
@@ -4806,7 +4884,7 @@
    "link_checked_at": "2026-12-28T01:19:03+00:00"
   },
   {
-   "id": "ashby:headway:19",
+   "id": "ashby:headway:3",
    "title": "Senior Engineering Manager - Acquisition & Growth Automation",
    "company": "Headway",
    "location": "New York City",
@@ -4848,7 +4926,7 @@
    "employer_link_type": "employer_careers_board",
    "link_status": 200,
    "employer_link_status": 200,
-   "link_checked_at": "2026-12-27T05:51:05+00:00"
+   "link_checked_at": "2026-12-28T11:55:25+00:00"
   },
   {
    "id": "greenhouse:harbingermotors:15",
@@ -34423,7 +34501,7 @@
    "link_checked_at": "2026-12-28T05:17:23+00:00"
   },
   {
-   "id": "greenhouse:turing:64",
+   "id": "greenhouse:turing:4",
    "title": "Principal AI Engineer",
    "company": "Turing",
    "location": "New York, New York, United States",
@@ -34458,8 +34536,8 @@
    "employer_link": "https://job-boards.greenhouse.io/turing",
    "employer_link_type": "employer_careers_board",
    "link_status": 200,
-   "employer_link_status": 403,
-   "link_checked_at": "2026-12-27T02:03:16+00:00"
+   "employer_link_status": 200,
+   "link_checked_at": "2026-12-28T11:55:25+00:00"
   },
   {
    "id": "recruitee:transperfect:51",
@@ -40153,7 +40231,7 @@
    "link_checked_at": "2026-12-28T04:05:22+00:00"
   },
   {
-   "id": "recruitee:almavivadebelgique:103",
+   "id": "recruitee:almavivadebelgique:6",
    "title": "Technical Architect Drupal - Deadline 05/01/26",
    "company": "AlmavivA de Belgique",
    "location": "Brussels, Brussels, Belgium",
@@ -40189,7 +40267,7 @@
    "employer_link_type": "employer_website",
    "link_status": 200,
    "employer_link_status": 200,
-   "link_checked_at": "2026-12-27T04:57:16+00:00"
+   "link_checked_at": "2026-12-28T11:55:25+00:00"
   },
   {
    "id": "lever:zimperium:124",
@@ -44548,7 +44626,7 @@
    "link_checked_at": "2026-12-22T04:58:12+00:00"
   },
   {
-   "id": "ashby:headway:109",
+   "id": "ashby:headway:5",
    "title": "Engineering Manager (Network Quality)",
    "company": "Headway",
    "location": "New York City",
@@ -44590,7 +44668,7 @@
    "employer_link_type": "employer_careers_board",
    "link_status": 200,
    "employer_link_status": 200,
-   "link_checked_at": "2026-12-27T05:51:05+00:00"
+   "link_checked_at": "2026-12-28T11:55:25+00:00"
   },
   {
    "id": "greenhouse:garnerhealth:111",
@@ -52223,7 +52301,7 @@
    "link_checked_at": "2026-12-28T05:17:23+00:00"
   },
   {
-   "id": "greenhouse:epicgames:134",
+   "id": "greenhouse:epicgames:11",
    "title": "Senior Research Engineer, Epic Developer Assistant",
    "company": "Epic Games",
    "location": "Cary,North Carolina,United States",
@@ -52259,7 +52337,7 @@
    "employer_link_type": "employer_website",
    "link_status": 403,
    "employer_link_status": 403,
-   "link_checked_at": "2026-12-27T07:58:42+00:00"
+   "link_checked_at": "2026-12-28T11:55:25+00:00"
   },
   {
    "id": "greenhouse:ebury:171",
@@ -55652,7 +55730,7 @@
    "link_checked_at": "2026-12-28T07:37:46+00:00"
   },
   {
-   "id": "breezy:revamp-engineering-inc:115",
+   "id": "breezy:revamp-engineering-inc:7",
    "title": "Senior Electrical Engineer - Power System Studies",
    "company": "Revamp Engineering",
    "location": "United States Remote",
@@ -55694,10 +55772,10 @@
    "employer_link_type": "employer_careers_board",
    "link_status": 200,
    "employer_link_status": 200,
-   "link_checked_at": "2026-12-27T04:57:16+00:00"
+   "link_checked_at": "2026-12-28T11:55:25+00:00"
   },
   {
-   "id": "breezy:revamp-engineering-inc:116",
+   "id": "breezy:revamp-engineering-inc:8",
    "title": "Associate Principal Project Manager - Developer Services",
    "company": "Revamp Engineering",
    "location": "Remote, United States Remote",
@@ -55733,10 +55811,10 @@
    "employer_link_type": "employer_careers_board",
    "link_status": 200,
    "employer_link_status": 200,
-   "link_checked_at": "2026-12-27T04:57:16+00:00"
+   "link_checked_at": "2026-12-28T11:55:25+00:00"
   },
   {
-   "id": "breezy:revamp-engineering-inc:117",
+   "id": "breezy:revamp-engineering-inc:9",
    "title": "Associate Principal Electrical Engineer \u2013 Interconnection Studies",
    "company": "Revamp Engineering",
    "location": "United States Remote",
@@ -55778,10 +55856,10 @@
    "employer_link_type": "employer_careers_board",
    "link_status": 200,
    "employer_link_status": 200,
-   "link_checked_at": "2026-12-27T04:57:16+00:00"
+   "link_checked_at": "2026-12-28T11:55:25+00:00"
   },
   {
-   "id": "breezy:revamp-engineering-inc:118",
+   "id": "breezy:revamp-engineering-inc:10",
    "title": "Associate Principal Electrical Engineer \u2013 BESS Design",
    "company": "Revamp Engineering",
    "location": "United States Remote",
@@ -55823,7 +55901,7 @@
    "employer_link_type": "employer_careers_board",
    "link_status": 200,
    "employer_link_status": 200,
-   "link_checked_at": "2026-12-27T04:57:16+00:00"
+   "link_checked_at": "2026-12-28T11:55:25+00:00"
   },
   {
    "id": "greenhouse:onetrust:248",
@@ -63662,7 +63740,7 @@
    "link_checked_at": "2026-12-28T02:57:27+00:00"
   },
   {
-   "id": "ashby:liquid-ai:157",
+   "id": "ashby:liquid-ai:12",
    "title": "Member of Technical Staff - ML Research Engineer, Vision Pre-Training Data",
    "company": "Liquid Ai",
    "location": "San Francisco",
@@ -63698,7 +63776,7 @@
    "employer_link_type": "employer_careers_board",
    "link_status": 200,
    "employer_link_status": 200,
-   "link_checked_at": "2026-12-27T05:51:05+00:00"
+   "link_checked_at": "2026-12-28T11:55:25+00:00"
   },
   {
    "id": "greenhouse:kairospower:124",
@@ -67143,7 +67221,7 @@
    "link_checked_at": "2026-12-28T10:11:34+00:00"
   },
   {
-   "id": "smartrecruiters:StowGroup:192",
+   "id": "smartrecruiters:StowGroup:13",
    "title": "SOFTWARE INTEGRATION MANAGER",
    "company": "STOW Group",
    "location": "Romeoville, IL, United States",
@@ -67179,7 +67257,7 @@
    "employer_link_type": "employer_careers_board",
    "link_status": 200,
    "employer_link_status": 200,
-   "link_checked_at": "2026-12-27T02:56:38+00:00"
+   "link_checked_at": "2026-12-28T11:55:25+00:00"
   },
   {
    "id": "greenhouse:peregrinetechnologies:155",
@@ -74847,7 +74925,7 @@
    "link_checked_at": "2026-12-28T07:37:46+00:00"
   },
   {
-   "id": "breezy:revamp-engineering-inc:167",
+   "id": "breezy:revamp-engineering-inc:14",
    "title": "Engineering Project Manager - Developer Services",
    "company": "Revamp Engineering",
    "location": "United States Remote",
@@ -74889,7 +74967,7 @@
    "employer_link_type": "employer_careers_board",
    "link_status": 200,
    "employer_link_status": 200,
-   "link_checked_at": "2026-12-27T04:57:16+00:00"
+   "link_checked_at": "2026-12-28T11:55:25+00:00"
   },
   {
    "id": "greenhouse:xebiacee:152",
@@ -77442,7 +77520,7 @@
    "link_checked_at": "2026-12-28T09:12:20+00:00"
   },
   {
-   "id": "smartrecruiters:StowGroup:219",
+   "id": "smartrecruiters:StowGroup:15",
    "title": "Robotics Project Manager",
    "company": "STOW Group",
    "location": "Villeneuve-d'Ascq, Hauts-de-France, France",
@@ -77478,10 +77556,10 @@
    "employer_link_type": "employer_careers_board",
    "link_status": 200,
    "employer_link_status": 200,
-   "link_checked_at": "2026-12-27T02:56:38+00:00"
+   "link_checked_at": "2026-12-28T11:55:25+00:00"
   },
   {
-   "id": "smartrecruiters:StowGroup:220",
+   "id": "smartrecruiters:StowGroup:16",
    "title": "Robotics Project Manager",
    "company": "STOW Group",
    "location": "Breda, NB, Netherlands",
@@ -77517,10 +77595,10 @@
    "employer_link_type": "employer_careers_board",
    "link_status": 200,
    "employer_link_status": 200,
-   "link_checked_at": "2026-12-27T02:56:38+00:00"
+   "link_checked_at": "2026-12-28T11:55:25+00:00"
   },
   {
-   "id": "smartrecruiters:StowGroup:221",
+   "id": "smartrecruiters:StowGroup:17",
    "title": "Robotics Project Manager",
    "company": "STOW Group",
    "location": "Antwerpen, Vlaanderen, Belgium",
@@ -77556,7 +77634,7 @@
    "employer_link_type": "employer_careers_board",
    "link_status": 200,
    "employer_link_status": 200,
-   "link_checked_at": "2026-12-27T02:56:38+00:00"
+   "link_checked_at": "2026-12-28T11:55:25+00:00"
   },
   {
    "id": "greenhouse:schubergphilis:178",
@@ -85065,7 +85143,7 @@
    "link_checked_at": "2026-12-28T10:11:34+00:00"
   },
   {
-   "id": "smartrecruiters:StowGroup:251",
+   "id": "smartrecruiters:StowGroup:18",
    "title": "R&D Senior Cybersecurity Engineer",
    "company": "STOW Group",
    "location": "Lokeren, Vlaams Gewest, Belgium",
@@ -85101,7 +85179,7 @@
    "employer_link_type": "employer_careers_board",
    "link_status": 200,
    "employer_link_status": 200,
-   "link_checked_at": "2026-12-27T02:56:38+00:00"
+   "link_checked_at": "2026-12-28T11:55:25+00:00"
   },
   {
    "id": "greenhouse:smartlyio:174",
@@ -92836,7 +92914,7 @@
    "link_checked_at": "2026-12-19T08:27:16+00:00"
   },
   {
-   "id": "smartrecruiters:redcare-pharmacy:254",
+   "id": "smartrecruiters:redcare-pharmacy:19",
    "title": "Senior iOS Developer (m/f/d)",
    "company": "Redcare Pharmacy",
    "location": "M\u00fcnchen, BY, Germany",
@@ -92872,10 +92950,10 @@
    "employer_link_type": "employer_careers_board",
    "link_status": 200,
    "employer_link_status": 200,
-   "link_checked_at": "2026-12-27T03:57:48+00:00"
+   "link_checked_at": "2026-12-28T11:55:25+00:00"
   },
   {
-   "id": "smartrecruiters:redcare-pharmacy:255",
+   "id": "smartrecruiters:redcare-pharmacy:20",
    "title": "Senior iOS Developer (m/f/d)",
    "company": "Redcare Pharmacy",
    "location": "Hamburg, HH, Germany",
@@ -92911,10 +92989,10 @@
    "employer_link_type": "employer_careers_board",
    "link_status": 200,
    "employer_link_status": 200,
-   "link_checked_at": "2026-12-27T03:57:48+00:00"
+   "link_checked_at": "2026-12-28T11:55:25+00:00"
   },
   {
-   "id": "smartrecruiters:redcare-pharmacy:256",
+   "id": "smartrecruiters:redcare-pharmacy:21",
    "title": "Senior iOS Developer (m/f/d)",
    "company": "Redcare Pharmacy",
    "location": "K\u00f6ln, NRW, Germany",
@@ -92950,10 +93028,10 @@
    "employer_link_type": "employer_careers_board",
    "link_status": 200,
    "employer_link_status": 200,
-   "link_checked_at": "2026-12-27T03:57:48+00:00"
+   "link_checked_at": "2026-12-28T11:55:25+00:00"
   },
   {
-   "id": "smartrecruiters:redcare-pharmacy:257",
+   "id": "smartrecruiters:redcare-pharmacy:22",
    "title": "Senior iOS Developer (m/f/d)",
    "company": "Redcare Pharmacy",
    "location": "Berlin, BE, Germany",
@@ -92989,7 +93067,7 @@
    "employer_link_type": "employer_careers_board",
    "link_status": 200,
    "employer_link_status": 200,
-   "link_checked_at": "2026-12-27T03:57:48+00:00"
+   "link_checked_at": "2026-12-28T11:55:25+00:00"
   },
   {
    "id": "greenhouse:kinexon:241",
@@ -98098,7 +98176,7 @@
    "link_checked_at": "2026-12-28T10:11:34+00:00"
   },
   {
-   "id": "greenhouse:mariadbplc:252",
+   "id": "greenhouse:mariadbplc:23",
    "title": "Senior Backend Engineer - MariaDB Cloud",
    "company": "MariaDB plc",
    "location": "Sofia, Bulgaria - Office",
@@ -98133,8 +98211,8 @@
    "employer_link": "https://job-boards.greenhouse.io/mariadbplc",
    "employer_link_type": "employer_careers_board",
    "link_status": 200,
-   "employer_link_status": 403,
-   "link_checked_at": "2026-12-27T04:57:16+00:00"
+   "employer_link_status": 200,
+   "link_checked_at": "2026-12-28T11:55:25+00:00"
   },
   {
    "id": "greenhouse:crunchyroll:221",
@@ -101662,7 +101740,7 @@
    "link_checked_at": "2026-12-28T11:00:27+00:00"
   },
   {
-   "id": "smartrecruiters:redcare-pharmacy:278",
+   "id": "smartrecruiters:redcare-pharmacy:24",
    "title": "Senior Platform Engineer (DevEx) (m/f/d)",
    "company": "Redcare Pharmacy",
    "location": "Berlin, BE, Germany",
@@ -101698,10 +101776,10 @@
    "employer_link_type": "employer_careers_board",
    "link_status": 200,
    "employer_link_status": 200,
-   "link_checked_at": "2026-12-27T03:57:48+00:00"
+   "link_checked_at": "2026-12-28T11:55:25+00:00"
   },
   {
-   "id": "smartrecruiters:redcare-pharmacy:279",
+   "id": "smartrecruiters:redcare-pharmacy:25",
    "title": "Senior Platform Engineer (DevEx) (m/f/d)",
    "company": "Redcare Pharmacy",
    "location": "Cologne, , Germany",
@@ -101737,7 +101815,7 @@
    "employer_link_type": "employer_careers_board",
    "link_status": 200,
    "employer_link_status": 200,
-   "link_checked_at": "2026-12-27T03:57:48+00:00"
+   "link_checked_at": "2026-12-28T11:55:25+00:00"
   },
   {
    "id": "greenhouse:sonyinteractiveentertainmentglobal:239",
@@ -104215,7 +104293,7 @@
    "link_checked_at": "2026-12-28T04:05:22+00:00"
   },
   {
-   "id": "greenhouse:epicgames:247",
+   "id": "greenhouse:epicgames:26",
    "title": "Senior Gameplay Systems Programmer",
    "company": "Epic Games",
    "location": "Cary,North Carolina,United States",
@@ -104251,7 +104329,7 @@
    "employer_link_type": "employer_website",
    "link_status": 403,
    "employer_link_status": 403,
-   "link_checked_at": "2026-12-27T07:58:42+00:00"
+   "link_checked_at": "2026-12-28T11:55:25+00:00"
   },
   {
    "id": "ashby:envoy:357",
@@ -116482,7 +116560,7 @@
    "link_checked_at": "2026-12-28T05:17:23+00:00"
   },
   {
-   "id": "smartrecruiters:REWEInternationalDienstleistungsgesellschaftmbH:487",
+   "id": "smartrecruiters:REWEInternationalDienstleistungsgesellschaftmbH:27",
    "title": "Senior Fullstack Developer (m/w/d)",
    "company": "REWE International Dienstleistungsgesellschaft m.b.H",
    "location": "Wien, Wien, Austria",
@@ -116518,7 +116596,7 @@
    "employer_link_type": "employer_careers_board",
    "link_status": 200,
    "employer_link_status": 200,
-   "link_checked_at": "2026-12-27T07:03:07+00:00"
+   "link_checked_at": "2026-12-28T11:55:25+00:00"
   },
   {
    "id": "greenhouse:mongodb:281",
@@ -118432,7 +118510,7 @@
    "link_checked_at": "2026-12-28T05:17:23+00:00"
   },
   {
-   "id": "greenhouse:prove:322",
+   "id": "greenhouse:prove:29",
    "title": "Senior Data Scientist - Auth & Biometrics",
    "company": "Prove",
    "location": "United States",
@@ -118467,11 +118545,11 @@
    "employer_link": "https://job-boards.greenhouse.io/prove",
    "employer_link_type": "employer_careers_board",
    "link_status": 200,
-   "employer_link_status": 403,
-   "link_checked_at": "2026-12-27T05:51:05+00:00"
+   "employer_link_status": 200,
+   "link_checked_at": "2026-12-28T11:55:25+00:00"
   },
   {
-   "id": "greenhouse:prove:323",
+   "id": "greenhouse:prove:30",
    "title": "Lead Data Scientist, Verify & Prefill",
    "company": "Prove",
    "location": "United States",
@@ -118506,8 +118584,8 @@
    "employer_link": "https://job-boards.greenhouse.io/prove",
    "employer_link_type": "employer_careers_board",
    "link_status": 200,
-   "employer_link_status": 403,
-   "link_checked_at": "2026-12-27T05:51:05+00:00"
+   "employer_link_status": 200,
+   "link_checked_at": "2026-12-28T11:55:25+00:00"
   },
   {
    "id": "greenhouse:metropolis:290",
@@ -119635,7 +119713,7 @@
    "link_checked_at": "2026-12-28T05:17:23+00:00"
   },
   {
-   "id": "greenhouse:mavenclinic:335",
+   "id": "greenhouse:mavenclinic:31",
    "title": "Senior Engineering Manager, Infrastructure",
    "company": "Maven Clinic",
    "location": "New York, NY; Remote, US (Hub cities)",
@@ -119670,8 +119748,8 @@
    "employer_link": "https://job-boards.greenhouse.io/mavenclinic",
    "employer_link_type": "employer_careers_board",
    "link_status": 200,
-   "employer_link_status": 403,
-   "link_checked_at": "2026-12-27T05:51:05+00:00"
+   "employer_link_status": 200,
+   "link_checked_at": "2026-12-28T11:55:25+00:00"
   },
   {
    "id": "ashby:maintainx:399",
@@ -120526,7 +120604,7 @@
    "link_checked_at": "2026-12-28T07:37:46+00:00"
   },
   {
-   "id": "ashby:headway:337",
+   "id": "ashby:headway:32",
    "title": "Senior Engineering Manager - Provider",
    "company": "Headway",
    "location": "New York City",
@@ -120568,7 +120646,7 @@
    "employer_link_type": "employer_careers_board",
    "link_status": 200,
    "employer_link_status": 200,
-   "link_checked_at": "2026-12-27T05:51:05+00:00"
+   "link_checked_at": "2026-12-28T11:55:25+00:00"
   },
   {
    "id": "breezy:eigenblue:300",
@@ -121894,7 +121972,7 @@
    "link_checked_at": "2026-12-28T04:05:22+00:00"
   },
   {
-   "id": "breezy:revamp-engineering-inc:311",
+   "id": "breezy:revamp-engineering-inc:28",
    "title": "Power Systems Engineer II/III",
    "company": "Revamp Engineering",
    "location": "Anywhere, United States Remote",
@@ -121936,7 +122014,7 @@
    "employer_link_type": "employer_careers_board",
    "link_status": 200,
    "employer_link_status": 200,
-   "link_checked_at": "2026-12-27T04:57:16+00:00"
+   "link_checked_at": "2026-12-28T11:55:25+00:00"
   },
   {
    "id": "ashby:reframesystems:284",
@@ -127798,7 +127876,7 @@
    "link_checked_at": "2026-12-28T07:37:46+00:00"
   },
   {
-   "id": "rippling:type-one-energy-group:343",
+   "id": "rippling:type-one-energy-group:33",
    "title": "Senior Electrical Engineer- Power Systems",
    "company": "Type One Energy Group, Inc.",
    "location": "Knoxville, TN",
@@ -127834,7 +127912,7 @@
    "employer_link_type": "employer_careers_board",
    "link_status": 200,
    "employer_link_status": 200,
-   "link_checked_at": "2026-12-27T05:51:05+00:00"
+   "link_checked_at": "2026-12-28T11:55:25+00:00"
   },
   {
    "id": "greenhouse:thetradedesk:308",
@@ -128134,7 +128212,7 @@
    "link_checked_at": "2026-12-22T05:56:30+00:00"
   },
   {
-   "id": "greenhouse:nimblerobotics:358",
+   "id": "greenhouse:nimblerobotics:37",
    "title": "Senior Infrastructure Engineer",
    "company": "Nimble Robotics",
    "location": "San Francisco, CA",
@@ -128170,7 +128248,7 @@
    "employer_link_type": "employer_website",
    "link_status": 200,
    "employer_link_status": 200,
-   "link_checked_at": "2026-12-27T05:51:05+00:00"
+   "link_checked_at": "2026-12-28T11:55:25+00:00"
   },
   {
    "id": "greenhouse:metrostarsystems:323",
@@ -130255,7 +130333,7 @@
    "link_checked_at": "2026-12-28T05:17:23+00:00"
   },
   {
-   "id": "greenhouse:pagerduty:348",
+   "id": "greenhouse:pagerduty:34",
    "title": "Staff Software Engineer - Incident Management Pillar",
    "company": "PagerDuty",
    "location": "Lisbon",
@@ -130290,11 +130368,11 @@
    "employer_link": "https://job-boards.greenhouse.io/pagerduty",
    "employer_link_type": "employer_careers_board",
    "link_status": 200,
-   "employer_link_status": 403,
-   "link_checked_at": "2026-12-27T05:51:05+00:00"
+   "employer_link_status": 200,
+   "link_checked_at": "2026-12-28T11:55:25+00:00"
   },
   {
-   "id": "greenhouse:pagerduty:349",
+   "id": "greenhouse:pagerduty:35",
    "title": "Senior Software Engineer - Incident Communications & Status Page Team",
    "company": "PagerDuty",
    "location": "Lisbon",
@@ -130329,11 +130407,11 @@
    "employer_link": "https://job-boards.greenhouse.io/pagerduty",
    "employer_link_type": "employer_careers_board",
    "link_status": 200,
-   "employer_link_status": 403,
-   "link_checked_at": "2026-12-27T05:51:05+00:00"
+   "employer_link_status": 200,
+   "link_checked_at": "2026-12-28T11:55:25+00:00"
   },
   {
-   "id": "greenhouse:pagerduty:350",
+   "id": "greenhouse:pagerduty:36",
    "title": "Senior Developer Marketing Specialist",
    "company": "PagerDuty",
    "location": "San Francisco",
@@ -130368,8 +130446,8 @@
    "employer_link": "https://job-boards.greenhouse.io/pagerduty",
    "employer_link_type": "employer_careers_board",
    "link_status": 200,
-   "employer_link_status": 403,
-   "link_checked_at": "2026-12-27T05:51:05+00:00"
+   "employer_link_status": 200,
+   "link_checked_at": "2026-12-28T11:55:25+00:00"
   },
   {
    "id": "greenhouse:onetrust:427",
@@ -143384,7 +143462,7 @@
    "link_checked_at": "2026-12-28T01:19:03+00:00"
   },
   {
-   "id": "rippling:type-one-energy-group:406",
+   "id": "rippling:type-one-energy-group:38",
    "title": "Senior Software Engineer",
    "company": "Type One Energy Group, Inc.",
    "location": "Knoxville, TN",
@@ -143420,7 +143498,7 @@
    "employer_link_type": "employer_careers_board",
    "link_status": 200,
    "employer_link_status": 200,
-   "link_checked_at": "2026-12-27T05:51:05+00:00"
+   "link_checked_at": "2026-12-28T11:55:25+00:00"
   },
   {
    "id": "greenhouse:thetradedesk:350",
@@ -149765,7 +149843,7 @@
    "link_checked_at": "2026-12-28T05:17:23+00:00"
   },
   {
-   "id": "smartrecruiters:redcare-pharmacy:416",
+   "id": "smartrecruiters:redcare-pharmacy:39",
    "title": "Senior Manager, Data Engineering (DataOps) (m/f/d)",
    "company": "Redcare Pharmacy",
    "location": "K\u00f6ln, NRW, Germany",
@@ -149801,7 +149879,7 @@
    "employer_link_type": "employer_careers_board",
    "link_status": 200,
    "employer_link_status": 200,
-   "link_checked_at": "2026-12-27T03:57:48+00:00"
+   "link_checked_at": "2026-12-28T11:55:25+00:00"
   },
   {
    "id": "personio:q-ant-gmbh:359",
@@ -159155,7 +159233,7 @@
    "link_checked_at": "2026-12-28T07:37:46+00:00"
   },
   {
-   "id": "smartrecruiters:redcare-pharmacy:436",
+   "id": "smartrecruiters:redcare-pharmacy:40",
    "title": "Senior Security Engineer (SOC) (m/f/d)",
    "company": "Redcare Pharmacy",
    "location": "Berlin, BE, Germany",
@@ -159191,10 +159269,10 @@
    "employer_link_type": "employer_careers_board",
    "link_status": 200,
    "employer_link_status": 200,
-   "link_checked_at": "2026-12-27T03:57:48+00:00"
+   "link_checked_at": "2026-12-28T11:55:25+00:00"
   },
   {
-   "id": "smartrecruiters:redcare-pharmacy:437",
+   "id": "smartrecruiters:redcare-pharmacy:41",
    "title": "Senior Security Engineer (SOC) (m/f/d)",
    "company": "Redcare Pharmacy",
    "location": "Cologne, , Germany",
@@ -159230,7 +159308,7 @@
    "employer_link_type": "employer_careers_board",
    "link_status": 200,
    "employer_link_status": 200,
-   "link_checked_at": "2026-12-27T03:57:48+00:00"
+   "link_checked_at": "2026-12-28T11:55:25+00:00"
   },
   {
    "id": "smartrecruiters:NEXTON:392",
@@ -159545,7 +159623,7 @@
    "link_checked_at": "2026-12-28T11:00:27+00:00"
   },
   {
-   "id": "recruitee:brainsquare:596",
+   "id": "recruitee:brainsquare:42",
    "title": "Senior Software Solution Architect - Enterprise Integration",
    "company": "Brainsquare",
    "location": "Antwerp, Antwerpen, Belgium",
@@ -159581,7 +159659,7 @@
    "employer_link_type": "employer_careers_board",
    "link_status": 200,
    "employer_link_status": 200,
-   "link_checked_at": "2026-12-27T07:03:07+00:00"
+   "link_checked_at": "2026-12-28T11:55:25+00:00"
   },
   {
    "id": "lever:aeva:365",
@@ -160361,7 +160439,7 @@
    "link_checked_at": "2026-12-28T05:17:23+00:00"
   },
   {
-   "id": "ashby:anyscale:453",
+   "id": "ashby:anyscale:43",
    "title": "Senior Cloud Security Engineer",
    "company": "Anyscale",
    "location": "San Francisco",
@@ -160403,7 +160481,7 @@
    "employer_link_type": "employer_careers_board",
    "link_status": 200,
    "employer_link_status": 200,
-   "link_checked_at": "2026-12-27T05:51:05+00:00"
+   "link_checked_at": "2026-12-28T11:55:25+00:00"
   },
   {
    "id": "ashby:workerbase:386",
@@ -160601,7 +160679,7 @@
    "link_checked_at": "2026-12-28T01:19:03+00:00"
   },
   {
-   "id": "smartrecruiters:redcare-pharmacy:440",
+   "id": "smartrecruiters:redcare-pharmacy:44",
    "title": "Senior Analytics Engineer (m/f/d)",
    "company": "Redcare Pharmacy",
    "location": "Cologne, , Germany",
@@ -160637,7 +160715,7 @@
    "employer_link_type": "employer_careers_board",
    "link_status": 200,
    "employer_link_status": 200,
-   "link_checked_at": "2026-12-27T03:57:48+00:00"
+   "link_checked_at": "2026-12-28T11:55:25+00:00"
   },
   {
    "id": "personio:magazino:367",
@@ -167963,7 +168041,7 @@
    "link_checked_at": "2026-12-28T02:57:27+00:00"
   },
   {
-   "id": "greenhouse:epicgames:410",
+   "id": "greenhouse:epicgames:46",
    "title": "Senior Engine Programmer, Verse Framework",
    "company": "Epic Games",
    "location": "Cary,North Carolina,United States",
@@ -167999,7 +168077,7 @@
    "employer_link_type": "employer_website",
    "link_status": 403,
    "employer_link_status": 403,
-   "link_checked_at": "2026-12-27T07:58:42+00:00"
+   "link_checked_at": "2026-12-28T11:55:25+00:00"
   },
   {
    "id": "greenhouse:edmentum:390",
@@ -169178,7 +169256,7 @@
    "link_checked_at": "2026-12-28T11:00:27+00:00"
   },
   {
-   "id": "greenhouse:mariadbplc:466",
+   "id": "greenhouse:mariadbplc:45",
    "title": "Principal Software Engineer - Developer Tools",
    "company": "MariaDB plc",
    "location": "Remote - Bulgaria; Remote - EU; Remote - Poland",
@@ -169213,8 +169291,8 @@
    "employer_link": "https://job-boards.greenhouse.io/mariadbplc",
    "employer_link_type": "employer_careers_board",
    "link_status": 200,
-   "employer_link_status": 403,
-   "link_checked_at": "2026-12-27T04:57:16+00:00"
+   "employer_link_status": 200,
+   "link_checked_at": "2026-12-28T11:55:25+00:00"
   },
   {
    "id": "greenhouse:justworks:387",
@@ -170522,7 +170600,7 @@
    "link_checked_at": "2026-12-28T10:11:34+00:00"
   },
   {
-   "id": "personio:caravelo:472",
+   "id": "personio:caravelo:47",
    "title": "Senior Analytics Engineer",
    "company": "Caravelo",
    "location": "Barcelona (HQ)",
@@ -170558,7 +170636,7 @@
    "employer_link_type": "employer_careers_board",
    "link_status": 200,
    "employer_link_status": 200,
-   "link_checked_at": "2026-12-27T04:57:16+00:00"
+   "link_checked_at": "2026-12-28T11:55:25+00:00"
   },
   {
    "id": "greenhouse:billcom:541",
@@ -172550,7 +172628,7 @@
    "link_checked_at": "2026-12-28T02:57:27+00:00"
   },
   {
-   "id": "smartrecruiters:REWEInternationalDienstleistungsgesellschaftmbH:637",
+   "id": "smartrecruiters:REWEInternationalDienstleistungsgesellschaftmbH:49",
    "title": "Senior Software Engineer (m/f/x) - Geographic Information Systems (GIS)",
    "company": "REWE International Dienstleistungsgesellschaft m.b.H",
    "location": "Wien, Wien, Austria",
@@ -172586,10 +172664,10 @@
    "employer_link_type": "employer_careers_board",
    "link_status": 200,
    "employer_link_status": 200,
-   "link_checked_at": "2026-12-27T07:03:07+00:00"
+   "link_checked_at": "2026-12-28T11:55:25+00:00"
   },
   {
-   "id": "smartrecruiters:REWEInternationalDienstleistungsgesellschaftmbH:638",
+   "id": "smartrecruiters:REWEInternationalDienstleistungsgesellschaftmbH:50",
    "title": "Senior Java Full Stack Entwickler:in I Verrechnung",
    "company": "REWE International Dienstleistungsgesellschaft m.b.H",
    "location": "Wien, Wien, Austria",
@@ -172625,10 +172703,10 @@
    "employer_link_type": "employer_careers_board",
    "link_status": 200,
    "employer_link_status": 200,
-   "link_checked_at": "2026-12-27T07:03:07+00:00"
+   "link_checked_at": "2026-12-28T11:55:25+00:00"
   },
   {
-   "id": "smartrecruiters:REWEInternationalDienstleistungsgesellschaftmbH:639",
+   "id": "smartrecruiters:REWEInternationalDienstleistungsgesellschaftmbH:51",
    "title": "Lead Developer (m/f/x) | Store ERP Systems",
    "company": "REWE International Dienstleistungsgesellschaft m.b.H",
    "location": "Wien, Wien, Austria",
@@ -172664,10 +172742,10 @@
    "employer_link_type": "employer_careers_board",
    "link_status": 200,
    "employer_link_status": 200,
-   "link_checked_at": "2026-12-27T07:03:07+00:00"
+   "link_checked_at": "2026-12-28T11:55:25+00:00"
   },
   {
-   "id": "smartrecruiters:REWEInternationalDienstleistungsgesellschaftmbH:640",
+   "id": "smartrecruiters:REWEInternationalDienstleistungsgesellschaftmbH:52",
    "title": "Information Security Manager:in",
    "company": "REWE International Dienstleistungsgesellschaft m.b.H",
    "location": "Wien, Wien, Austria",
@@ -172703,7 +172781,7 @@
    "employer_link_type": "employer_careers_board",
    "link_status": 200,
    "employer_link_status": 200,
-   "link_checked_at": "2026-12-27T07:03:07+00:00"
+   "link_checked_at": "2026-12-28T11:55:25+00:00"
   },
   {
    "id": "personio:magazino:407",
@@ -173091,7 +173169,7 @@
    "link_checked_at": "2026-12-28T07:37:46+00:00"
   },
   {
-   "id": "smartrecruiters:StowGroup:553",
+   "id": "smartrecruiters:StowGroup:48",
    "title": "Robotics Senior Project Engineer",
    "company": "STOW Group",
    "location": "Katowice, Wojew\u00f3dztwo \u015al\u0105skie, Poland",
@@ -173127,7 +173205,7 @@
    "employer_link_type": "employer_careers_board",
    "link_status": 200,
    "employer_link_status": 200,
-   "link_checked_at": "2026-12-27T02:56:38+00:00"
+   "link_checked_at": "2026-12-28T11:55:25+00:00"
   },
   {
    "id": "ashby:snowflake:560",
@@ -185359,7 +185437,7 @@
    "link_checked_at": "2026-12-28T11:00:27+00:00"
   },
   {
-   "id": "lever:circadiahealth:600",
+   "id": "lever:circadiahealth:53",
    "title": "Forward Deployed AI Engineer",
    "company": "Circadia Health",
    "location": "Salt Lake City, UT",
@@ -185401,7 +185479,7 @@
    "employer_link_type": "employer_careers_board",
    "link_status": 200,
    "employer_link_status": 200,
-   "link_checked_at": "2026-12-27T02:56:38+00:00"
+   "link_checked_at": "2026-12-28T11:55:25+00:00"
   },
   {
    "id": "greenhouse:billcom:582",
@@ -192937,7 +193015,7 @@
    "link_checked_at": "2026-12-28T10:11:34+00:00"
   },
   {
-   "id": "breezy:revamp-engineering-inc:528",
+   "id": "breezy:revamp-engineering-inc:54",
    "title": "Project Engineer II - Developer Services",
    "company": "Revamp Engineering",
    "location": "United States Remote",
@@ -192979,7 +193057,7 @@
    "employer_link_type": "employer_careers_board",
    "link_status": 200,
    "employer_link_status": 200,
-   "link_checked_at": "2026-12-27T04:57:16+00:00"
+   "link_checked_at": "2026-12-28T11:55:25+00:00"
   },
   {
    "id": "ashby:ovoko:617",
@@ -194833,7 +194911,7 @@
    "link_checked_at": "2026-12-28T05:17:23+00:00"
   },
   {
-   "id": "smartrecruiters:StowGroup:627",
+   "id": "smartrecruiters:StowGroup:55",
    "title": "Robotics Project Manager Italy",
    "company": "STOW Group",
    "location": "Parabiago, Lombardia, Italy",
@@ -194869,7 +194947,7 @@
    "employer_link_type": "employer_careers_board",
    "link_status": 200,
    "employer_link_status": 200,
-   "link_checked_at": "2026-12-27T02:56:38+00:00"
+   "link_checked_at": "2026-12-28T11:55:25+00:00"
   },
   {
    "id": "smartrecruiters:sigmasoftware2:622",
@@ -198616,7 +198694,7 @@
    "link_checked_at": "2026-12-28T09:12:20+00:00"
   },
   {
-   "id": "ashby:liquid-ai:567",
+   "id": "ashby:liquid-ai:56",
    "title": "Member of Technical Staff - Product Engineer, Developer Platform",
    "company": "Liquid Ai",
    "location": "San Francisco",
@@ -198652,7 +198730,7 @@
    "employer_link_type": "employer_careers_board",
    "link_status": 200,
    "employer_link_status": 200,
-   "link_checked_at": "2026-12-27T05:51:05+00:00"
+   "link_checked_at": "2026-12-28T11:55:25+00:00"
   },
   {
    "id": "ashby:hims-and-hers:546",
@@ -203488,7 +203566,7 @@
    "link_checked_at": "2026-12-28T01:19:03+00:00"
   },
   {
-   "id": "greenhouse:prove:579",
+   "id": "greenhouse:prove:57",
    "title": "Senior Software Engineer, Agentic",
    "company": "Prove",
    "location": "United States",
@@ -203523,11 +203601,11 @@
    "employer_link": "https://job-boards.greenhouse.io/prove",
    "employer_link_type": "employer_careers_board",
    "link_status": 200,
-   "employer_link_status": 403,
-   "link_checked_at": "2026-12-27T05:51:05+00:00"
+   "employer_link_status": 200,
+   "link_checked_at": "2026-12-28T11:55:25+00:00"
   },
   {
-   "id": "greenhouse:prove:580",
+   "id": "greenhouse:prove:58",
    "title": "Lead Data Engineer",
    "company": "Prove",
    "location": "New York, NY",
@@ -203562,8 +203640,8 @@
    "employer_link": "https://job-boards.greenhouse.io/prove",
    "employer_link_type": "employer_careers_board",
    "link_status": 200,
-   "employer_link_status": 403,
-   "link_checked_at": "2026-12-27T05:51:05+00:00"
+   "employer_link_status": 200,
+   "link_checked_at": "2026-12-28T11:55:25+00:00"
   },
   {
    "id": "greenhouse:onestream:629",
@@ -211306,7 +211384,7 @@
    "link_checked_at": "2026-12-28T10:11:34+00:00"
   },
   {
-   "id": "greenhouse:mavenclinic:607",
+   "id": "greenhouse:mavenclinic:59",
    "title": "Senior Security Engineer, Detection & Response",
    "company": "Maven Clinic",
    "location": "New York, NY; Remote, US (Hub cities)",
@@ -211341,8 +211419,8 @@
    "employer_link": "https://job-boards.greenhouse.io/mavenclinic",
    "employer_link_type": "employer_careers_board",
    "link_status": 200,
-   "employer_link_status": 403,
-   "link_checked_at": "2026-12-27T05:51:05+00:00"
+   "employer_link_status": 200,
+   "link_checked_at": "2026-12-28T11:55:25+00:00"
   },
   {
    "id": "greenhouse:machindustries:497",
@@ -211519,7 +211597,7 @@
    "link_checked_at": "2026-12-28T02:57:27+00:00"
   },
   {
-   "id": "ashby:knox-systems:603",
+   "id": "ashby:knox-systems:60",
    "title": "Senior Software Engineer",
    "company": "Knox Systems",
    "location": "United States | Arlington, VA",
@@ -211555,7 +211633,7 @@
    "employer_link_type": "employer_careers_board",
    "link_status": 200,
    "employer_link_status": 200,
-   "link_checked_at": "2026-12-27T04:57:16+00:00"
+   "link_checked_at": "2026-12-28T11:55:25+00:00"
   },
   {
    "id": "ashby:first-resonance:496",
@@ -217565,7 +217643,7 @@
    "link_checked_at": "2026-12-28T09:12:20+00:00"
   },
   {
-   "id": "rippling:type-one-energy-group:624",
+   "id": "rippling:type-one-energy-group:61",
    "title": "Mechanical Engineering Manager",
    "company": "Type One Energy Group, Inc.",
    "location": "Knoxville, TN",
@@ -217601,7 +217679,7 @@
    "employer_link_type": "employer_careers_board",
    "link_status": 200,
    "employer_link_status": 200,
-   "link_checked_at": "2026-12-27T05:51:05+00:00"
+   "link_checked_at": "2026-12-28T11:55:25+00:00"
   },
   {
    "id": "greenhouse:tailscale:651",
@@ -218810,7 +218888,7 @@
    "link_checked_at": "2026-12-28T07:37:46+00:00"
   },
   {
-   "id": "greenhouse:mariadbplc:621",
+   "id": "greenhouse:mariadbplc:63",
    "title": "Senior QA Automation Engineer",
    "company": "MariaDB plc",
    "location": "Remote - Poland",
@@ -218845,8 +218923,8 @@
    "employer_link": "https://job-boards.greenhouse.io/mariadbplc",
    "employer_link_type": "employer_careers_board",
    "link_status": 200,
-   "employer_link_status": 403,
-   "link_checked_at": "2026-12-27T04:57:16+00:00"
+   "employer_link_status": 200,
+   "link_checked_at": "2026-12-28T11:55:25+00:00"
   },
   {
    "id": "ashby:LatchBio:714",
@@ -220748,7 +220826,7 @@
    "link_checked_at": "2026-12-28T07:37:46+00:00"
   },
   {
-   "id": "teamtailor:qbdbv:628",
+   "id": "teamtailor:qbdbv:62",
    "title": "QA Senior Project manager",
    "company": "QbD Group",
    "location": "Rub\u00ed, Spain, ES",
@@ -220784,7 +220862,7 @@
    "employer_link_type": "employer_website",
    "link_status": 200,
    "employer_link_status": 200,
-   "link_checked_at": "2026-12-27T05:51:05+00:00"
+   "link_checked_at": "2026-12-28T11:55:25+00:00"
   },
   {
    "id": "rippling:positron:599",
@@ -223835,7 +223913,7 @@
    "link_checked_at": "2026-12-28T07:37:46+00:00"
   },
   {
-   "id": "greenhouse:epicgames:551",
+   "id": "greenhouse:epicgames:64",
    "title": "Senior Backend Programmer (SCM & CI/CD)",
    "company": "Epic Games",
    "location": "Cary,North Carolina,United States",
@@ -223871,10 +223949,10 @@
    "employer_link_type": "employer_website",
    "link_status": 403,
    "employer_link_status": 403,
-   "link_checked_at": "2026-12-27T07:58:42+00:00"
+   "link_checked_at": "2026-12-28T11:55:25+00:00"
   },
   {
-   "id": "greenhouse:epicgames:552",
+   "id": "greenhouse:epicgames:65",
    "title": "Senior AI Programmer",
    "company": "Epic Games",
    "location": "Cary,North Carolina,United States",
@@ -223910,10 +223988,10 @@
    "employer_link_type": "employer_website",
    "link_status": 403,
    "employer_link_status": 403,
-   "link_checked_at": "2026-12-27T07:58:42+00:00"
+   "link_checked_at": "2026-12-28T11:55:25+00:00"
   },
   {
-   "id": "greenhouse:epicgames:553",
+   "id": "greenhouse:epicgames:66",
    "title": "Principal Backend Programmer (Developer Platform)",
    "company": "Epic Games",
    "location": "Cary,North Carolina,United States",
@@ -223949,7 +224027,7 @@
    "employer_link_type": "employer_website",
    "link_status": 403,
    "employer_link_status": 403,
-   "link_checked_at": "2026-12-27T07:58:42+00:00"
+   "link_checked_at": "2026-12-28T11:55:25+00:00"
   },
   {
    "id": "breezy:cronoseuropa:550",
@@ -231149,7 +231227,7 @@
    "link_checked_at": "2026-12-28T02:57:27+00:00"
   },
   {
-   "id": "ashby:liquid-ai:671",
+   "id": "ashby:liquid-ai:67",
    "title": "Member of Technical Staff - Research Engineer, Omni",
    "company": "Liquid Ai",
    "location": "Boston",
@@ -231185,7 +231263,7 @@
    "employer_link_type": "employer_careers_board",
    "link_status": 200,
    "employer_link_status": 200,
-   "link_checked_at": "2026-12-27T05:51:05+00:00"
+   "link_checked_at": "2026-12-28T11:55:25+00:00"
   },
   {
    "id": "teamtailor:iqm:549",
@@ -245779,7 +245857,7 @@
    "link_checked_at": "2026-12-28T10:11:34+00:00"
   },
   {
-   "id": "personio:kipu-quantum:828",
+   "id": "personio:kipu-quantum:68",
    "title": "Senior Software Engineer (Agentic AI & Agentic Engineering)",
    "company": "Kipu Quantum",
    "location": "Berlin",
@@ -245815,10 +245893,10 @@
    "employer_link_type": "employer_careers_board",
    "link_status": 200,
    "employer_link_status": 200,
-   "link_checked_at": "2026-12-27T07:03:07+00:00"
+   "link_checked_at": "2026-12-28T11:55:25+00:00"
   },
   {
-   "id": "personio:kipu-quantum:829",
+   "id": "personio:kipu-quantum:69",
    "title": "(Junior & Senior) Quantum Engineer \u2013 Quantum Machine Learning",
    "company": "Kipu Quantum",
    "location": "Berlin",
@@ -245854,7 +245932,7 @@
    "employer_link_type": "employer_careers_board",
    "link_status": 200,
    "employer_link_status": 200,
-   "link_checked_at": "2026-12-27T07:03:07+00:00"
+   "link_checked_at": "2026-12-28T11:55:25+00:00"
   },
   {
    "id": "ashby:formationbio:596",
@@ -250054,7 +250132,7 @@
    "link_checked_at": "2026-12-28T09:12:20+00:00"
   },
   {
-   "id": "smartrecruiters:StowGroup:798",
+   "id": "smartrecruiters:StowGroup:70",
    "title": "Robotics Senior Project Engineer",
    "company": "STOW Group",
    "location": "Lokeren, Vlaams Gewest, Belgium",
@@ -250090,7 +250168,7 @@
    "employer_link_type": "employer_careers_board",
    "link_status": 200,
    "employer_link_status": 200,
-   "link_checked_at": "2026-12-27T02:56:38+00:00"
+   "link_checked_at": "2026-12-28T11:55:25+00:00"
   },
   {
    "id": "smartrecruiters:LACROIX1:531",
@@ -257051,7 +257129,7 @@
    "link_checked_at": "2026-12-28T02:57:27+00:00"
   },
   {
-   "id": "greenhouse:epicgames:660",
+   "id": "greenhouse:epicgames:71",
    "title": "Senior Language Programmer",
    "company": "Epic Games",
    "location": "Cary,North Carolina,United States",
@@ -257087,7 +257165,7 @@
    "employer_link_type": "employer_website",
    "link_status": 403,
    "employer_link_status": 403,
-   "link_checked_at": "2026-12-27T07:58:42+00:00"
+   "link_checked_at": "2026-12-28T11:55:25+00:00"
   },
   {
    "id": "breezy:cronoseuropa:633",
@@ -263972,7 +264050,7 @@
    "link_checked_at": "2026-12-28T09:12:20+00:00"
   },
   {
-   "id": "ashby:midjourney:641",
+   "id": "ashby:midjourney:72",
    "title": "Senior Cloud / Data Engineer (Data / Reconstruction / HIPAA)",
    "company": "Midjourney",
    "location": "San Francisco",
@@ -264014,7 +264092,7 @@
    "employer_link_type": "employer_careers_board",
    "link_status": 200,
    "employer_link_status": 200,
-   "link_checked_at": "2026-12-27T01:10:19+00:00"
+   "link_checked_at": "2026-12-28T11:55:25+00:00"
   },
   {
    "id": "ashby:hims-and-hers:757",
@@ -269717,7 +269795,7 @@
    "link_checked_at": "2026-12-28T02:57:27+00:00"
   },
   {
-   "id": "ashby:headway:764",
+   "id": "ashby:headway:73",
    "title": "Staff Data Scientist, SEO & AEO",
    "company": "Headway",
    "location": "New York, NY",
@@ -269759,7 +269837,7 @@
    "employer_link_type": "employer_careers_board",
    "link_status": 200,
    "employer_link_status": 200,
-   "link_checked_at": "2026-12-27T05:51:05+00:00"
+   "link_checked_at": "2026-12-28T11:55:25+00:00"
   },
   {
    "id": "greenhouse:grvty:760",
@@ -274934,7 +275012,7 @@
    "link_checked_at": "2026-12-28T10:11:34+00:00"
   },
   {
-   "id": "ashby:liquid-ai:778",
+   "id": "ashby:liquid-ai:74",
    "title": "Member of Technical Staff - ML Research Engineer, Pre-Training Data",
    "company": "Liquid Ai",
    "location": "San Francisco",
@@ -274970,7 +275048,7 @@
    "employer_link_type": "employer_careers_board",
    "link_status": 200,
    "employer_link_status": 200,
-   "link_checked_at": "2026-12-27T05:51:05+00:00"
+   "link_checked_at": "2026-12-28T11:55:25+00:00"
   },
   {
    "id": "greenhouse:justworks:680",
@@ -288012,7 +288090,7 @@
    "link_checked_at": "2026-12-28T07:37:46+00:00"
   },
   {
-   "id": "smartrecruiters:redcare-pharmacy:837",
+   "id": "smartrecruiters:redcare-pharmacy:75",
    "title": "Senior Manager Quality Assurance Telematik und ePrescription (m/w/d)",
    "company": "Redcare Pharmacy",
    "location": "Cologne, , Germany",
@@ -288048,7 +288126,7 @@
    "employer_link_type": "employer_careers_board",
    "link_status": 200,
    "employer_link_status": 200,
-   "link_checked_at": "2026-12-27T03:57:48+00:00"
+   "link_checked_at": "2026-12-28T11:55:25+00:00"
   },
   {
    "id": "ashby:moss:835",
@@ -291538,7 +291616,7 @@
    "link_checked_at": "2026-12-28T04:05:22+00:00"
   },
   {
-   "id": "greenhouse:tide:936",
+   "id": "greenhouse:tide:76",
    "title": "Head of Engineering, Tide Credit Services",
    "company": "Careers at Tide",
    "location": "Bulgaria",
@@ -291573,11 +291651,11 @@
    "employer_link": "https://job-boards.greenhouse.io/tide",
    "employer_link_type": "employer_careers_board",
    "link_status": 200,
-   "employer_link_status": 403,
-   "link_checked_at": "2026-12-27T07:03:07+00:00"
+   "employer_link_status": 200,
+   "link_checked_at": "2026-12-28T11:55:25+00:00"
   },
   {
-   "id": "greenhouse:tide:937",
+   "id": "greenhouse:tide:77",
    "title": "Head of Engineering, Tide Credit Services",
    "company": "Careers at Tide",
    "location": "Lithuania",
@@ -291612,8 +291690,8 @@
    "employer_link": "https://job-boards.greenhouse.io/tide",
    "employer_link_type": "employer_careers_board",
    "link_status": 200,
-   "employer_link_status": 403,
-   "link_checked_at": "2026-12-27T07:03:07+00:00"
+   "employer_link_status": 200,
+   "link_checked_at": "2026-12-28T11:55:25+00:00"
   },
   {
    "id": "greenhouse:zscaler:937",
@@ -296383,7 +296461,7 @@
    "link_checked_at": "2026-12-21T05:06:58+00:00"
   },
   {
-   "id": "greenhouse:tide:947",
+   "id": "greenhouse:tide:80",
    "title": "Site Reliability Engineering Manager",
    "company": "Careers at Tide",
    "location": "Lithuania",
@@ -296418,11 +296496,11 @@
    "employer_link": "https://job-boards.greenhouse.io/tide",
    "employer_link_type": "employer_careers_board",
    "link_status": 200,
-   "employer_link_status": 403,
-   "link_checked_at": "2026-12-27T07:03:07+00:00"
+   "employer_link_status": 200,
+   "link_checked_at": "2026-12-28T11:55:25+00:00"
   },
   {
-   "id": "greenhouse:tide:948",
+   "id": "greenhouse:tide:79",
    "title": "Site Reliability Engineering Manager",
    "company": "Careers at Tide",
    "location": "Bulgaria",
@@ -296457,8 +296535,8 @@
    "employer_link": "https://job-boards.greenhouse.io/tide",
    "employer_link_type": "employer_careers_board",
    "link_status": 200,
-   "employer_link_status": 403,
-   "link_checked_at": "2026-12-27T07:03:07+00:00"
+   "employer_link_status": 200,
+   "link_checked_at": "2026-12-28T11:55:25+00:00"
   },
   {
    "id": "ashby:away:720",
@@ -298144,7 +298222,7 @@
    "link_checked_at": "2026-12-21T09:09:55+00:00"
   },
   {
-   "id": "personio:intigriti:843",
+   "id": "personio:intigriti:78",
    "title": "Senior Software Engineer",
    "company": "Intigriti NV",
    "location": "Antwerp",
@@ -298180,7 +298258,7 @@
    "employer_link_type": "employer_careers_board",
    "link_status": 200,
    "employer_link_status": 200,
-   "link_checked_at": "2026-12-27T05:51:05+00:00"
+   "link_checked_at": "2026-12-28T11:55:25+00:00"
   },
   {
    "id": "ashby:infisical:931",
@@ -302338,7 +302416,7 @@
    "link_checked_at": "2026-12-28T05:17:23+00:00"
   },
   {
-   "id": "smartrecruiters:redcare-pharmacy:886",
+   "id": "smartrecruiters:redcare-pharmacy:81",
    "title": "Staff Fullstack Engineer, Retail (m/f/d)",
    "company": "Redcare Pharmacy",
    "location": "M\u00fcnchen, BY, Germany",
@@ -302374,10 +302452,10 @@
    "employer_link_type": "employer_careers_board",
    "link_status": 200,
    "employer_link_status": 200,
-   "link_checked_at": "2026-12-27T03:57:48+00:00"
+   "link_checked_at": "2026-12-28T11:55:25+00:00"
   },
   {
-   "id": "smartrecruiters:redcare-pharmacy:887",
+   "id": "smartrecruiters:redcare-pharmacy:82",
    "title": "Staff Fullstack Engineer, Retail (m/f/d)",
    "company": "Redcare Pharmacy",
    "location": "Hamburg, HH, Germany",
@@ -302413,10 +302491,10 @@
    "employer_link_type": "employer_careers_board",
    "link_status": 200,
    "employer_link_status": 200,
-   "link_checked_at": "2026-12-27T03:57:48+00:00"
+   "link_checked_at": "2026-12-28T11:55:25+00:00"
   },
   {
-   "id": "smartrecruiters:redcare-pharmacy:888",
+   "id": "smartrecruiters:redcare-pharmacy:83",
    "title": "Staff Fullstack Engineer, Retail (m/f/d)",
    "company": "Redcare Pharmacy",
    "location": "K\u00f6ln, NRW, Germany",
@@ -302452,10 +302530,10 @@
    "employer_link_type": "employer_careers_board",
    "link_status": 200,
    "employer_link_status": 200,
-   "link_checked_at": "2026-12-27T03:57:48+00:00"
+   "link_checked_at": "2026-12-28T11:55:25+00:00"
   },
   {
-   "id": "smartrecruiters:redcare-pharmacy:889",
+   "id": "smartrecruiters:redcare-pharmacy:84",
    "title": "Staff Fullstack Engineer, Retail (m/f/d)",
    "company": "Redcare Pharmacy",
    "location": "Berlin, BE, Germany",
@@ -302491,7 +302569,7 @@
    "employer_link_type": "employer_careers_board",
    "link_status": 200,
    "employer_link_status": 200,
-   "link_checked_at": "2026-12-27T03:57:48+00:00"
+   "link_checked_at": "2026-12-28T11:55:25+00:00"
   },
   {
    "id": "greenhouse:mozilla:966",
@@ -311400,7 +311478,7 @@
    "link_checked_at": "2026-12-28T11:00:27+00:00"
   },
   {
-   "id": "greenhouse:epicgames:790",
+   "id": "greenhouse:epicgames:87",
    "title": "Senior Machine Learning Engineer, Discovery Recommendations",
    "company": "Epic Games",
    "location": "Cary,North Carolina,United States",
@@ -311436,10 +311514,10 @@
    "employer_link_type": "employer_website",
    "link_status": 403,
    "employer_link_status": 403,
-   "link_checked_at": "2026-12-27T07:58:42+00:00"
+   "link_checked_at": "2026-12-28T11:55:25+00:00"
   },
   {
-   "id": "greenhouse:epicgames:791",
+   "id": "greenhouse:epicgames:88",
    "title": "Senior Data Scientist, Transparency & Regulatory",
    "company": "Epic Games",
    "location": "Cary,North Carolina,United States",
@@ -311475,7 +311553,7 @@
    "employer_link_type": "employer_website",
    "link_status": 403,
    "employer_link_status": 403,
-   "link_checked_at": "2026-12-27T07:58:42+00:00"
+   "link_checked_at": "2026-12-28T11:55:25+00:00"
   },
   {
    "id": "greenhouse:echodynecorp:815",
@@ -312156,7 +312234,7 @@
    "link_checked_at": "2026-12-22T01:11:35+00:00"
   },
   {
-   "id": "greenhouse:tide:997",
+   "id": "greenhouse:tide:89",
    "title": "Staff Platform Engineer",
    "company": "Careers at Tide",
    "location": "Lithuania",
@@ -312191,11 +312269,11 @@
    "employer_link": "https://job-boards.greenhouse.io/tide",
    "employer_link_type": "employer_careers_board",
    "link_status": 200,
-   "employer_link_status": 403,
-   "link_checked_at": "2026-12-27T07:03:07+00:00"
+   "employer_link_status": 200,
+   "link_checked_at": "2026-12-28T11:55:25+00:00"
   },
   {
-   "id": "greenhouse:tide:996",
+   "id": "greenhouse:tide:90",
    "title": "Staff Platform Engineer",
    "company": "Careers at Tide",
    "location": "Bulgaria",
@@ -312230,11 +312308,11 @@
    "employer_link": "https://job-boards.greenhouse.io/tide",
    "employer_link_type": "employer_careers_board",
    "link_status": 200,
-   "employer_link_status": 403,
-   "link_checked_at": "2026-12-27T07:03:07+00:00"
+   "employer_link_status": 200,
+   "link_checked_at": "2026-12-28T11:55:25+00:00"
   },
   {
-   "id": "greenhouse:tide:998",
+   "id": "greenhouse:tide:91",
    "title": "Engineering Manager, Core Infrastructure",
    "company": "Careers at Tide",
    "location": "Lithuania",
@@ -312269,8 +312347,8 @@
    "employer_link": "https://job-boards.greenhouse.io/tide",
    "employer_link_type": "employer_careers_board",
    "link_status": 200,
-   "employer_link_status": 403,
-   "link_checked_at": "2026-12-27T07:03:07+00:00"
+   "employer_link_status": 200,
+   "link_checked_at": "2026-12-28T11:55:25+00:00"
   },
   {
    "id": "greenhouse:zscaler:987",
@@ -312552,7 +312630,7 @@
    "link_checked_at": "2026-12-28T11:00:27+00:00"
   },
   {
-   "id": "greenhouse:mariadbplc:895",
+   "id": "greenhouse:mariadbplc:86",
    "title": "Senior Site Reliability Engineer - Cloud Database Platform",
    "company": "MariaDB plc",
    "location": "Remote - US - UT",
@@ -312587,8 +312665,8 @@
    "employer_link": "https://job-boards.greenhouse.io/mariadbplc",
    "employer_link_type": "employer_careers_board",
    "link_status": 200,
-   "employer_link_status": 403,
-   "link_checked_at": "2026-12-27T04:57:16+00:00"
+   "employer_link_status": 200,
+   "link_checked_at": "2026-12-28T11:55:25+00:00"
   },
   {
    "id": "greenhouse:infuse:857",
@@ -313806,7 +313884,7 @@
    "link_checked_at": "2026-12-28T02:57:27+00:00"
   },
   {
-   "id": "teamtailor:qbdbv:879",
+   "id": "teamtailor:qbdbv:85",
    "title": "Senior Project Manager Software Services",
    "company": "QbD Group",
    "location": "Breda, Netherlands, NL",
@@ -313842,7 +313920,7 @@
    "employer_link_type": "employer_website",
    "link_status": 200,
    "employer_link_status": 200,
-   "link_checked_at": "2026-12-27T05:51:05+00:00"
+   "link_checked_at": "2026-12-28T11:55:25+00:00"
   },
   {
    "id": "greenhouse:decathlontechnology:997",
@@ -316431,7 +316509,7 @@
    "link_checked_at": "2026-12-28T02:57:27+00:00"
   },
   {
-   "id": "rippling:type-one-energy-group:894",
+   "id": "rippling:type-one-energy-group:92",
    "title": "Senior Engineer - Industrial Control Systems Technical Lead",
    "company": "Type One Energy Group, Inc.",
    "location": "Knoxville, TN",
@@ -316467,7 +316545,7 @@
    "employer_link_type": "employer_careers_board",
    "link_status": 200,
    "employer_link_status": 200,
-   "link_checked_at": "2026-12-27T05:51:05+00:00"
+   "link_checked_at": "2026-12-28T11:55:25+00:00"
   },
   {
    "id": "greenhouse:thetradedesk:820",
@@ -320619,7 +320697,7 @@
    "link_checked_at": "2026-12-28T02:57:27+00:00"
   },
   {
-   "id": "greenhouse:epicgames:826",
+   "id": "greenhouse:epicgames:93",
    "title": "Senior Tools Programmer, UI & AI Workflows",
    "company": "Epic Games",
    "location": "Cary,North Carolina,United States",
@@ -320655,7 +320733,7 @@
    "employer_link_type": "employer_website",
    "link_status": 403,
    "employer_link_status": 403,
-   "link_checked_at": "2026-12-27T07:58:42+00:00"
+   "link_checked_at": "2026-12-28T11:55:25+00:00"
   },
   {
    "id": "greenhouse:coinbase:911",
@@ -321438,7 +321516,7 @@
    "link_checked_at": "2026-12-28T11:00:27+00:00"
   },
   {
-   "id": "greenhouse:tide:1021",
+   "id": "greenhouse:tide:94",
    "title": "Engineering Manager, Core Infrastructure",
    "company": "Careers at Tide",
    "location": "Bulgaria",
@@ -321473,8 +321551,8 @@
    "employer_link": "https://job-boards.greenhouse.io/tide",
    "employer_link_type": "employer_careers_board",
    "link_status": 200,
-   "employer_link_status": 403,
-   "link_checked_at": "2026-12-27T07:03:07+00:00"
+   "employer_link_status": 200,
+   "link_checked_at": "2026-12-28T11:55:25+00:00"
   },
   {
    "id": "greenhouse:asana:781",
@@ -323487,7 +323565,7 @@
    "link_checked_at": "2026-12-28T10:11:34+00:00"
   },
   {
-   "id": "smartrecruiters:StowGroup:1022",
+   "id": "smartrecruiters:StowGroup:95",
    "title": "Robotics Warehouse Manager",
    "company": "STOW Group",
    "location": "Lokeren, Vlaams Gewest, Belgium",
@@ -323523,7 +323601,7 @@
    "employer_link_type": "employer_careers_board",
    "link_status": 200,
    "employer_link_status": 200,
-   "link_checked_at": "2026-12-27T02:56:38+00:00"
+   "link_checked_at": "2026-12-28T11:55:25+00:00"
   },
   {
    "id": "greenhouse:soficonv:814",
@@ -326143,7 +326221,7 @@
    "link_checked_at": "2026-12-28T02:57:27+00:00"
   },
   {
-   "id": "ashby:headway:922",
+   "id": "ashby:headway:96",
    "title": "Senior Data Scientist",
    "company": "Headway",
    "location": "New York, NY",
@@ -326185,7 +326263,7 @@
    "employer_link_type": "employer_careers_board",
    "link_status": 200,
    "employer_link_status": 200,
-   "link_checked_at": "2026-12-27T05:51:05+00:00"
+   "link_checked_at": "2026-12-28T11:55:25+00:00"
   },
   {
    "id": "greenhouse:gusto:915",
@@ -329815,7 +329893,7 @@
    "link_checked_at": "2026-12-28T11:00:27+00:00"
   },
   {
-   "id": "greenhouse:epicgames:861",
+   "id": "greenhouse:epicgames:98",
    "title": "SDET Manager",
    "company": "Epic Games",
    "location": "Bellevue,Washington,United States",
@@ -329857,10 +329935,10 @@
    "employer_link_type": "employer_website",
    "link_status": 403,
    "employer_link_status": 403,
-   "link_checked_at": "2026-12-27T07:58:42+00:00"
+   "link_checked_at": "2026-12-28T11:55:25+00:00"
   },
   {
-   "id": "greenhouse:epicgames:860",
+   "id": "greenhouse:epicgames:97",
    "title": "SDET Manager",
    "company": "Epic Games",
    "location": "Cary,North Carolina,United States",
@@ -329896,7 +329974,7 @@
    "employer_link_type": "employer_website",
    "link_status": 403,
    "employer_link_status": 403,
-   "link_checked_at": "2026-12-27T07:58:42+00:00"
+   "link_checked_at": "2026-12-28T11:55:25+00:00"
   },
   {
    "id": "breezy:cronoseuropa:842",
@@ -334099,7 +334177,7 @@
    "link_checked_at": "2026-12-28T11:00:27+00:00"
   },
   {
-   "id": "greenhouse:tide:1056",
+   "id": "greenhouse:tide:99",
    "title": "Engineering Manager - Company Secretariat",
    "company": "Careers at Tide",
    "location": "Lithuania",
@@ -334134,11 +334212,11 @@
    "employer_link": "https://job-boards.greenhouse.io/tide",
    "employer_link_type": "employer_careers_board",
    "link_status": 200,
-   "employer_link_status": 403,
-   "link_checked_at": "2026-12-27T07:03:07+00:00"
+   "employer_link_status": 200,
+   "link_checked_at": "2026-12-28T11:55:25+00:00"
   },
   {
-   "id": "greenhouse:tide:1057",
+   "id": "greenhouse:tide:100",
    "title": "Engineering Manager - Company Formation",
    "company": "Careers at Tide",
    "location": "Lithuania",
@@ -334173,8 +334251,8 @@
    "employer_link": "https://job-boards.greenhouse.io/tide",
    "employer_link_type": "employer_careers_board",
    "link_status": 200,
-   "employer_link_status": 403,
-   "link_checked_at": "2026-12-27T07:03:07+00:00"
+   "employer_link_status": 200,
+   "link_checked_at": "2026-12-28T11:55:25+00:00"
   },
   {
    "id": "greenhouse:altentechnologyusa:821",
@@ -335695,7 +335773,7 @@
    "link_checked_at": "2026-12-28T01:19:03+00:00"
   },
   {
-   "id": "smartrecruiters:redcare-pharmacy:982",
+   "id": "smartrecruiters:redcare-pharmacy:101",
    "title": "Senior Data Engineer (m/f/d)",
    "company": "Redcare Pharmacy",
    "location": "Cologne, , Germany",
@@ -335731,7 +335809,7 @@
    "employer_link_type": "employer_careers_board",
    "link_status": 200,
    "employer_link_status": 200,
-   "link_checked_at": "2026-12-27T03:57:48+00:00"
+   "link_checked_at": "2026-12-28T11:55:25+00:00"
   },
   {
    "id": "greenhouse:planetlabs:937",
@@ -364345,7 +364423,7 @@
    "link_checked_at": "2026-12-28T09:12:20+00:00"
   },
   {
-   "id": "smartrecruiters:redcare-pharmacy:1083",
+   "id": "smartrecruiters:redcare-pharmacy:102",
    "title": "Senior Data Analyst (m/f/d)",
    "company": "Redcare Pharmacy",
    "location": "Cologne, , Germany",
@@ -364381,7 +364459,7 @@
    "employer_link_type": "employer_careers_board",
    "link_status": 200,
    "employer_link_status": 200,
-   "link_checked_at": "2026-12-27T03:57:48+00:00"
+   "link_checked_at": "2026-12-28T11:55:25+00:00"
   },
   {
    "id": "greenhouse:ionos2:1147",
@@ -368537,7 +368615,7 @@
    "link_checked_at": "2026-12-28T07:37:46+00:00"
   },
   {
-   "id": "smartrecruiters:StowGroup:1146",
+   "id": "smartrecruiters:StowGroup:103",
    "title": "Project Manager, Robotics",
    "company": "STOW Group",
    "location": "Romeoville, IL, United States",
@@ -368573,7 +368651,7 @@
    "employer_link_type": "employer_careers_board",
    "link_status": 200,
    "employer_link_status": 200,
-   "link_checked_at": "2026-12-27T02:56:38+00:00"
+   "link_checked_at": "2026-12-28T11:55:25+00:00"
   },
   {
    "id": "greenhouse:reddit:1018",
@@ -383252,7 +383330,7 @@
    "link_checked_at": "2026-12-28T09:12:20+00:00"
   },
   {
-   "id": "smartrecruiters:redcare-pharmacy:1147",
+   "id": "smartrecruiters:redcare-pharmacy:104",
    "title": "Senior iOS Developer, AdTech (m/f/d)",
    "company": "Redcare Pharmacy",
    "location": "M\u00fcnchen, BY, Germany",
@@ -383288,10 +383366,10 @@
    "employer_link_type": "employer_careers_board",
    "link_status": 200,
    "employer_link_status": 200,
-   "link_checked_at": "2026-12-27T03:57:48+00:00"
+   "link_checked_at": "2026-12-28T11:55:25+00:00"
   },
   {
-   "id": "smartrecruiters:redcare-pharmacy:1148",
+   "id": "smartrecruiters:redcare-pharmacy:105",
    "title": "Senior iOS Developer, AdTech (m/f/d)",
    "company": "Redcare Pharmacy",
    "location": "Hamburg, HH, Germany",
@@ -383327,10 +383405,10 @@
    "employer_link_type": "employer_careers_board",
    "link_status": 200,
    "employer_link_status": 200,
-   "link_checked_at": "2026-12-27T03:57:48+00:00"
+   "link_checked_at": "2026-12-28T11:55:25+00:00"
   },
   {
-   "id": "smartrecruiters:redcare-pharmacy:1149",
+   "id": "smartrecruiters:redcare-pharmacy:106",
    "title": "Senior iOS Developer, AdTech (m/f/d)",
    "company": "Redcare Pharmacy",
    "location": "Berlin, BE, Germany",
@@ -383366,7 +383444,7 @@
    "employer_link_type": "employer_careers_board",
    "link_status": 200,
    "employer_link_status": 200,
-   "link_checked_at": "2026-12-27T03:57:48+00:00"
+   "link_checked_at": "2026-12-28T11:55:25+00:00"
   },
   {
    "id": "greenhouse:decathlontechnologyen:903",
@@ -384332,7 +384410,7 @@
    "link_checked_at": "2026-12-28T11:00:27+00:00"
   },
   {
-   "id": "greenhouse:mavenclinic:1096",
+   "id": "greenhouse:mavenclinic:107",
    "title": "Staff Security Engineer, Detection & Response",
    "company": "Maven Clinic",
    "location": "New York, NY; Remote, US (Hub cities)",
@@ -384367,8 +384445,8 @@
    "employer_link": "https://job-boards.greenhouse.io/mavenclinic",
    "employer_link_type": "employer_careers_board",
    "link_status": 200,
-   "employer_link_status": 403,
-   "link_checked_at": "2026-12-27T05:51:05+00:00"
+   "employer_link_status": 200,
+   "link_checked_at": "2026-12-28T11:55:25+00:00"
   },
   {
    "id": "ashby:hinge-health:1047",
@@ -387215,7 +387293,7 @@
    "link_checked_at": "2026-12-28T10:11:34+00:00"
   },
   {
-   "id": "ashby:healthleap:1170",
+   "id": "ashby:healthleap:111",
    "title": "Senior Data Engineer",
    "company": "Healthleap",
    "location": "San Francisco Office",
@@ -387257,7 +387335,7 @@
    "employer_link_type": "employer_careers_board",
    "link_status": 200,
    "employer_link_status": 200,
-   "link_checked_at": "2026-12-27T03:57:48+00:00"
+   "link_checked_at": "2026-12-28T11:55:25+00:00"
   },
   {
    "id": "greenhouse:engine:1238",
@@ -387563,7 +387641,7 @@
    "link_checked_at": "2026-12-28T04:05:22+00:00"
   },
   {
-   "id": "greenhouse:epicgames:1041",
+   "id": "greenhouse:epicgames:112",
    "title": "Senior Rendering Programmer",
    "company": "Epic Games",
    "location": "Cary,North Carolina,United States",
@@ -387599,10 +387677,10 @@
    "employer_link_type": "employer_website",
    "link_status": 403,
    "employer_link_status": 403,
-   "link_checked_at": "2026-12-27T07:58:42+00:00"
+   "link_checked_at": "2026-12-28T11:55:25+00:00"
   },
   {
-   "id": "greenhouse:epicgames:1042",
+   "id": "greenhouse:epicgames:113",
    "title": "Lead Gameplay Programmer",
    "company": "Epic Games",
    "location": "Porto Alegre,Rio Grande do Sul,Brazil",
@@ -387638,7 +387716,7 @@
    "employer_link_type": "employer_website",
    "link_status": 403,
    "employer_link_status": 403,
-   "link_checked_at": "2026-12-27T07:58:42+00:00"
+   "link_checked_at": "2026-12-28T11:55:25+00:00"
   },
   {
    "id": "greenhouse:block:972",
@@ -387860,7 +387938,7 @@
    "link_checked_at": "2026-12-28T10:11:34+00:00"
   },
   {
-   "id": "greenhouse:turing:828",
+   "id": "greenhouse:turing:108",
    "title": "Staff Research Engineer, Frontier Data",
    "company": "Turing",
    "location": "United States",
@@ -387895,11 +387973,11 @@
    "employer_link": "https://job-boards.greenhouse.io/turing",
    "employer_link_type": "employer_careers_board",
    "link_status": 200,
-   "employer_link_status": 403,
-   "link_checked_at": "2026-12-27T02:03:16+00:00"
+   "employer_link_status": 200,
+   "link_checked_at": "2026-12-28T11:55:25+00:00"
   },
   {
-   "id": "greenhouse:turing:829",
+   "id": "greenhouse:turing:109",
    "title": "Senior Research Engineer, Frontier Data",
    "company": "Turing",
    "location": "United States",
@@ -387934,11 +388012,11 @@
    "employer_link": "https://job-boards.greenhouse.io/turing",
    "employer_link_type": "employer_careers_board",
    "link_status": 200,
-   "employer_link_status": 403,
-   "link_checked_at": "2026-12-27T02:03:16+00:00"
+   "employer_link_status": 200,
+   "link_checked_at": "2026-12-28T11:55:25+00:00"
   },
   {
-   "id": "greenhouse:turing:830",
+   "id": "greenhouse:turing:110",
    "title": "Senior Research Engineer",
    "company": "Turing",
    "location": "United States",
@@ -387973,8 +388051,8 @@
    "employer_link": "https://job-boards.greenhouse.io/turing",
    "employer_link_type": "employer_careers_board",
    "link_status": 200,
-   "employer_link_status": 403,
-   "link_checked_at": "2026-12-27T02:03:16+00:00"
+   "employer_link_status": 200,
+   "link_checked_at": "2026-12-28T11:55:25+00:00"
   },
   {
    "id": "greenhouse:skhynixmemorysolutionsamericainc:967",
@@ -393530,7 +393608,7 @@
    "link_checked_at": "2026-12-28T07:37:46+00:00"
   },
   {
-   "id": "ashby:starpath.space:844",
+   "id": "ashby:starpath.space:114",
    "title": "Electrical Engineer (Early)",
    "company": "Starpath Space",
    "location": "Carson, CA",
@@ -393572,10 +393650,10 @@
    "employer_link_type": "employer_careers_board",
    "link_status": 200,
    "employer_link_status": 200,
-   "link_checked_at": "2026-12-27T02:03:16+00:00"
+   "link_checked_at": "2026-12-28T11:55:25+00:00"
   },
   {
-   "id": "ashby:starpath.space:845",
+   "id": "ashby:starpath.space:115",
    "title": "Electrical Engineer",
    "company": "Starpath Space",
    "location": "Carson, CA",
@@ -393617,7 +393695,7 @@
    "employer_link_type": "employer_careers_board",
    "link_status": 200,
    "employer_link_status": 200,
-   "link_checked_at": "2026-12-27T02:03:16+00:00"
+   "link_checked_at": "2026-12-28T11:55:25+00:00"
   },
   {
    "id": "bamboohr:specteraerospace:1262",
@@ -396491,7 +396569,7 @@
    "link_checked_at": "2026-12-28T11:00:27+00:00"
   },
   {
-   "id": "smartrecruiters:redcare-pharmacy:1195",
+   "id": "smartrecruiters:redcare-pharmacy:116",
    "title": "Senior ML Engineer, Retail Media (m/f/d)",
    "company": "Redcare Pharmacy",
    "location": "Cologne, , Germany",
@@ -396527,7 +396605,7 @@
    "employer_link_type": "employer_careers_board",
    "link_status": 200,
    "employer_link_status": 200,
-   "link_checked_at": "2026-12-27T03:57:48+00:00"
+   "link_checked_at": "2026-12-28T11:55:25+00:00"
   },
   {
    "id": "ashby:neko-health:1116",
@@ -402257,7 +402335,7 @@
    "link_checked_at": "2026-12-28T04:05:22+00:00"
   },
   {
-   "id": "ashby:midjourney:999",
+   "id": "ashby:midjourney:117",
    "title": "Senior Machine Learning Engineer (Clinical Team)",
    "company": "Midjourney",
    "location": "San Francisco Bay Area Hybrid",
@@ -402299,10 +402377,10 @@
    "employer_link_type": "employer_careers_board",
    "link_status": 200,
    "employer_link_status": 200,
-   "link_checked_at": "2026-12-27T01:10:19+00:00"
+   "link_checked_at": "2026-12-28T11:55:25+00:00"
   },
   {
-   "id": "ashby:midjourney:1000",
+   "id": "ashby:midjourney:118",
    "title": "Physical Scientist / Test Engineer",
    "company": "Midjourney",
    "location": "San Francisco Bay Area Hybrid",
@@ -402344,7 +402422,7 @@
    "employer_link_type": "employer_careers_board",
    "link_status": 200,
    "employer_link_status": 200,
-   "link_checked_at": "2026-12-27T01:10:19+00:00"
+   "link_checked_at": "2026-12-28T11:55:25+00:00"
   },
   {
    "id": "greenhouse:infuse:941",
@@ -407067,7 +407145,7 @@
    "link_checked_at": "2026-12-28T07:37:46+00:00"
   },
   {
-   "id": "ashby:anyscale:1149",
+   "id": "ashby:anyscale:119",
    "title": "Staff Software Engineer, Ray Core",
    "company": "Anyscale",
    "location": "San Francisco",
@@ -407109,7 +407187,7 @@
    "employer_link_type": "employer_careers_board",
    "link_status": 200,
    "employer_link_status": 200,
-   "link_checked_at": "2026-12-27T05:51:05+00:00"
+   "link_checked_at": "2026-12-28T11:55:25+00:00"
   },
   {
    "id": "greenhouse:darkwolfsolutions:1267",
@@ -411237,7 +411315,7 @@
    "link_checked_at": "2026-12-28T05:17:23+00:00"
   },
   {
-   "id": "greenhouse:epicgames:1117",
+   "id": "greenhouse:epicgames:121",
    "title": "Senior Mobile Programmer",
    "company": "Epic Games",
    "location": "Cary,North Carolina,United States",
@@ -411273,10 +411351,10 @@
    "employer_link_type": "employer_website",
    "link_status": 403,
    "employer_link_status": 403,
-   "link_checked_at": "2026-12-27T07:58:42+00:00"
+   "link_checked_at": "2026-12-28T11:55:25+00:00"
   },
   {
-   "id": "greenhouse:epicgames:1116",
+   "id": "greenhouse:epicgames:120",
    "title": "Senior Mobile Programmer",
    "company": "Epic Games",
    "location": "Porto Alegre,Rio Grande do Sul,Brazil",
@@ -411312,7 +411390,7 @@
    "employer_link_type": "employer_website",
    "link_status": 403,
    "employer_link_status": 403,
-   "link_checked_at": "2026-12-27T07:58:42+00:00"
+   "link_checked_at": "2026-12-28T11:55:25+00:00"
   },
   {
    "id": "greenhouse:ebury:1299",
@@ -413472,7 +413550,7 @@
    "link_checked_at": "2026-12-28T09:12:20+00:00"
   },
   {
-   "id": "greenhouse:tide:1270",
+   "id": "greenhouse:tide:122",
    "title": "VP Engineering, Ongoing Monitoring",
    "company": "Careers at Tide",
    "location": "Berlin, Germany",
@@ -413507,8 +413585,8 @@
    "employer_link": "https://job-boards.greenhouse.io/tide",
    "employer_link_type": "employer_careers_board",
    "link_status": 200,
-   "employer_link_status": 403,
-   "link_checked_at": "2026-12-27T07:03:07+00:00"
+   "employer_link_status": 200,
+   "link_checked_at": "2026-12-28T11:55:25+00:00"
   },
   {
    "id": "greenhouse:arxroboticsgmbh:1182",
@@ -424637,7 +424715,7 @@
    "link_checked_at": "2026-12-28T10:11:34+00:00"
   },
   {
-   "id": "ashby:anyscale:1201",
+   "id": "ashby:anyscale:123",
    "title": "Staff Software Engineer, Ray Data",
    "company": "Anyscale",
    "location": "San Francisco",
@@ -424679,7 +424757,7 @@
    "employer_link_type": "employer_careers_board",
    "link_status": 200,
    "employer_link_status": 200,
-   "link_checked_at": "2026-12-27T05:51:05+00:00"
+   "link_checked_at": "2026-12-28T11:55:25+00:00"
   },
   {
    "id": "ashby:airspace-intelligence.com:1210",
@@ -434395,7 +434473,7 @@
    "link_checked_at": "2026-12-28T09:12:20+00:00"
   },
   {
-   "id": "ashby:anyscale:1239",
+   "id": "ashby:anyscale:124",
    "title": "Software Engineer (Ray Core)",
    "company": "Anyscale",
    "location": "San Francisco",
@@ -434437,7 +434515,7 @@
    "employer_link_type": "employer_careers_board",
    "link_status": 200,
    "employer_link_status": 200,
-   "link_checked_at": "2026-12-27T05:51:05+00:00"
+   "link_checked_at": "2026-12-28T11:55:25+00:00"
   },
   {
    "id": "ashby:taktile:1116",
@@ -434479,7 +434557,7 @@
    "link_checked_at": "2026-12-28T11:00:27+00:00"
   },
   {
-   "id": "smartrecruiters:redcare-pharmacy:1306",
+   "id": "smartrecruiters:redcare-pharmacy:125",
    "title": "Staff Data Analyst (m/f/d)",
    "company": "Redcare Pharmacy",
    "location": "Berlin, BE, Germany",
@@ -434515,7 +434593,7 @@
    "employer_link_type": "employer_careers_board",
    "link_status": 200,
    "employer_link_status": 200,
-   "link_checked_at": "2026-12-27T03:57:48+00:00"
+   "link_checked_at": "2026-12-28T11:55:25+00:00"
   },
   {
    "id": "personio:okapiorbits:1145",
@@ -439853,7 +439931,7 @@
    "link_checked_at": "2026-12-28T10:11:34+00:00"
   },
   {
-   "id": "greenhouse:mariadbplc:1261",
+   "id": "greenhouse:mariadbplc:126",
    "title": "Senior Data Analytics Engineer",
    "company": "MariaDB plc",
    "location": "Remote -- Romania",
@@ -439878,9 +439956,9 @@
    "salary_max_eur_annual": null,
    "linkedin_status": "not checked",
    "visa_sponsorship": "not stated",
-   "visa_evidence": null,
-   "visa_evidence_type": "none",
-   "visa_evidence_source": null,
+   "visa_evidence": "an equal opportunity employer dedicated to creating a welcoming and inclusive workplace for everyone. MariaDB does not sponsor work visas or relocation. MariaDB is committed to providing accommodations for individuals with disabilities within our application an",
+   "visa_evidence_type": "explicit_no_sponsorship",
+   "visa_evidence_source": "greenhouse posting description (ATS API)",
    "job_url": "https://job-boards.eu.greenhouse.io/mariadbplc/jobs/4960498101",
    "apply_url": "https://job-boards.eu.greenhouse.io/mariadbplc/jobs/4960498101",
    "employer_website_url": null,
@@ -439888,11 +439966,11 @@
    "employer_link": "https://job-boards.greenhouse.io/mariadbplc",
    "employer_link_type": "employer_careers_board",
    "link_status": 200,
-   "employer_link_status": 403,
-   "link_checked_at": "2026-12-27T04:57:16+00:00"
+   "employer_link_status": 200,
+   "link_checked_at": "2026-12-28T11:55:25+00:00"
   },
   {
-   "id": "greenhouse:mariadbplc:1260",
+   "id": "greenhouse:mariadbplc:127",
    "title": "Senior Data Analytics Engineer",
    "company": "MariaDB plc",
    "location": "Remote - Bulgaria",
@@ -439917,9 +439995,9 @@
    "salary_max_eur_annual": null,
    "linkedin_status": "not checked",
    "visa_sponsorship": "not stated",
-   "visa_evidence": null,
-   "visa_evidence_type": "none",
-   "visa_evidence_source": null,
+   "visa_evidence": "an equal opportunity employer dedicated to creating a welcoming and inclusive workplace for everyone. MariaDB does not sponsor work visas or relocation. MariaDB is committed to providing accommodations for individuals with disabilities within our application an",
+   "visa_evidence_type": "explicit_no_sponsorship",
+   "visa_evidence_source": "greenhouse posting description (ATS API)",
    "job_url": "https://job-boards.eu.greenhouse.io/mariadbplc/jobs/4960497101",
    "apply_url": "https://job-boards.eu.greenhouse.io/mariadbplc/jobs/4960497101",
    "employer_website_url": null,
@@ -439927,8 +440005,8 @@
    "employer_link": "https://job-boards.greenhouse.io/mariadbplc",
    "employer_link_type": "employer_careers_board",
    "link_status": 200,
-   "employer_link_status": 403,
-   "link_checked_at": "2026-12-27T04:57:16+00:00"
+   "employer_link_status": 200,
+   "link_checked_at": "2026-12-28T11:55:25+00:00"
   },
   {
    "id": "ashby:lilt-corporate:1367",
@@ -444845,7 +444923,7 @@
    "link_checked_at": "2026-12-28T10:11:34+00:00"
   },
   {
-   "id": "greenhouse:mavenclinic:1268",
+   "id": "greenhouse:mavenclinic:128",
    "title": "Staff Software Engineer, Infrastructure",
    "company": "Maven Clinic",
    "location": "New York, New York, United States; San Francisco, CA; Remote, US; Seattle, Washington, United States",
@@ -444880,8 +444958,8 @@
    "employer_link": "https://job-boards.greenhouse.io/mavenclinic",
    "employer_link_type": "employer_careers_board",
    "link_status": 200,
-   "employer_link_status": 403,
-   "link_checked_at": "2026-12-27T05:51:05+00:00"
+   "employer_link_status": 200,
+   "link_checked_at": "2026-12-28T11:55:25+00:00"
   },
   {
    "id": "ashby:insitro:1385",
@@ -445808,7 +445886,7 @@
    "link_checked_at": "2026-12-28T07:37:46+00:00"
   },
   {
-   "id": "ashby:anyscale:1270",
+   "id": "ashby:anyscale:129",
    "title": "Software Engineer (Ray Data)",
    "company": "Anyscale",
    "location": "San Francisco",
@@ -445850,7 +445928,7 @@
    "employer_link_type": "employer_careers_board",
    "link_status": 200,
    "employer_link_status": 200,
-   "link_checked_at": "2026-12-27T05:51:05+00:00"
+   "link_checked_at": "2026-12-28T11:55:25+00:00"
   },
   {
    "id": "ashby:neuverge-tron:1104",
@@ -459513,7 +459591,7 @@
    "link_checked_at": "2026-12-28T01:19:03+00:00"
   },
   {
-   "id": "greenhouse:pagerduty:1299",
+   "id": "greenhouse:pagerduty:130",
    "title": "Senior AI/ML Engineer",
    "company": "PagerDuty",
    "location": "Lisbon",
@@ -459548,8 +459626,8 @@
    "employer_link": "https://job-boards.greenhouse.io/pagerduty",
    "employer_link_type": "employer_careers_board",
    "link_status": 200,
-   "employer_link_status": 403,
-   "link_checked_at": "2026-12-27T05:51:05+00:00"
+   "employer_link_status": 200,
+   "link_checked_at": "2026-12-28T11:55:25+00:00"
   },
   {
    "id": "lever:hermeus:1436",
@@ -460899,7 +460977,7 @@
    "link_checked_at": "2026-12-22T02:58:48+00:00"
   },
   {
-   "id": "rippling:type-one-energy-group:1303",
+   "id": "rippling:type-one-energy-group:131",
    "title": "Electrical Engineering Manager",
    "company": "Type One Energy Group, Inc.",
    "location": "Knoxville, TN",
@@ -460935,10 +461013,10 @@
    "employer_link_type": "employer_careers_board",
    "link_status": 200,
    "employer_link_status": 200,
-   "link_checked_at": "2026-12-27T05:51:05+00:00"
+   "link_checked_at": "2026-12-28T11:55:25+00:00"
   },
   {
-   "id": "greenhouse:nimblerobotics:1307",
+   "id": "greenhouse:nimblerobotics:132",
    "title": "Senior/Staff Software Engineer, Infrastructure (ML)",
    "company": "Nimble Robotics",
    "location": "San Francisco, CA",
@@ -460974,7 +461052,7 @@
    "employer_link_type": "employer_website",
    "link_status": 200,
    "employer_link_status": 200,
-   "link_checked_at": "2026-12-27T05:51:05+00:00"
+   "link_checked_at": "2026-12-28T11:55:25+00:00"
   },
   {
    "id": "greenhouse:idme:1315",
@@ -462801,7 +462879,7 @@
    "link_checked_at": "2026-12-28T07:37:46+00:00"
   },
   {
-   "id": "greenhouse:turing:983",
+   "id": "greenhouse:turing:133",
    "title": "Strategic Project Lead, Software Engineering",
    "company": "Turing",
    "location": "New York, New York, United States; San Francisco, California, United States; Seattle, Washington, United States",
@@ -462836,8 +462914,8 @@
    "employer_link": "https://job-boards.greenhouse.io/turing",
    "employer_link_type": "employer_careers_board",
    "link_status": 200,
-   "employer_link_status": 403,
-   "link_checked_at": "2026-12-27T02:03:16+00:00"
+   "employer_link_status": 200,
+   "link_checked_at": "2026-12-28T11:55:25+00:00"
   },
   {
    "id": "greenhouse:dragos:1196",
@@ -467740,7 +467818,7 @@
    "link_checked_at": "2026-12-28T10:11:34+00:00"
   },
   {
-   "id": "greenhouse:nimblerobotics:1325",
+   "id": "greenhouse:nimblerobotics:134",
    "title": "Senior Software Engineer, Infrastructure (SRE & Security Focused)",
    "company": "Nimble Robotics",
    "location": "San Francisco, CA",
@@ -467776,7 +467854,7 @@
    "employer_link_type": "employer_website",
    "link_status": 200,
    "employer_link_status": 200,
-   "link_checked_at": "2026-12-27T05:51:05+00:00"
+   "link_checked_at": "2026-12-28T11:55:25+00:00"
   },
   {
    "id": "greenhouse:twosixtechnologies:1168",
@@ -474427,7 +474505,7 @@
    "link_checked_at": "2026-12-28T11:00:27+00:00"
   },
   {
-   "id": "smartrecruiters:redcare-pharmacy:1441",
+   "id": "smartrecruiters:redcare-pharmacy:135",
    "title": "Senior iOS Developer, AdTech (m/f/d)",
    "company": "Redcare Pharmacy",
    "location": "Cologne, , Germany",
@@ -474463,7 +474541,7 @@
    "employer_link_type": "employer_careers_board",
    "link_status": 200,
    "employer_link_status": 200,
-   "link_checked_at": "2026-12-27T03:57:48+00:00"
+   "link_checked_at": "2026-12-28T11:55:25+00:00"
   },
   {
    "id": "greenhouse:mirakllabs:1461",
@@ -476479,7 +476557,7 @@
    "link_checked_at": "2026-12-28T07:37:46+00:00"
   },
   {
-   "id": "lever:circadiahealth:1486",
+   "id": "lever:circadiahealth:136",
    "title": "Senior Design Quality Engineer",
    "company": "Circadia Health",
    "location": "Los Angeles, CA",
@@ -476521,7 +476599,7 @@
    "employer_link_type": "employer_careers_board",
    "link_status": 200,
    "employer_link_status": 200,
-   "link_checked_at": "2026-12-27T02:56:38+00:00"
+   "link_checked_at": "2026-12-28T11:55:25+00:00"
   },
   {
    "id": "greenhouse:alloy:1226",
@@ -483262,7 +483340,7 @@
    "link_checked_at": "2026-12-28T02:57:27+00:00"
   },
   {
-   "id": "recruitee:signifly:1334",
+   "id": "recruitee:signifly:137",
    "title": "Senior Software Engineer (Full-Stack)",
    "company": "Signifly",
    "location": "Copenhagen V, Hovedstaden, Denmark",
@@ -483298,7 +483376,7 @@
    "employer_link_type": "employer_website",
    "link_status": 200,
    "employer_link_status": 200,
-   "link_checked_at": "2026-12-27T07:58:42+00:00"
+   "link_checked_at": "2026-12-28T11:55:25+00:00"
   },
   {
    "id": "ashby:openai:1355",
@@ -486445,7 +486523,7 @@
    "link_checked_at": "2026-12-28T09:12:20+00:00"
   },
   {
-   "id": "smartrecruiters:redcare-pharmacy:1488",
+   "id": "smartrecruiters:redcare-pharmacy:138",
    "title": "Staff Data Analyst (m/f/d)",
    "company": "Redcare Pharmacy",
    "location": "K\u00f6ln, NRW, Germany",
@@ -486481,7 +486559,7 @@
    "employer_link_type": "employer_careers_board",
    "link_status": 200,
    "employer_link_status": 200,
-   "link_checked_at": "2026-12-27T03:57:48+00:00"
+   "link_checked_at": "2026-12-28T11:55:25+00:00"
   },
   {
    "id": "greenhouse:okta:1504",
@@ -488515,7 +488593,7 @@
    "link_checked_at": "2026-12-28T02:57:27+00:00"
   },
   {
-   "id": "greenhouse:prove:1380",
+   "id": "greenhouse:prove:139",
    "title": "Senior Manager, Platform Engineering",
    "company": "Prove",
    "location": "Dublin, Ireland",
@@ -488550,8 +488628,8 @@
    "employer_link": "https://job-boards.greenhouse.io/prove",
    "employer_link_type": "employer_careers_board",
    "link_status": 200,
-   "employer_link_status": 403,
-   "link_checked_at": "2026-12-27T05:51:05+00:00"
+   "employer_link_status": 200,
+   "link_checked_at": "2026-12-28T11:55:25+00:00"
   },
   {
    "id": "ashby:envoy:1596",
@@ -492172,7 +492250,7 @@
    "link_checked_at": "2026-12-28T09:12:20+00:00"
   },
   {
-   "id": "ashby:starpath.space:1049",
+   "id": "ashby:starpath.space:140",
    "title": "Electrical Engineer - Space Solar",
    "company": "Starpath Space",
    "location": "Carson, CA",
@@ -492214,7 +492292,7 @@
    "employer_link_type": "employer_careers_board",
    "link_status": 200,
    "employer_link_status": 200,
-   "link_checked_at": "2026-12-27T02:03:16+00:00"
+   "link_checked_at": "2026-12-28T11:55:25+00:00"
   },
   {
    "id": "ashby:snowflake:1600",
@@ -511157,7 +511235,7 @@
    "link_checked_at": "2026-12-28T11:00:27+00:00"
   },
   {
-   "id": "greenhouse:prove:1447",
+   "id": "greenhouse:prove:141",
    "title": "Site Reliability Engineer, Sr. Site Reliability Engineer",
    "company": "Prove",
    "location": "United States (Remote)",
@@ -511192,8 +511270,8 @@
    "employer_link": "https://job-boards.greenhouse.io/prove",
    "employer_link_type": "employer_careers_board",
    "link_status": 200,
-   "employer_link_status": 403,
-   "link_checked_at": "2026-12-27T05:51:05+00:00"
+   "employer_link_status": 200,
+   "link_checked_at": "2026-12-28T11:55:25+00:00"
   },
   {
    "id": "ashby:mistral.ai:1351",
@@ -514226,7 +514304,7 @@
    "link_checked_at": "2026-12-28T04:05:22+00:00"
   },
   {
-   "id": "rippling:studyfetch:1288",
+   "id": "rippling:studyfetch:142",
    "title": "Lead Infrastructure & Platform Engineer",
    "company": "Studyfetch",
    "location": "Beverly Hills, CA",
@@ -514262,7 +514340,7 @@
    "employer_link_type": "employer_careers_board",
    "link_status": 200,
    "employer_link_status": 200,
-   "link_checked_at": "2026-12-27T01:10:19+00:00"
+   "link_checked_at": "2026-12-28T11:55:25+00:00"
   },
   {
    "id": "rippling:cerby:1269",
