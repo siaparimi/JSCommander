@@ -1,7 +1,7 @@
 {
  "meta": {
-  "count": 12430,
-  "updated_at": "2026-12-29T11:54:13+00:00",
+  "count": 12432,
+  "updated_at": "2026-12-29T13:06:10+00:00",
   "scope_label": "EU+US employer-direct + aggregator tech/QA jobs; salary only if disclosed; visa only if explicitly stated."
  },
  "jobs": [
@@ -586,6 +586,45 @@
    "link_status": 200,
    "employer_link_status": 200,
    "link_checked_at": "2026-12-29T11:53:18+00:00"
+  },
+  {
+   "id": "ashby:ruby-labs:1",
+   "title": "Senior Backend Engineer",
+   "company": "Ruby Labs",
+   "location": "European Union",
+   "remote": "remote",
+   "department": "Engineering",
+   "employment_type": "FullTime",
+   "date_posted": "2026-12-29",
+   "date_field": "publishedAt",
+   "category": "engineering_tech",
+   "ats": "ashby",
+   "eu_country": null,
+   "location_scope": "europe",
+   "region": "EU",
+   "country": null,
+   "source_type": "employer_career_site",
+   "source_board": "ruby-labs",
+   "salary": null,
+   "salary_text": null,
+   "salary_label": "salary not disclosed",
+   "pay_basis": "undisclosed_senior_highpay_eu_market",
+   "salary_min_eur_annual": null,
+   "salary_max_eur_annual": null,
+   "linkedin_status": "not checked",
+   "visa_sponsorship": "not stated",
+   "visa_evidence": null,
+   "visa_evidence_type": "none",
+   "visa_evidence_source": null,
+   "job_url": "https://jobs.ashbyhq.com/ruby-labs/db6b25c2-5013-46cb-8d95-1adf3fee09c1",
+   "apply_url": "https://jobs.ashbyhq.com/ruby-labs/db6b25c2-5013-46cb-8d95-1adf3fee09c1/application",
+   "employer_website_url": null,
+   "employer_careers_url": "https://jobs.ashbyhq.com/ruby-labs",
+   "employer_link": "https://jobs.ashbyhq.com/ruby-labs",
+   "employer_link_type": "employer_careers_board",
+   "link_status": 200,
+   "employer_link_status": 200,
+   "link_checked_at": "2026-12-29T13:06:00+00:00"
   },
   {
    "id": "smartrecruiters:netcompany1:15",
@@ -5046,7 +5085,7 @@
    "link_checked_at": "2026-12-29T10:58:22+00:00"
   },
   {
-   "id": "ashby:brinc:35",
+   "id": "ashby:brinc:4",
    "title": "Principal Embedded Software Engineer - Imaging & Video",
    "company": "Brinc",
    "location": "Seattle, WA",
@@ -5088,7 +5127,7 @@
    "employer_link_type": "employer_careers_board",
    "link_status": 200,
    "employer_link_status": 200,
-   "link_checked_at": "2026-12-28T01:19:03+00:00"
+   "link_checked_at": "2026-12-29T13:06:00+00:00"
   },
   {
    "id": "ashby:langchain:13",
@@ -5175,7 +5214,7 @@
    "link_checked_at": "2026-12-29T10:58:22+00:00"
   },
   {
-   "id": "ashby:doctolib:23",
+   "id": "ashby:doctolib:2",
    "title": "Principal Machine Learning Engineer - Clinical AI teams (x/f/m)",
    "company": "Doctolib",
    "location": "Paris",
@@ -5211,7 +5250,7 @@
    "employer_link_type": "employer_careers_board",
    "link_status": 200,
    "employer_link_status": 200,
-   "link_checked_at": "2026-12-28T09:12:20+00:00"
+   "link_checked_at": "2026-12-29T13:06:00+00:00"
   },
   {
    "id": "smartrecruiters:deliveryhero:12",
@@ -5640,7 +5679,7 @@
    "link_checked_at": "2026-12-29T07:29:41+00:00"
   },
   {
-   "id": "ashby:brinc:34",
+   "id": "ashby:brinc:3",
    "title": "Senior Electrical Engineer, Hardware",
    "company": "Brinc",
    "location": "Seattle, WA",
@@ -5682,10 +5721,10 @@
    "employer_link_type": "employer_careers_board",
    "link_status": 200,
    "employer_link_status": 200,
-   "link_checked_at": "2026-12-28T01:19:03+00:00"
+   "link_checked_at": "2026-12-29T13:06:00+00:00"
   },
   {
-   "id": "ashby:brinc:36",
+   "id": "ashby:brinc:5",
    "title": "Electrical Engineer, Hardware",
    "company": "Brinc",
    "location": "Seattle, WA",
@@ -5727,7 +5766,7 @@
    "employer_link_type": "employer_careers_board",
    "link_status": 200,
    "employer_link_status": 200,
-   "link_checked_at": "2026-12-28T01:19:03+00:00"
+   "link_checked_at": "2026-12-29T13:06:00+00:00"
   },
   {
    "id": "ashby:inovalon:23",
@@ -10896,7 +10935,7 @@
    "link_checked_at": "2026-12-29T09:03:45+00:00"
   },
   {
-   "id": "greenhouse:bybit:16",
+   "id": "greenhouse:bybit:8",
    "title": "Senior Business Data Analyst - Finance",
    "company": "Bybit",
    "location": "Vienna, Austria",
@@ -10931,8 +10970,8 @@
    "employer_link": "https://job-boards.greenhouse.io/bybit",
    "employer_link_type": "employer_careers_board",
    "link_status": 200,
-   "employer_link_status": 403,
-   "link_checked_at": "2026-12-28T05:17:23+00:00"
+   "employer_link_status": 200,
+   "link_checked_at": "2026-12-29T13:06:00+00:00"
   },
   {
    "id": "ashby:baseten:36",
@@ -13227,7 +13266,7 @@
    "link_checked_at": "2026-12-29T10:58:22+00:00"
   },
   {
-   "id": "ashby:doctolib:47",
+   "id": "ashby:doctolib:7",
    "title": "Staff AI Engineer - Python (x/f/m)",
    "company": "Doctolib",
    "location": "Nantes",
@@ -13263,7 +13302,7 @@
    "employer_link_type": "employer_careers_board",
    "link_status": 200,
    "employer_link_status": 200,
-   "link_checked_at": "2026-12-28T09:12:20+00:00"
+   "link_checked_at": "2026-12-29T13:06:00+00:00"
   },
   {
    "id": "smartrecruiters:Bet3651:34",
@@ -14058,7 +14097,7 @@
    "link_checked_at": "2026-12-29T09:03:45+00:00"
   },
   {
-   "id": "greenhouse:isomorphiclabs:13",
+   "id": "greenhouse:isomorphiclabs:6",
    "title": "Associate Director, Quality Assurance (Global Regulatory Affairs & Strategy), Cambridge, MA",
    "company": "Isomorphic Labs",
    "location": "Cambridge, MA",
@@ -14093,8 +14132,8 @@
    "employer_link": "https://job-boards.greenhouse.io/isomorphiclabs",
    "employer_link_type": "employer_careers_board",
    "link_status": 200,
-   "employer_link_status": 403,
-   "link_checked_at": "2026-12-28T11:00:27+00:00"
+   "employer_link_status": 200,
+   "link_checked_at": "2026-12-29T13:06:00+00:00"
   },
   {
    "id": "greenhouse:epirus:59",
@@ -30147,7 +30186,7 @@
    "link_checked_at": "2026-12-29T07:29:41+00:00"
   },
   {
-   "id": "ashby:doctolib:90",
+   "id": "ashby:doctolib:9",
    "title": "Senior Backend Engineer - Python (x/f/m)",
    "company": "Doctolib",
    "location": "Paris",
@@ -30183,7 +30222,7 @@
    "employer_link_type": "employer_careers_board",
    "link_status": 200,
    "employer_link_status": 200,
-   "link_checked_at": "2026-12-28T09:12:20+00:00"
+   "link_checked_at": "2026-12-29T13:06:00+00:00"
   },
   {
    "id": "workable:corcentric:72",
@@ -48430,7 +48469,7 @@
    "link_checked_at": "2026-12-28T01:19:03+00:00"
   },
   {
-   "id": "workable:reversinglabs:89",
+   "id": "workable:reversinglabs:10",
    "title": "Senior DevOps Engineer",
    "company": "ReversingLabs",
    "location": "Zagreb, Grad Zagreb, Croatia",
@@ -48466,7 +48505,7 @@
    "employer_link_type": "employer_careers_board",
    "link_status": 200,
    "employer_link_status": 200,
-   "link_checked_at": "2026-12-28T05:17:23+00:00"
+   "link_checked_at": "2026-12-29T13:06:00+00:00"
   },
   {
    "id": "greenhouse:plume:133",
@@ -53579,7 +53618,7 @@
    "link_checked_at": "2026-12-29T01:58:01+00:00"
   },
   {
-   "id": "greenhouse:truveta:104",
+   "id": "greenhouse:truveta:11",
    "title": "Senior Applied Research Scientist \u2013 Maternal & Child Health",
    "company": "Truveta",
    "location": "Seattle, WA",
@@ -53614,8 +53653,8 @@
    "employer_link": "https://job-boards.greenhouse.io/truveta",
    "employer_link_type": "employer_careers_board",
    "link_status": 200,
-   "employer_link_status": 403,
-   "link_checked_at": "2026-12-28T05:17:23+00:00"
+   "employer_link_status": 200,
+   "link_checked_at": "2026-12-29T13:06:00+00:00"
   },
   {
    "id": "smartrecruiters:SquareTrade1:149",
@@ -62402,7 +62441,7 @@
    "link_checked_at": "2026-12-29T01:58:01+00:00"
   },
   {
-   "id": "smartrecruiters:Brightspeed:143",
+   "id": "smartrecruiters:Brightspeed:13",
    "title": "Senior Data Scientist",
    "company": "Brightspeed",
    "location": "Charlotte, NC, United States",
@@ -62438,7 +62477,7 @@
    "employer_link_type": "employer_careers_board",
    "link_status": 200,
    "employer_link_status": 200,
-   "link_checked_at": "2026-12-28T10:11:34+00:00"
+   "link_checked_at": "2026-12-29T13:06:00+00:00"
   },
   {
    "id": "teamtailor:axiansgroup:96",
@@ -64475,7 +64514,7 @@
    "link_checked_at": "2026-12-29T01:58:01+00:00"
   },
   {
-   "id": "greenhouse:discord:189",
+   "id": "greenhouse:discord:12",
    "title": "QA Automation Engineer, Oracle ERP",
    "company": "Discord",
    "location": "San Francisco Bay Area or Remote (U.S.)",
@@ -64516,8 +64555,8 @@
    "employer_link": "https://job-boards.greenhouse.io/discord",
    "employer_link_type": "employer_careers_board",
    "link_status": 200,
-   "employer_link_status": 403,
-   "link_checked_at": "2026-12-28T07:37:46+00:00"
+   "employer_link_status": 200,
+   "link_checked_at": "2026-12-29T13:06:00+00:00"
   },
   {
    "id": "greenhouse:assemblyai:189",
@@ -77076,7 +77115,7 @@
    "link_checked_at": "2026-12-29T09:59:12+00:00"
   },
   {
-   "id": "greenhouse:formativgroup:222",
+   "id": "greenhouse:formativgroup:14",
    "title": "Developer - Senior Salesforce Certified",
    "company": "FormativGroup",
    "location": "Remote/United States - Full-Time",
@@ -77117,8 +77156,8 @@
    "employer_link": "https://job-boards.greenhouse.io/formativgroup",
    "employer_link_type": "employer_careers_board",
    "link_status": 200,
-   "employer_link_status": 403,
-   "link_checked_at": "2026-12-28T07:37:46+00:00"
+   "employer_link_status": 200,
+   "link_checked_at": "2026-12-29T13:06:00+00:00"
   },
   {
    "id": "greenhouse:intercom:190",
@@ -93813,7 +93852,7 @@
    "link_checked_at": "2026-12-28T01:19:03+00:00"
   },
   {
-   "id": "workable:reversinglabs:176",
+   "id": "workable:reversinglabs:15",
    "title": "Senior Data Engineer",
    "company": "ReversingLabs",
    "location": "Zagreb, Grad Zagreb, Croatia",
@@ -93849,10 +93888,10 @@
    "employer_link_type": "employer_careers_board",
    "link_status": 200,
    "employer_link_status": 200,
-   "link_checked_at": "2026-12-28T05:17:23+00:00"
+   "link_checked_at": "2026-12-29T13:06:00+00:00"
   },
   {
-   "id": "workable:reversinglabs:177",
+   "id": "workable:reversinglabs:16",
    "title": "Senior Backend Software Engineer",
    "company": "ReversingLabs",
    "location": "Zagreb, Grad Zagreb, Croatia",
@@ -93888,7 +93927,7 @@
    "employer_link_type": "employer_careers_board",
    "link_status": 200,
    "employer_link_status": 200,
-   "link_checked_at": "2026-12-28T05:17:23+00:00"
+   "link_checked_at": "2026-12-29T13:06:00+00:00"
   },
   {
    "id": "ashby:overjet:251",
@@ -96655,7 +96694,7 @@
    "link_checked_at": "2026-12-29T05:56:32+00:00"
   },
   {
-   "id": "ashby:doctolib:339",
+   "id": "ashby:doctolib:17",
    "title": "Principal AI Engineer (x/f/m)",
    "company": "Doctolib",
    "location": "Paris",
@@ -96691,7 +96730,7 @@
    "employer_link_type": "employer_careers_board",
    "link_status": 200,
    "employer_link_status": 200,
-   "link_checked_at": "2026-12-28T09:12:20+00:00"
+   "link_checked_at": "2026-12-29T13:06:00+00:00"
   },
   {
    "id": "smartrecruiters:deliveryhero:273",
@@ -124000,7 +124039,7 @@
    "link_checked_at": "2026-12-29T01:58:01+00:00"
   },
   {
-   "id": "lever:bounteous:405",
+   "id": "lever:bounteous:19",
    "title": "Solution Architect",
    "company": "Bounteous",
    "location": "United States",
@@ -124036,7 +124075,7 @@
    "employer_link_type": "employer_careers_board",
    "link_status": 200,
    "employer_link_status": 200,
-   "link_checked_at": "2026-12-28T09:12:20+00:00"
+   "link_checked_at": "2026-12-29T13:06:00+00:00"
   },
   {
    "id": "ashby:axelera:377",
@@ -125653,7 +125692,7 @@
    "link_checked_at": "2026-12-29T07:29:41+00:00"
   },
   {
-   "id": "ashby:whoop:278",
+   "id": "ashby:whoop:18",
    "title": "Senior Embedded Engineering Program Manager",
    "company": "Whoop",
    "location": "Boston, MA",
@@ -125689,7 +125728,7 @@
    "employer_link_type": "employer_careers_board",
    "link_status": 200,
    "employer_link_status": 200,
-   "link_checked_at": "2026-12-28T04:05:22+00:00"
+   "link_checked_at": "2026-12-29T13:06:00+00:00"
   },
   {
    "id": "ashby:sunday:352",
@@ -128026,7 +128065,7 @@
    "link_checked_at": "2026-12-29T05:56:32+00:00"
   },
   {
-   "id": "ashby:doctolib:427",
+   "id": "ashby:doctolib:20",
    "title": "Engineering Manager \u2013 Data Transformation (x/f/m)",
    "company": "Doctolib",
    "location": "Paris",
@@ -128062,7 +128101,7 @@
    "employer_link_type": "employer_careers_board",
    "link_status": 200,
    "employer_link_status": 200,
-   "link_checked_at": "2026-12-28T09:12:20+00:00"
+   "link_checked_at": "2026-12-29T13:06:00+00:00"
   },
   {
    "id": "smartrecruiters:AxelSpringerNewsMediaNational:356",
@@ -133270,7 +133309,7 @@
    "link_checked_at": "2026-12-28T11:00:27+00:00"
   },
   {
-   "id": "greenhouse:contentstack:308",
+   "id": "greenhouse:contentstack:21",
    "title": "Sr. Solutions Architect",
    "company": "Contentstack",
    "location": "Remote - US",
@@ -133306,7 +133345,7 @@
    "employer_link_type": "employer_website",
    "link_status": 200,
    "employer_link_status": 200,
-   "link_checked_at": "2026-12-28T02:57:27+00:00"
+   "link_checked_at": "2026-12-29T13:06:00+00:00"
   },
   {
    "id": "greenhouse:chaosindustries:309",
@@ -139443,7 +139482,7 @@
    "link_checked_at": "2026-12-29T09:03:45+00:00"
   },
   {
-   "id": "lever:bounteous:450",
+   "id": "lever:bounteous:23",
    "title": "AEM Full-stack Architect",
    "company": "Bounteous",
    "location": "United States",
@@ -139485,7 +139524,7 @@
    "employer_link_type": "employer_careers_board",
    "link_status": 200,
    "employer_link_status": 200,
-   "link_checked_at": "2026-12-28T09:12:20+00:00"
+   "link_checked_at": "2026-12-29T13:06:00+00:00"
   },
   {
    "id": "teamtailor:softswiss:359",
@@ -139740,7 +139779,7 @@
    "link_checked_at": "2026-12-29T07:29:41+00:00"
   },
   {
-   "id": "teamtailor:orisha:440",
+   "id": "teamtailor:orisha:22",
    "title": "Platform Engineering Manager - H/F",
    "company": "Orisha",
    "location": "Tunis, Tunisia, TN",
@@ -139782,7 +139821,7 @@
    "employer_link_type": "employer_website",
    "link_status": 200,
    "employer_link_status": 200,
-   "link_checked_at": "2026-12-28T09:12:20+00:00"
+   "link_checked_at": "2026-12-29T13:06:00+00:00"
   },
   {
    "id": "smartrecruiters:netcompany1:374",
@@ -145199,7 +145238,7 @@
    "link_checked_at": "2026-12-29T09:59:12+00:00"
   },
   {
-   "id": "greenhouse:discord:474",
+   "id": "greenhouse:discord:24",
    "title": "Staff Developer Advocate, Gaming Advertising",
    "company": "Discord",
    "location": "San Francisco Bay Area",
@@ -145240,8 +145279,8 @@
    "employer_link": "https://job-boards.greenhouse.io/discord",
    "employer_link_type": "employer_careers_board",
    "link_status": 200,
-   "employer_link_status": 403,
-   "link_checked_at": "2026-12-28T07:37:46+00:00"
+   "employer_link_status": 200,
+   "link_checked_at": "2026-12-29T13:06:00+00:00"
   },
   {
    "id": "ashby:cerebras:410",
@@ -148733,7 +148772,7 @@
    "link_checked_at": "2026-12-29T04:07:47+00:00"
   },
   {
-   "id": "lever:bounteous:493",
+   "id": "lever:bounteous:25",
    "title": "AI Application Architect/Engineer (AI Lead & Backend Architecture) - (Contract)",
    "company": "Bounteous",
    "location": "United States",
@@ -148769,7 +148808,7 @@
    "employer_link_type": "employer_careers_board",
    "link_status": 200,
    "employer_link_status": 200,
-   "link_checked_at": "2026-12-28T09:12:20+00:00"
+   "link_checked_at": "2026-12-29T13:06:00+00:00"
   },
   {
    "id": "rippling:sparq:391",
@@ -154088,7 +154127,7 @@
    "link_checked_at": "2026-12-29T10:58:22+00:00"
   },
   {
-   "id": "greenhouse:synack:361",
+   "id": "greenhouse:synack:26",
    "title": "Manager, Information Security",
    "company": "Synack",
    "location": "Remote in the US",
@@ -154123,8 +154162,8 @@
    "employer_link": "https://job-boards.greenhouse.io/synack",
    "employer_link_type": "employer_careers_board",
    "link_status": 200,
-   "employer_link_status": 403,
-   "link_checked_at": "2026-12-28T04:05:22+00:00"
+   "employer_link_status": 200,
+   "link_checked_at": "2026-12-29T13:06:00+00:00"
   },
   {
    "id": "rippling:opiniion:325",
@@ -162041,7 +162080,7 @@
    "link_checked_at": "2026-12-29T01:58:01+00:00"
   },
   {
-   "id": "workable:reversinglabs:358",
+   "id": "workable:reversinglabs:27",
    "title": "Senior Software Engineer",
    "company": "ReversingLabs",
    "location": "Zagreb, Grad Zagreb, Croatia",
@@ -162077,7 +162116,7 @@
    "employer_link_type": "employer_careers_board",
    "link_status": 200,
    "employer_link_status": 200,
-   "link_checked_at": "2026-12-28T05:17:23+00:00"
+   "link_checked_at": "2026-12-29T13:06:00+00:00"
   },
   {
    "id": "bamboohr:pfhtechnology:482",
@@ -162857,7 +162896,7 @@
    "link_checked_at": "2026-12-29T04:07:47+00:00"
   },
   {
-   "id": "ashby:doctolib:516",
+   "id": "ashby:doctolib:28",
    "title": "Senior/Staff AI Engineer - Python (x/f/m)",
    "company": "Doctolib",
    "location": "Paris",
@@ -162893,7 +162932,7 @@
    "employer_link_type": "employer_careers_board",
    "link_status": 200,
    "employer_link_status": 200,
-   "link_checked_at": "2026-12-28T09:12:20+00:00"
+   "link_checked_at": "2026-12-29T13:06:00+00:00"
   },
   {
    "id": "lever:cartrawler:440",
@@ -165233,7 +165272,7 @@
    "link_checked_at": "2026-12-25T07:16:37+00:00"
   },
   {
-   "id": "greenhouse:discord:530",
+   "id": "greenhouse:discord:30",
    "title": "Senior Software Engineer, Enterprise Platform",
    "company": "Discord",
    "location": "San Francisco Bay Area",
@@ -165274,11 +165313,11 @@
    "employer_link": "https://job-boards.greenhouse.io/discord",
    "employer_link_type": "employer_careers_board",
    "link_status": 200,
-   "employer_link_status": 403,
-   "link_checked_at": "2026-12-28T07:37:46+00:00"
+   "employer_link_status": 200,
+   "link_checked_at": "2026-12-29T13:06:00+00:00"
   },
   {
-   "id": "greenhouse:discord:531",
+   "id": "greenhouse:discord:31",
    "title": "Data Engineer",
    "company": "Discord",
    "location": "San Francisco Bay Area",
@@ -165319,8 +165358,8 @@
    "employer_link": "https://job-boards.greenhouse.io/discord",
    "employer_link_type": "employer_careers_board",
    "link_status": 200,
-   "employer_link_status": 403,
-   "link_checked_at": "2026-12-28T07:37:46+00:00"
+   "employer_link_status": 200,
+   "link_checked_at": "2026-12-29T13:06:00+00:00"
   },
   {
    "id": "ashby:bolt.eu-2:459",
@@ -165557,7 +165596,7 @@
    "link_checked_at": "2026-12-29T07:29:41+00:00"
   },
   {
-   "id": "ashby:hyperexponential:372",
+   "id": "ashby:hyperexponential:29",
    "title": "Senior Security Engineer",
    "company": "Hyperexponential",
    "location": "Warsaw (hybrid)",
@@ -165593,7 +165632,7 @@
    "employer_link_type": "employer_careers_board",
    "link_status": 200,
    "employer_link_status": 200,
-   "link_checked_at": "2026-12-28T05:17:23+00:00"
+   "link_checked_at": "2026-12-29T13:06:00+00:00"
   },
   {
    "id": "greenhouse:oura:490",
@@ -169109,7 +169148,7 @@
    "link_checked_at": "2026-12-29T05:56:32+00:00"
   },
   {
-   "id": "ashby:doctolib:552",
+   "id": "ashby:doctolib:32",
    "title": "Senior Software Engineer FullStack Kotlin / React - Berlin (f/m/d)",
    "company": "Doctolib",
    "location": "Berlin",
@@ -169145,7 +169184,7 @@
    "employer_link_type": "employer_careers_board",
    "link_status": 200,
    "employer_link_status": 200,
-   "link_checked_at": "2026-12-28T09:12:20+00:00"
+   "link_checked_at": "2026-12-29T13:06:00+00:00"
   },
   {
    "id": "greenhouse:dataiku:463",
@@ -184117,7 +184156,7 @@
    "link_checked_at": "2026-12-29T10:58:22+00:00"
   },
   {
-   "id": "ashby:doctolib:583",
+   "id": "ashby:doctolib:35",
    "title": "Principal AI Engineer (x/f/m)",
    "company": "Doctolib",
    "location": "Berlin",
@@ -184153,7 +184192,7 @@
    "employer_link_type": "employer_careers_board",
    "link_status": 200,
    "employer_link_status": 200,
-   "link_checked_at": "2026-12-28T09:12:20+00:00"
+   "link_checked_at": "2026-12-29T13:06:00+00:00"
   },
   {
    "id": "greenhouse:constellrgmbh:377",
@@ -190243,7 +190282,7 @@
    "link_checked_at": "2026-12-29T09:59:12+00:00"
   },
   {
-   "id": "recruitee:xebiacareers:577",
+   "id": "recruitee:xebiacareers:34",
    "title": "Databricks Data Engineer",
    "company": "Xebia",
    "location": "Amsterdam, Noord-Holland, Netherlands",
@@ -190285,7 +190324,7 @@
    "employer_link_type": "employer_careers_board",
    "link_status": 200,
    "employer_link_status": 200,
-   "link_checked_at": "2026-12-28T09:12:20+00:00"
+   "link_checked_at": "2026-12-29T13:06:00+00:00"
   },
   {
    "id": "ashby:g2:230",
@@ -190450,7 +190489,7 @@
    "link_checked_at": "2026-12-29T07:29:41+00:00"
   },
   {
-   "id": "ashby:stackfuel:442",
+   "id": "ashby:stackfuel:36",
    "title": "Senior IT Administrator (w/m/d)",
    "company": "StackFuel",
    "location": "Berlin",
@@ -190486,7 +190525,7 @@
    "employer_link_type": "employer_careers_board",
    "link_status": 200,
    "employer_link_status": 200,
-   "link_checked_at": "2026-12-28T02:57:27+00:00"
+   "link_checked_at": "2026-12-29T13:06:00+00:00"
   },
   {
    "id": "greenhouse:soficonv:522",
@@ -190774,7 +190813,7 @@
    "link_checked_at": "2026-12-21T04:00:34+00:00"
   },
   {
-   "id": "ashby:doctolib:608",
+   "id": "ashby:doctolib:37",
    "title": "Staff AI Engineer - Agent Evaluation Platform (x/f/m)",
    "company": "Doctolib",
    "location": "Paris",
@@ -190810,7 +190849,7 @@
    "employer_link_type": "employer_careers_board",
    "link_status": 200,
    "employer_link_status": 200,
-   "link_checked_at": "2026-12-28T09:12:20+00:00"
+   "link_checked_at": "2026-12-29T13:06:00+00:00"
   },
   {
    "id": "smartrecruiters:deliveryhero:593",
@@ -192592,7 +192631,7 @@
    "link_checked_at": "2026-12-29T01:58:01+00:00"
   },
   {
-   "id": "greenhouse:discord:625",
+   "id": "greenhouse:discord:38",
    "title": "Senior Manager, Developer Solutions",
    "company": "Discord",
    "location": "San Francisco Bay Area or New York Metropolitan Area",
@@ -192633,8 +192672,8 @@
    "employer_link": "https://job-boards.greenhouse.io/discord",
    "employer_link_type": "employer_careers_board",
    "link_status": 200,
-   "employer_link_status": 403,
-   "link_checked_at": "2026-12-28T07:37:46+00:00"
+   "employer_link_status": 200,
+   "link_checked_at": "2026-12-29T13:06:00+00:00"
   },
   {
    "id": "greenhouse:anthropic:547",
@@ -195100,7 +195139,7 @@
    "link_checked_at": "2026-12-29T01:58:01+00:00"
   },
   {
-   "id": "lever:bounteous:613",
+   "id": "lever:bounteous:39",
    "title": "Lead CRO Developer",
    "company": "Bounteous",
    "location": "United States",
@@ -195142,7 +195181,7 @@
    "employer_link_type": "employer_careers_board",
    "link_status": 200,
    "employer_link_status": 200,
-   "link_checked_at": "2026-12-28T09:12:20+00:00"
+   "link_checked_at": "2026-12-29T13:06:00+00:00"
   },
   {
    "id": "ashby:twenty:562",
@@ -198946,7 +198985,7 @@
    "link_checked_at": "2026-12-29T01:58:01+00:00"
   },
   {
-   "id": "greenhouse:discord:642",
+   "id": "greenhouse:discord:40",
    "title": "Staff Software Engineer, Safety Foundations",
    "company": "Discord",
    "location": "San Francisco Bay Area or Remote (U.S.)",
@@ -198987,8 +199026,8 @@
    "employer_link": "https://job-boards.greenhouse.io/discord",
    "employer_link_type": "employer_careers_board",
    "link_status": 200,
-   "employer_link_status": 403,
-   "link_checked_at": "2026-12-28T07:37:46+00:00"
+   "employer_link_status": 200,
+   "link_checked_at": "2026-12-29T13:06:00+00:00"
   },
   {
    "id": "rippling:conceptplus:600",
@@ -210655,7 +210694,7 @@
    "link_checked_at": "2026-12-29T07:29:41+00:00"
   },
   {
-   "id": "ashby:whoop:551",
+   "id": "ashby:whoop:41",
    "title": "Software Engineering Manager, Business Systems",
    "company": "Whoop",
    "location": "Boston, MA",
@@ -210691,10 +210730,10 @@
    "employer_link_type": "employer_careers_board",
    "link_status": 200,
    "employer_link_status": 200,
-   "link_checked_at": "2026-12-28T04:05:22+00:00"
+   "link_checked_at": "2026-12-29T13:06:00+00:00"
   },
   {
-   "id": "ashby:whoop:552",
+   "id": "ashby:whoop:42",
    "title": "Senior Security Engineer",
    "company": "Whoop",
    "location": "Boston, MA",
@@ -210730,7 +210769,7 @@
    "employer_link_type": "employer_careers_board",
    "link_status": 200,
    "employer_link_status": 200,
-   "link_checked_at": "2026-12-28T04:05:22+00:00"
+   "link_checked_at": "2026-12-29T13:06:00+00:00"
   },
   {
    "id": "smartrecruiters:RESPECInc:626",
@@ -222524,7 +222563,7 @@
    "link_checked_at": "2026-12-29T09:03:45+00:00"
   },
   {
-   "id": "workable:reversinglabs:510",
+   "id": "workable:reversinglabs:43",
    "title": "Senior Backend Engineer",
    "company": "ReversingLabs",
    "location": "Zagreb, Grad Zagreb, Croatia",
@@ -222560,7 +222599,7 @@
    "employer_link_type": "employer_careers_board",
    "link_status": 200,
    "employer_link_status": 200,
-   "link_checked_at": "2026-12-28T05:17:23+00:00"
+   "link_checked_at": "2026-12-29T13:06:00+00:00"
   },
   {
    "id": "ashby:perplexity:683",
@@ -231839,7 +231878,7 @@
    "link_checked_at": "2026-12-29T11:53:18+00:00"
   },
   {
-   "id": "ashby:doctolib:751",
+   "id": "ashby:doctolib:45",
    "title": "Engineering Manager - Design System (x/f/m)",
    "company": "Doctolib",
    "location": "Nantes",
@@ -231875,7 +231914,7 @@
    "employer_link_type": "employer_careers_board",
    "link_status": 200,
    "employer_link_status": 200,
-   "link_checked_at": "2026-12-28T09:12:20+00:00"
+   "link_checked_at": "2026-12-29T13:06:00+00:00"
   },
   {
    "id": "ashby:cubic3:664",
@@ -235913,7 +235952,7 @@
    "link_checked_at": "2026-12-29T07:29:41+00:00"
   },
   {
-   "id": "recruitee:xebiacareers:741",
+   "id": "recruitee:xebiacareers:44",
    "title": "Business Operations Manager | Software Technology",
    "company": "Xebia",
    "location": "Hilversum, Noord-Holland, Netherlands",
@@ -235949,7 +235988,7 @@
    "employer_link_type": "employer_careers_board",
    "link_status": 200,
    "employer_link_status": 200,
-   "link_checked_at": "2026-12-28T09:12:20+00:00"
+   "link_checked_at": "2026-12-29T13:06:00+00:00"
   },
   {
    "id": "lever:vestiairecollective:671",
@@ -236147,7 +236186,7 @@
    "link_checked_at": "2026-12-22T05:56:30+00:00"
   },
   {
-   "id": "ashby:doctolib:762",
+   "id": "ashby:doctolib:46",
    "title": "Engineering Manager - Design System (x/f/m)",
    "company": "Doctolib",
    "location": "Berlin",
@@ -236183,10 +236222,10 @@
    "employer_link_type": "employer_careers_board",
    "link_status": 200,
    "employer_link_status": 200,
-   "link_checked_at": "2026-12-28T09:12:20+00:00"
+   "link_checked_at": "2026-12-29T13:06:00+00:00"
   },
   {
-   "id": "ashby:doctolib:763",
+   "id": "ashby:doctolib:47",
    "title": "Engineering Manager - Design System (x/f/m)",
    "company": "Doctolib",
    "location": "Paris",
@@ -236222,7 +236261,7 @@
    "employer_link_type": "employer_careers_board",
    "link_status": 200,
    "employer_link_status": 200,
-   "link_checked_at": "2026-12-28T09:12:20+00:00"
+   "link_checked_at": "2026-12-29T13:06:00+00:00"
   },
   {
    "id": "workable:denovo:497",
@@ -245130,7 +245169,7 @@
    "link_checked_at": "2026-12-29T04:07:47+00:00"
   },
   {
-   "id": "ashby:ruby-labs:628",
+   "id": "ashby:ruby-labs:49",
    "title": "Mobile Growth Manager",
    "company": "Ruby Labs",
    "location": "European Union",
@@ -245166,7 +245205,7 @@
    "employer_link_type": "employer_careers_board",
    "link_status": 200,
    "employer_link_status": 200,
-   "link_checked_at": "2026-12-28T10:11:34+00:00"
+   "link_checked_at": "2026-12-29T13:06:00+00:00"
   },
   {
    "id": "greenhouse:riotgames:681",
@@ -247107,7 +247146,7 @@
    "link_checked_at": "2026-12-29T10:58:22+00:00"
   },
   {
-   "id": "recruitee:xebiacareers:765",
+   "id": "recruitee:xebiacareers:48",
    "title": "Managed Services Solution Lead Data Platform",
    "company": "Xebia",
    "location": "Hilversum, Noord-Holland, Netherlands",
@@ -247143,7 +247182,7 @@
    "employer_link_type": "employer_careers_board",
    "link_status": 200,
    "employer_link_status": 200,
-   "link_checked_at": "2026-12-28T09:12:20+00:00"
+   "link_checked_at": "2026-12-29T13:06:00+00:00"
   },
   {
    "id": "greenhouse:anthropic:710",
@@ -249634,7 +249673,7 @@
    "link_checked_at": "2026-12-29T10:58:22+00:00"
   },
   {
-   "id": "greenhouse:storable:704",
+   "id": "greenhouse:storable:51",
    "title": "Senior Software Development Engineer, Marine & RV/Camping",
    "company": "Storable",
    "location": "Seattle, WA",
@@ -249651,12 +249690,18 @@
    "country": "United States",
    "source_type": "employer_career_site",
    "source_board": "storable",
-   "salary": null,
-   "salary_text": null,
-   "salary_label": "salary not disclosed",
-   "pay_basis": "undisclosed_senior_us_market",
-   "salary_min_eur_annual": null,
-   "salary_max_eur_annual": null,
+   "salary": {
+    "min": 200000.0,
+    "max": 300000.0,
+    "currency": "USD",
+    "interval": "year",
+    "text": "$200,000 \u2013 $300,000/yr"
+   },
+   "salary_text": "$200,000 \u2013 $300,000/yr",
+   "salary_label": "$200,000 \u2013 $300,000/yr",
+   "pay_basis": "disclosed_band_max_gte_usd100k_equiv",
+   "salary_min_eur_annual": 184000,
+   "salary_max_eur_annual": 276000,
    "linkedin_status": "not checked",
    "visa_sponsorship": "not stated",
    "visa_evidence": null,
@@ -249670,7 +249715,7 @@
    "employer_link_type": "employer_website",
    "link_status": 200,
    "employer_link_status": 200,
-   "link_checked_at": "2026-12-28T01:19:03+00:00"
+   "link_checked_at": "2026-12-29T13:06:00+00:00"
   },
   {
    "id": "greenhouse:samsara:663",
@@ -252001,7 +252046,7 @@
    "link_checked_at": "2026-12-29T09:03:45+00:00"
   },
   {
-   "id": "ashby:whoop:702",
+   "id": "ashby:whoop:50",
    "title": "Senior Software Engineer (Quality, Health Records)",
    "company": "Whoop",
    "location": "Boston, MA",
@@ -252043,7 +252088,7 @@
    "employer_link_type": "employer_careers_board",
    "link_status": 200,
    "employer_link_status": 200,
-   "link_checked_at": "2026-12-28T04:05:22+00:00"
+   "link_checked_at": "2026-12-29T13:06:00+00:00"
   },
   {
    "id": "rippling:seamless:709",
@@ -253742,7 +253787,7 @@
    "link_checked_at": "2026-12-29T07:29:41+00:00"
   },
   {
-   "id": "workable:moneyfarm:663",
+   "id": "workable:moneyfarm:52",
    "title": "Lead Data Engineer",
    "company": "Moneyfarm",
    "location": "Milan, Metropolitan City of Milan, Italy",
@@ -253778,7 +253823,7 @@
    "employer_link_type": "employer_careers_board",
    "link_status": 200,
    "employer_link_status": 200,
-   "link_checked_at": "2026-12-28T10:11:34+00:00"
+   "link_checked_at": "2026-12-29T13:06:00+00:00"
   },
   {
    "id": "ashby:lumin-digital:785",
@@ -258824,7 +258869,7 @@
    "link_checked_at": "2026-12-29T10:58:22+00:00"
   },
   {
-   "id": "ashby:doctolib:835",
+   "id": "ashby:doctolib:53",
    "title": "Senior Machine Learning Engineer - Applied AI & LLMs (x/f/m)",
    "company": "Doctolib",
    "location": "Paris",
@@ -258860,7 +258905,7 @@
    "employer_link_type": "employer_careers_board",
    "link_status": 200,
    "employer_link_status": 200,
-   "link_checked_at": "2026-12-28T09:12:20+00:00"
+   "link_checked_at": "2026-12-29T13:06:00+00:00"
   },
   {
    "id": "greenhouse:chainguard:744",
@@ -259748,7 +259793,7 @@
    "link_checked_at": "2026-12-29T10:58:22+00:00"
   },
   {
-   "id": "greenhouse:discord:827",
+   "id": "greenhouse:discord:54",
    "title": "Senior Machine Learning Engineer (Growth)",
    "company": "Discord",
    "location": "San Francisco Bay Area",
@@ -259789,8 +259834,8 @@
    "employer_link": "https://job-boards.greenhouse.io/discord",
    "employer_link_type": "employer_careers_board",
    "link_status": 200,
-   "employer_link_status": 403,
-   "link_checked_at": "2026-12-28T07:37:46+00:00"
+   "employer_link_status": 200,
+   "link_checked_at": "2026-12-29T13:06:00+00:00"
   },
   {
    "id": "ashby:bolt.eu-2:717",
@@ -269933,7 +269978,7 @@
    "link_checked_at": "2026-12-29T10:58:22+00:00"
   },
   {
-   "id": "ashby:doctolib:869",
+   "id": "ashby:doctolib:56",
    "title": "Principal Machine Learning Engineer - Applied AI & LLMs (x/f/m)",
    "company": "Doctolib",
    "location": "Berlin",
@@ -269969,7 +270014,7 @@
    "employer_link_type": "employer_careers_board",
    "link_status": 200,
    "employer_link_status": 200,
-   "link_checked_at": "2026-12-28T09:12:20+00:00"
+   "link_checked_at": "2026-12-29T13:06:00+00:00"
   },
   {
    "id": "ashby:bunch:782",
@@ -271766,7 +271811,7 @@
    "link_checked_at": "2026-12-29T01:58:01+00:00"
   },
   {
-   "id": "greenhouse:syskahennessy:770",
+   "id": "greenhouse:syskahennessy:55",
    "title": "Electrical Engineer II",
    "company": "Syska Hennessy Group",
    "location": "Hamilton, NJ",
@@ -271807,8 +271852,8 @@
    "employer_link": "https://job-boards.greenhouse.io/syskahennessy",
    "employer_link_type": "employer_careers_board",
    "link_status": 200,
-   "employer_link_status": 403,
-   "link_checked_at": "2026-12-28T04:05:22+00:00"
+   "employer_link_status": 200,
+   "link_checked_at": "2026-12-29T13:06:00+00:00"
   },
   {
    "id": "bamboohr:sunayu:813",
@@ -274433,7 +274478,7 @@
    "link_checked_at": "2026-12-29T09:03:45+00:00"
   },
   {
-   "id": "ashby:whoop:784",
+   "id": "ashby:whoop:57",
    "title": "Staff Software Engineer (Business Systems)",
    "company": "Whoop",
    "location": "Boston, MA",
@@ -274475,7 +274520,7 @@
    "employer_link_type": "employer_careers_board",
    "link_status": 200,
    "employer_link_status": 200,
-   "link_checked_at": "2026-12-28T04:05:22+00:00"
+   "link_checked_at": "2026-12-29T13:06:00+00:00"
   },
   {
    "id": "ashby:kastle:747",
@@ -275780,7 +275825,7 @@
    "link_checked_at": "2026-12-29T11:53:18+00:00"
   },
   {
-   "id": "greenhouse:truveta:646",
+   "id": "greenhouse:truveta:58",
    "title": "Senior Privacy Biostatistician - Risk Analytics",
    "company": "Truveta",
    "location": "Seattle, WA",
@@ -275815,11 +275860,11 @@
    "employer_link": "https://job-boards.greenhouse.io/truveta",
    "employer_link_type": "employer_careers_board",
    "link_status": 200,
-   "employer_link_status": 403,
-   "link_checked_at": "2026-12-28T05:17:23+00:00"
+   "employer_link_status": 200,
+   "link_checked_at": "2026-12-29T13:06:00+00:00"
   },
   {
-   "id": "greenhouse:truveta:647",
+   "id": "greenhouse:truveta:59",
    "title": "Principal Privacy Biostatistician - Risk Analytics",
    "company": "Truveta",
    "location": "Seattle, WA",
@@ -275854,8 +275899,8 @@
    "employer_link": "https://job-boards.greenhouse.io/truveta",
    "employer_link_type": "employer_careers_board",
    "link_status": 200,
-   "employer_link_status": 403,
-   "link_checked_at": "2026-12-28T05:17:23+00:00"
+   "employer_link_status": 200,
+   "link_checked_at": "2026-12-29T13:06:00+00:00"
   },
   {
    "id": "greenhouse:trueanomalyinc:846",
@@ -287427,7 +287472,7 @@
    "link_checked_at": "2026-12-29T10:58:22+00:00"
   },
   {
-   "id": "ashby:hyperexponential:682",
+   "id": "ashby:hyperexponential:60",
    "title": "Staff Platform Engineer",
    "company": "Hyperexponential",
    "location": "Warsaw (hybrid)",
@@ -287463,7 +287508,7 @@
    "employer_link_type": "employer_careers_board",
    "link_status": 200,
    "employer_link_status": 200,
-   "link_checked_at": "2026-12-28T05:17:23+00:00"
+   "link_checked_at": "2026-12-29T13:06:00+00:00"
   },
   {
    "id": "ashby:etched:884",
@@ -291688,7 +291733,7 @@
    "link_checked_at": "2026-12-29T11:53:18+00:00"
   },
   {
-   "id": "greenhouse:charliehealthepd:827",
+   "id": "greenhouse:charliehealthepd:61",
    "title": "Director of Information Security",
    "company": "Charlie Health Engineering, Product & Design",
    "location": "New York, NY",
@@ -291724,7 +291769,7 @@
    "employer_link_type": "employer_website",
    "link_status": 200,
    "employer_link_status": 200,
-   "link_checked_at": "2026-12-28T01:19:03+00:00"
+   "link_checked_at": "2026-12-29T13:06:00+00:00"
   },
   {
    "id": "greenhouse:bloomreach:849",
@@ -300532,7 +300577,7 @@
    "link_checked_at": "2026-12-21T10:08:04+00:00"
   },
   {
-   "id": "greenhouse:contentstack:728",
+   "id": "greenhouse:contentstack:62",
    "title": "Business Intelligence Data Architect",
    "company": "Contentstack",
    "location": "Remote - Netherlands or Portgual",
@@ -300568,7 +300613,7 @@
    "employer_link_type": "employer_website",
    "link_status": 200,
    "employer_link_status": 200,
-   "link_checked_at": "2026-12-28T02:57:27+00:00"
+   "link_checked_at": "2026-12-29T13:06:00+00:00"
   },
   {
    "id": "bamboohr:cintel:783",
@@ -302146,7 +302191,7 @@
    "link_checked_at": "2026-12-29T07:29:41+00:00"
   },
   {
-   "id": "ashby:doctolib:944",
+   "id": "ashby:doctolib:63",
    "title": "Staff Site Reliability Engineer (x/f/m)",
    "company": "Doctolib",
    "location": "Berlin",
@@ -302182,10 +302227,10 @@
    "employer_link_type": "employer_careers_board",
    "link_status": 200,
    "employer_link_status": 200,
-   "link_checked_at": "2026-12-28T09:12:20+00:00"
+   "link_checked_at": "2026-12-29T13:06:00+00:00"
   },
   {
-   "id": "ashby:doctolib:945",
+   "id": "ashby:doctolib:64",
    "title": "Senior Site Reliability Engineer (x/f/m)",
    "company": "Doctolib",
    "location": "Berlin",
@@ -302221,7 +302266,7 @@
    "employer_link_type": "employer_careers_board",
    "link_status": 200,
    "employer_link_status": 200,
-   "link_checked_at": "2026-12-28T09:12:20+00:00"
+   "link_checked_at": "2026-12-29T13:06:00+00:00"
   },
   {
    "id": "greenhouse:databricks:795",
@@ -312582,7 +312627,7 @@
    "link_checked_at": "2026-12-28T02:57:27+00:00"
   },
   {
-   "id": "greenhouse:bybit:757",
+   "id": "greenhouse:bybit:65",
    "title": "Lead QA Engineer \u2013 EU | Mandarin & English Speaking",
    "company": "Bybit",
    "location": "Vienna, Austria",
@@ -312617,8 +312662,8 @@
    "employer_link": "https://job-boards.greenhouse.io/bybit",
    "employer_link_type": "employer_careers_board",
    "link_status": 200,
-   "employer_link_status": 403,
-   "link_checked_at": "2026-12-28T05:17:23+00:00"
+   "employer_link_status": 200,
+   "link_checked_at": "2026-12-29T13:06:00+00:00"
   },
   {
    "id": "smartrecruiters:ABOUTYOUGmbH:761",
@@ -319083,7 +319128,7 @@
    "link_checked_at": "2026-12-29T11:53:18+00:00"
   },
   {
-   "id": "greenhouse:storable:899",
+   "id": "greenhouse:storable:66",
    "title": "Sr. Software Development Engineer",
    "company": "Storable",
    "location": "Seattle, WA",
@@ -319100,12 +319145,18 @@
    "country": "United States",
    "source_type": "employer_career_site",
    "source_board": "storable",
-   "salary": null,
-   "salary_text": null,
-   "salary_label": "salary not disclosed",
-   "pay_basis": "undisclosed_senior_us_market",
-   "salary_min_eur_annual": null,
-   "salary_max_eur_annual": null,
+   "salary": {
+    "min": 200000.0,
+    "max": 300000.0,
+    "currency": "USD",
+    "interval": "year",
+    "text": "$200,000 \u2013 $300,000/yr"
+   },
+   "salary_text": "$200,000 \u2013 $300,000/yr",
+   "salary_label": "$200,000 \u2013 $300,000/yr",
+   "pay_basis": "disclosed_band_max_gte_usd100k_equiv",
+   "salary_min_eur_annual": 184000,
+   "salary_max_eur_annual": 276000,
    "linkedin_status": "not checked",
    "visa_sponsorship": "not stated",
    "visa_evidence": null,
@@ -319119,7 +319170,7 @@
    "employer_link_type": "employer_website",
    "link_status": 200,
    "employer_link_status": 200,
-   "link_checked_at": "2026-12-28T01:19:03+00:00"
+   "link_checked_at": "2026-12-29T13:06:00+00:00"
   },
   {
    "id": "greenhouse:singlestore:824",
@@ -322120,6 +322171,51 @@
    "link_status": 403,
    "employer_link_status": 403,
    "link_checked_at": "2026-12-28T07:37:46+00:00"
+  },
+  {
+   "id": "greenhouse:storable:67",
+   "title": "Software Development Engineer",
+   "company": "Storable",
+   "location": "Seattle, WA",
+   "remote": null,
+   "department": null,
+   "employment_type": null,
+   "date_posted": "2026-10-20",
+   "date_field": "first_published",
+   "category": "engineering_tech",
+   "ats": "greenhouse",
+   "eu_country": null,
+   "location_scope": "us_location",
+   "region": "US",
+   "country": "United States",
+   "source_type": "employer_career_site",
+   "source_board": "storable",
+   "salary": {
+    "min": 120000.0,
+    "max": 200000.0,
+    "currency": "USD",
+    "interval": "year",
+    "text": "$120,000 \u2013 $200,000/yr"
+   },
+   "salary_text": "$120,000 \u2013 $200,000/yr",
+   "salary_label": "$120,000 \u2013 $200,000/yr",
+   "pay_basis": "disclosed_band_max_gte_usd100k_equiv",
+   "salary_min_eur_annual": 110400,
+   "salary_max_eur_annual": 184000,
+   "linkedin_status": "not checked",
+   "visa_sponsorship": "not stated",
+   "visa_evidence": null,
+   "visa_evidence_type": "none",
+   "visa_evidence_source": null,
+   "job_url": "https://www.storable.com/about-us/culture/careers/?gh_jid=6230578004",
+   "apply_url": "https://www.storable.com/about-us/culture/careers/?gh_jid=6230578004",
+   "employer_website_url": "https://www.storable.com",
+   "employer_careers_url": "https://job-boards.greenhouse.io/storable",
+   "employer_link": "https://www.storable.com",
+   "employer_link_type": "employer_website",
+   "link_status": 200,
+   "employer_link_status": 200,
+   "link_checked_at": "2026-12-29T13:06:00+00:00"
   },
   {
    "id": "recruitee:vitestro:880",
@@ -325557,7 +325653,7 @@
    "link_checked_at": "2026-12-29T05:56:32+00:00"
   },
   {
-   "id": "ashby:whoop:900",
+   "id": "ashby:whoop:68",
    "title": "Embedded Engineering Manager",
    "company": "Whoop",
    "location": "Boston, MA",
@@ -325593,7 +325689,7 @@
    "employer_link_type": "employer_careers_board",
    "link_status": 200,
    "employer_link_status": 200,
-   "link_checked_at": "2026-12-28T04:05:22+00:00"
+   "link_checked_at": "2026-12-29T13:06:00+00:00"
   },
   {
    "id": "greenhouse:via:871",
@@ -326872,7 +326968,7 @@
    "link_checked_at": "2026-12-19T08:27:16+00:00"
   },
   {
-   "id": "ashby:doctolib:1034",
+   "id": "ashby:doctolib:69",
    "title": "Senior Agents Platform Engineer (x/f/m)",
    "company": "Doctolib",
    "location": "Paris",
@@ -326908,7 +327004,7 @@
    "employer_link_type": "employer_careers_board",
    "link_status": 200,
    "employer_link_status": 200,
-   "link_checked_at": "2026-12-28T09:12:20+00:00"
+   "link_checked_at": "2026-12-29T13:06:00+00:00"
   },
   {
    "id": "ashby:snowflake:1004",
@@ -335482,7 +335578,7 @@
    "link_checked_at": "2026-12-21T02:59:00+00:00"
   },
   {
-   "id": "ashby:stackfuel:811",
+   "id": "ashby:stackfuel:70",
    "title": "Senior Fullstack AI Engineer (w/m/d)",
    "company": "StackFuel",
    "location": "Berlin",
@@ -335518,10 +335614,10 @@
    "employer_link_type": "employer_careers_board",
    "link_status": 200,
    "employer_link_status": 200,
-   "link_checked_at": "2026-12-28T02:57:27+00:00"
+   "link_checked_at": "2026-12-29T13:06:00+00:00"
   },
   {
-   "id": "ashby:stackfuel:812",
+   "id": "ashby:stackfuel:71",
    "title": "Senior Fullstack AI Engineer (f/m/d)",
    "company": "StackFuel",
    "location": "Berlin",
@@ -335557,10 +335653,10 @@
    "employer_link_type": "employer_careers_board",
    "link_status": 200,
    "employer_link_status": 200,
-   "link_checked_at": "2026-12-28T02:57:27+00:00"
+   "link_checked_at": "2026-12-29T13:06:00+00:00"
   },
   {
-   "id": "ashby:stackfuel:813",
+   "id": "ashby:stackfuel:72",
    "title": "Senior Forward Deployed Engineer - AI / Fullstack (w/m/d)",
    "company": "StackFuel",
    "location": "Berlin",
@@ -335596,10 +335692,10 @@
    "employer_link_type": "employer_careers_board",
    "link_status": 200,
    "employer_link_status": 200,
-   "link_checked_at": "2026-12-28T02:57:27+00:00"
+   "link_checked_at": "2026-12-29T13:06:00+00:00"
   },
   {
-   "id": "ashby:stackfuel:814",
+   "id": "ashby:stackfuel:73",
    "title": "Senior Forward Deployed Engineer - AI / Fullstack (f/m/d)",
    "company": "StackFuel",
    "location": "Berlin",
@@ -335635,10 +335731,10 @@
    "employer_link_type": "employer_careers_board",
    "link_status": 200,
    "employer_link_status": 200,
-   "link_checked_at": "2026-12-28T02:57:27+00:00"
+   "link_checked_at": "2026-12-29T13:06:00+00:00"
   },
   {
-   "id": "ashby:stackfuel:815",
+   "id": "ashby:stackfuel:74",
    "title": "Senior DevOps Engineer AI / Infrastructure (w/m/d)",
    "company": "StackFuel",
    "location": "Berlin",
@@ -335674,10 +335770,10 @@
    "employer_link_type": "employer_careers_board",
    "link_status": 200,
    "employer_link_status": 200,
-   "link_checked_at": "2026-12-28T02:57:27+00:00"
+   "link_checked_at": "2026-12-29T13:06:00+00:00"
   },
   {
-   "id": "ashby:stackfuel:816",
+   "id": "ashby:stackfuel:75",
    "title": "Senior DevOps Engineer AI / Infrastructure (f/m/d)",
    "company": "StackFuel",
    "location": "Berlin",
@@ -335713,7 +335809,7 @@
    "employer_link_type": "employer_careers_board",
    "link_status": 200,
    "employer_link_status": 200,
-   "link_checked_at": "2026-12-28T02:57:27+00:00"
+   "link_checked_at": "2026-12-29T13:06:00+00:00"
   },
   {
    "id": "ashby:parloa:992",
@@ -335755,7 +335851,7 @@
    "link_checked_at": "2026-12-29T09:59:12+00:00"
   },
   {
-   "id": "greenhouse:orbisk:1063",
+   "id": "greenhouse:orbisk:76",
    "title": "Senior Data Engineer",
    "company": "Orbisk",
    "location": "Amsterdam",
@@ -335790,8 +335886,8 @@
    "employer_link": "https://job-boards.greenhouse.io/orbisk",
    "employer_link_type": "employer_careers_board",
    "link_status": 200,
-   "employer_link_status": 403,
-   "link_checked_at": "2026-12-28T09:12:20+00:00"
+   "employer_link_status": 200,
+   "link_checked_at": "2026-12-29T13:06:00+00:00"
   },
   {
    "id": "personio:q-energy:1045",
@@ -336073,7 +336169,7 @@
    "link_checked_at": "2026-12-29T04:07:47+00:00"
   },
   {
-   "id": "greenhouse:bybit:799",
+   "id": "greenhouse:bybit:77",
    "title": "[EU] Lead/ Specialist Security Engineer",
    "company": "Bybit",
    "location": "Vienna, Austria",
@@ -336108,8 +336204,8 @@
    "employer_link": "https://job-boards.greenhouse.io/bybit",
    "employer_link_type": "employer_careers_board",
    "link_status": 200,
-   "employer_link_status": 403,
-   "link_checked_at": "2026-12-28T05:17:23+00:00"
+   "employer_link_status": 200,
+   "link_checked_at": "2026-12-29T13:06:00+00:00"
   },
   {
    "id": "greenhouse:agilerobotsse:1070",
@@ -339619,7 +339715,7 @@
    "link_checked_at": "2026-12-29T11:53:18+00:00"
   },
   {
-   "id": "greenhouse:truveta:801",
+   "id": "greenhouse:truveta:78",
    "title": "Senior Software Engineer - Normalization Platform",
    "company": "Truveta",
    "location": "Seattle, WA",
@@ -339654,8 +339750,8 @@
    "employer_link": "https://job-boards.greenhouse.io/truveta",
    "employer_link_type": "employer_careers_board",
    "link_status": 200,
-   "employer_link_status": 403,
-   "link_checked_at": "2026-12-28T05:17:23+00:00"
+   "employer_link_status": 200,
+   "link_checked_at": "2026-12-29T13:06:00+00:00"
   },
   {
    "id": "ashby:temporal:903",
@@ -346261,7 +346357,7 @@
    "link_checked_at": "2026-12-29T10:58:22+00:00"
   },
   {
-   "id": "greenhouse:bybit:824",
+   "id": "greenhouse:bybit:82",
    "title": "[EU] IT Manager",
    "company": "Bybit",
    "location": "Vienna, Austria",
@@ -346296,8 +346392,8 @@
    "employer_link": "https://job-boards.greenhouse.io/bybit",
    "employer_link_type": "employer_careers_board",
    "link_status": 200,
-   "employer_link_status": 403,
-   "link_checked_at": "2026-12-28T05:17:23+00:00"
+   "employer_link_status": 200,
+   "link_checked_at": "2026-12-29T13:06:00+00:00"
   },
   {
    "id": "greenhouse:bearingpoint:929",
@@ -348766,7 +348862,7 @@
    "link_checked_at": "2026-12-29T01:58:01+00:00"
   },
   {
-   "id": "teamtailor:orisha:1095",
+   "id": "teamtailor:orisha:80",
    "title": "Senior Backend Software Engineer / ERP (H/F)",
    "company": "Orisha",
    "location": "Tunis, Tunisia, TN",
@@ -348802,7 +348898,7 @@
    "employer_link_type": "employer_website",
    "link_status": 200,
    "employer_link_status": 200,
-   "link_checked_at": "2026-12-28T09:12:20+00:00"
+   "link_checked_at": "2026-12-29T13:06:00+00:00"
   },
   {
    "id": "teamtailor:grouponede:924",
@@ -349606,7 +349702,7 @@
    "link_checked_at": "2026-12-29T09:03:45+00:00"
   },
   {
-   "id": "ashby:foundry-robotics:962",
+   "id": "ashby:foundry-robotics:81",
    "title": "Senior Quality Engineer",
    "company": "Foundry Robotics",
    "location": "Emeryville, CA",
@@ -349648,10 +349744,10 @@
    "employer_link_type": "employer_careers_board",
    "link_status": 200,
    "employer_link_status": 200,
-   "link_checked_at": "2026-12-28T04:05:22+00:00"
+   "link_checked_at": "2026-12-29T13:06:00+00:00"
   },
   {
-   "id": "ashby:whoop:953",
+   "id": "ashby:whoop:79",
    "title": "Staff Applied Machine Learning Scientist (Health)",
    "company": "Whoop",
    "location": "Boston, MA",
@@ -349693,7 +349789,7 @@
    "employer_link_type": "employer_careers_board",
    "link_status": 200,
    "employer_link_status": 200,
-   "link_checked_at": "2026-12-28T04:05:22+00:00"
+   "link_checked_at": "2026-12-29T13:06:00+00:00"
   },
   {
    "id": "smartrecruiters:Sportradar:1023",
@@ -362371,7 +362467,7 @@
    "link_checked_at": "2026-12-29T09:03:45+00:00"
   },
   {
-   "id": "ashby:whoop:981",
+   "id": "ashby:whoop:83",
    "title": "Staff Applied Machine Learning Scientist",
    "company": "Whoop",
    "location": "Boston, MA",
@@ -362413,7 +362509,7 @@
    "employer_link_type": "employer_careers_board",
    "link_status": 200,
    "employer_link_status": 200,
-   "link_checked_at": "2026-12-28T04:05:22+00:00"
+   "link_checked_at": "2026-12-29T13:06:00+00:00"
   },
   {
    "id": "greenhouse:via:965",
@@ -381218,7 +381314,7 @@
    "link_checked_at": "2026-12-29T10:58:22+00:00"
   },
   {
-   "id": "ashby:brinc:1033",
+   "id": "ashby:brinc:85",
    "title": "Fullstack Software Engineer, LiveOps",
    "company": "Brinc",
    "location": "Seattle, WA",
@@ -381260,7 +381356,7 @@
    "employer_link_type": "employer_careers_board",
    "link_status": 200,
    "employer_link_status": 200,
-   "link_checked_at": "2026-12-28T01:19:03+00:00"
+   "link_checked_at": "2026-12-29T13:06:00+00:00"
   },
   {
    "id": "ashby:tennr:1132",
@@ -381566,7 +381662,7 @@
    "link_checked_at": "2026-12-29T09:59:12+00:00"
   },
   {
-   "id": "ashby:whoop:1047",
+   "id": "ashby:whoop:84",
    "title": "Senior Battery Systems Engineer",
    "company": "Whoop",
    "location": "Boston, MA",
@@ -381602,7 +381698,7 @@
    "employer_link_type": "employer_careers_board",
    "link_status": 200,
    "employer_link_status": 200,
-   "link_checked_at": "2026-12-28T04:05:22+00:00"
+   "link_checked_at": "2026-12-29T13:06:00+00:00"
   },
   {
    "id": "lever:plus-2:1185",
@@ -385070,7 +385166,7 @@
    "link_checked_at": "2026-12-29T10:58:22+00:00"
   },
   {
-   "id": "ashby:brinc:1045",
+   "id": "ashby:brinc:86",
    "title": "Senior DevOps Engineer",
    "company": "Brinc",
    "location": "Seattle, WA",
@@ -385112,7 +385208,7 @@
    "employer_link_type": "employer_careers_board",
    "link_status": 200,
    "employer_link_status": 200,
-   "link_checked_at": "2026-12-28T01:19:03+00:00"
+   "link_checked_at": "2026-12-29T13:06:00+00:00"
   },
   {
    "id": "ashby:tennr:1144",
@@ -387152,7 +387248,7 @@
    "link_checked_at": "2026-12-29T05:56:32+00:00"
   },
   {
-   "id": "greenhouse:vay:1056",
+   "id": "greenhouse:vay:87",
    "title": "Senior Analytics Engineer",
    "company": "Vay",
    "location": "Las Vegas, Nevada, United States",
@@ -387187,8 +387283,8 @@
    "employer_link": "https://job-boards.greenhouse.io/vay",
    "employer_link_type": "employer_careers_board",
    "link_status": 200,
-   "employer_link_status": 403,
-   "link_checked_at": "2026-12-28T10:11:34+00:00"
+   "employer_link_status": 200,
+   "link_checked_at": "2026-12-29T13:06:00+00:00"
   },
   {
    "id": "greenhouse:skildai-careers:1156",
@@ -394043,7 +394139,7 @@
    "link_checked_at": "2026-12-29T05:56:32+00:00"
   },
   {
-   "id": "greenhouse:storable:1060",
+   "id": "greenhouse:storable:89",
    "title": "Senior Software Engineer, Analytics Platform",
    "company": "Storable",
    "location": "Seattle, WA",
@@ -394060,12 +394156,18 @@
    "country": "United States",
    "source_type": "employer_career_site",
    "source_board": "storable",
-   "salary": null,
-   "salary_text": null,
-   "salary_label": "salary not disclosed",
-   "pay_basis": "undisclosed_senior_us_market",
-   "salary_min_eur_annual": null,
-   "salary_max_eur_annual": null,
+   "salary": {
+    "min": 200000.0,
+    "max": 300000.0,
+    "currency": "USD",
+    "interval": "year",
+    "text": "$200,000 \u2013 $300,000/yr"
+   },
+   "salary_text": "$200,000 \u2013 $300,000/yr",
+   "salary_label": "$200,000 \u2013 $300,000/yr",
+   "pay_basis": "disclosed_band_max_gte_usd100k_equiv",
+   "salary_min_eur_annual": 184000,
+   "salary_max_eur_annual": 276000,
    "linkedin_status": "not checked",
    "visa_sponsorship": "not stated",
    "visa_evidence": null,
@@ -394079,10 +394181,10 @@
    "employer_link_type": "employer_website",
    "link_status": 200,
    "employer_link_status": 200,
-   "link_checked_at": "2026-12-28T01:19:03+00:00"
+   "link_checked_at": "2026-12-29T13:06:00+00:00"
   },
   {
-   "id": "greenhouse:storable:1061",
+   "id": "greenhouse:storable:90",
    "title": "Senior Software Engineer, AI Agents",
    "company": "Storable",
    "location": "Seattle, WA",
@@ -394099,12 +394201,18 @@
    "country": "United States",
    "source_type": "employer_career_site",
    "source_board": "storable",
-   "salary": null,
-   "salary_text": null,
-   "salary_label": "salary not disclosed",
-   "pay_basis": "undisclosed_senior_us_market",
-   "salary_min_eur_annual": null,
-   "salary_max_eur_annual": null,
+   "salary": {
+    "min": 250000.0,
+    "max": 350000.0,
+    "currency": "USD",
+    "interval": "year",
+    "text": "$250,000 \u2013 $350,000/yr"
+   },
+   "salary_text": "$250,000 \u2013 $350,000/yr",
+   "salary_label": "$250,000 \u2013 $350,000/yr",
+   "pay_basis": "disclosed_band_max_gte_usd100k_equiv",
+   "salary_min_eur_annual": 230000,
+   "salary_max_eur_annual": 322000,
    "linkedin_status": "not checked",
    "visa_sponsorship": "not stated",
    "visa_evidence": null,
@@ -394118,7 +394226,7 @@
    "employer_link_type": "employer_website",
    "link_status": 200,
    "employer_link_status": 200,
-   "link_checked_at": "2026-12-28T01:19:03+00:00"
+   "link_checked_at": "2026-12-29T13:06:00+00:00"
   },
   {
    "id": "ashby:mistral.ai:1155",
@@ -395786,7 +395894,7 @@
    "link_checked_at": "2026-12-29T09:03:45+00:00"
   },
   {
-   "id": "ashby:whoop:1077",
+   "id": "ashby:whoop:88",
    "title": "Staff Electrical Engineer",
    "company": "Whoop",
    "location": "Boston, MA",
@@ -395822,7 +395930,7 @@
    "employer_link_type": "employer_careers_board",
    "link_status": 200,
    "employer_link_status": 200,
-   "link_checked_at": "2026-12-28T04:05:22+00:00"
+   "link_checked_at": "2026-12-29T13:06:00+00:00"
   },
   {
    "id": "ashby:sunday:1228",
@@ -399182,7 +399290,7 @@
    "link_checked_at": "2026-12-29T09:03:45+00:00"
   },
   {
-   "id": "ashby:whoop:1092",
+   "id": "ashby:whoop:91",
    "title": "Staff Hardware Engineering Program Manager",
    "company": "Whoop",
    "location": "Boston, MA",
@@ -399218,7 +399326,7 @@
    "employer_link_type": "employer_careers_board",
    "link_status": 200,
    "employer_link_status": 200,
-   "link_checked_at": "2026-12-28T04:05:22+00:00"
+   "link_checked_at": "2026-12-29T13:06:00+00:00"
   },
   {
    "id": "greenhouse:shipbobinc:1233",
@@ -400334,7 +400442,7 @@
    "link_checked_at": "2026-12-29T09:59:12+00:00"
   },
   {
-   "id": "greenhouse:discord:1242",
+   "id": "greenhouse:discord:93",
    "title": "Staff Software Engineer, Machine Learning (Consumer Revenue)",
    "company": "Discord",
    "location": "San Francisco Bay Area",
@@ -400375,8 +400483,8 @@
    "employer_link": "https://job-boards.greenhouse.io/discord",
    "employer_link_type": "employer_careers_board",
    "link_status": 200,
-   "employer_link_status": 403,
-   "link_checked_at": "2026-12-28T07:37:46+00:00"
+   "employer_link_status": 200,
+   "link_checked_at": "2026-12-29T13:06:00+00:00"
   },
   {
    "id": "ashby:cerebras:1082",
@@ -402617,7 +402725,7 @@
    "link_checked_at": "2026-12-29T09:03:45+00:00"
   },
   {
-   "id": "ashby:whoop:1107",
+   "id": "ashby:whoop:92",
    "title": "Senior Electrical Engineer",
    "company": "Whoop",
    "location": "Boston, MA",
@@ -402653,7 +402761,7 @@
    "employer_link_type": "employer_careers_board",
    "link_status": 200,
    "employer_link_status": 200,
-   "link_checked_at": "2026-12-28T04:05:22+00:00"
+   "link_checked_at": "2026-12-29T13:06:00+00:00"
   },
   {
    "id": "personio:traide-ai:1074",
@@ -409725,7 +409833,7 @@
    "link_checked_at": "2026-12-29T10:58:22+00:00"
   },
   {
-   "id": "ashby:whoop:1137",
+   "id": "ashby:whoop:94",
    "title": "Senior Embedded Engineer",
    "company": "Whoop",
    "location": "Boston, MA",
@@ -409761,7 +409869,7 @@
    "employer_link_type": "employer_careers_board",
    "link_status": 200,
    "employer_link_status": 200,
-   "link_checked_at": "2026-12-28T04:05:22+00:00"
+   "link_checked_at": "2026-12-29T13:06:00+00:00"
   },
   {
    "id": "greenhouse:trace3:815",
@@ -415536,7 +415644,7 @@
    "link_checked_at": "2026-12-29T04:07:47+00:00"
   },
   {
-   "id": "ashby:brinc:1097",
+   "id": "ashby:brinc:96",
    "title": "Senior Backend Software Engineer, LiveOps",
    "company": "Brinc",
    "location": "Seattle, WA",
@@ -415578,7 +415686,7 @@
    "employer_link_type": "employer_careers_board",
    "link_status": 200,
    "employer_link_status": 200,
-   "link_checked_at": "2026-12-28T01:19:03+00:00"
+   "link_checked_at": "2026-12-29T13:06:00+00:00"
   },
   {
    "id": "ashby:american-turbines:1294",
@@ -416013,7 +416121,7 @@
    "link_checked_at": "2026-12-29T05:56:32+00:00"
   },
   {
-   "id": "ashby:foundry-robotics:1170",
+   "id": "ashby:foundry-robotics:95",
    "title": "Staff Full-Stack Software Engineer",
    "company": "Foundry Robotics",
    "location": "Emeryville, CA",
@@ -416055,7 +416163,7 @@
    "employer_link_type": "employer_careers_board",
    "link_status": 200,
    "employer_link_status": 200,
-   "link_checked_at": "2026-12-28T04:05:22+00:00"
+   "link_checked_at": "2026-12-29T13:06:00+00:00"
   },
   {
    "id": "lever:zoox:1238",
@@ -416595,7 +416703,7 @@
    "link_checked_at": "2026-12-29T01:58:01+00:00"
   },
   {
-   "id": "ashby:doctolib:1339",
+   "id": "ashby:doctolib:97",
    "title": "Senior AI Engineer - Search & Recommendation - Patient Team (x/f/m)",
    "company": "Doctolib",
    "location": "Paris",
@@ -416631,7 +416739,7 @@
    "employer_link_type": "employer_careers_board",
    "link_status": 200,
    "employer_link_status": 200,
-   "link_checked_at": "2026-12-28T09:12:20+00:00"
+   "link_checked_at": "2026-12-29T13:06:00+00:00"
   },
   {
    "id": "greenhouse:tide:1251",
@@ -424417,7 +424525,7 @@
    "link_checked_at": "2026-12-29T07:29:41+00:00"
   },
   {
-   "id": "lever:bounteous:1355",
+   "id": "lever:bounteous:98",
    "title": "Lead Data Architect",
    "company": "Bounteous",
    "location": "United States",
@@ -424453,7 +424561,7 @@
    "employer_link_type": "employer_careers_board",
    "link_status": 200,
    "employer_link_status": 200,
-   "link_checked_at": "2026-12-28T09:12:20+00:00"
+   "link_checked_at": "2026-12-29T13:06:00+00:00"
   },
   {
    "id": "ashby:perplexity:1242",
@@ -427664,7 +427772,7 @@
    "link_checked_at": "2026-12-29T09:03:45+00:00"
   },
   {
-   "id": "ashby:whoop:1199",
+   "id": "ashby:whoop:99",
    "title": "Senior NPI Quality Engineer (Hardware)",
    "company": "Whoop",
    "location": "Boston, MA",
@@ -427700,7 +427808,7 @@
    "employer_link_type": "employer_careers_board",
    "link_status": 200,
    "employer_link_status": 200,
-   "link_checked_at": "2026-12-28T04:05:22+00:00"
+   "link_checked_at": "2026-12-29T13:06:00+00:00"
   },
   {
    "id": "greenhouse:gotion:993",
@@ -428802,7 +428910,7 @@
    "link_checked_at": "2026-12-28T09:12:20+00:00"
   },
   {
-   "id": "greenhouse:syskahennessy:1212",
+   "id": "greenhouse:syskahennessy:100",
    "title": "Electrical Engineer I",
    "company": "Syska Hennessy Group",
    "location": "San Francisco, CA",
@@ -428843,8 +428951,8 @@
    "employer_link": "https://job-boards.greenhouse.io/syskahennessy",
    "employer_link_type": "employer_careers_board",
    "link_status": 200,
-   "employer_link_status": 403,
-   "link_checked_at": "2026-12-28T04:05:22+00:00"
+   "employer_link_status": 200,
+   "link_checked_at": "2026-12-29T13:06:00+00:00"
   },
   {
    "id": "greenhouse:syskahennessy:1277",
@@ -429453,7 +429561,7 @@
    "link_checked_at": "2026-12-29T09:03:45+00:00"
   },
   {
-   "id": "teamtailor:signaturitsolutionsslu:1373",
+   "id": "teamtailor:signaturitsolutionsslu:101",
    "title": "Senior System & Network Engineer",
    "company": "Signaturit Group",
    "location": "Puteaux, FRANCE, FR",
@@ -429489,7 +429597,7 @@
    "employer_link_type": "employer_careers_board",
    "link_status": 200,
    "employer_link_status": 200,
-   "link_checked_at": "2026-12-28T09:12:20+00:00"
+   "link_checked_at": "2026-12-29T13:06:00+00:00"
   },
   {
    "id": "ashby:rivianvw.tech:1337",
@@ -434284,7 +434392,7 @@
    "link_checked_at": "2026-12-29T11:53:18+00:00"
   },
   {
-   "id": "ashby:foundry-robotics:1226",
+   "id": "ashby:foundry-robotics:102",
    "title": "Network Engineer, Autonomous Factory",
    "company": "Foundry Robotics",
    "location": "Emeryville, CA",
@@ -434326,10 +434434,10 @@
    "employer_link_type": "employer_careers_board",
    "link_status": 200,
    "employer_link_status": 200,
-   "link_checked_at": "2026-12-28T04:05:22+00:00"
+   "link_checked_at": "2026-12-29T13:06:00+00:00"
   },
   {
-   "id": "ashby:foundry-robotics:1227",
+   "id": "ashby:foundry-robotics:103",
    "title": "Infrastructure Engineer",
    "company": "Foundry Robotics",
    "location": "Emeryville, CA",
@@ -434371,7 +434479,7 @@
    "employer_link_type": "employer_careers_board",
    "link_status": 200,
    "employer_link_status": 200,
-   "link_checked_at": "2026-12-28T04:05:22+00:00"
+   "link_checked_at": "2026-12-29T13:06:00+00:00"
   },
   {
    "id": "teamtailor:dcubed:494",
@@ -465024,7 +465132,7 @@
    "link_checked_at": "2026-12-29T07:29:41+00:00"
   },
   {
-   "id": "recruitee:xebiacareers:1477",
+   "id": "recruitee:xebiacareers:104",
    "title": "Senior Data Scientist / MLOPS",
    "company": "Xebia",
    "location": "Amsterdam, Noord-Holland, Netherlands",
@@ -465060,7 +465168,7 @@
    "employer_link_type": "employer_careers_board",
    "link_status": 200,
    "employer_link_status": 200,
-   "link_checked_at": "2026-12-28T09:12:20+00:00"
+   "link_checked_at": "2026-12-29T13:06:00+00:00"
   },
   {
    "id": "ashby:clickup:1260",
@@ -472843,7 +472951,7 @@
    "link_checked_at": "2026-12-29T10:58:22+00:00"
   },
   {
-   "id": "greenhouse:sportygroup:1211",
+   "id": "greenhouse:sportygroup:105",
    "title": "Lead Hybrid QA Engineer",
    "company": "Sporty Group",
    "location": "Europe - Remote",
@@ -472878,8 +472986,8 @@
    "employer_link": "https://job-boards.greenhouse.io/sportygroup",
    "employer_link_type": "employer_careers_board",
    "link_status": 200,
-   "employer_link_status": 403,
-   "link_checked_at": "2026-12-28T01:19:03+00:00"
+   "employer_link_status": 200,
+   "link_checked_at": "2026-12-29T13:06:00+00:00"
   },
   {
    "id": "greenhouse:spacex:1402",
@@ -473788,7 +473896,7 @@
    "link_checked_at": "2026-12-29T09:59:12+00:00"
   },
   {
-   "id": "ashby:doctolib:1535",
+   "id": "ashby:doctolib:106",
    "title": "Staff Site Reliability Engineer (x/f/m)",
    "company": "Doctolib",
    "location": "Paris",
@@ -473824,7 +473932,7 @@
    "employer_link_type": "employer_careers_board",
    "link_status": 200,
    "employer_link_status": 200,
-   "link_checked_at": "2026-12-28T09:12:20+00:00"
+   "link_checked_at": "2026-12-29T13:06:00+00:00"
   },
   {
    "id": "ashby:sierra:933",
@@ -475882,7 +475990,7 @@
    "link_checked_at": "2026-12-29T01:58:01+00:00"
   },
   {
-   "id": "greenhouse:discord:1458",
+   "id": "greenhouse:discord:108",
    "title": "Staff Data Engineer",
    "company": "Discord",
    "location": "San Francisco Bay Area",
@@ -475923,8 +476031,8 @@
    "employer_link": "https://job-boards.greenhouse.io/discord",
    "employer_link_type": "employer_careers_board",
    "link_status": 200,
-   "employer_link_status": 403,
-   "link_checked_at": "2026-12-28T07:37:46+00:00"
+   "employer_link_status": 200,
+   "link_checked_at": "2026-12-29T13:06:00+00:00"
   },
   {
    "id": "rippling:conceptplus:1497",
@@ -476173,7 +476281,7 @@
    "link_checked_at": "2026-12-29T09:03:45+00:00"
   },
   {
-   "id": "greenhouse:syskahennessy:1346",
+   "id": "greenhouse:syskahennessy:107",
    "title": "Electrical Engineer III - Senior Electrical Engineer",
    "company": "Syska Hennessy Group",
    "location": "Boston, MA",
@@ -476214,8 +476322,8 @@
    "employer_link": "https://job-boards.greenhouse.io/syskahennessy",
    "employer_link_type": "employer_careers_board",
    "link_status": 200,
-   "employer_link_status": 403,
-   "link_checked_at": "2026-12-28T04:05:22+00:00"
+   "employer_link_status": 200,
+   "link_checked_at": "2026-12-29T13:06:00+00:00"
   },
   {
    "id": "greenhouse:selffinancial:1539",
@@ -477784,7 +477892,7 @@
    "link_checked_at": "2026-12-29T10:58:22+00:00"
   },
   {
-   "id": "workable:moneyfarm:1330",
+   "id": "workable:moneyfarm:109",
    "title": "Senior Data Engineer",
    "company": "Moneyfarm",
    "location": "Milan, Metropolitan City of Milan, Italy",
@@ -477820,7 +477928,7 @@
    "employer_link_type": "employer_careers_board",
    "link_status": 200,
    "employer_link_status": 200,
-   "link_checked_at": "2026-12-28T10:11:34+00:00"
+   "link_checked_at": "2026-12-29T13:06:00+00:00"
   },
   {
    "id": "greenhouse:flix:1454",
@@ -479842,7 +479950,7 @@
    "link_checked_at": "2026-12-29T05:56:32+00:00"
   },
   {
-   "id": "ashby:doctolib:1553",
+   "id": "ashby:doctolib:111",
    "title": "Engineering Manager - Site Reliability (x/f/m)",
    "company": "Doctolib",
    "location": "Paris",
@@ -479878,10 +479986,10 @@
    "employer_link_type": "employer_careers_board",
    "link_status": 200,
    "employer_link_status": 200,
-   "link_checked_at": "2026-12-28T09:12:20+00:00"
+   "link_checked_at": "2026-12-29T13:06:00+00:00"
   },
   {
-   "id": "ashby:doctolib:1554",
+   "id": "ashby:doctolib:112",
    "title": "Engineering Manager - Site Reliability (x/f/m)",
    "company": "Doctolib",
    "location": "Berlin",
@@ -479917,7 +480025,7 @@
    "employer_link_type": "employer_careers_board",
    "link_status": 200,
    "employer_link_status": 200,
-   "link_checked_at": "2026-12-28T09:12:20+00:00"
+   "link_checked_at": "2026-12-29T13:06:00+00:00"
   },
   {
    "id": "recruitee:conflux:532",
@@ -480352,7 +480460,7 @@
    "link_checked_at": "2026-12-29T10:58:22+00:00"
   },
   {
-   "id": "greenhouse:syskahennessy:1360",
+   "id": "greenhouse:syskahennessy:110",
    "title": "Senior Electrical Engineer - Healthcare",
    "company": "Syska Hennessy Group",
    "location": "Charlotte, NC",
@@ -480393,8 +480501,8 @@
    "employer_link": "https://job-boards.greenhouse.io/syskahennessy",
    "employer_link_type": "employer_careers_board",
    "link_status": 200,
-   "employer_link_status": 403,
-   "link_checked_at": "2026-12-28T04:05:22+00:00"
+   "employer_link_status": 200,
+   "link_checked_at": "2026-12-29T13:06:00+00:00"
   },
   {
    "id": "ashby:mistral.ai:1423",
@@ -480844,7 +480952,7 @@
    "link_checked_at": "2026-12-29T01:58:01+00:00"
   },
   {
-   "id": "lever:bounteous:1555",
+   "id": "lever:bounteous:113",
    "title": "Director of Marketing Technology (Multi-Solution Architect)",
    "company": "Bounteous",
    "location": "United States",
@@ -480886,7 +480994,7 @@
    "employer_link_type": "employer_careers_board",
    "link_status": 200,
    "employer_link_status": 200,
-   "link_checked_at": "2026-12-28T09:12:20+00:00"
+   "link_checked_at": "2026-12-29T13:06:00+00:00"
   },
   {
    "id": "rippling:vulcanforms:1296",
@@ -485293,7 +485401,7 @@
    "link_checked_at": "2026-12-29T07:29:41+00:00"
   },
   {
-   "id": "ashby:integral-de:1484",
+   "id": "ashby:integral-de:114",
    "title": "Senior DevOps Engineer",
    "company": "Integral (DE)",
    "location": "Berlin",
@@ -485329,7 +485437,7 @@
    "employer_link_type": "employer_careers_board",
    "link_status": 200,
    "employer_link_status": 200,
-   "link_checked_at": "2026-12-28T07:37:46+00:00"
+   "link_checked_at": "2026-12-29T13:06:00+00:00"
   },
   {
    "id": "personio:eraneos:1286",
@@ -486172,7 +486280,7 @@
    "link_checked_at": "2026-12-29T07:29:41+00:00"
   },
   {
-   "id": "ashby:foundry-robotics:1378",
+   "id": "ashby:foundry-robotics:115",
    "title": "Senior Robotics Control Engineer",
    "company": "Foundry Robotics",
    "location": "Emeryville, CA",
@@ -486214,7 +486322,7 @@
    "employer_link_type": "employer_careers_board",
    "link_status": 200,
    "employer_link_status": 200,
-   "link_checked_at": "2026-12-28T04:05:22+00:00"
+   "link_checked_at": "2026-12-29T13:06:00+00:00"
   },
   {
    "id": "greenhouse:dlrgroup:1523",
@@ -486586,7 +486694,7 @@
    "link_checked_at": "2026-12-29T05:56:32+00:00"
   },
   {
-   "id": "workable:moneyfarm:1356",
+   "id": "workable:moneyfarm:116",
    "title": "Senior Software Engineer - Backend",
    "company": "Moneyfarm",
    "location": "Milan, Metropolitan City of Milan, Italy",
@@ -486622,10 +486730,10 @@
    "employer_link_type": "employer_careers_board",
    "link_status": 200,
    "employer_link_status": 200,
-   "link_checked_at": "2026-12-28T10:11:34+00:00"
+   "link_checked_at": "2026-12-29T13:06:00+00:00"
   },
   {
-   "id": "workable:moneyfarm:1357",
+   "id": "workable:moneyfarm:117",
    "title": "Lead Software Engineer - Backend",
    "company": "Moneyfarm",
    "location": "Milan, Metropolitan City of Milan, Italy",
@@ -486661,7 +486769,7 @@
    "employer_link_type": "employer_careers_board",
    "link_status": 200,
    "employer_link_status": 200,
-   "link_checked_at": "2026-12-28T10:11:34+00:00"
+   "link_checked_at": "2026-12-29T13:06:00+00:00"
   },
   {
    "id": "ashby:harvey:1358",
@@ -489355,7 +489463,7 @@
    "link_checked_at": "2026-12-29T11:53:18+00:00"
   },
   {
-   "id": "ashby:foundry-robotics:1386",
+   "id": "ashby:foundry-robotics:118",
    "title": "Lead Robotics Platform Engineer",
    "company": "Foundry Robotics",
    "location": "Emeryville, CA",
@@ -489397,7 +489505,7 @@
    "employer_link_type": "employer_careers_board",
    "link_status": 200,
    "employer_link_status": 200,
-   "link_checked_at": "2026-12-28T04:05:22+00:00"
+   "link_checked_at": "2026-12-29T13:06:00+00:00"
   },
   {
    "id": "greenhouse:wrike:1489",
@@ -491314,7 +491422,7 @@
    "link_checked_at": "2026-12-29T01:58:01+00:00"
   },
   {
-   "id": "ashby:doctolib:1597",
+   "id": "ashby:doctolib:120",
    "title": "Senior Site Reliability Engineer (x/f/m)",
    "company": "Doctolib",
    "location": "Paris",
@@ -491350,7 +491458,7 @@
    "employer_link_type": "employer_careers_board",
    "link_status": 200,
    "employer_link_status": 200,
-   "link_checked_at": "2026-12-28T09:12:20+00:00"
+   "link_checked_at": "2026-12-29T13:06:00+00:00"
   },
   {
    "id": "ashby:blacksemiconductor:1305",
@@ -492763,7 +492871,7 @@
    "link_checked_at": "2026-12-29T09:03:45+00:00"
   },
   {
-   "id": "ashby:whoop:1391",
+   "id": "ashby:whoop:119",
    "title": "Staff Systems Engineer",
    "company": "Whoop",
    "location": "Boston, MA",
@@ -492799,7 +492907,7 @@
    "employer_link_type": "employer_careers_board",
    "link_status": 200,
    "employer_link_status": 200,
-   "link_checked_at": "2026-12-28T04:05:22+00:00"
+   "link_checked_at": "2026-12-29T13:06:00+00:00"
   },
   {
    "id": "greenhouse:otter:1499",
@@ -493060,7 +493168,7 @@
    "link_checked_at": "2026-12-29T10:58:22+00:00"
   },
   {
-   "id": "ashby:doctolib:1598",
+   "id": "ashby:doctolib:122",
    "title": "Staff Machine Learning Engineer - Retrieval (x/f/m)",
    "company": "Doctolib",
    "location": "Paris",
@@ -493096,7 +493204,7 @@
    "employer_link_type": "employer_careers_board",
    "link_status": 200,
    "employer_link_status": 200,
-   "link_checked_at": "2026-12-28T09:12:20+00:00"
+   "link_checked_at": "2026-12-29T13:06:00+00:00"
   },
   {
    "id": "ashby:openai:1545",
@@ -493615,7 +493723,7 @@
    "link_checked_at": "2026-12-22T07:16:12+00:00"
   },
   {
-   "id": "greenhouse:fireblocks:1400",
+   "id": "greenhouse:fireblocks:121",
    "title": "Solutions Architect, AMER",
    "company": "Fireblocks",
    "location": "New York; United States",
@@ -493651,7 +493759,7 @@
    "employer_link_type": "employer_website",
    "link_status": 200,
    "employer_link_status": 200,
-   "link_checked_at": "2026-12-28T04:05:22+00:00"
+   "link_checked_at": "2026-12-29T13:06:00+00:00"
   },
   {
    "id": "greenhouse:ebury:1547",
@@ -495547,7 +495655,7 @@
    "link_checked_at": "2026-12-29T11:53:18+00:00"
   },
   {
-   "id": "greenhouse:charliehealthepd:1267",
+   "id": "greenhouse:charliehealthepd:123",
    "title": "Senior/Staff Data Engineer",
    "company": "Charlie Health Engineering, Product & Design",
    "location": "New York, NY",
@@ -495583,7 +495691,7 @@
    "employer_link_type": "employer_website",
    "link_status": 200,
    "employer_link_status": 200,
-   "link_checked_at": "2026-12-28T01:19:03+00:00"
+   "link_checked_at": "2026-12-29T13:06:00+00:00"
   },
   {
    "id": "greenhouse:bgeinc:1512",
@@ -497821,7 +497929,7 @@
    "link_checked_at": "2026-12-29T09:03:45+00:00"
   },
   {
-   "id": "workable:matternet:1258",
+   "id": "workable:matternet:124",
    "title": "Senior Embedded Software Engineer",
    "company": "Matternet",
    "location": "Mountain View, California, United States",
@@ -497857,7 +497965,7 @@
    "employer_link_type": "employer_careers_board",
    "link_status": 200,
    "employer_link_status": 200,
-   "link_checked_at": "2026-12-28T11:00:27+00:00"
+   "link_checked_at": "2026-12-29T13:06:00+00:00"
   },
   {
    "id": "ashby:american-turbines:1560",
@@ -499159,7 +499267,7 @@
    "link_checked_at": "2026-12-29T04:07:47+00:00"
   },
   {
-   "id": "greenhouse:sportygroup:1274",
+   "id": "greenhouse:sportygroup:125",
    "title": "Backend Software Engineering Team Lead",
    "company": "Sporty Group",
    "location": "Europe - Remote",
@@ -499194,8 +499302,8 @@
    "employer_link": "https://job-boards.greenhouse.io/sportygroup",
    "employer_link_type": "employer_careers_board",
    "link_status": 200,
-   "employer_link_status": 403,
-   "link_checked_at": "2026-12-28T01:19:03+00:00"
+   "employer_link_status": 200,
+   "link_checked_at": "2026-12-29T13:06:00+00:00"
   },
   {
    "id": "greenhouse:spacex:1479",
@@ -499936,7 +500044,7 @@
    "link_checked_at": "2026-12-29T07:29:41+00:00"
   },
   {
-   "id": "ashby:integral-de:1518",
+   "id": "ashby:integral-de:126",
    "title": "Senior AI Engineer (f/m/d)",
    "company": "Integral (DE)",
    "location": "Berlin",
@@ -499972,10 +500080,10 @@
    "employer_link_type": "employer_careers_board",
    "link_status": 200,
    "employer_link_status": 200,
-   "link_checked_at": "2026-12-28T07:37:46+00:00"
+   "link_checked_at": "2026-12-29T13:06:00+00:00"
   },
   {
-   "id": "ashby:integral-de:1519",
+   "id": "ashby:integral-de:127",
    "title": "Engineering Lead",
    "company": "Integral (DE)",
    "location": "Berlin",
@@ -500011,7 +500119,7 @@
    "employer_link_type": "employer_careers_board",
    "link_status": 200,
    "employer_link_status": 200,
-   "link_checked_at": "2026-12-28T07:37:46+00:00"
+   "link_checked_at": "2026-12-29T13:06:00+00:00"
   },
   {
    "id": "ashby:openai:1565",
@@ -503398,7 +503506,7 @@
    "link_checked_at": "2026-12-29T09:03:45+00:00"
   },
   {
-   "id": "greenhouse:synack:1424",
+   "id": "greenhouse:synack:128",
    "title": "Senior SDET",
    "company": "Synack",
    "location": "Remote in the US",
@@ -503433,8 +503541,8 @@
    "employer_link": "https://job-boards.greenhouse.io/synack",
    "employer_link_type": "employer_careers_board",
    "link_status": 200,
-   "employer_link_status": 403,
-   "link_checked_at": "2026-12-28T04:05:22+00:00"
+   "employer_link_status": 200,
+   "link_checked_at": "2026-12-29T13:06:00+00:00"
   },
   {
    "id": "rippling:mytra:1578",
@@ -506593,7 +506701,7 @@
    "link_checked_at": "2026-12-29T11:53:18+00:00"
   },
   {
-   "id": "greenhouse:storable:1294",
+   "id": "greenhouse:storable:130",
    "title": "Manager, Software Development - Marine & RVC",
    "company": "Storable",
    "location": "Washington, United States",
@@ -506635,7 +506743,7 @@
    "employer_link_type": "employer_website",
    "link_status": 200,
    "employer_link_status": 200,
-   "link_checked_at": "2026-12-28T01:19:03+00:00"
+   "link_checked_at": "2026-12-29T13:06:00+00:00"
   },
   {
    "id": "rippling:d-wave-quantum:1362",
@@ -507589,7 +507697,7 @@
    "link_checked_at": "2026-12-29T09:59:12+00:00"
   },
   {
-   "id": "ashby:whoop:1430",
+   "id": "ashby:whoop:129",
    "title": "Senior Machine Learning Engineer, Core Algorithms",
    "company": "Whoop",
    "location": "Boston, MA",
@@ -507625,7 +507733,7 @@
    "employer_link_type": "employer_careers_board",
    "link_status": 200,
    "employer_link_status": 200,
-   "link_checked_at": "2026-12-28T04:05:22+00:00"
+   "link_checked_at": "2026-12-29T13:06:00+00:00"
   },
   {
    "id": "greenhouse:echo:1602",
@@ -508792,7 +508900,7 @@
    "link_checked_at": "2026-12-29T05:56:32+00:00"
   },
   {
-   "id": "workable:matternet:1322",
+   "id": "workable:matternet:131",
    "title": "Senior Onboard Software Engineer",
    "company": "Matternet",
    "location": "Mountain View, California, United States",
@@ -508828,7 +508936,7 @@
    "employer_link_type": "employer_careers_board",
    "link_status": 200,
    "employer_link_status": 200,
-   "link_checked_at": "2026-12-28T11:00:27+00:00"
+   "link_checked_at": "2026-12-29T13:06:00+00:00"
   },
   {
    "id": "greenhouse:voyagertechnologiesinc:1423",
@@ -509353,7 +509461,7 @@
    "link_checked_at": "2026-12-29T10:58:22+00:00"
   },
   {
-   "id": "ashby:doctolib:1634",
+   "id": "ashby:doctolib:132",
    "title": "Senior Site Reliability Engineer - Database (x/f/m)",
    "company": "Doctolib",
    "location": "Nantes",
@@ -509389,7 +509497,7 @@
    "employer_link_type": "employer_careers_board",
    "link_status": 200,
    "employer_link_status": 200,
-   "link_checked_at": "2026-12-28T09:12:20+00:00"
+   "link_checked_at": "2026-12-29T13:06:00+00:00"
   },
   {
    "id": "ashby:surge-ai:1431",
@@ -517796,7 +517904,7 @@
    "link_checked_at": "2026-12-29T07:29:41+00:00"
   },
   {
-   "id": "ashby:doctolib:1654",
+   "id": "ashby:doctolib:133",
    "title": "Senior Machine Learning Engineer - Orchestration - Applied AI & LLMs (x/f/m)",
    "company": "Doctolib",
    "location": "Paris",
@@ -517832,10 +517940,10 @@
    "employer_link_type": "employer_careers_board",
    "link_status": 200,
    "employer_link_status": 200,
-   "link_checked_at": "2026-12-28T09:12:20+00:00"
+   "link_checked_at": "2026-12-29T13:06:00+00:00"
   },
   {
-   "id": "ashby:doctolib:1655",
+   "id": "ashby:doctolib:134",
    "title": "Senior AI Engineer - Patient Team (x/f/m)",
    "company": "Doctolib",
    "location": "Paris",
@@ -517871,7 +517979,7 @@
    "employer_link_type": "employer_careers_board",
    "link_status": 200,
    "employer_link_status": 200,
-   "link_checked_at": "2026-12-28T09:12:20+00:00"
+   "link_checked_at": "2026-12-29T13:06:00+00:00"
   },
   {
    "id": "ashby:ataraxis-ai:573",
@@ -518726,7 +518834,7 @@
    "link_checked_at": "2026-12-23T02:11:09+00:00"
   },
   {
-   "id": "ashby:doctolib:1663",
+   "id": "ashby:doctolib:135",
    "title": "Staff Software Engineer - Business Performance (x/f/m)",
    "company": "Doctolib",
    "location": "Nantes",
@@ -518762,7 +518870,7 @@
    "employer_link_type": "employer_careers_board",
    "link_status": 200,
    "employer_link_status": 200,
-   "link_checked_at": "2026-12-28T09:12:20+00:00"
+   "link_checked_at": "2026-12-29T13:06:00+00:00"
   },
   {
    "id": "personio:allane:1034",
