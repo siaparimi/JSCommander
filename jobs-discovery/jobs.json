@@ -1,7 +1,7 @@
 {
  "meta": {
   "count": 12493,
-  "updated_at": "2026-12-30T08:22:42+00:00",
+  "updated_at": "2026-12-30T09:56:02+00:00",
   "scope_label": "EU+US employer-direct + aggregator tech/QA jobs; salary only if disclosed; visa only if explicitly stated."
  },
  "jobs": [
@@ -14523,7 +14523,7 @@
    "link_checked_at": "2026-12-30T05:59:16+00:00"
   },
   {
-   "id": "bamboohr:thinkom:14",
+   "id": "bamboohr:thinkom:1",
    "title": "Senior Software Engineer - Embedded Systems",
    "company": "Thinkom",
    "location": "Hawthorne, California, United States",
@@ -14565,7 +14565,7 @@
    "employer_link_type": "employer_careers_board",
    "link_status": 200,
    "employer_link_status": 200,
-   "link_checked_at": "2026-12-29T04:07:47+00:00"
+   "link_checked_at": "2026-12-30T09:55:52+00:00"
   },
   {
    "id": "lever:sysdig:23",
@@ -19689,7 +19689,7 @@
    "link_checked_at": "2026-12-30T07:16:30+00:00"
   },
   {
-   "id": "breezy:seasats:14",
+   "id": "breezy:seasats:2",
    "title": "Senior Software QA & Release Engineer",
    "company": "Seasats",
    "location": "San Diego, California, United States",
@@ -19731,10 +19731,10 @@
    "employer_link_type": "employer_careers_board",
    "link_status": 200,
    "employer_link_status": 200,
-   "link_checked_at": "2026-12-29T05:56:32+00:00"
+   "link_checked_at": "2026-12-30T09:55:52+00:00"
   },
   {
-   "id": "breezy:seasats:15",
+   "id": "breezy:seasats:3",
    "title": "Senior Software Cyber Security Engineer",
    "company": "Seasats",
    "location": "San Diego, California, United States",
@@ -19776,7 +19776,7 @@
    "employer_link_type": "employer_careers_board",
    "link_status": 200,
    "employer_link_status": 200,
-   "link_checked_at": "2026-12-29T05:56:32+00:00"
+   "link_checked_at": "2026-12-30T09:55:52+00:00"
   },
   {
    "id": "greenhouse:ultimagenomics:30",
@@ -26391,7 +26391,7 @@
    "link_checked_at": "2026-12-23T05:56:18+00:00"
   },
   {
-   "id": "greenhouse:tebra:68",
+   "id": "greenhouse:tebra:4",
    "title": "Senior Machine Learning Engineer",
    "company": "Tebra",
    "location": "United States - Remote",
@@ -26432,8 +26432,8 @@
    "employer_link": "https://job-boards.greenhouse.io/tebra",
    "employer_link_type": "employer_careers_board",
    "link_status": 200,
-   "employer_link_status": 403,
-   "link_checked_at": "2026-12-29T09:59:12+00:00"
+   "employer_link_status": 200,
+   "link_checked_at": "2026-12-30T09:55:52+00:00"
   },
   {
    "id": "ashby:rivianvw.tech:88",
@@ -29685,7 +29685,7 @@
    "link_checked_at": "2026-12-30T07:16:30+00:00"
   },
   {
-   "id": "lever:elroyair:57",
+   "id": "lever:elroyair:5",
    "title": "Flight Software Verification Engineer",
    "company": "Elroy Air",
    "location": "Byron, CA",
@@ -29727,7 +29727,7 @@
    "employer_link_type": "employer_careers_board",
    "link_status": 200,
    "employer_link_status": 200,
-   "link_checked_at": "2026-12-29T09:03:45+00:00"
+   "link_checked_at": "2026-12-30T09:55:52+00:00"
   },
   {
    "id": "personio:dampsoft:57",
@@ -33090,7 +33090,7 @@
    "link_checked_at": "2026-12-30T05:03:45+00:00"
   },
   {
-   "id": "teamtailor:clavister:77",
+   "id": "teamtailor:clavister:6",
    "title": "Senior Security Architect - Defense",
    "company": "Clavister",
    "location": "Stockholm, SE",
@@ -33126,7 +33126,7 @@
    "employer_link_type": "employer_website",
    "link_status": 200,
    "employer_link_status": 200,
-   "link_checked_at": "2026-12-29T01:58:01+00:00"
+   "link_checked_at": "2026-12-30T09:55:52+00:00"
   },
   {
    "id": "ashby:archy:69",
@@ -45526,7 +45526,7 @@
    "link_checked_at": "2026-12-30T02:08:07+00:00"
   },
   {
-   "id": "greenhouse:xdesign:125",
+   "id": "greenhouse:xdesign:8",
    "title": "Senior Data Engineer",
    "company": "CreateFuture",
    "location": "Bulgaria; Kosovo",
@@ -45561,8 +45561,8 @@
    "employer_link": "https://job-boards.greenhouse.io/xdesign",
    "employer_link_type": "employer_careers_board",
    "link_status": 200,
-   "employer_link_status": 403,
-   "link_checked_at": "2026-12-29T09:59:12+00:00"
+   "employer_link_status": 200,
+   "link_checked_at": "2026-12-30T09:55:52+00:00"
   },
   {
    "id": "greenhouse:collectivehealth:89",
@@ -46204,7 +46204,7 @@
    "link_checked_at": "2026-12-30T03:59:54+00:00"
   },
   {
-   "id": "workable:quandela:48",
+   "id": "workable:quandela:7",
    "title": "Senior Systems Engineer",
    "company": "Quandela",
    "location": "Massy, \u00cele-de-France, France",
@@ -46240,7 +46240,7 @@
    "employer_link_type": "employer_careers_board",
    "link_status": 200,
    "employer_link_status": 200,
-   "link_checked_at": "2026-12-29T04:07:47+00:00"
+   "link_checked_at": "2026-12-30T09:55:52+00:00"
   },
   {
    "id": "greenhouse:xebiacee:50",
@@ -49714,7 +49714,7 @@
    "link_checked_at": "2026-12-30T05:03:45+00:00"
   },
   {
-   "id": "breezy:seasats:106",
+   "id": "breezy:seasats:12",
    "title": "Production Software Support Engineer",
    "company": "Seasats",
    "location": "San Diego, California, United States",
@@ -49756,7 +49756,7 @@
    "employer_link_type": "employer_careers_board",
    "link_status": 200,
    "employer_link_status": 200,
-   "link_checked_at": "2026-12-29T05:56:32+00:00"
+   "link_checked_at": "2026-12-30T09:55:52+00:00"
   },
   {
    "id": "ashby:prudentia-sciences:105",
@@ -55462,7 +55462,7 @@
    "link_checked_at": "2026-12-30T05:59:16+00:00"
   },
   {
-   "id": "breezy:zero-hash:122",
+   "id": "breezy:zero-hash:9",
    "title": "Senior Software Engineer, Fiat Payments & Banking Infrastructure",
    "company": "zerohash",
    "location": "United States Remote",
@@ -55498,10 +55498,10 @@
    "employer_link_type": "employer_careers_board",
    "link_status": 200,
    "employer_link_status": 200,
-   "link_checked_at": "2026-12-29T01:58:01+00:00"
+   "link_checked_at": "2026-12-30T09:55:52+00:00"
   },
   {
-   "id": "breezy:zero-hash:123",
+   "id": "breezy:zero-hash:10",
    "title": "Security Architect",
    "company": "zerohash",
    "location": "Chicago, Illinois, United States Remote",
@@ -55537,10 +55537,10 @@
    "employer_link_type": "employer_careers_board",
    "link_status": 200,
    "employer_link_status": 200,
-   "link_checked_at": "2026-12-29T01:58:01+00:00"
+   "link_checked_at": "2026-12-30T09:55:52+00:00"
   },
   {
-   "id": "breezy:zero-hash:124",
+   "id": "breezy:zero-hash:11",
    "title": "Engineering Manager, Web Automation & Open Banking Infrastructure",
    "company": "zerohash",
    "location": "United States",
@@ -55576,7 +55576,7 @@
    "employer_link_type": "employer_careers_board",
    "link_status": 200,
    "employer_link_status": 200,
-   "link_checked_at": "2026-12-29T01:58:01+00:00"
+   "link_checked_at": "2026-12-30T09:55:52+00:00"
   },
   {
    "id": "lever:xcimer:132",
@@ -65495,7 +65495,7 @@
    "link_checked_at": "2026-12-30T01:09:34+00:00"
   },
   {
-   "id": "ashby:qonto:178",
+   "id": "ashby:qonto:13",
    "title": "Senior Product Engineer - iOS/Swift",
    "company": "Qonto",
    "location": "Paris, France",
@@ -65531,7 +65531,7 @@
    "employer_link_type": "employer_careers_board",
    "link_status": 200,
    "employer_link_status": 200,
-   "link_checked_at": "2026-12-29T09:59:12+00:00"
+   "link_checked_at": "2026-12-30T09:55:52+00:00"
   },
   {
    "id": "ashby:parloa:243",
@@ -67622,7 +67622,7 @@
    "link_checked_at": "2026-12-30T03:59:54+00:00"
   },
   {
-   "id": "ashby:observable-space:156",
+   "id": "ashby:observable-space:14",
    "title": "Embedded Controls Engineer",
    "company": "Observable Space",
    "location": "Los Angeles, CA",
@@ -67664,7 +67664,7 @@
    "employer_link_type": "employer_careers_board",
    "link_status": 200,
    "employer_link_status": 200,
-   "link_checked_at": "2026-12-29T05:56:32+00:00"
+   "link_checked_at": "2026-12-30T09:55:52+00:00"
   },
   {
    "id": "lever:jobgether:199",
@@ -116932,7 +116932,7 @@
    "link_checked_at": "2026-12-30T01:09:34+00:00"
   },
   {
-   "id": "recruitee:neways1:146",
+   "id": "recruitee:neways1:17",
    "title": "Lead Radar System Architect",
    "company": "Neways Electronics International NV",
    "location": "Son, Noord-Brabant, Netherlands",
@@ -116968,7 +116968,7 @@
    "employer_link_type": "employer_careers_board",
    "link_status": 200,
    "employer_link_status": 200,
-   "link_checked_at": "2026-12-29T04:07:47+00:00"
+   "link_checked_at": "2026-12-30T09:55:52+00:00"
   },
   {
    "id": "greenhouse:mongodb:318",
@@ -121120,7 +121120,7 @@
    "link_checked_at": "2026-12-21T07:32:49+00:00"
   },
   {
-   "id": "greenhouse:thenewyorktimes:324",
+   "id": "greenhouse:thenewyorktimes:15",
    "title": "Senior QA Engineer, NYT Games",
    "company": "The New York Times",
    "location": "New York, NY",
@@ -121161,11 +121161,11 @@
    "employer_link": "https://job-boards.greenhouse.io/thenewyorktimes",
    "employer_link_type": "employer_careers_board",
    "link_status": 200,
-   "employer_link_status": 403,
-   "link_checked_at": "2026-12-29T05:56:32+00:00"
+   "employer_link_status": 200,
+   "link_checked_at": "2026-12-30T09:55:52+00:00"
   },
   {
-   "id": "greenhouse:thenewyorktimes:325",
+   "id": "greenhouse:thenewyorktimes:16",
    "title": "Lead Front-End Engineer",
    "company": "The New York Times",
    "location": "New York, NY",
@@ -121206,8 +121206,8 @@
    "employer_link": "https://job-boards.greenhouse.io/thenewyorktimes",
    "employer_link_type": "employer_careers_board",
    "link_status": 200,
-   "employer_link_status": 403,
-   "link_checked_at": "2026-12-29T05:56:32+00:00"
+   "employer_link_status": 200,
+   "link_checked_at": "2026-12-30T09:55:52+00:00"
   },
   {
    "id": "greenhouse:spacex:337",
@@ -124606,7 +124606,7 @@
    "link_checked_at": "2026-12-30T05:59:16+00:00"
   },
   {
-   "id": "ashby:sereact:353",
+   "id": "ashby:sereact:19",
    "title": "Director of Robotics Performance, EU",
    "company": "Sereact",
    "location": "Stuttgart Schockenriedstr. 17",
@@ -124642,7 +124642,7 @@
    "employer_link_type": "employer_careers_board",
    "link_status": 200,
    "employer_link_status": 200,
-   "link_checked_at": "2026-12-29T05:56:32+00:00"
+   "link_checked_at": "2026-12-30T09:55:52+00:00"
   },
   {
    "id": "smartrecruiters:REWEInternationalDienstleistungsgesellschaftmbH:333",
@@ -126511,7 +126511,7 @@
    "link_checked_at": "2026-12-30T08:21:41+00:00"
   },
   {
-   "id": "ashby:videa.ai:332",
+   "id": "ashby:videa.ai:18",
    "title": "Senior Machine Learning Engineer",
    "company": "Videa Ai",
    "location": "Boston, Massachusetts",
@@ -126553,7 +126553,7 @@
    "employer_link_type": "employer_careers_board",
    "link_status": 200,
    "employer_link_status": 200,
-   "link_checked_at": "2026-12-29T09:03:45+00:00"
+   "link_checked_at": "2026-12-30T09:55:52+00:00"
   },
   {
    "id": "greenhouse:taskrabbit:404",
@@ -126595,7 +126595,7 @@
    "link_checked_at": "2026-12-30T05:03:45+00:00"
   },
   {
-   "id": "greenhouse:prove:245",
+   "id": "greenhouse:prove:20",
    "title": "Senior Data Scientist - Auth & Biometrics",
    "company": "Prove",
    "location": "United States",
@@ -126630,11 +126630,11 @@
    "employer_link": "https://job-boards.greenhouse.io/prove",
    "employer_link_type": "employer_careers_board",
    "link_status": 200,
-   "employer_link_status": 403,
-   "link_checked_at": "2026-12-29T11:53:18+00:00"
+   "employer_link_status": 200,
+   "link_checked_at": "2026-12-30T09:55:52+00:00"
   },
   {
-   "id": "greenhouse:prove:246",
+   "id": "greenhouse:prove:21",
    "title": "Lead Data Scientist, Verify & Prefill",
    "company": "Prove",
    "location": "United States",
@@ -126669,8 +126669,8 @@
    "employer_link": "https://job-boards.greenhouse.io/prove",
    "employer_link_type": "employer_careers_board",
    "link_status": 200,
-   "employer_link_status": 403,
-   "link_checked_at": "2026-12-29T11:53:18+00:00"
+   "employer_link_status": 200,
+   "link_checked_at": "2026-12-30T09:55:52+00:00"
   },
   {
    "id": "greenhouse:metropolis:339",
@@ -152264,7 +152264,7 @@
    "link_checked_at": "2026-12-30T08:21:41+00:00"
   },
   {
-   "id": "greenhouse:tebra:389",
+   "id": "greenhouse:tebra:22",
    "title": "Senior Software Engineer",
    "company": "Tebra",
    "location": "United States - Remote",
@@ -152305,8 +152305,8 @@
    "employer_link": "https://job-boards.greenhouse.io/tebra",
    "employer_link_type": "employer_careers_board",
    "link_status": 200,
-   "employer_link_status": 403,
-   "link_checked_at": "2026-12-29T09:59:12+00:00"
+   "employer_link_status": 200,
+   "link_checked_at": "2026-12-30T09:55:52+00:00"
   },
   {
    "id": "greenhouse:spacex:426",
@@ -186841,7 +186841,7 @@
    "link_checked_at": "2026-12-30T02:08:07+00:00"
   },
   {
-   "id": "teamtailor:getfrankly:477",
+   "id": "teamtailor:getfrankly:23",
    "title": "Director Comercial (B2B, industria mobilei)",
    "company": "GetFrankly",
    "location": "Cluj-Napoca, RO",
@@ -186877,7 +186877,7 @@
    "employer_link_type": "employer_website",
    "link_status": 200,
    "employer_link_status": 200,
-   "link_checked_at": "2026-12-29T10:58:22+00:00"
+   "link_checked_at": "2026-12-30T09:55:52+00:00"
   },
   {
    "id": "greenhouse:airbnb:483",
@@ -190312,7 +190312,7 @@
    "link_checked_at": "2026-12-30T07:16:30+00:00"
   },
   {
-   "id": "ashby:videa.ai:499",
+   "id": "ashby:videa.ai:24",
    "title": "Head of Machine Learning",
    "company": "Videa Ai",
    "location": "Boston, Massachusetts",
@@ -190354,7 +190354,7 @@
    "employer_link_type": "employer_careers_board",
    "link_status": 200,
    "employer_link_status": 200,
-   "link_checked_at": "2026-12-29T09:03:45+00:00"
+   "link_checked_at": "2026-12-30T09:55:52+00:00"
   },
   {
    "id": "greenhouse:verkada:479",
@@ -191446,7 +191446,7 @@
    "link_checked_at": "2026-12-30T07:16:30+00:00"
   },
   {
-   "id": "ashby:qonto:567",
+   "id": "ashby:qonto:25",
    "title": "Senior Product Engineer - iOS/Swift",
    "company": "Qonto",
    "location": "Milan, Italy",
@@ -191482,7 +191482,7 @@
    "employer_link_type": "employer_careers_board",
    "link_status": 200,
    "employer_link_status": 200,
-   "link_checked_at": "2026-12-29T09:59:12+00:00"
+   "link_checked_at": "2026-12-30T09:55:52+00:00"
   },
   {
    "id": "greenhouse:mongodb:517",
@@ -200407,7 +200407,7 @@
    "link_checked_at": "2026-12-30T02:08:07+00:00"
   },
   {
-   "id": "greenhouse:xdesign:599",
+   "id": "greenhouse:xdesign:26",
    "title": "Senior Software Engineer (Full Stack - Java, React, Typescript)",
    "company": "CreateFuture",
    "location": "Bulgaria; Kosovo",
@@ -200442,8 +200442,8 @@
    "employer_link": "https://job-boards.greenhouse.io/xdesign",
    "employer_link_type": "employer_careers_board",
    "link_status": 200,
-   "employer_link_status": 403,
-   "link_checked_at": "2026-12-29T09:59:12+00:00"
+   "employer_link_status": 200,
+   "link_checked_at": "2026-12-30T09:55:52+00:00"
   },
   {
    "id": "greenhouse:chaosindustries:509",
@@ -208951,7 +208951,7 @@
    "link_checked_at": "2026-12-23T04:59:11+00:00"
   },
   {
-   "id": "ashby:neko-health:581",
+   "id": "ashby:neko-health:29",
    "title": "Director, Firmware Engineering",
    "company": "Neko Health",
    "location": "Stockholm",
@@ -208987,7 +208987,7 @@
    "employer_link_type": "employer_careers_board",
    "link_status": 200,
    "employer_link_status": 200,
-   "link_checked_at": "2026-12-29T09:03:45+00:00"
+   "link_checked_at": "2026-12-30T09:55:52+00:00"
   },
   {
    "id": "greenhouse:lawzero:587",
@@ -211282,7 +211282,7 @@
    "link_checked_at": "2026-12-30T07:16:30+00:00"
   },
   {
-   "id": "greenhouse:prove:410",
+   "id": "greenhouse:prove:27",
    "title": "Senior Software Engineer, Agentic",
    "company": "Prove",
    "location": "United States",
@@ -211317,11 +211317,11 @@
    "employer_link": "https://job-boards.greenhouse.io/prove",
    "employer_link_type": "employer_careers_board",
    "link_status": 200,
-   "employer_link_status": 403,
-   "link_checked_at": "2026-12-29T11:53:18+00:00"
+   "employer_link_status": 200,
+   "link_checked_at": "2026-12-30T09:55:52+00:00"
   },
   {
-   "id": "greenhouse:prove:411",
+   "id": "greenhouse:prove:28",
    "title": "Lead Data Engineer",
    "company": "Prove",
    "location": "New York, NY",
@@ -211356,8 +211356,8 @@
    "employer_link": "https://job-boards.greenhouse.io/prove",
    "employer_link_type": "employer_careers_board",
    "link_status": 200,
-   "employer_link_status": 403,
-   "link_checked_at": "2026-12-29T11:53:18+00:00"
+   "employer_link_status": 200,
+   "link_checked_at": "2026-12-30T09:55:52+00:00"
   },
   {
    "id": "greenhouse:onestream:629",
@@ -215914,7 +215914,7 @@
    "link_checked_at": "2026-12-30T08:21:41+00:00"
   },
   {
-   "id": "ashby:qonto:649",
+   "id": "ashby:qonto:31",
    "title": "Senior/Staff - Go Backend Engineer - remote friendly",
    "company": "Qonto",
    "location": "Paris, France",
@@ -215950,7 +215950,7 @@
    "employer_link_type": "employer_careers_board",
    "link_status": 200,
    "employer_link_status": 200,
-   "link_checked_at": "2026-12-29T09:59:12+00:00"
+   "link_checked_at": "2026-12-30T09:55:52+00:00"
   },
   {
    "id": "ashby:prosus:553",
@@ -219649,7 +219649,7 @@
    "link_checked_at": "2026-12-30T05:03:45+00:00"
   },
   {
-   "id": "greenhouse:thenewyorktimes:622",
+   "id": "greenhouse:thenewyorktimes:30",
    "title": "Engineering Manager, Games - Audience Growth",
    "company": "The New York Times",
    "location": "New York, NY",
@@ -219690,8 +219690,8 @@
    "employer_link": "https://job-boards.greenhouse.io/thenewyorktimes",
    "employer_link_type": "employer_careers_board",
    "link_status": 200,
-   "employer_link_status": 403,
-   "link_checked_at": "2026-12-29T05:56:32+00:00"
+   "employer_link_status": 200,
+   "link_checked_at": "2026-12-30T09:55:52+00:00"
   },
   {
    "id": "ashby:splitmetrics:552",
@@ -223543,7 +223543,7 @@
    "link_checked_at": "2026-12-30T03:59:54+00:00"
   },
   {
-   "id": "ashby:sereact:648",
+   "id": "ashby:sereact:32",
    "title": "Robotics Project Manager (m/f/d)",
    "company": "Sereact",
    "location": "Stuttgart Schockenriedstr. 17",
@@ -223579,7 +223579,7 @@
    "employer_link_type": "employer_careers_board",
    "link_status": 200,
    "employer_link_status": 200,
-   "link_checked_at": "2026-12-29T05:56:32+00:00"
+   "link_checked_at": "2026-12-30T09:55:52+00:00"
   },
   {
    "id": "greenhouse:mongodb:618",
@@ -232850,7 +232850,7 @@
    "link_checked_at": "2026-12-30T02:58:03+00:00"
   },
   {
-   "id": "personio:xaver-group-gmbh:591",
+   "id": "personio:xaver-group-gmbh:33",
    "title": "Senior Backend & Infrastructure Engineer (m/f/d)",
    "company": "Xaver Group GmbH",
    "location": "K\u00f6ln",
@@ -232886,7 +232886,7 @@
    "employer_link_type": "employer_careers_board",
    "link_status": 200,
    "employer_link_status": 200,
-   "link_checked_at": "2026-12-29T10:58:22+00:00"
+   "link_checked_at": "2026-12-30T09:55:52+00:00"
   },
   {
    "id": "greenhouse:tenstorrent:615",
@@ -240164,7 +240164,7 @@
    "link_checked_at": "2026-12-30T02:58:03+00:00"
   },
   {
-   "id": "ashby:neko-health:658",
+   "id": "ashby:neko-health:34",
    "title": "Member Experience Training & Quality Specialist - US",
    "company": "Neko Health",
    "location": "New York",
@@ -240206,7 +240206,7 @@
    "employer_link_type": "employer_careers_board",
    "link_status": 200,
    "employer_link_status": 200,
-   "link_checked_at": "2026-12-29T09:03:45+00:00"
+   "link_checked_at": "2026-12-30T09:55:52+00:00"
   },
   {
    "id": "smartrecruiters:Keenfinity:605",
@@ -276635,7 +276635,7 @@
    "link_checked_at": "2026-12-30T01:09:34+00:00"
   },
   {
-   "id": "personio:gus:742",
+   "id": "personio:gus:35",
    "title": "Head of Engineering (m/w/d)",
    "company": "GUS ERP GmbH",
    "location": "K\u00f6ln",
@@ -276671,7 +276671,7 @@
    "employer_link_type": "employer_careers_board",
    "link_status": 200,
    "employer_link_status": 200,
-   "link_checked_at": "2026-12-29T07:29:41+00:00"
+   "link_checked_at": "2026-12-30T09:55:52+00:00"
   },
   {
    "id": "greenhouse:fairmarkit:630",
@@ -288561,7 +288561,7 @@
    "link_checked_at": "2026-12-30T02:08:07+00:00"
   },
   {
-   "id": "greenhouse:xdesign:864",
+   "id": "greenhouse:xdesign:36",
    "title": "Senior Software Engineer (Java)",
    "company": "CreateFuture",
    "location": "Bulgaria; Kosovo",
@@ -288596,8 +288596,8 @@
    "employer_link": "https://job-boards.greenhouse.io/xdesign",
    "employer_link_type": "employer_careers_board",
    "link_status": 200,
-   "employer_link_status": 403,
-   "link_checked_at": "2026-12-29T09:59:12+00:00"
+   "employer_link_status": 200,
+   "link_checked_at": "2026-12-30T09:55:52+00:00"
   },
   {
    "id": "greenhouse:clear:806",
@@ -299545,7 +299545,7 @@
    "link_checked_at": "2026-12-23T01:13:52+00:00"
   },
   {
-   "id": "greenhouse:thenewyorktimes:890",
+   "id": "greenhouse:thenewyorktimes:37",
    "title": "Engineering Manager, Analytics Data Products",
    "company": "The New York Times",
    "location": "New York, NY",
@@ -299586,8 +299586,8 @@
    "employer_link": "https://job-boards.greenhouse.io/thenewyorktimes",
    "employer_link_type": "employer_careers_board",
    "link_status": 200,
-   "employer_link_status": 403,
-   "link_checked_at": "2026-12-29T05:56:32+00:00"
+   "employer_link_status": 200,
+   "link_checked_at": "2026-12-30T09:55:52+00:00"
   },
   {
    "id": "greenhouse:spacex:913",
@@ -307462,7 +307462,7 @@
    "link_checked_at": "2026-12-30T05:59:16+00:00"
   },
   {
-   "id": "teamtailor:groupelrtechnologies:794",
+   "id": "teamtailor:groupelrtechnologies:38",
    "title": "D\u00e9veloppeur Backend / SRE Senior \u2013 Syst\u00e8mes distribu\u00e9s Edge (H/F)",
    "company": "Groupe LR Technologies",
    "location": "Bois-Colombes, Ile de France, FR",
@@ -307498,7 +307498,7 @@
    "employer_link_type": "employer_careers_board",
    "link_status": 200,
    "employer_link_status": 200,
-   "link_checked_at": "2026-12-29T10:58:22+00:00"
+   "link_checked_at": "2026-12-30T09:55:52+00:00"
   },
   {
    "id": "breezy:apex-tk-llc:790",
@@ -314164,7 +314164,7 @@
    "link_checked_at": "2026-12-30T07:16:30+00:00"
   },
   {
-   "id": "greenhouse:thenewyorktimes:922",
+   "id": "greenhouse:thenewyorktimes:39",
    "title": "Senior Android Developer, Games Apps",
    "company": "The New York Times",
    "location": "New York, NY",
@@ -314205,8 +314205,8 @@
    "employer_link": "https://job-boards.greenhouse.io/thenewyorktimes",
    "employer_link_type": "employer_careers_board",
    "link_status": 200,
-   "employer_link_status": 403,
-   "link_checked_at": "2026-12-29T05:56:32+00:00"
+   "employer_link_status": 200,
+   "link_checked_at": "2026-12-30T09:55:52+00:00"
   },
   {
    "id": "greenhouse:terranorbitalcorporation:860",
@@ -315640,7 +315640,7 @@
    "link_checked_at": "2026-12-30T03:59:54+00:00"
   },
   {
-   "id": "workable:quandela:355",
+   "id": "workable:quandela:40",
    "title": "Senior Optical Systems Engineer",
    "company": "Quandela",
    "location": "Massy, \u00cele-de-France, France",
@@ -315676,7 +315676,7 @@
    "employer_link_type": "employer_careers_board",
    "link_status": 200,
    "employer_link_status": 200,
-   "link_checked_at": "2026-12-29T04:07:47+00:00"
+   "link_checked_at": "2026-12-30T09:55:52+00:00"
   },
   {
    "id": "ashby:NormalComputing:731",
@@ -323424,7 +323424,7 @@
    "link_checked_at": "2026-12-30T05:59:16+00:00"
   },
   {
-   "id": "teamtailor:getfrankly:833",
+   "id": "teamtailor:getfrankly:41",
    "title": "Senior Data Quality Engineer",
    "company": "GetFrankly",
    "location": "Cluj-Napoca, RO",
@@ -323460,10 +323460,10 @@
    "employer_link_type": "employer_website",
    "link_status": 200,
    "employer_link_status": 200,
-   "link_checked_at": "2026-12-29T10:58:22+00:00"
+   "link_checked_at": "2026-12-30T09:55:52+00:00"
   },
   {
-   "id": "teamtailor:getfrankly:834",
+   "id": "teamtailor:getfrankly:42",
    "title": "Principal Data Engineer",
    "company": "GetFrankly",
    "location": "Cluj-Napoca, RO",
@@ -323499,7 +323499,7 @@
    "employer_link_type": "employer_website",
    "link_status": 200,
    "employer_link_status": 200,
-   "link_checked_at": "2026-12-29T10:58:22+00:00"
+   "link_checked_at": "2026-12-30T09:55:52+00:00"
   },
   {
    "id": "greenhouse:anthropic:763",
@@ -329250,7 +329250,7 @@
    "link_checked_at": "2026-12-30T01:09:34+00:00"
   },
   {
-   "id": "greenhouse:thenewyorktimes:981",
+   "id": "greenhouse:thenewyorktimes:43",
    "title": "Staff iOS Engineer - News Product",
    "company": "The New York Times",
    "location": "New York, NY",
@@ -329291,8 +329291,8 @@
    "employer_link": "https://job-boards.greenhouse.io/thenewyorktimes",
    "employer_link_type": "employer_careers_board",
    "link_status": 200,
-   "employer_link_status": 403,
-   "link_checked_at": "2026-12-29T05:56:32+00:00"
+   "employer_link_status": 200,
+   "link_checked_at": "2026-12-30T09:55:52+00:00"
   },
   {
    "id": "greenhouse:sharkninjaoperatingllc:1025",
@@ -331630,7 +331630,7 @@
    "link_checked_at": "2026-12-30T05:03:45+00:00"
   },
   {
-   "id": "personio:open-xchange-gmbh:857",
+   "id": "personio:open-xchange-gmbh:44",
    "title": "(Chief) Information Security Officer (m/f/d)",
    "company": "Open-Xchange GmbH",
    "location": "Germany",
@@ -331666,7 +331666,7 @@
    "employer_link_type": "employer_careers_board",
    "link_status": 200,
    "employer_link_status": 200,
-   "link_checked_at": "2026-12-29T10:58:22+00:00"
+   "link_checked_at": "2026-12-30T09:55:52+00:00"
   },
   {
    "id": "greenhouse:lyratechgroup:868",
@@ -339550,7 +339550,7 @@
    "link_checked_at": "2026-12-30T08:21:41+00:00"
   },
   {
-   "id": "ashby:neko-health:985",
+   "id": "ashby:neko-health:45",
    "title": "Lead Software Engineer - Medical OS",
    "company": "Neko Health",
    "location": "New York",
@@ -339592,7 +339592,7 @@
    "employer_link_type": "employer_careers_board",
    "link_status": 200,
    "employer_link_status": 200,
-   "link_checked_at": "2026-12-29T09:03:45+00:00"
+   "link_checked_at": "2026-12-30T09:55:52+00:00"
   },
   {
    "id": "lever:mainspringenergy:876",
@@ -353512,7 +353512,7 @@
    "link_checked_at": "2026-12-30T08:21:41+00:00"
   },
   {
-   "id": "greenhouse:xdesign:1022",
+   "id": "greenhouse:xdesign:46",
    "title": "Senior Platform Engineer",
    "company": "CreateFuture",
    "location": "Bulgaria; Kosovo",
@@ -353547,11 +353547,11 @@
    "employer_link": "https://job-boards.greenhouse.io/xdesign",
    "employer_link_type": "employer_careers_board",
    "link_status": 200,
-   "employer_link_status": 403,
-   "link_checked_at": "2026-12-29T09:59:12+00:00"
+   "employer_link_status": 200,
+   "link_checked_at": "2026-12-30T09:55:52+00:00"
   },
   {
-   "id": "greenhouse:xdesign:1023",
+   "id": "greenhouse:xdesign:47",
    "title": "Senior AI-enabled Software Engineer",
    "company": "CreateFuture",
    "location": "Bulgaria; Kosovo",
@@ -353586,8 +353586,8 @@
    "employer_link": "https://job-boards.greenhouse.io/xdesign",
    "employer_link_type": "employer_careers_board",
    "link_status": 200,
-   "employer_link_status": 403,
-   "link_checked_at": "2026-12-29T09:59:12+00:00"
+   "employer_link_status": 200,
+   "link_checked_at": "2026-12-30T09:55:52+00:00"
   },
   {
    "id": "greenhouse:chaosindustries:920",
@@ -357148,7 +357148,7 @@
    "link_checked_at": "2026-12-30T07:16:30+00:00"
   },
   {
-   "id": "greenhouse:thenewyorktimes:1101",
+   "id": "greenhouse:thenewyorktimes:48",
    "title": "Senior DevSecOps Engineer, Cybersecurity",
    "company": "The New York Times",
    "location": "New York, NY",
@@ -357189,8 +357189,8 @@
    "employer_link": "https://job-boards.greenhouse.io/thenewyorktimes",
    "employer_link_type": "employer_careers_board",
    "link_status": 200,
-   "employer_link_status": 403,
-   "link_checked_at": "2026-12-29T05:56:32+00:00"
+   "employer_link_status": 200,
+   "link_checked_at": "2026-12-30T09:55:52+00:00"
   },
   {
    "id": "greenhouse:spacex:1127",
@@ -363661,7 +363661,7 @@
    "link_checked_at": "2026-12-30T05:59:16+00:00"
   },
   {
-   "id": "ashby:observable-space:1128",
+   "id": "ashby:observable-space:49",
    "title": "Sr. Electrical Engineer, Photonics",
    "company": "Observable Space",
    "location": "Los Angeles, CA or Detroit, MI",
@@ -363703,10 +363703,10 @@
    "employer_link_type": "employer_careers_board",
    "link_status": 200,
    "employer_link_status": 200,
-   "link_checked_at": "2026-12-29T05:56:32+00:00"
+   "link_checked_at": "2026-12-30T09:55:52+00:00"
   },
   {
-   "id": "ashby:observable-space:1129",
+   "id": "ashby:observable-space:50",
    "title": "Sr. Electrical Engineer, Lasercom",
    "company": "Observable Space",
    "location": "Los Angeles, CA",
@@ -363748,10 +363748,10 @@
    "employer_link_type": "employer_careers_board",
    "link_status": 200,
    "employer_link_status": 200,
-   "link_checked_at": "2026-12-29T05:56:32+00:00"
+   "link_checked_at": "2026-12-30T09:55:52+00:00"
   },
   {
-   "id": "ashby:observable-space:1130",
+   "id": "ashby:observable-space:51",
    "title": "Sr. Electrical Engineer, Avionics",
    "company": "Observable Space",
    "location": "Los Angeles, CA",
@@ -363793,7 +363793,7 @@
    "employer_link_type": "employer_careers_board",
    "link_status": 200,
    "employer_link_status": 200,
-   "link_checked_at": "2026-12-29T05:56:32+00:00"
+   "link_checked_at": "2026-12-30T09:55:52+00:00"
   },
   {
    "id": "greenhouse:muonspace:947",
@@ -379412,7 +379412,7 @@
    "link_checked_at": "2026-12-30T07:16:30+00:00"
   },
   {
-   "id": "recruitee:devleaps:759",
+   "id": "recruitee:devleaps:52",
    "title": "Technical Solution Architect",
    "company": "Devleaps",
    "location": "Den Haag, Zuid-Holland, Netherlands",
@@ -379448,7 +379448,7 @@
    "employer_link_type": "employer_careers_board",
    "link_status": 200,
    "employer_link_status": 200,
-   "link_checked_at": "2026-12-29T11:53:18+00:00"
+   "link_checked_at": "2026-12-30T09:55:52+00:00"
   },
   {
    "id": "ashby:alan:965",
@@ -381095,7 +381095,7 @@
    "link_checked_at": "2026-12-30T05:03:45+00:00"
   },
   {
-   "id": "greenhouse:accela:927",
+   "id": "greenhouse:accela:53",
    "title": "Manager, Software Engineering",
    "company": "Accela",
    "location": "Remote Based - US",
@@ -381130,8 +381130,8 @@
    "employer_link": "https://job-boards.greenhouse.io/accela",
    "employer_link_type": "employer_careers_board",
    "link_status": 200,
-   "employer_link_status": 403,
-   "link_checked_at": "2026-12-28T02:57:27+00:00"
+   "employer_link_status": 200,
+   "link_checked_at": "2026-12-30T09:55:52+00:00"
   },
   {
    "id": "greenhouse:roblox:1056",
@@ -392681,7 +392681,7 @@
    "link_checked_at": "2026-12-30T05:03:45+00:00"
   },
   {
-   "id": "lever:aeratechnology:1094",
+   "id": "lever:aeratechnology:54",
    "title": "Senior Engagement Principal | Software Delivery",
    "company": "Aera Technology",
    "location": "Remote US, USA",
@@ -392723,7 +392723,7 @@
    "employer_link_type": "employer_careers_board",
    "link_status": 200,
    "employer_link_status": 200,
-   "link_checked_at": "2026-12-29T01:58:01+00:00"
+   "link_checked_at": "2026-12-30T09:55:52+00:00"
   },
   {
    "id": "rippling:swoopishiring:1019",
@@ -404147,7 +404147,7 @@
    "link_checked_at": "2026-12-30T02:58:03+00:00"
   },
   {
-   "id": "ashby:neko-health:1202",
+   "id": "ashby:neko-health:55",
    "title": "Regulatory Affairs Engineering Lead, Clinical Evaluation",
    "company": "Neko Health",
    "location": "Stockholm",
@@ -404183,7 +404183,7 @@
    "employer_link_type": "employer_careers_board",
    "link_status": 200,
    "employer_link_status": 200,
-   "link_checked_at": "2026-12-29T09:03:45+00:00"
+   "link_checked_at": "2026-12-30T09:55:52+00:00"
   },
   {
    "id": "workable:huggingface:1101",
@@ -422661,7 +422661,7 @@
    "link_checked_at": "2026-12-30T08:21:41+00:00"
   },
   {
-   "id": "lever:aeratechnology:1187",
+   "id": "lever:aeratechnology:56",
    "title": "Senior Software Engineer | Backend",
    "company": "Aera Technology",
    "location": "Mountain View, CA, USA",
@@ -422703,7 +422703,7 @@
    "employer_link_type": "employer_careers_board",
    "link_status": 200,
    "employer_link_status": 200,
-   "link_checked_at": "2026-12-29T01:58:01+00:00"
+   "link_checked_at": "2026-12-30T09:55:52+00:00"
   },
   {
    "id": "ashby:lambda:1144",
@@ -424648,7 +424648,7 @@
    "link_checked_at": "2026-12-30T02:58:03+00:00"
   },
   {
-   "id": "ashby:observable-space:1311",
+   "id": "ashby:observable-space:57",
    "title": "Electrical Engineer",
    "company": "Observable Space",
    "location": "Los Angeles, CA",
@@ -424690,7 +424690,7 @@
    "employer_link_type": "employer_careers_board",
    "link_status": 200,
    "employer_link_status": 200,
-   "link_checked_at": "2026-12-29T05:56:32+00:00"
+   "link_checked_at": "2026-12-30T09:55:52+00:00"
   },
   {
    "id": "ashby:hadrian-automation:1171",
@@ -427186,7 +427186,7 @@
    "link_checked_at": "2026-12-30T08:21:41+00:00"
   },
   {
-   "id": "ashby:observable-space:1322",
+   "id": "ashby:observable-space:58",
    "title": "Embedded Software Engineer",
    "company": "Observable Space",
    "location": "Los Angeles, CA",
@@ -427228,7 +427228,7 @@
    "employer_link_type": "employer_careers_board",
    "link_status": 200,
    "employer_link_status": 200,
-   "link_checked_at": "2026-12-29T05:56:32+00:00"
+   "link_checked_at": "2026-12-30T09:55:52+00:00"
   },
   {
    "id": "ashby:junipersquare:1078",
@@ -431861,7 +431861,7 @@
    "link_checked_at": "2026-12-30T02:08:07+00:00"
   },
   {
-   "id": "greenhouse:xdesign:1254",
+   "id": "greenhouse:xdesign:59",
    "title": "Senior Cloud Engineer",
    "company": "CreateFuture",
    "location": "Bulgaria; Kosovo",
@@ -431896,8 +431896,8 @@
    "employer_link": "https://job-boards.greenhouse.io/xdesign",
    "employer_link_type": "employer_careers_board",
    "link_status": 200,
-   "employer_link_status": 403,
-   "link_checked_at": "2026-12-29T09:59:12+00:00"
+   "employer_link_status": 200,
+   "link_checked_at": "2026-12-30T09:55:52+00:00"
   },
   {
    "id": "breezy:cardinal-technology-systems-corp:1116",
@@ -435510,7 +435510,7 @@
    "link_checked_at": "2026-12-30T03:59:54+00:00"
   },
   {
-   "id": "teamtailor:getfrankly:1133",
+   "id": "teamtailor:getfrankly:60",
    "title": "Data Engineering Team Lead",
    "company": "GetFrankly",
    "location": "Cluj-Napoca, RO",
@@ -435546,7 +435546,7 @@
    "employer_link_type": "employer_website",
    "link_status": 200,
    "employer_link_status": 200,
-   "link_checked_at": "2026-12-29T10:58:22+00:00"
+   "link_checked_at": "2026-12-30T09:55:52+00:00"
   },
   {
    "id": "greenhouse:primemedicine:1135",
@@ -445360,7 +445360,7 @@
    "link_checked_at": "2026-12-30T07:16:30+00:00"
   },
   {
-   "id": "ashby:neko-health:1328",
+   "id": "ashby:neko-health:61",
    "title": "Senior System Verification Engineer, Software",
    "company": "Neko Health",
    "location": "Stockholm",
@@ -445396,7 +445396,7 @@
    "employer_link_type": "employer_careers_board",
    "link_status": 200,
    "employer_link_status": 200,
-   "link_checked_at": "2026-12-29T09:03:45+00:00"
+   "link_checked_at": "2026-12-30T09:55:52+00:00"
   },
   {
    "id": "greenhouse:databricks:1153",
@@ -456735,7 +456735,7 @@
    "link_checked_at": "2026-12-30T02:58:03+00:00"
   },
   {
-   "id": "ashby:observable-space:1430",
+   "id": "ashby:observable-space:63",
    "title": "Computer Vision Engineer",
    "company": "Observable Space",
    "location": "Los Angeles, CA",
@@ -456777,7 +456777,7 @@
    "employer_link_type": "employer_careers_board",
    "link_status": 200,
    "employer_link_status": 200,
-   "link_checked_at": "2026-12-29T05:56:32+00:00"
+   "link_checked_at": "2026-12-30T09:55:52+00:00"
   },
   {
    "id": "rippling:mytra:1191",
@@ -458235,7 +458235,7 @@
    "link_checked_at": "2026-12-30T01:09:34+00:00"
   },
   {
-   "id": "ashby:trading212:1338",
+   "id": "ashby:trading212:62",
    "title": "Senior Quality Assurance Engineer",
    "company": "Trading212",
    "location": "Poland",
@@ -458271,7 +458271,7 @@
    "employer_link_type": "employer_careers_board",
    "link_status": 200,
    "employer_link_status": 200,
-   "link_checked_at": "2026-12-29T09:59:12+00:00"
+   "link_checked_at": "2026-12-30T09:55:52+00:00"
   },
   {
    "id": "ashby:sentry:1490",
@@ -459702,7 +459702,7 @@
    "link_checked_at": "2026-12-30T03:59:54+00:00"
   },
   {
-   "id": "ashby:trading212:1345",
+   "id": "ashby:trading212:64",
    "title": "Senior Frontend Engineer",
    "company": "Trading212",
    "location": "Bulgaria",
@@ -459738,10 +459738,10 @@
    "employer_link_type": "employer_careers_board",
    "link_status": 200,
    "employer_link_status": 200,
-   "link_checked_at": "2026-12-29T09:59:12+00:00"
+   "link_checked_at": "2026-12-30T09:55:52+00:00"
   },
   {
-   "id": "ashby:trading212:1346",
+   "id": "ashby:trading212:65",
    "title": "Senior Backend Engineer",
    "company": "Trading212",
    "location": "Bulgaria",
@@ -459777,7 +459777,7 @@
    "employer_link_type": "employer_careers_board",
    "link_status": 200,
    "employer_link_status": 200,
-   "link_checked_at": "2026-12-29T09:59:12+00:00"
+   "link_checked_at": "2026-12-30T09:55:52+00:00"
   },
   {
    "id": "ashby:graymatter-robotics:1204",
@@ -465738,7 +465738,7 @@
    "link_checked_at": "2026-12-19T08:27:16+00:00"
   },
   {
-   "id": "ashby:neko-health:1399",
+   "id": "ashby:neko-health:66",
    "title": "Information Security Engineer Lead",
    "company": "Neko Health",
    "location": "Stockholm",
@@ -465774,7 +465774,7 @@
    "employer_link_type": "employer_careers_board",
    "link_status": 200,
    "employer_link_status": 200,
-   "link_checked_at": "2026-12-29T09:03:45+00:00"
+   "link_checked_at": "2026-12-30T09:55:52+00:00"
   },
   {
    "id": "personio:deltavision:1280",
@@ -468111,7 +468111,7 @@
    "link_checked_at": "2026-12-30T03:59:54+00:00"
   },
   {
-   "id": "ashby:observable-space:1466",
+   "id": "ashby:observable-space:67",
    "title": "Staff Flight Software Engineer",
    "company": "Observable Space",
    "location": "Los Angeles, CA",
@@ -468153,7 +468153,7 @@
    "employer_link_type": "employer_careers_board",
    "link_status": 200,
    "employer_link_status": 200,
-   "link_checked_at": "2026-12-29T05:56:32+00:00"
+   "link_checked_at": "2026-12-30T09:55:52+00:00"
   },
   {
    "id": "greenhouse:datadog:1268",
@@ -496171,7 +496171,7 @@
    "link_checked_at": "2026-12-30T02:08:07+00:00"
   },
   {
-   "id": "greenhouse:prove:982",
+   "id": "greenhouse:prove:68",
    "title": "Senior Manager, Platform Engineering",
    "company": "Prove",
    "location": "Dublin, Ireland",
@@ -496206,8 +496206,8 @@
    "employer_link": "https://job-boards.greenhouse.io/prove",
    "employer_link_type": "employer_careers_board",
    "link_status": 200,
-   "employer_link_status": 403,
-   "link_checked_at": "2026-12-29T11:53:18+00:00"
+   "employer_link_status": 200,
+   "link_checked_at": "2026-12-30T09:55:52+00:00"
   },
   {
    "id": "ashby:envoy:1316",
@@ -498595,7 +498595,7 @@
    "link_checked_at": "2026-12-30T07:16:30+00:00"
   },
   {
-   "id": "greenhouse:tebra:1461",
+   "id": "greenhouse:tebra:69",
    "title": "Data Engineer",
    "company": "Tebra",
    "location": "United States - Remote",
@@ -498636,8 +498636,8 @@
    "employer_link": "https://job-boards.greenhouse.io/tebra",
    "employer_link_type": "employer_careers_board",
    "link_status": 200,
-   "employer_link_status": 403,
-   "link_checked_at": "2026-12-29T09:59:12+00:00"
+   "employer_link_status": 200,
+   "link_checked_at": "2026-12-30T09:55:52+00:00"
   },
   {
    "id": "greenhouse:grvty:1319",
@@ -507400,7 +507400,7 @@
    "link_checked_at": "2026-12-30T07:16:30+00:00"
   },
   {
-   "id": "breezy:latica-ai:1488",
+   "id": "breezy:latica-ai:70",
    "title": "Senior Software Engineer, Data Products",
    "company": "Latica",
    "location": "Palo Alto, California, United States",
@@ -507436,7 +507436,7 @@
    "employer_link_type": "employer_careers_board",
    "link_status": 200,
    "employer_link_status": 200,
-   "link_checked_at": "2026-12-29T09:59:12+00:00"
+   "link_checked_at": "2026-12-30T09:55:52+00:00"
   },
   {
    "id": "ashby:StandInsurance:1385",
@@ -510298,7 +510298,7 @@
    "link_checked_at": "2026-12-30T07:16:30+00:00"
   },
   {
-   "id": "breezy:latica-ai:1493",
+   "id": "breezy:latica-ai:71",
    "title": "Senior Data Scientist",
    "company": "Latica",
    "location": "Palo Alto, California, United States",
@@ -510340,7 +510340,7 @@
    "employer_link_type": "employer_careers_board",
    "link_status": 200,
    "employer_link_status": 200,
-   "link_checked_at": "2026-12-29T09:59:12+00:00"
+   "link_checked_at": "2026-12-30T09:55:52+00:00"
   },
   {
    "id": "greenhouse:appian:1281",
@@ -518852,7 +518852,7 @@
    "link_checked_at": "2026-12-30T03:59:54+00:00"
   },
   {
-   "id": "greenhouse:prove:1022",
+   "id": "greenhouse:prove:72",
    "title": "Site Reliability Engineer, Sr. Site Reliability Engineer",
    "company": "Prove",
    "location": "United States (Remote)",
@@ -518887,8 +518887,8 @@
    "employer_link": "https://job-boards.greenhouse.io/prove",
    "employer_link_type": "employer_careers_board",
    "link_status": 200,
-   "employer_link_status": 403,
-   "link_checked_at": "2026-12-29T11:53:18+00:00"
+   "employer_link_status": 200,
+   "link_checked_at": "2026-12-30T09:55:52+00:00"
   },
   {
    "id": "ashby:mistral.ai:1302",
@@ -519506,7 +519506,7 @@
    "link_checked_at": "2026-12-30T02:58:03+00:00"
   },
   {
-   "id": "lever:aeratechnology:1438",
+   "id": "lever:aeratechnology:73",
    "title": "Senior Software Engineer (CALC engine)",
    "company": "Aera Technology",
    "location": "San Francisco or Mountain View, CA, USA",
@@ -519548,7 +519548,7 @@
    "employer_link_type": "employer_careers_board",
    "link_status": 200,
    "employer_link_status": 200,
-   "link_checked_at": "2026-12-29T01:58:01+00:00"
+   "link_checked_at": "2026-12-30T09:55:52+00:00"
   },
   {
    "id": "greenhouse:coreweaveu:1362",
