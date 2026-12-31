@@ -1,7 +1,7 @@
 {
  "meta": {
-  "count": 12537,
-  "updated_at": "2026-12-31T08:57:32+00:00",
+  "count": 12538,
+  "updated_at": "2026-12-31T09:56:50+00:00",
   "scope_label": "EU+US employer-direct + aggregator tech/QA jobs; salary only if disclosed; visa only if explicitly stated."
  },
  "jobs": [
@@ -3859,6 +3859,45 @@
    "link_status": 200,
    "employer_link_status": 200,
    "link_checked_at": "2026-12-31T08:56:43+00:00"
+  },
+  {
+   "id": "ashby:toogoodtogo:1",
+   "title": "Senior Machine Learning Engineer",
+   "company": "Too Good To Go",
+   "location": "Copenhagen, Denmark",
+   "remote": "remote",
+   "department": "Product",
+   "employment_type": "FullTime",
+   "date_posted": "2026-12-30",
+   "date_field": "publishedAt",
+   "category": "engineering_tech",
+   "ats": "ashby",
+   "eu_country": "Denmark",
+   "location_scope": "eu_location",
+   "region": "EU",
+   "country": "Denmark",
+   "source_type": "employer_career_site",
+   "source_board": "toogoodtogo",
+   "salary": null,
+   "salary_text": null,
+   "salary_label": "salary not disclosed",
+   "pay_basis": "undisclosed_senior_highpay_eu_market",
+   "salary_min_eur_annual": null,
+   "salary_max_eur_annual": null,
+   "linkedin_status": "not checked",
+   "visa_sponsorship": "not stated",
+   "visa_evidence": null,
+   "visa_evidence_type": "none",
+   "visa_evidence_source": null,
+   "job_url": "https://jobs.ashbyhq.com/toogoodtogo/fa883e40-e815-445e-9825-b0a1d9c9df12",
+   "apply_url": "https://jobs.ashbyhq.com/toogoodtogo/fa883e40-e815-445e-9825-b0a1d9c9df12/application",
+   "employer_website_url": null,
+   "employer_careers_url": "https://jobs.ashbyhq.com/toogoodtogo",
+   "employer_link": "https://jobs.ashbyhq.com/toogoodtogo",
+   "employer_link_type": "employer_careers_board",
+   "link_status": 200,
+   "employer_link_status": 200,
+   "link_checked_at": "2026-12-31T09:56:32+00:00"
   },
   {
    "id": "greenhouse:alpineeagle:25",
@@ -8880,7 +8919,7 @@
    "link_checked_at": "2026-12-31T03:59:19+00:00"
   },
   {
-   "id": "workable:skroutz:8",
+   "id": "workable:skroutz:2",
    "title": "Senior Site Reliability Engineer (SSRE 1226)",
    "company": "Skroutz S.A",
    "location": "Athens, Attica, Greece",
@@ -8916,7 +8955,7 @@
    "employer_link_type": "employer_careers_board",
    "link_status": 200,
    "employer_link_status": 200,
-   "link_checked_at": "2026-12-30T08:21:41+00:00"
+   "link_checked_at": "2026-12-31T09:56:32+00:00"
   },
   {
    "id": "ashby:first-resonance:20",
@@ -13818,7 +13857,7 @@
    "link_checked_at": "2026-12-31T01:06:11+00:00"
   },
   {
-   "id": "ashby:trm-labs:25",
+   "id": "ashby:trm-labs:3",
    "title": "Senior Software Engineer, Full Stack | Product Engineering",
    "company": "TRM Labs",
    "location": "United States",
@@ -13854,7 +13893,7 @@
    "employer_link_type": "employer_careers_board",
    "link_status": 200,
    "employer_link_status": 200,
-   "link_checked_at": "2026-12-30T05:59:16+00:00"
+   "link_checked_at": "2026-12-31T09:56:32+00:00"
   },
   {
    "id": "ashby:doctolib:43",
@@ -18237,7 +18276,7 @@
    "link_checked_at": "2026-12-31T08:56:43+00:00"
   },
   {
-   "id": "lever:zoox:28",
+   "id": "lever:zoox:4",
    "title": "Senior Software Engineer - Data Offload",
    "company": "Zoox",
    "location": "Foster City, CA",
@@ -18279,10 +18318,10 @@
    "employer_link_type": "employer_careers_board",
    "link_status": 200,
    "employer_link_status": 200,
-   "link_checked_at": "2026-12-30T05:59:16+00:00"
+   "link_checked_at": "2026-12-31T09:56:32+00:00"
   },
   {
-   "id": "lever:zoox:29",
+   "id": "lever:zoox:5",
    "title": "Manager, Sensors Systems Engineering",
    "company": "Zoox",
    "location": "Foster City, CA",
@@ -18324,7 +18363,7 @@
    "employer_link_type": "employer_careers_board",
    "link_status": 200,
    "employer_link_status": 200,
-   "link_checked_at": "2026-12-30T05:59:16+00:00"
+   "link_checked_at": "2026-12-31T09:56:32+00:00"
   },
   {
    "id": "ashby:writer:44",
@@ -18948,7 +18987,7 @@
    "link_checked_at": "2026-12-31T01:06:11+00:00"
   },
   {
-   "id": "smartrecruiters:AIRCommunities:43",
+   "id": "smartrecruiters:AIRCommunities:6",
    "title": "Senior Data Engineer",
    "company": "AIR Communities",
    "location": "Denver, CO, United States",
@@ -18984,7 +19023,7 @@
    "employer_link_type": "employer_careers_board",
    "link_status": 200,
    "employer_link_status": 200,
-   "link_checked_at": "2026-12-30T05:59:16+00:00"
+   "link_checked_at": "2026-12-31T09:56:32+00:00"
   },
   {
    "id": "breezy:vantage-point-solutions-inc:70",
@@ -33165,7 +33204,7 @@
    "link_checked_at": "2026-12-31T01:06:11+00:00"
   },
   {
-   "id": "ashby:black-forest-labs:91",
+   "id": "ashby:black-forest-labs:7",
    "title": "Member of Technical Staff \u2013 Research Engineer (Efficiency)",
    "company": "Black Forest Labs",
    "location": "Freiburg (Germany)",
@@ -33201,7 +33240,7 @@
    "employer_link_type": "employer_careers_board",
    "link_status": 200,
    "employer_link_status": 200,
-   "link_checked_at": "2026-12-30T02:58:03+00:00"
+   "link_checked_at": "2026-12-31T09:56:32+00:00"
   },
   {
    "id": "ashby:goteleport:99",
@@ -35838,7 +35877,7 @@
    "link_checked_at": "2026-12-31T02:58:12+00:00"
   },
   {
-   "id": "lever:zoox:62",
+   "id": "lever:zoox:8",
    "title": "Senior Software Systems - Technical Program Manager",
    "company": "Zoox",
    "location": "Foster City, CA",
@@ -35880,7 +35919,7 @@
    "employer_link_type": "employer_careers_board",
    "link_status": 200,
    "employer_link_status": 200,
-   "link_checked_at": "2026-12-30T05:59:16+00:00"
+   "link_checked_at": "2026-12-31T09:56:32+00:00"
   },
   {
    "id": "breezy:trustpoint:106",
@@ -36777,7 +36816,7 @@
    "link_checked_at": "2026-12-31T08:56:43+00:00"
   },
   {
-   "id": "ashby:trm-labs:64",
+   "id": "ashby:trm-labs:9",
    "title": "Senior AI Engineer - Legal",
    "company": "TRM Labs",
    "location": "United States",
@@ -36813,7 +36852,7 @@
    "employer_link_type": "employer_careers_board",
    "link_status": 200,
    "employer_link_status": 200,
-   "link_checked_at": "2026-12-30T05:59:16+00:00"
+   "link_checked_at": "2026-12-31T09:56:32+00:00"
   },
   {
    "id": "smartrecruiters:Sirtex:57",
@@ -50290,7 +50329,7 @@
    "link_checked_at": "2026-12-31T03:59:19+00:00"
   },
   {
-   "id": "rippling:aalyria-careers:101",
+   "id": "rippling:aalyria-careers:10",
    "title": "Senior Software Engineer, Network Planning & Simulation API",
    "company": "Aalyria",
    "location": "San Francisco, CA, Washington, D.C., Colorado Springs, CO, Pittsburgh, PA",
@@ -50332,7 +50371,7 @@
    "employer_link_type": "employer_careers_board",
    "link_status": 200,
    "employer_link_status": 200,
-   "link_checked_at": "2026-12-30T02:08:07+00:00"
+   "link_checked_at": "2026-12-31T09:56:32+00:00"
   },
   {
    "id": "remotive:remotive:100",
@@ -55903,7 +55942,7 @@
    "link_checked_at": "2026-12-31T05:59:16+00:00"
   },
   {
-   "id": "greenhouse:garnerhealth:113",
+   "id": "greenhouse:garnerhealth:13",
    "title": "Senior Machine Learning Operations Engineer",
    "company": "Garner Health",
    "location": "New York City, New York",
@@ -55938,8 +55977,8 @@
    "employer_link": "https://job-boards.greenhouse.io/garnerhealth",
    "employer_link_type": "employer_careers_board",
    "link_status": 200,
-   "employer_link_status": 403,
-   "link_checked_at": "2026-12-30T05:59:16+00:00"
+   "employer_link_status": 200,
+   "link_checked_at": "2026-12-31T09:56:32+00:00"
   },
   {
    "id": "ashby:foundationhealthcareers:109",
@@ -58414,7 +58453,7 @@
    "link_checked_at": "2026-12-31T02:05:32+00:00"
   },
   {
-   "id": "lever:zoox:99",
+   "id": "lever:zoox:11",
    "title": "Senior/Staff Embedded Software Engineer",
    "company": "Zoox",
    "location": "Foster City, CA",
@@ -58456,7 +58495,7 @@
    "employer_link_type": "employer_careers_board",
    "link_status": 200,
    "employer_link_status": 200,
-   "link_checked_at": "2026-12-30T05:59:16+00:00"
+   "link_checked_at": "2026-12-31T09:56:32+00:00"
   },
   {
    "id": "breezy:zero-hash:105",
@@ -59560,7 +59599,7 @@
    "link_checked_at": "2026-12-31T08:56:43+00:00"
   },
   {
-   "id": "ashby:trm-labs:100",
+   "id": "ashby:trm-labs:12",
    "title": "Senior AI Engineer - Talent",
    "company": "TRM Labs",
    "location": "United States",
@@ -59596,7 +59635,7 @@
    "employer_link_type": "employer_careers_board",
    "link_status": 200,
    "employer_link_status": 200,
-   "link_checked_at": "2026-12-30T05:59:16+00:00"
+   "link_checked_at": "2026-12-31T09:56:32+00:00"
   },
   {
    "id": "ashby:norm:130",
@@ -73748,7 +73787,7 @@
    "link_checked_at": "2026-12-31T03:59:19+00:00"
   },
   {
-   "id": "greenhouse:parachutehome:156",
+   "id": "greenhouse:parachutehome:15",
    "title": "Director of Logistics & Fulfillment",
    "company": "Parachute Home",
    "location": "Los Angeles, CA",
@@ -73783,8 +73822,8 @@
    "employer_link": "https://job-boards.greenhouse.io/parachutehome",
    "employer_link_type": "employer_careers_board",
    "link_status": 200,
-   "employer_link_status": 403,
-   "link_checked_at": "2026-12-30T05:59:16+00:00"
+   "employer_link_status": 200,
+   "link_checked_at": "2026-12-31T09:56:32+00:00"
   },
   {
    "id": "greenhouse:mongodb:144",
@@ -75926,7 +75965,7 @@
    "link_checked_at": "2026-12-31T05:59:16+00:00"
   },
   {
-   "id": "ashby:trm-labs:145",
+   "id": "ashby:trm-labs:14",
    "title": "Head of Engineering, Ardence",
    "company": "TRM Labs",
    "location": "San Francisco, California",
@@ -75962,7 +76001,7 @@
    "employer_link_type": "employer_careers_board",
    "link_status": 200,
    "employer_link_status": 200,
-   "link_checked_at": "2026-12-30T05:59:16+00:00"
+   "link_checked_at": "2026-12-31T09:56:32+00:00"
   },
   {
    "id": "greenhouse:stripe:183",
@@ -93921,7 +93960,7 @@
    "link_checked_at": "2026-12-31T01:06:11+00:00"
   },
   {
-   "id": "ashby:trm-labs:202",
+   "id": "ashby:trm-labs:16",
    "title": "Engineering Manager, Product Engineering",
    "company": "TRM Labs",
    "location": "United States",
@@ -93957,7 +93996,7 @@
    "employer_link_type": "employer_careers_board",
    "link_status": 200,
    "employer_link_status": 200,
-   "link_checked_at": "2026-12-30T05:59:16+00:00"
+   "link_checked_at": "2026-12-31T09:56:32+00:00"
   },
   {
    "id": "teamtailor:themissiongroup:229",
@@ -100761,7 +100800,7 @@
    "link_checked_at": "2026-12-31T02:05:32+00:00"
   },
   {
-   "id": "greenhouse:capitaltg:255",
+   "id": "greenhouse:capitaltg:19",
    "title": "Sr. Full Stack Engineer",
    "company": "Capital Technology Group",
    "location": "Remote (US)",
@@ -100796,8 +100835,8 @@
    "employer_link": "https://job-boards.greenhouse.io/capitaltg",
    "employer_link_type": "employer_careers_board",
    "link_status": 200,
-   "employer_link_status": 403,
-   "link_checked_at": "2026-12-30T01:09:34+00:00"
+   "employer_link_status": 302,
+   "link_checked_at": "2026-12-31T09:56:32+00:00"
   },
   {
    "id": "smartrecruiters:version1:209",
@@ -101655,7 +101694,7 @@
    "link_checked_at": "2026-12-31T02:05:32+00:00"
   },
   {
-   "id": "greenhouse:harnessinc:337",
+   "id": "greenhouse:harnessinc:18",
    "title": "Principal Analytics Engineer",
    "company": "Harness",
    "location": "Mountain View, California, United States; San Francisco, California, United States",
@@ -101697,7 +101736,7 @@
    "employer_link_type": "employer_website",
    "link_status": 200,
    "employer_link_status": 200,
-   "link_checked_at": "2026-12-30T05:03:45+00:00"
+   "link_checked_at": "2026-12-31T09:56:32+00:00"
   },
   {
    "id": "greenhouse:gitlab:359",
@@ -102807,7 +102846,7 @@
    "link_checked_at": "2026-12-31T01:06:11+00:00"
   },
   {
-   "id": "lever:zoox:224",
+   "id": "lever:zoox:17",
    "title": "Software Systems Engineer - Software Health and Complexity",
    "company": "Zoox",
    "location": "Foster City, CA",
@@ -102849,7 +102888,7 @@
    "employer_link_type": "employer_careers_board",
    "link_status": 200,
    "employer_link_status": 200,
-   "link_checked_at": "2026-12-30T05:59:16+00:00"
+   "link_checked_at": "2026-12-31T09:56:32+00:00"
   },
   {
    "id": "teamtailor:vfxfinancial:249",
@@ -105766,7 +105805,7 @@
    "link_checked_at": "2026-12-31T05:59:16+00:00"
   },
   {
-   "id": "smartrecruiters:Vattenfall:255",
+   "id": "smartrecruiters:Vattenfall:23",
    "title": "Senior Data Scientist (Senior Prozess- und Qualit\u00e4tsmanager:in) m/w/d \u2013 AI Evaluation & Analytics",
    "company": "Vattenfall",
    "location": "Hamburg, HH, Germany",
@@ -105802,10 +105841,10 @@
    "employer_link_type": "employer_careers_board",
    "link_status": 200,
    "employer_link_status": 200,
-   "link_checked_at": "2026-12-30T07:16:30+00:00"
+   "link_checked_at": "2026-12-31T09:56:32+00:00"
   },
   {
-   "id": "smartrecruiters:Vattenfall:256",
+   "id": "smartrecruiters:Vattenfall:24",
    "title": "Senior Data Scientist (Senior Prozess- und Qualit\u00e4tsmanager:in) m/w/d \u2013 AI Evaluation & Analytics",
    "company": "Vattenfall",
    "location": "Berlin, BE, Germany",
@@ -105841,7 +105880,7 @@
    "employer_link_type": "employer_careers_board",
    "link_status": 200,
    "employer_link_status": 200,
-   "link_checked_at": "2026-12-30T07:16:30+00:00"
+   "link_checked_at": "2026-12-31T09:56:32+00:00"
   },
   {
    "id": "greenhouse:ursamajor:239",
@@ -111664,7 +111703,7 @@
    "link_checked_at": "2026-12-31T01:06:11+00:00"
   },
   {
-   "id": "lever:zoox:251",
+   "id": "lever:zoox:20",
    "title": "Senior/Staff Wireless Systems Engineer",
    "company": "Zoox",
    "location": "Foster City, CA",
@@ -111706,10 +111745,10 @@
    "employer_link_type": "employer_careers_board",
    "link_status": 200,
    "employer_link_status": 200,
-   "link_checked_at": "2026-12-30T05:59:16+00:00"
+   "link_checked_at": "2026-12-31T09:56:32+00:00"
   },
   {
-   "id": "lever:zoox:252",
+   "id": "lever:zoox:21",
    "title": "Senior Strategic Sourcing Manager, Enterprise Software & SaaS",
    "company": "Zoox",
    "location": "Foster City, CA",
@@ -111751,10 +111790,10 @@
    "employer_link_type": "employer_careers_board",
    "link_status": 200,
    "employer_link_status": 200,
-   "link_checked_at": "2026-12-30T05:59:16+00:00"
+   "link_checked_at": "2026-12-31T09:56:32+00:00"
   },
   {
-   "id": "lever:zoox:253",
+   "id": "lever:zoox:22",
    "title": "Lead Analytics Engineer \u2013 Enterprise Data (Manufacturing and Supply Chain)",
    "company": "Zoox",
    "location": "Foster City, CA",
@@ -111796,7 +111835,7 @@
    "employer_link_type": "employer_careers_board",
    "link_status": 200,
    "employer_link_status": 200,
-   "link_checked_at": "2026-12-30T05:59:16+00:00"
+   "link_checked_at": "2026-12-31T09:56:32+00:00"
   },
   {
    "id": "smartrecruiters:Sportradar:261",
@@ -114439,7 +114478,7 @@
    "link_checked_at": "2026-12-31T03:59:19+00:00"
   },
   {
-   "id": "smartrecruiters:Vattenfall:276",
+   "id": "smartrecruiters:Vattenfall:27",
    "title": "IT-Systemadministrator:in / Senior IT System Administrator",
    "company": "Vattenfall",
    "location": "Recklinghausen, NRW, Germany",
@@ -114475,7 +114514,7 @@
    "employer_link_type": "employer_careers_board",
    "link_status": 200,
    "employer_link_status": 200,
-   "link_checked_at": "2026-12-30T07:16:30+00:00"
+   "link_checked_at": "2026-12-31T09:56:32+00:00"
   },
   {
    "id": "ashby:preply:400",
@@ -117706,7 +117745,7 @@
    "link_checked_at": "2026-12-31T03:59:19+00:00"
   },
   {
-   "id": "ashby:trm-labs:276",
+   "id": "ashby:trm-labs:28",
    "title": "Head of Engineering, Data Platform",
    "company": "TRM Labs",
    "location": "San Francisco, California",
@@ -117742,7 +117781,7 @@
    "employer_link_type": "employer_careers_board",
    "link_status": 200,
    "employer_link_status": 200,
-   "link_checked_at": "2026-12-30T05:59:16+00:00"
+   "link_checked_at": "2026-12-31T09:56:32+00:00"
   },
   {
    "id": "ashby:Sciforium:259",
@@ -117991,7 +118030,7 @@
    "link_checked_at": "2026-12-31T02:05:32+00:00"
   },
   {
-   "id": "greenhouse:harnessinc:383",
+   "id": "greenhouse:harnessinc:29",
    "title": "Staff Software Engineer II - IAM",
    "company": "Harness",
    "location": "Mountain View, California, United States; San Francisco, California, United States",
@@ -118033,7 +118072,7 @@
    "employer_link_type": "employer_website",
    "link_status": 200,
    "employer_link_status": 200,
-   "link_checked_at": "2026-12-30T05:03:45+00:00"
+   "link_checked_at": "2026-12-31T09:56:32+00:00"
   },
   {
    "id": "greenhouse:fanduel:320",
@@ -119089,7 +119128,7 @@
    "link_checked_at": "2026-12-31T07:20:13+00:00"
   },
   {
-   "id": "lever:zoox:273",
+   "id": "lever:zoox:25",
    "title": "Staff Software Engineer \u2013 Cloud & Embedded Systems Configuration",
    "company": "Zoox",
    "location": "Foster City, CA",
@@ -119131,10 +119170,10 @@
    "employer_link_type": "employer_careers_board",
    "link_status": 200,
    "employer_link_status": 200,
-   "link_checked_at": "2026-12-30T05:59:16+00:00"
+   "link_checked_at": "2026-12-31T09:56:32+00:00"
   },
   {
-   "id": "lever:zoox:274",
+   "id": "lever:zoox:26",
    "title": "Senior/Staff Software Engineer, ML Performance Optimization",
    "company": "Zoox",
    "location": "Foster City, CA",
@@ -119176,7 +119215,7 @@
    "employer_link_type": "employer_careers_board",
    "link_status": 200,
    "employer_link_status": 200,
-   "link_checked_at": "2026-12-30T05:59:16+00:00"
+   "link_checked_at": "2026-12-31T09:56:32+00:00"
   },
   {
    "id": "lever:xcimer:391",
@@ -122572,7 +122611,7 @@
    "link_checked_at": "2026-12-31T01:06:11+00:00"
   },
   {
-   "id": "personio:einhundert-energie-gmbh:348",
+   "id": "personio:einhundert-energie-gmbh:31",
    "title": "Senior (Python) Developer (m/w/d)",
    "company": "einhundert Energie GmbH",
    "location": "K\u00f6ln",
@@ -122608,7 +122647,7 @@
    "employer_link_type": "employer_careers_board",
    "link_status": 200,
    "employer_link_status": 200,
-   "link_checked_at": "2026-12-30T02:58:03+00:00"
+   "link_checked_at": "2026-12-31T09:56:32+00:00"
   },
   {
    "id": "ashby:decagon:321",
@@ -123877,7 +123916,7 @@
    "link_checked_at": "2026-12-31T05:03:43+00:00"
   },
   {
-   "id": "smartrecruiters:AIRCommunities:310",
+   "id": "smartrecruiters:AIRCommunities:32",
    "title": "Director, Infrastructure & Security Platform Engineering",
    "company": "AIR Communities",
    "location": "Denver, CO, United States",
@@ -123913,7 +123952,7 @@
    "employer_link_type": "employer_careers_board",
    "link_status": 200,
    "employer_link_status": 200,
-   "link_checked_at": "2026-12-30T05:59:16+00:00"
+   "link_checked_at": "2026-12-31T09:56:32+00:00"
   },
   {
    "id": "breezy:zantech-it:262",
@@ -125791,7 +125830,7 @@
    "link_checked_at": "2026-12-31T07:20:13+00:00"
   },
   {
-   "id": "lever:zoox:293",
+   "id": "lever:zoox:30",
    "title": "Software Engineer - Perception Metrics Platform",
    "company": "Zoox",
    "location": "Foster City, CA",
@@ -125833,7 +125872,7 @@
    "employer_link_type": "employer_careers_board",
    "link_status": 200,
    "employer_link_status": 200,
-   "link_checked_at": "2026-12-30T05:59:16+00:00"
+   "link_checked_at": "2026-12-31T09:56:32+00:00"
   },
   {
    "id": "lever:viseven:253",
@@ -137437,8 +137476,8 @@
    "link_checked_at": "2026-12-31T02:05:32+00:00"
   },
   {
-   "id": "ashby:black-forest-labs:395",
-   "title": "Member of Technical Staff - Research Engineer",
+   "id": "ashby:black-forest-labs:37",
+   "title": "Member of Technical Staff - Research Engineer (Performance)",
    "company": "Black Forest Labs",
    "location": "San Francisco (United States)",
    "remote": "OnSite",
@@ -137473,10 +137512,10 @@
    "employer_link_type": "employer_careers_board",
    "link_status": 200,
    "employer_link_status": 200,
-   "link_checked_at": "2026-12-30T02:58:03+00:00"
+   "link_checked_at": "2026-12-31T09:56:32+00:00"
   },
   {
-   "id": "ashby:black-forest-labs:396",
+   "id": "ashby:black-forest-labs:38",
    "title": "Member of Technical Staff - Model Serving / API Backend Engineer",
    "company": "Black Forest Labs",
    "location": "San Francisco (United States)",
@@ -137512,7 +137551,7 @@
    "employer_link_type": "employer_careers_board",
    "link_status": 200,
    "employer_link_status": 200,
-   "link_checked_at": "2026-12-30T02:58:03+00:00"
+   "link_checked_at": "2026-12-31T09:56:32+00:00"
   },
   {
    "id": "greenhouse:vardaspace:294",
@@ -141544,7 +141583,7 @@
    "link_checked_at": "2026-12-31T02:58:12+00:00"
   },
   {
-   "id": "lever:zoox:334",
+   "id": "lever:zoox:33",
    "title": "Senior Software Engineer - Software Core Tools",
    "company": "Zoox",
    "location": "San Diego, CA",
@@ -141586,10 +141625,10 @@
    "employer_link_type": "employer_careers_board",
    "link_status": 200,
    "employer_link_status": 200,
-   "link_checked_at": "2026-12-30T05:59:16+00:00"
+   "link_checked_at": "2026-12-31T09:56:32+00:00"
   },
   {
-   "id": "lever:zoox:335",
+   "id": "lever:zoox:34",
    "title": "Senior Software Engineer - Simulation Data Platform",
    "company": "Zoox",
    "location": "Foster City, CA",
@@ -141631,10 +141670,10 @@
    "employer_link_type": "employer_careers_board",
    "link_status": 200,
    "employer_link_status": 200,
-   "link_checked_at": "2026-12-30T05:59:16+00:00"
+   "link_checked_at": "2026-12-31T09:56:32+00:00"
   },
   {
-   "id": "lever:zoox:336",
+   "id": "lever:zoox:35",
    "title": "Senior / Staff Machine Learning Engineer - Planning",
    "company": "Zoox",
    "location": "Foster City, CA",
@@ -141676,10 +141715,10 @@
    "employer_link_type": "employer_careers_board",
    "link_status": 200,
    "employer_link_status": 200,
-   "link_checked_at": "2026-12-30T05:59:16+00:00"
+   "link_checked_at": "2026-12-31T09:56:32+00:00"
   },
   {
-   "id": "lever:zoox:337",
+   "id": "lever:zoox:36",
    "title": "Machine Learning Engineer - Planning",
    "company": "Zoox",
    "location": "Foster City, CA",
@@ -141721,7 +141760,7 @@
    "employer_link_type": "employer_careers_board",
    "link_status": 200,
    "employer_link_status": 200,
-   "link_checked_at": "2026-12-30T05:59:16+00:00"
+   "link_checked_at": "2026-12-31T09:56:32+00:00"
   },
   {
    "id": "greenhouse:trace3:350",
@@ -148383,7 +148422,7 @@
    "link_checked_at": "2026-12-31T05:03:43+00:00"
   },
   {
-   "id": "lever:zoox:346",
+   "id": "lever:zoox:39",
    "title": "Senior Systems Engineer, Fail Operational Safety Strategy",
    "company": "Zoox",
    "location": "Foster City, CA",
@@ -148425,10 +148464,10 @@
    "employer_link_type": "employer_careers_board",
    "link_status": 200,
    "employer_link_status": 200,
-   "link_checked_at": "2026-12-30T05:59:16+00:00"
+   "link_checked_at": "2026-12-31T09:56:32+00:00"
   },
   {
-   "id": "lever:zoox:347",
+   "id": "lever:zoox:40",
    "title": "Senior Program Engineering Manager",
    "company": "Zoox",
    "location": "Foster City, CA",
@@ -148470,7 +148509,7 @@
    "employer_link_type": "employer_careers_board",
    "link_status": 200,
    "employer_link_status": 200,
-   "link_checked_at": "2026-12-30T05:59:16+00:00"
+   "link_checked_at": "2026-12-31T09:56:32+00:00"
   },
   {
    "id": "lever:xcimer:499",
@@ -150168,7 +150207,7 @@
    "link_checked_at": "2026-12-31T05:03:43+00:00"
   },
   {
-   "id": "greenhouse:rocketfactoryaugsburgag:365",
+   "id": "greenhouse:rocketfactoryaugsburgag:42",
    "title": "Chief Systems Engineer (m/f/d)",
    "company": "Rocket Factory Augsburg AG",
    "location": "Augsburg, Bavaria, Germany",
@@ -150203,8 +150242,8 @@
    "employer_link": "https://job-boards.greenhouse.io/rocketfactoryaugsburgag",
    "employer_link_type": "employer_careers_board",
    "link_status": 200,
-   "employer_link_status": 403,
-   "link_checked_at": "2026-12-30T02:08:07+00:00"
+   "employer_link_status": 200,
+   "link_checked_at": "2026-12-31T09:56:32+00:00"
   },
   {
    "id": "ashby:reaktor:347",
@@ -154970,7 +155009,7 @@
    "link_checked_at": "2026-12-30T03:59:54+00:00"
   },
   {
-   "id": "smartrecruiters:AIRCommunities:394",
+   "id": "smartrecruiters:AIRCommunities:43",
    "title": "Senior Cloud Network and Security Engineer",
    "company": "AIR Communities",
    "location": "Denver, CO, United States",
@@ -155006,7 +155045,7 @@
    "employer_link_type": "employer_careers_board",
    "link_status": 200,
    "employer_link_status": 200,
-   "link_checked_at": "2026-12-30T05:59:16+00:00"
+   "link_checked_at": "2026-12-31T09:56:32+00:00"
   },
   {
    "id": "breezy:aimpoint-digital:388",
@@ -158990,7 +159029,7 @@
    "link_checked_at": "2026-12-31T05:59:16+00:00"
   },
   {
-   "id": "lever:zoox:362",
+   "id": "lever:zoox:41",
    "title": "Machine Learning Engineer - Behavior Integration",
    "company": "Zoox",
    "location": "Foster City, CA",
@@ -159032,7 +159071,7 @@
    "employer_link_type": "employer_careers_board",
    "link_status": 200,
    "employer_link_status": 200,
-   "link_checked_at": "2026-12-30T05:59:16+00:00"
+   "link_checked_at": "2026-12-31T09:56:32+00:00"
   },
   {
    "id": "smartrecruiters:WJCompany:320",
@@ -168923,7 +168962,7 @@
    "link_checked_at": "2026-12-31T05:59:16+00:00"
   },
   {
-   "id": "smartrecruiters:Vattenfall:439",
+   "id": "smartrecruiters:Vattenfall:44",
    "title": "Senior SAP Solution Architect \u2013 EAM, Logistics & Digital Platforms",
    "company": "Vattenfall",
    "location": "Katowice, Silesian Voivodeship, Poland",
@@ -168959,10 +168998,10 @@
    "employer_link_type": "employer_careers_board",
    "link_status": 200,
    "employer_link_status": 200,
-   "link_checked_at": "2026-12-30T07:16:30+00:00"
+   "link_checked_at": "2026-12-31T09:56:32+00:00"
   },
   {
-   "id": "smartrecruiters:Vattenfall:440",
+   "id": "smartrecruiters:Vattenfall:45",
    "title": "Senior SAP Solution Architect \u2013 EAM, Logistics & Digital Platforms",
    "company": "Vattenfall",
    "location": "Amsterdam, NH, Netherlands",
@@ -168998,10 +169037,10 @@
    "employer_link_type": "employer_careers_board",
    "link_status": 200,
    "employer_link_status": 200,
-   "link_checked_at": "2026-12-30T07:16:30+00:00"
+   "link_checked_at": "2026-12-31T09:56:32+00:00"
   },
   {
-   "id": "smartrecruiters:Vattenfall:441",
+   "id": "smartrecruiters:Vattenfall:46",
    "title": "Senior SAP Solution Architect \u2013 EAM, Logistics & Digital Platforms",
    "company": "Vattenfall",
    "location": "Berlin, BE, Germany",
@@ -169037,7 +169076,7 @@
    "employer_link_type": "employer_careers_board",
    "link_status": 200,
    "employer_link_status": 200,
-   "link_checked_at": "2026-12-30T07:16:30+00:00"
+   "link_checked_at": "2026-12-31T09:56:32+00:00"
   },
   {
    "id": "smartrecruiters:Vattenfall:464",
@@ -169079,7 +169118,7 @@
    "link_checked_at": "2026-12-21T02:59:00+00:00"
   },
   {
-   "id": "smartrecruiters:Vattenfall:442",
+   "id": "smartrecruiters:Vattenfall:47",
    "title": "(Senior) Data Engineer",
    "company": "Vattenfall",
    "location": "Hamburg, HH, Germany",
@@ -169115,10 +169154,10 @@
    "employer_link_type": "employer_careers_board",
    "link_status": 200,
    "employer_link_status": 200,
-   "link_checked_at": "2026-12-30T07:16:30+00:00"
+   "link_checked_at": "2026-12-31T09:56:32+00:00"
   },
   {
-   "id": "smartrecruiters:Vattenfall:443",
+   "id": "smartrecruiters:Vattenfall:48",
    "title": "(Senior) Data Engineer",
    "company": "Vattenfall",
    "location": "Berlin, BE, Germany",
@@ -169154,7 +169193,7 @@
    "employer_link_type": "employer_careers_board",
    "link_status": 200,
    "employer_link_status": 200,
-   "link_checked_at": "2026-12-30T07:16:30+00:00"
+   "link_checked_at": "2026-12-31T09:56:32+00:00"
   },
   {
    "id": "workable:stoiximan:372",
@@ -175643,7 +175682,7 @@
    "link_checked_at": "2026-12-31T08:56:43+00:00"
   },
   {
-   "id": "lever:zoox:430",
+   "id": "lever:zoox:49",
    "title": "Senior/Staff Machine Learning Engineer, Generative AI",
    "company": "Zoox",
    "location": "Tel Aviv, IL",
@@ -175679,7 +175718,7 @@
    "employer_link_type": "employer_careers_board",
    "link_status": 200,
    "employer_link_status": 200,
-   "link_checked_at": "2026-12-30T05:59:16+00:00"
+   "link_checked_at": "2026-12-31T09:56:32+00:00"
   },
   {
    "id": "greenhouse:wrike:447",
@@ -176057,7 +176096,7 @@
    "link_checked_at": "2026-12-31T01:06:11+00:00"
   },
   {
-   "id": "greenhouse:gleanwork:405",
+   "id": "greenhouse:gleanwork:50",
    "title": "Technical Program Manager, LLM Infrastructure",
    "company": "Glean",
    "location": "Mountain View, CA",
@@ -176092,8 +176131,8 @@
    "employer_link": "https://job-boards.greenhouse.io/gleanwork",
    "employer_link_type": "employer_careers_board",
    "link_status": 200,
-   "employer_link_status": 403,
-   "link_checked_at": "2026-12-30T08:21:41+00:00"
+   "employer_link_status": 200,
+   "link_checked_at": "2026-12-31T09:56:32+00:00"
   },
   {
    "id": "greenhouse:epirus:597",
@@ -182294,7 +182333,7 @@
    "link_checked_at": "2026-12-31T07:20:13+00:00"
   },
   {
-   "id": "lever:zoox:441",
+   "id": "lever:zoox:51",
    "title": "Manager/Technical Lead, System Safety (Ops & Cloud SW)",
    "company": "Zoox",
    "location": "Foster City, CA",
@@ -182336,7 +182375,7 @@
    "employer_link_type": "employer_careers_board",
    "link_status": 200,
    "employer_link_status": 200,
-   "link_checked_at": "2026-12-30T05:59:16+00:00"
+   "link_checked_at": "2026-12-31T09:56:32+00:00"
   },
   {
    "id": "breezy:strata-g-llc:394",
@@ -188337,7 +188376,7 @@
    "link_checked_at": "2026-12-31T08:56:43+00:00"
   },
   {
-   "id": "lever:zoox:458",
+   "id": "lever:zoox:52",
    "title": "Senior/Staff Systems Engineer - System Safety Engineering and Analysis",
    "company": "Zoox",
    "location": "Foster City, CA",
@@ -188379,7 +188418,7 @@
    "employer_link_type": "employer_careers_board",
    "link_status": 200,
    "employer_link_status": 200,
-   "link_checked_at": "2026-12-30T05:59:16+00:00"
+   "link_checked_at": "2026-12-31T09:56:32+00:00"
   },
   {
    "id": "ashby:truelayer:469",
@@ -188550,7 +188589,7 @@
    "link_checked_at": "2026-12-31T02:05:32+00:00"
   },
   {
-   "id": "greenhouse:mangroup:490",
+   "id": "greenhouse:mangroup:53",
    "title": "Senior Python Developer - Systematic Applied AI",
    "company": "Man Group",
    "location": "Boston; Massachusetts",
@@ -188591,8 +188630,8 @@
    "employer_link": "https://job-boards.greenhouse.io/mangroup",
    "employer_link_type": "employer_careers_board",
    "link_status": 200,
-   "employer_link_status": 403,
-   "link_checked_at": "2026-12-30T07:16:30+00:00"
+   "employer_link_status": 200,
+   "link_checked_at": "2026-12-31T09:56:32+00:00"
   },
   {
    "id": "lever:lingarogroup:418",
@@ -192592,7 +192631,7 @@
    "link_checked_at": "2026-12-31T05:03:43+00:00"
   },
   {
-   "id": "ashby:kontakt:611",
+   "id": "ashby:kontakt:57",
    "title": "Senior Security Engineer",
    "company": "Kontakt",
    "location": "New York City",
@@ -192628,7 +192667,7 @@
    "employer_link_type": "employer_careers_board",
    "link_status": 200,
    "employer_link_status": 200,
-   "link_checked_at": "2026-12-30T02:58:03+00:00"
+   "link_checked_at": "2026-12-31T09:56:32+00:00"
   },
   {
    "id": "ashby:goodrx:681",
@@ -193186,7 +193225,7 @@
    "link_checked_at": "2026-12-31T05:03:43+00:00"
   },
   {
-   "id": "greenhouse:securityscorecard:485",
+   "id": "greenhouse:securityscorecard:54",
    "title": "Senior Staff Site Reliability Engineer",
    "company": "SecurityScorecard",
    "location": "Remote (US/CAN/LATAM)",
@@ -193221,8 +193260,8 @@
    "employer_link": "https://job-boards.greenhouse.io/securityscorecard",
    "employer_link_type": "employer_careers_board",
    "link_status": 200,
-   "employer_link_status": 403,
-   "link_checked_at": "2026-12-30T05:59:16+00:00"
+   "employer_link_status": 200,
+   "link_checked_at": "2026-12-31T09:56:32+00:00"
   },
   {
    "id": "greenhouse:planetlabs:675",
@@ -195427,7 +195466,7 @@
    "link_checked_at": "2026-12-31T08:56:43+00:00"
   },
   {
-   "id": "rippling:nikohealth:435",
+   "id": "rippling:nikohealth:55",
    "title": "Staff Platform Engineer",
    "company": "NikoHealth",
    "location": "United States",
@@ -195469,10 +195508,10 @@
    "employer_link_type": "employer_careers_board",
    "link_status": 200,
    "employer_link_status": 200,
-   "link_checked_at": "2026-12-30T08:21:41+00:00"
+   "link_checked_at": "2026-12-31T09:56:32+00:00"
   },
   {
-   "id": "rippling:nikohealth:436",
+   "id": "rippling:nikohealth:56",
    "title": "Staff Data Platform Engineer",
    "company": "NikoHealth",
    "location": "Remote (United States)",
@@ -195514,7 +195553,7 @@
    "employer_link_type": "employer_careers_board",
    "link_status": 200,
    "employer_link_status": 200,
-   "link_checked_at": "2026-12-30T08:21:41+00:00"
+   "link_checked_at": "2026-12-31T09:56:32+00:00"
   },
   {
    "id": "greenhouse:grvty:430",
@@ -196426,7 +196465,7 @@
    "link_checked_at": "2026-12-31T02:05:32+00:00"
   },
   {
-   "id": "personio:amaranth-advisory-1:532",
+   "id": "personio:amaranth-advisory-1:58",
    "title": "Solution Architect \u2013 IT M&A Integration & Carve-out (m/w/d)",
    "company": "Amaranth Advisory GmbH",
    "location": "Berlin",
@@ -196462,7 +196501,7 @@
    "employer_link_type": "employer_careers_board",
    "link_status": 200,
    "employer_link_status": 200,
-   "link_checked_at": "2026-12-30T03:59:54+00:00"
+   "link_checked_at": "2026-12-31T09:56:32+00:00"
   },
   {
    "id": "greenhouse:tripledotstudios:440",
@@ -200284,7 +200323,7 @@
    "link_checked_at": "2026-12-31T02:58:12+00:00"
   },
   {
-   "id": "greenhouse:soundcloud71:451",
+   "id": "greenhouse:soundcloud71:59",
    "title": "Senior Backend Engineer - Media Streaming",
    "company": "SoundCloud",
    "location": "Berlin",
@@ -200319,8 +200358,8 @@
    "employer_link": "https://job-boards.greenhouse.io/soundcloud71",
    "employer_link_type": "employer_careers_board",
    "link_status": 200,
-   "employer_link_status": 403,
-   "link_checked_at": "2026-12-30T08:21:41+00:00"
+   "employer_link_status": 200,
+   "link_checked_at": "2026-12-31T09:56:32+00:00"
   },
   {
    "id": "personio:solvares:620",
@@ -201763,7 +201802,7 @@
    "link_checked_at": "2026-12-31T03:59:19+00:00"
   },
   {
-   "id": "smartrecruiters:AIRCommunities:512",
+   "id": "smartrecruiters:AIRCommunities:60",
    "title": "Lead Full Stack Engineer",
    "company": "AIR Communities",
    "location": "Denver, CO, United States",
@@ -201799,10 +201838,10 @@
    "employer_link_type": "employer_careers_board",
    "link_status": 200,
    "employer_link_status": 200,
-   "link_checked_at": "2026-12-30T05:59:16+00:00"
+   "link_checked_at": "2026-12-31T09:56:32+00:00"
   },
   {
-   "id": "smartrecruiters:AIRCommunities:513",
+   "id": "smartrecruiters:AIRCommunities:61",
    "title": "Lead Data Engineer",
    "company": "AIR Communities",
    "location": "Denver, CO, United States",
@@ -201838,7 +201877,7 @@
    "employer_link_type": "employer_careers_board",
    "link_status": 200,
    "employer_link_status": 200,
-   "link_checked_at": "2026-12-30T05:59:16+00:00"
+   "link_checked_at": "2026-12-31T09:56:32+00:00"
   },
   {
    "id": "breezy:aimpoint-digital:489",
@@ -205780,7 +205819,7 @@
    "link_checked_at": "2026-12-31T05:59:16+00:00"
   },
   {
-   "id": "lever:floqast:527",
+   "id": "lever:floqast:62",
    "title": "Staff Applied AI Engineer",
    "company": "FloQast",
    "location": "San Jose, California",
@@ -205816,10 +205855,10 @@
    "employer_link_type": "employer_careers_board",
    "link_status": 200,
    "employer_link_status": 200,
-   "link_checked_at": "2026-12-30T05:59:16+00:00"
+   "link_checked_at": "2026-12-31T09:56:32+00:00"
   },
   {
-   "id": "lever:floqast:528",
+   "id": "lever:floqast:63",
    "title": "Senior Machine Learning Engineer",
    "company": "FloQast",
    "location": "San Jose, California",
@@ -205855,10 +205894,10 @@
    "employer_link_type": "employer_careers_board",
    "link_status": 200,
    "employer_link_status": 200,
-   "link_checked_at": "2026-12-30T05:59:16+00:00"
+   "link_checked_at": "2026-12-31T09:56:32+00:00"
   },
   {
-   "id": "lever:floqast:529",
+   "id": "lever:floqast:64",
    "title": "Senior Data Engineer",
    "company": "FloQast",
    "location": "San Jose, California",
@@ -205894,7 +205933,7 @@
    "employer_link_type": "employer_careers_board",
    "link_status": 200,
    "employer_link_status": 200,
-   "link_checked_at": "2026-12-30T05:59:16+00:00"
+   "link_checked_at": "2026-12-31T09:56:32+00:00"
   },
   {
    "id": "ashby:collinear-ai:571",
@@ -213292,7 +213331,7 @@
    "link_checked_at": "2026-12-31T02:05:32+00:00"
   },
   {
-   "id": "ashby:kontakt:677",
+   "id": "ashby:kontakt:67",
    "title": "Senior Software Engineer",
    "company": "Kontakt",
    "location": "Krak\u00f3w",
@@ -213328,7 +213367,7 @@
    "employer_link_type": "employer_careers_board",
    "link_status": 200,
    "employer_link_status": 200,
-   "link_checked_at": "2026-12-30T02:58:03+00:00"
+   "link_checked_at": "2026-12-31T09:56:32+00:00"
   },
   {
    "id": "breezy:karen-clark-company:498",
@@ -216199,7 +216238,7 @@
    "link_checked_at": "2026-12-31T05:59:16+00:00"
   },
   {
-   "id": "ashby:trm-labs:539",
+   "id": "ashby:trm-labs:66",
    "title": "Senior Product Security Engineer - Cloud",
    "company": "TRM Labs",
    "location": "United States",
@@ -216235,7 +216274,7 @@
    "employer_link_type": "employer_careers_board",
    "link_status": 200,
    "employer_link_status": 200,
-   "link_checked_at": "2026-12-30T05:59:16+00:00"
+   "link_checked_at": "2026-12-31T09:56:32+00:00"
   },
   {
    "id": "teamtailor:silae-career:489",
@@ -217897,7 +217936,7 @@
    "link_checked_at": "2026-12-31T02:58:12+00:00"
   },
   {
-   "id": "lever:zoox:538",
+   "id": "lever:zoox:65",
    "title": "Lead Engineer, Electrical Engineering - High Performance Compute and Control Systems",
    "company": "Zoox",
    "location": "Foster City, CA",
@@ -217939,7 +217978,7 @@
    "employer_link_type": "employer_careers_board",
    "link_status": 200,
    "employer_link_status": 200,
-   "link_checked_at": "2026-12-30T05:59:16+00:00"
+   "link_checked_at": "2026-12-31T09:56:32+00:00"
   },
   {
    "id": "lever:xcimer:737",
@@ -222220,7 +222259,7 @@
    "link_checked_at": "2026-12-31T02:58:12+00:00"
   },
   {
-   "id": "greenhouse:capitaltg:584",
+   "id": "greenhouse:capitaltg:68",
    "title": "Technical Lead",
    "company": "Capital Technology Group",
    "location": "Remote (US)",
@@ -222255,8 +222294,8 @@
    "employer_link": "https://job-boards.greenhouse.io/capitaltg",
    "employer_link_type": "employer_careers_board",
    "link_status": 200,
-   "employer_link_status": 403,
-   "link_checked_at": "2026-12-30T01:09:34+00:00"
+   "employer_link_status": 302,
+   "link_checked_at": "2026-12-31T09:56:32+00:00"
   },
   {
    "id": "greenhouse:altentechnologyusa:520",
@@ -229661,7 +229700,7 @@
    "link_checked_at": "2026-12-31T05:03:43+00:00"
   },
   {
-   "id": "ashby:trm-labs:570",
+   "id": "ashby:trm-labs:70",
    "title": "Senior Infrastructure Engineer",
    "company": "TRM Labs",
    "location": "San Francisco, California",
@@ -229697,7 +229736,7 @@
    "employer_link_type": "employer_careers_board",
    "link_status": 200,
    "employer_link_status": 200,
-   "link_checked_at": "2026-12-30T05:59:16+00:00"
+   "link_checked_at": "2026-12-31T09:56:32+00:00"
   },
   {
    "id": "breezy:sunenergy1:530",
@@ -231140,7 +231179,7 @@
    "link_checked_at": "2026-12-31T08:56:43+00:00"
   },
   {
-   "id": "lever:zoox:569",
+   "id": "lever:zoox:69",
    "title": "Automation Engineer - Compute Software Performance",
    "company": "Zoox",
    "location": "Foster City, CA",
@@ -231182,7 +231221,7 @@
    "employer_link_type": "employer_careers_board",
    "link_status": 200,
    "employer_link_status": 200,
-   "link_checked_at": "2026-12-30T05:59:16+00:00"
+   "link_checked_at": "2026-12-31T09:56:32+00:00"
   },
   {
    "id": "ashby:xona-space:514",
@@ -233723,7 +233762,7 @@
    "link_checked_at": "2026-12-31T03:59:19+00:00"
   },
   {
-   "id": "ashby:kontakt:740",
+   "id": "ashby:kontakt:72",
    "title": "Senior Hardware / Firmware Engineer",
    "company": "Kontakt",
    "location": "Krak\u00f3w",
@@ -233759,7 +233798,7 @@
    "employer_link_type": "employer_careers_board",
    "link_status": 200,
    "employer_link_status": 200,
-   "link_checked_at": "2026-12-30T02:58:03+00:00"
+   "link_checked_at": "2026-12-31T09:56:32+00:00"
   },
   {
    "id": "ashby:hadrian-automation:544",
@@ -237899,7 +237938,7 @@
    "link_checked_at": "2026-12-21T09:09:55+00:00"
   },
   {
-   "id": "lever:zoox:589",
+   "id": "lever:zoox:71",
    "title": "Senior Software Engineer - Autonomy Safety Metric",
    "company": "Zoox",
    "location": "Foster City, CA",
@@ -237941,7 +237980,7 @@
    "employer_link_type": "employer_careers_board",
    "link_status": 200,
    "employer_link_status": 200,
-   "link_checked_at": "2026-12-30T05:59:16+00:00"
+   "link_checked_at": "2026-12-31T09:56:32+00:00"
   },
   {
    "id": "smartrecruiters:WJCompany:532",
@@ -244893,7 +244932,7 @@
    "link_checked_at": "2026-12-31T02:58:12+00:00"
   },
   {
-   "id": "greenhouse:soundcloud71:536",
+   "id": "greenhouse:soundcloud71:73",
    "title": "Senior Machine Learning Engineer - Recommendations (Core)",
    "company": "SoundCloud",
    "location": "Berlin, London",
@@ -244928,8 +244967,8 @@
    "employer_link": "https://job-boards.greenhouse.io/soundcloud71",
    "employer_link_type": "employer_careers_board",
    "link_status": 200,
-   "employer_link_status": 403,
-   "link_checked_at": "2026-12-30T08:21:41+00:00"
+   "employer_link_status": 200,
+   "link_checked_at": "2026-12-31T09:56:32+00:00"
   },
   {
    "id": "greenhouse:samsara:749",
@@ -253812,7 +253851,7 @@
    "link_checked_at": "2026-12-29T07:29:41+00:00"
   },
   {
-   "id": "lever:zoox:642",
+   "id": "lever:zoox:74",
    "title": "Senior/Staff Software Engineer, Core Connectivity",
    "company": "Zoox",
    "location": "Foster City, CA",
@@ -253854,7 +253893,7 @@
    "employer_link_type": "employer_careers_board",
    "link_status": 200,
    "employer_link_status": 200,
-   "link_checked_at": "2026-12-30T05:59:16+00:00"
+   "link_checked_at": "2026-12-31T09:56:32+00:00"
   },
   {
    "id": "rippling:singularity-defense:705",
@@ -259288,7 +259327,7 @@
    "link_checked_at": "2026-12-31T02:05:32+00:00"
   },
   {
-   "id": "lever:zoox:651",
+   "id": "lever:zoox:75",
    "title": "Senior Operational Safety Data Engineer",
    "company": "Zoox",
    "location": "Foster City, CA",
@@ -259330,7 +259369,7 @@
    "employer_link_type": "employer_careers_board",
    "link_status": 200,
    "employer_link_status": 200,
-   "link_checked_at": "2026-12-30T05:59:16+00:00"
+   "link_checked_at": "2026-12-31T09:56:32+00:00"
   },
   {
    "id": "ashby:whoop:602",
@@ -264023,7 +264062,7 @@
    "link_checked_at": "2026-12-31T05:59:16+00:00"
   },
   {
-   "id": "ashby:trm-labs:663",
+   "id": "ashby:trm-labs:77",
    "title": "Senior Software Engineer, AI - Product",
    "company": "TRM Labs",
    "location": "United States",
@@ -264059,7 +264098,7 @@
    "employer_link_type": "employer_careers_board",
    "link_status": 200,
    "employer_link_status": 200,
-   "link_checked_at": "2026-12-30T05:59:16+00:00"
+   "link_checked_at": "2026-12-31T09:56:32+00:00"
   },
   {
    "id": "greenhouse:thehutgroup:663",
@@ -265211,7 +265250,7 @@
    "link_checked_at": "2026-12-31T01:06:11+00:00"
   },
   {
-   "id": "lever:zoox:660",
+   "id": "lever:zoox:76",
    "title": "Software Engineer, Vehicle Deployment",
    "company": "Zoox",
    "location": "Foster City, CA",
@@ -265253,7 +265292,7 @@
    "employer_link_type": "employer_careers_board",
    "link_status": 200,
    "employer_link_status": 200,
-   "link_checked_at": "2026-12-30T05:59:16+00:00"
+   "link_checked_at": "2026-12-31T09:56:32+00:00"
   },
   {
    "id": "greenhouse:seatgeek:593",
@@ -270590,7 +270629,7 @@
    "link_checked_at": "2026-12-31T02:58:12+00:00"
   },
   {
-   "id": "lever:zoox:675",
+   "id": "lever:zoox:78",
    "title": "Staff Software Engineer - GPU System Software, Onboard Execution",
    "company": "Zoox",
    "location": "Foster City, CA",
@@ -270632,10 +270671,10 @@
    "employer_link_type": "employer_careers_board",
    "link_status": 200,
    "employer_link_status": 200,
-   "link_checked_at": "2026-12-30T05:59:16+00:00"
+   "link_checked_at": "2026-12-31T09:56:32+00:00"
   },
   {
-   "id": "lever:zoox:676",
+   "id": "lever:zoox:79",
    "title": "Staff / Senior Staff Machine Learning Engineer - Collision Avoidance System",
    "company": "Zoox",
    "location": "Foster City, CA",
@@ -270677,7 +270716,7 @@
    "employer_link_type": "employer_careers_board",
    "link_status": 200,
    "employer_link_status": 200,
-   "link_checked_at": "2026-12-30T05:59:16+00:00"
+   "link_checked_at": "2026-12-31T09:56:32+00:00"
   },
   {
    "id": "ashby:serverobotics:663",
@@ -278303,7 +278342,7 @@
    "link_checked_at": "2026-12-31T05:59:16+00:00"
   },
   {
-   "id": "lever:floqast:716",
+   "id": "lever:floqast:80",
    "title": "Staff DevOps Engineer",
    "company": "FloQast",
    "location": "San Jose, California",
@@ -278339,7 +278378,7 @@
    "employer_link_type": "employer_careers_board",
    "link_status": 200,
    "employer_link_status": 200,
-   "link_checked_at": "2026-12-30T05:59:16+00:00"
+   "link_checked_at": "2026-12-31T09:56:32+00:00"
   },
   {
    "id": "rippling:beehive-industries:921",
@@ -285305,7 +285344,7 @@
    "link_checked_at": "2026-12-31T05:03:43+00:00"
   },
   {
-   "id": "greenhouse:capitaltg:792",
+   "id": "greenhouse:capitaltg:83",
    "title": "Sr Platform Engineer Lead",
    "company": "Capital Technology Group",
    "location": "Remote (US)",
@@ -285340,8 +285379,8 @@
    "employer_link": "https://job-boards.greenhouse.io/capitaltg",
    "employer_link_type": "employer_careers_board",
    "link_status": 200,
-   "employer_link_status": 403,
-   "link_checked_at": "2026-12-30T01:09:34+00:00"
+   "employer_link_status": 302,
+   "link_checked_at": "2026-12-31T09:56:32+00:00"
   },
   {
    "id": "ashby:vultr:929",
@@ -287012,7 +287051,7 @@
    "link_checked_at": "2026-12-31T01:06:11+00:00"
   },
   {
-   "id": "lever:zoox:721",
+   "id": "lever:zoox:81",
    "title": "Staff Systems Engineer, Simulation Systems Verification and Validation Lead",
    "company": "Zoox",
    "location": "Foster City, CA",
@@ -287054,10 +287093,10 @@
    "employer_link_type": "employer_careers_board",
    "link_status": 200,
    "employer_link_status": 200,
-   "link_checked_at": "2026-12-30T05:59:16+00:00"
+   "link_checked_at": "2026-12-31T09:56:32+00:00"
   },
   {
-   "id": "lever:zoox:722",
+   "id": "lever:zoox:82",
    "title": "Manufacturing Test Infrastructure Engineer",
    "company": "Zoox",
    "location": "Foster City, CA",
@@ -287099,7 +287138,7 @@
    "employer_link_type": "employer_careers_board",
    "link_status": 200,
    "employer_link_status": 200,
-   "link_checked_at": "2026-12-30T05:59:16+00:00"
+   "link_checked_at": "2026-12-31T09:56:32+00:00"
   },
   {
    "id": "ashby:treeswift:869",
@@ -289422,7 +289461,7 @@
    "link_checked_at": "2026-12-31T05:59:16+00:00"
   },
   {
-   "id": "greenhouse:securityscorecard:750",
+   "id": "greenhouse:securityscorecard:84",
    "title": "Senior Security Engineer",
    "company": "SecurityScorecard",
    "location": "Remote (US/LATAM)",
@@ -289457,8 +289496,8 @@
    "employer_link": "https://job-boards.greenhouse.io/securityscorecard",
    "employer_link_type": "employer_careers_board",
    "link_status": 200,
-   "employer_link_status": 403,
-   "link_checked_at": "2026-12-30T05:59:16+00:00"
+   "employer_link_status": 200,
+   "link_checked_at": "2026-12-31T09:56:32+00:00"
   },
   {
    "id": "greenhouse:onestream:814",
@@ -292458,7 +292497,7 @@
    "link_checked_at": "2026-12-31T08:56:43+00:00"
   },
   {
-   "id": "greenhouse:mangroup:802",
+   "id": "greenhouse:mangroup:85",
    "title": "Senior Quantitative Developer",
    "company": "Man Group",
    "location": "Massachusetts",
@@ -292499,8 +292538,8 @@
    "employer_link": "https://job-boards.greenhouse.io/mangroup",
    "employer_link_type": "employer_careers_board",
    "link_status": 200,
-   "employer_link_status": 403,
-   "link_checked_at": "2026-12-30T07:16:30+00:00"
+   "employer_link_status": 200,
+   "link_checked_at": "2026-12-31T09:56:32+00:00"
   },
   {
    "id": "greenhouse:fivetran:675",
@@ -297822,7 +297861,7 @@
    "link_checked_at": "2026-12-31T05:03:43+00:00"
   },
   {
-   "id": "lever:zoox:762",
+   "id": "lever:zoox:86",
    "title": "Senior Data Scientist",
    "company": "Zoox",
    "location": "Boston, MA",
@@ -297864,7 +297903,7 @@
    "employer_link_type": "employer_careers_board",
    "link_status": 200,
    "employer_link_status": 200,
-   "link_checked_at": "2026-12-30T05:59:16+00:00"
+   "link_checked_at": "2026-12-31T09:56:32+00:00"
   },
   {
    "id": "lever:xcimer:966",
@@ -303970,7 +304009,7 @@
    "link_checked_at": "2026-12-31T03:59:19+00:00"
   },
   {
-   "id": "lever:zoox:791",
+   "id": "lever:zoox:87",
    "title": "Machine Learning Engineer - Vision Foundation Models",
    "company": "Zoox",
    "location": "Foster City, CA",
@@ -304012,7 +304051,7 @@
    "employer_link_type": "employer_careers_board",
    "link_status": 200,
    "employer_link_status": 200,
-   "link_checked_at": "2026-12-30T05:59:16+00:00"
+   "link_checked_at": "2026-12-31T09:56:32+00:00"
   },
   {
    "id": "ashby:treeswift:902",
@@ -312154,7 +312193,7 @@
    "link_checked_at": "2026-12-31T02:05:32+00:00"
   },
   {
-   "id": "greenhouse:gleanwork:723",
+   "id": "greenhouse:gleanwork:88",
    "title": "Senior Site Reliability Engineer",
    "company": "Glean",
    "location": "Mountain View, CA",
@@ -312189,8 +312228,8 @@
    "employer_link": "https://job-boards.greenhouse.io/gleanwork",
    "employer_link_type": "employer_careers_board",
    "link_status": 200,
-   "employer_link_status": 403,
-   "link_checked_at": "2026-12-30T08:21:41+00:00"
+   "employer_link_status": 200,
+   "link_checked_at": "2026-12-31T09:56:32+00:00"
   },
   {
    "id": "greenhouse:epirus:1020",
@@ -318817,7 +318856,7 @@
    "link_checked_at": "2026-12-31T02:58:12+00:00"
   },
   {
-   "id": "lever:zoox:840",
+   "id": "lever:zoox:89",
    "title": "Senior Staff/Principal Software Engineer - GPU System Software, Onboard Execution",
    "company": "Zoox",
    "location": "Foster City, CA",
@@ -318859,7 +318898,7 @@
    "employer_link_type": "employer_careers_board",
    "link_status": 200,
    "employer_link_status": 200,
-   "link_checked_at": "2026-12-30T05:59:16+00:00"
+   "link_checked_at": "2026-12-31T09:56:32+00:00"
   },
   {
    "id": "teamtailor:smartsanteconseil:1027",
@@ -324165,7 +324204,7 @@
    "link_checked_at": "2026-12-31T01:06:11+00:00"
   },
   {
-   "id": "lever:zoox:848",
+   "id": "lever:zoox:90",
    "title": "Data Scientist, Fleet Orchestration Algorithms",
    "company": "Zoox",
    "location": "Foster City, CA",
@@ -324207,7 +324246,7 @@
    "employer_link_type": "employer_careers_board",
    "link_status": 200,
    "employer_link_status": 200,
-   "link_checked_at": "2026-12-30T05:59:16+00:00"
+   "link_checked_at": "2026-12-31T09:56:32+00:00"
   },
   {
    "id": "ashby:reliable-robotics:895",
@@ -329058,7 +329097,7 @@
    "link_checked_at": "2026-12-31T05:59:16+00:00"
   },
   {
-   "id": "lever:zoox:860",
+   "id": "lever:zoox:91",
    "title": "Senior/Staff Software-Hardware Integration Technical Program Manager - Autonomy",
    "company": "Zoox",
    "location": "Foster City, CA",
@@ -329100,10 +329139,10 @@
    "employer_link_type": "employer_careers_board",
    "link_status": 200,
    "employer_link_status": 200,
-   "link_checked_at": "2026-12-30T05:59:16+00:00"
+   "link_checked_at": "2026-12-31T09:56:32+00:00"
   },
   {
-   "id": "lever:zoox:861",
+   "id": "lever:zoox:92",
    "title": "Senior Strategic Sourcing Manager, IT Software & Services",
    "company": "Zoox",
    "location": "Foster City, CA",
@@ -329145,7 +329184,7 @@
    "employer_link_type": "employer_careers_board",
    "link_status": 200,
    "employer_link_status": 200,
-   "link_checked_at": "2026-12-30T05:59:16+00:00"
+   "link_checked_at": "2026-12-31T09:56:32+00:00"
   },
   {
    "id": "greenhouse:trace3:963",
@@ -333993,7 +334032,7 @@
    "link_checked_at": "2026-12-31T08:56:43+00:00"
   },
   {
-   "id": "greenhouse:rocketfactoryaugsburgag:864",
+   "id": "greenhouse:rocketfactoryaugsburgag:96",
    "title": "Senior Network Engineer (m/f/d)",
    "company": "Rocket Factory Augsburg AG",
    "location": "Augsburg, Bavaria, Germany",
@@ -334028,8 +334067,8 @@
    "employer_link": "https://job-boards.greenhouse.io/rocketfactoryaugsburgag",
    "employer_link_type": "employer_careers_board",
    "link_status": 200,
-   "employer_link_status": 403,
-   "link_checked_at": "2026-12-30T02:08:07+00:00"
+   "employer_link_status": 200,
+   "link_checked_at": "2026-12-31T09:56:32+00:00"
   },
   {
    "id": "greenhouse:gitlab:1108",
@@ -335209,7 +335248,7 @@
    "link_checked_at": "2026-12-31T05:03:43+00:00"
   },
   {
-   "id": "greenhouse:soundcloud71:779",
+   "id": "greenhouse:soundcloud71:95",
    "title": "Senior Enterprise Security Engineer",
    "company": "SoundCloud",
    "location": "New York",
@@ -335244,8 +335283,8 @@
    "employer_link": "https://job-boards.greenhouse.io/soundcloud71",
    "employer_link_type": "employer_careers_board",
    "link_status": 200,
-   "employer_link_status": 403,
-   "link_checked_at": "2026-12-30T08:21:41+00:00"
+   "employer_link_status": 200,
+   "link_checked_at": "2026-12-31T09:56:32+00:00"
   },
   {
    "id": "greenhouse:relativity:928",
@@ -337630,7 +337669,7 @@
    "link_checked_at": "2026-12-31T02:05:32+00:00"
   },
   {
-   "id": "lever:zoox:875",
+   "id": "lever:zoox:93",
    "title": "Software Engineer, ML Training Optimization",
    "company": "Zoox",
    "location": "Foster City, CA",
@@ -337672,10 +337711,10 @@
    "employer_link_type": "employer_careers_board",
    "link_status": 200,
    "employer_link_status": 200,
-   "link_checked_at": "2026-12-30T05:59:16+00:00"
+   "link_checked_at": "2026-12-31T09:56:32+00:00"
   },
   {
-   "id": "lever:zoox:876",
+   "id": "lever:zoox:94",
    "title": "Senior/Staff Software Engineer, ML Training Optimization",
    "company": "Zoox",
    "location": "Foster City, CA",
@@ -337717,7 +337756,7 @@
    "employer_link_type": "employer_careers_board",
    "link_status": 200,
    "employer_link_status": 200,
-   "link_checked_at": "2026-12-30T05:59:16+00:00"
+   "link_checked_at": "2026-12-31T09:56:32+00:00"
   },
   {
    "id": "ashby:webai:767",
@@ -338089,7 +338128,7 @@
    "link_checked_at": "2026-12-31T01:06:11+00:00"
   },
   {
-   "id": "greenhouse:gleanwork:784",
+   "id": "greenhouse:gleanwork:97",
    "title": "Solutions Engineering Manager, Central",
    "company": "Glean",
    "location": "Remote - US",
@@ -338124,8 +338163,8 @@
    "employer_link": "https://job-boards.greenhouse.io/gleanwork",
    "employer_link_type": "employer_careers_board",
    "link_status": 200,
-   "employer_link_status": 403,
-   "link_checked_at": "2026-12-30T08:21:41+00:00"
+   "employer_link_status": 200,
+   "link_checked_at": "2026-12-31T09:56:32+00:00"
   },
   {
    "id": "greenhouse:fivetran:794",
@@ -343681,7 +343720,7 @@
    "link_checked_at": "2026-12-31T05:59:16+00:00"
   },
   {
-   "id": "smartrecruiters:Vattenfall:927",
+   "id": "smartrecruiters:Vattenfall:99",
    "title": "Senior Fullstack Software Engineer",
    "company": "Vattenfall",
    "location": "Stockholm, Stockholm County, Sweden",
@@ -343717,7 +343756,7 @@
    "employer_link_type": "employer_careers_board",
    "link_status": 200,
    "employer_link_status": 200,
-   "link_checked_at": "2026-12-30T07:16:30+00:00"
+   "link_checked_at": "2026-12-31T09:56:32+00:00"
   },
   {
    "id": "greenhouse:ursamajor:833",
@@ -345529,7 +345568,7 @@
    "link_checked_at": "2026-12-31T05:59:16+00:00"
   },
   {
-   "id": "lever:zoox:903",
+   "id": "lever:zoox:98",
    "title": "Senior Software Development Engineer in Test",
    "company": "Zoox",
    "location": "Foster City, CA",
@@ -345571,7 +345610,7 @@
    "employer_link_type": "employer_careers_board",
    "link_status": 200,
    "employer_link_status": 200,
-   "link_checked_at": "2026-12-30T05:59:16+00:00"
+   "link_checked_at": "2026-12-31T09:56:32+00:00"
   },
   {
    "id": "greenhouse:trace3:1023",
@@ -349447,7 +349486,7 @@
    "link_checked_at": "2026-12-31T03:59:19+00:00"
   },
   {
-   "id": "lever:zoox:917",
+   "id": "lever:zoox:100",
    "title": "Software Development Engineer in Test",
    "company": "Zoox",
    "location": "Foster City, CA",
@@ -349489,7 +349528,7 @@
    "employer_link_type": "employer_careers_board",
    "link_status": 200,
    "employer_link_status": 200,
-   "link_checked_at": "2026-12-30T05:59:16+00:00"
+   "link_checked_at": "2026-12-31T09:56:32+00:00"
   },
   {
    "id": "smartrecruiters:WJCompany:837",
@@ -352570,7 +352609,7 @@
    "link_checked_at": "2026-12-31T03:59:19+00:00"
   },
   {
-   "id": "lever:zoox:925",
+   "id": "lever:zoox:101",
    "title": "Senior / Staff Machine Learning Engineer - 3D Sensor Simulation",
    "company": "Zoox",
    "location": "Foster City, CA",
@@ -352612,10 +352651,10 @@
    "employer_link_type": "employer_careers_board",
    "link_status": 200,
    "employer_link_status": 200,
-   "link_checked_at": "2026-12-30T05:59:16+00:00"
+   "link_checked_at": "2026-12-31T09:56:32+00:00"
   },
   {
-   "id": "lever:zoox:926",
+   "id": "lever:zoox:102",
    "title": "Machine Learning Engineer - 3D Sensor Simulation",
    "company": "Zoox",
    "location": "Foster City, CA",
@@ -352657,7 +352696,7 @@
    "employer_link_type": "employer_careers_board",
    "link_status": 200,
    "employer_link_status": 200,
-   "link_checked_at": "2026-12-30T05:59:16+00:00"
+   "link_checked_at": "2026-12-31T09:56:32+00:00"
   },
   {
    "id": "lever:plus-2:1150",
@@ -352705,7 +352744,7 @@
    "link_checked_at": "2026-12-31T01:06:11+00:00"
   },
   {
-   "id": "greenhouse:gleanwork:822",
+   "id": "greenhouse:gleanwork:103",
    "title": "Tech Lead Manager, AI Evaluations",
    "company": "Glean",
    "location": "Mountain View, CA; San Francisco, CA",
@@ -352740,8 +352779,8 @@
    "employer_link": "https://job-boards.greenhouse.io/gleanwork",
    "employer_link_type": "employer_careers_board",
    "link_status": 200,
-   "employer_link_status": 403,
-   "link_checked_at": "2026-12-30T08:21:41+00:00"
+   "employer_link_status": 200,
+   "link_checked_at": "2026-12-31T09:56:32+00:00"
   },
   {
    "id": "bamboohr:fallstech:1044",
@@ -369508,7 +369547,7 @@
    "link_checked_at": "2026-12-31T01:06:11+00:00"
   },
   {
-   "id": "lever:zoox:954",
+   "id": "lever:zoox:104",
    "title": "Engineering Manager, Robot Data Visualization",
    "company": "Zoox",
    "location": "Foster City, CA",
@@ -369550,10 +369589,10 @@
    "employer_link_type": "employer_careers_board",
    "link_status": 200,
    "employer_link_status": 200,
-   "link_checked_at": "2026-12-30T05:59:16+00:00"
+   "link_checked_at": "2026-12-31T09:56:32+00:00"
   },
   {
-   "id": "lever:zoox:955",
+   "id": "lever:zoox:105",
    "title": "Engineering Manager, ML Performance Optimization",
    "company": "Zoox",
    "location": "Foster City, CA",
@@ -369595,7 +369634,7 @@
    "employer_link_type": "employer_careers_board",
    "link_status": 200,
    "employer_link_status": 200,
-   "link_checked_at": "2026-12-30T05:59:16+00:00"
+   "link_checked_at": "2026-12-31T09:56:32+00:00"
   },
   {
    "id": "ashby:whoop:848",
@@ -373645,7 +373684,7 @@
    "link_checked_at": "2026-12-31T01:06:11+00:00"
   },
   {
-   "id": "greenhouse:gleanwork:885",
+   "id": "greenhouse:gleanwork:106",
    "title": "Senior/Staff Applied Scientist",
    "company": "Glean",
    "location": "Mountain View, CA; San Francisco, CA",
@@ -373680,8 +373719,8 @@
    "employer_link": "https://job-boards.greenhouse.io/gleanwork",
    "employer_link_type": "employer_careers_board",
    "link_status": 200,
-   "employer_link_status": 403,
-   "link_checked_at": "2026-12-30T08:21:41+00:00"
+   "employer_link_status": 200,
+   "link_checked_at": "2026-12-31T09:56:32+00:00"
   },
   {
    "id": "greenhouse:fivetran:899",
@@ -380981,7 +381020,7 @@
    "link_checked_at": "2026-12-31T02:05:32+00:00"
   },
   {
-   "id": "ashby:trm-labs:984",
+   "id": "ashby:trm-labs:107",
    "title": "Senior Product Security Engineer - AppSec",
    "company": "TRM Labs",
    "location": "United States",
@@ -381017,7 +381056,7 @@
    "employer_link_type": "employer_careers_board",
    "link_status": 200,
    "employer_link_status": 200,
-   "link_checked_at": "2026-12-30T05:59:16+00:00"
+   "link_checked_at": "2026-12-31T09:56:32+00:00"
   },
   {
    "id": "ashby:rivianvw.tech:1258",
@@ -383414,7 +383453,7 @@
    "link_checked_at": "2026-12-31T02:58:12+00:00"
   },
   {
-   "id": "greenhouse:soundcloud71:902",
+   "id": "greenhouse:soundcloud71:108",
    "title": "Senior Software Engineer - Anti-Abuse",
    "company": "SoundCloud",
    "location": "Berlin, London,",
@@ -383449,8 +383488,8 @@
    "employer_link": "https://job-boards.greenhouse.io/soundcloud71",
    "employer_link_type": "employer_careers_board",
    "link_status": 200,
-   "employer_link_status": 403,
-   "link_checked_at": "2026-12-30T08:21:41+00:00"
+   "employer_link_status": 200,
+   "link_checked_at": "2026-12-31T09:56:32+00:00"
   },
   {
    "id": "ashby:helion:941",
@@ -383957,7 +383996,7 @@
    "link_checked_at": "2026-12-31T02:05:32+00:00"
   },
   {
-   "id": "greenhouse:kaseya:1063",
+   "id": "greenhouse:kaseya:110",
    "title": "Endpoint Agent \u2013 Senior Staff Software Development Engineer in Test",
    "company": "Kaseya Careers",
    "location": "Miami, FL",
@@ -383993,7 +384032,7 @@
    "employer_link_type": "employer_website",
    "link_status": 200,
    "employer_link_status": 200,
-   "link_checked_at": "2026-12-30T07:16:30+00:00"
+   "link_checked_at": "2026-12-31T09:56:32+00:00"
   },
   {
    "id": "greenhouse:judihealth:1179",
@@ -385334,7 +385373,7 @@
    "link_checked_at": "2026-12-31T05:59:16+00:00"
   },
   {
-   "id": "greenhouse:mangroup:1062",
+   "id": "greenhouse:mangroup:109",
    "title": "Senior Full-Stack Engineer",
    "company": "Man Group",
    "location": "Sofia",
@@ -385369,8 +385408,8 @@
    "employer_link": "https://job-boards.greenhouse.io/mangroup",
    "employer_link_type": "employer_careers_board",
    "link_status": 200,
-   "employer_link_status": 403,
-   "link_checked_at": "2026-12-30T07:16:30+00:00"
+   "employer_link_status": 200,
+   "link_checked_at": "2026-12-31T09:56:32+00:00"
   },
   {
    "id": "greenhouse:klaviyo:961",
@@ -388703,7 +388742,7 @@
    "link_checked_at": "2026-12-31T01:06:11+00:00"
   },
   {
-   "id": "lever:zoox:1006",
+   "id": "lever:zoox:111",
    "title": "Senior Software Engineer, Continuous Deployment",
    "company": "Zoox",
    "location": "Foster City, CA",
@@ -388745,7 +388784,7 @@
    "employer_link_type": "employer_careers_board",
    "link_status": 200,
    "employer_link_status": 200,
-   "link_checked_at": "2026-12-30T05:59:16+00:00"
+   "link_checked_at": "2026-12-31T09:56:32+00:00"
   },
   {
    "id": "ashby:xona-space:903",
@@ -396131,7 +396170,7 @@
    "link_checked_at": "2026-12-31T02:58:12+00:00"
   },
   {
-   "id": "lever:zoox:1016",
+   "id": "lever:zoox:112",
    "title": "Senior Software Engineer - Planner GPU Compute",
    "company": "Zoox",
    "location": "Boston, MA",
@@ -396173,7 +396212,7 @@
    "employer_link_type": "employer_careers_board",
    "link_status": 200,
    "employer_link_status": 200,
-   "link_checked_at": "2026-12-30T05:59:16+00:00"
+   "link_checked_at": "2026-12-31T09:56:32+00:00"
   },
   {
    "id": "greenhouse:flagshippioneeringinc:1044",
@@ -397649,7 +397688,7 @@
    "link_checked_at": "2026-12-31T05:59:16+00:00"
   },
   {
-   "id": "greenhouse:axonius:1068",
+   "id": "greenhouse:axonius:113",
    "title": "Product Security Architect- 9-month temp position",
    "company": "Axonius",
    "location": "Portugal",
@@ -397685,7 +397724,7 @@
    "employer_link_type": "employer_website",
    "link_status": 429,
    "employer_link_status": 429,
-   "link_checked_at": "2026-12-30T03:59:54+00:00"
+   "link_checked_at": "2026-12-31T09:56:32+00:00"
   },
   {
    "id": "greenhouse:anthropic:1056",
@@ -404846,7 +404885,7 @@
    "link_checked_at": "2026-12-31T02:58:12+00:00"
   },
   {
-   "id": "greenhouse:soundcloud71:963",
+   "id": "greenhouse:soundcloud71:115",
    "title": "Senior Machine Learning Engineer - Recommendations (Experience)",
    "company": "SoundCloud",
    "location": "Berlin, London",
@@ -404881,8 +404920,8 @@
    "employer_link": "https://job-boards.greenhouse.io/soundcloud71",
    "employer_link_type": "employer_careers_board",
    "link_status": 200,
-   "employer_link_status": 403,
-   "link_checked_at": "2026-12-30T08:21:41+00:00"
+   "employer_link_status": 200,
+   "link_checked_at": "2026-12-31T09:56:32+00:00"
   },
   {
    "id": "greenhouse:relativity:1101",
@@ -406331,7 +406370,7 @@
    "link_checked_at": "2026-12-31T05:59:16+00:00"
   },
   {
-   "id": "lever:zoox:1045",
+   "id": "lever:zoox:114",
    "title": "Senior Software Engineer, Continuous Integration",
    "company": "Zoox",
    "location": "Foster City, CA",
@@ -406373,7 +406412,7 @@
    "employer_link_type": "employer_careers_board",
    "link_status": 200,
    "employer_link_status": 200,
-   "link_checked_at": "2026-12-30T05:59:16+00:00"
+   "link_checked_at": "2026-12-31T09:56:32+00:00"
   },
   {
    "id": "ashby:whoop:950",
@@ -408893,7 +408932,7 @@
    "link_checked_at": "2026-12-31T08:56:43+00:00"
   },
   {
-   "id": "teamtailor:xenit:1096",
+   "id": "teamtailor:xenit:117",
    "title": "Senior Data Engineer - Databricks",
    "company": "Xenit AB",
    "location": "Stockholm, SE",
@@ -408929,7 +408968,7 @@
    "employer_link_type": "employer_website",
    "link_status": 200,
    "employer_link_status": 200,
-   "link_checked_at": "2026-12-30T01:09:34+00:00"
+   "link_checked_at": "2026-12-31T09:56:32+00:00"
   },
   {
    "id": "greenhouse:scopely:968",
@@ -409766,7 +409805,7 @@
    "link_checked_at": "2026-12-31T05:03:43+00:00"
   },
   {
-   "id": "lever:zoox:1048",
+   "id": "lever:zoox:116",
    "title": "Engineering Manager, Software Core Connectivity",
    "company": "Zoox",
    "location": "Foster City, CA",
@@ -409808,7 +409847,7 @@
    "employer_link_type": "employer_careers_board",
    "link_status": 200,
    "employer_link_status": 200,
-   "link_checked_at": "2026-12-30T05:59:16+00:00"
+   "link_checked_at": "2026-12-31T09:56:32+00:00"
   },
   {
    "id": "ashby:whoop:967",
@@ -414459,8 +414498,8 @@
    "link_checked_at": "2026-12-31T05:03:43+00:00"
   },
   {
-   "id": "lever:floqast:1070",
-   "title": "Senior Software Engineer, AI",
+   "id": "lever:floqast:118",
+   "title": "Senior Software Engineer, Core AI/ML",
    "company": "FloQast",
    "location": "San Jose, California",
    "remote": "hybrid",
@@ -414495,7 +414534,7 @@
    "employer_link_type": "employer_careers_board",
    "link_status": 200,
    "employer_link_status": 200,
-   "link_checked_at": "2026-12-30T05:59:16+00:00"
+   "link_checked_at": "2026-12-31T09:56:32+00:00"
   },
   {
    "id": "greenhouse:vast:1096",
@@ -419112,7 +419151,7 @@
    "link_checked_at": "2026-12-31T05:03:43+00:00"
   },
   {
-   "id": "greenhouse:sapienceaicorporation:1141",
+   "id": "greenhouse:sapienceaicorporation:119",
    "title": "Principal AI Systems Architect",
    "company": "Sapience AI Corporation",
    "location": "Seattle, WA or US Remote",
@@ -419147,11 +419186,11 @@
    "employer_link": "https://job-boards.greenhouse.io/sapienceaicorporation",
    "employer_link_type": "employer_careers_board",
    "link_status": 200,
-   "employer_link_status": 403,
-   "link_checked_at": "2026-12-30T07:16:30+00:00"
+   "employer_link_status": 200,
+   "link_checked_at": "2026-12-31T09:56:32+00:00"
   },
   {
-   "id": "greenhouse:sapienceaicorporation:1142",
+   "id": "greenhouse:sapienceaicorporation:120",
    "title": "Head of Engineering",
    "company": "Sapience AI Corporation",
    "location": "Seattle, WA or US Remote",
@@ -419186,8 +419225,8 @@
    "employer_link": "https://job-boards.greenhouse.io/sapienceaicorporation",
    "employer_link_type": "employer_careers_board",
    "link_status": 200,
-   "employer_link_status": 403,
-   "link_checked_at": "2026-12-30T07:16:30+00:00"
+   "employer_link_status": 200,
+   "link_checked_at": "2026-12-31T09:56:32+00:00"
   },
   {
    "id": "greenhouse:mercury:1364",
@@ -419520,7 +419559,7 @@
    "link_checked_at": "2026-12-31T01:06:11+00:00"
   },
   {
-   "id": "greenhouse:garnerhealth:1076",
+   "id": "greenhouse:garnerhealth:121",
    "title": "Staff Software Engineer",
    "company": "Garner Health",
    "location": "New York City, New York",
@@ -419555,8 +419594,8 @@
    "employer_link": "https://job-boards.greenhouse.io/garnerhealth",
    "employer_link_type": "employer_careers_board",
    "link_status": 200,
-   "employer_link_status": 403,
-   "link_checked_at": "2026-12-30T05:59:16+00:00"
+   "employer_link_status": 200,
+   "link_checked_at": "2026-12-31T09:56:32+00:00"
   },
   {
    "id": "lever:field-ai:1151",
@@ -423291,7 +423330,7 @@
    "link_checked_at": "2026-12-31T02:05:32+00:00"
   },
   {
-   "id": "lever:zoox:1080",
+   "id": "lever:zoox:122",
    "title": "Staff Compute Systems Engineer",
    "company": "Zoox",
    "location": "Foster City, CA",
@@ -423333,7 +423372,7 @@
    "employer_link_type": "employer_careers_board",
    "link_status": 200,
    "employer_link_status": 200,
-   "link_checked_at": "2026-12-30T05:59:16+00:00"
+   "link_checked_at": "2026-12-31T09:56:32+00:00"
   },
   {
    "id": "teamtailor:stillfrontgroup:1372",
@@ -425220,7 +425259,7 @@
    "link_checked_at": "2026-12-31T01:06:11+00:00"
   },
   {
-   "id": "greenhouse:garnerhealth:1091",
+   "id": "greenhouse:garnerhealth:124",
    "title": "Senior Data Analyst, Reporting",
    "company": "Garner Health",
    "location": "New York City, New York",
@@ -425255,8 +425294,8 @@
    "employer_link": "https://job-boards.greenhouse.io/garnerhealth",
    "employer_link_type": "employer_careers_board",
    "link_status": 200,
-   "employer_link_status": 403,
-   "link_checked_at": "2026-12-30T05:59:16+00:00"
+   "employer_link_status": 200,
+   "link_checked_at": "2026-12-31T09:56:32+00:00"
   },
   {
    "id": "ashby:collective:1119",
@@ -426084,7 +426123,7 @@
    "link_checked_at": "2026-12-31T01:06:11+00:00"
   },
   {
-   "id": "lever:zoox:1088",
+   "id": "lever:zoox:123",
    "title": "Manager - Model Evaluation",
    "company": "Zoox",
    "location": "Foster City, CA",
@@ -426126,7 +426165,7 @@
    "employer_link_type": "employer_careers_board",
    "link_status": 200,
    "employer_link_status": 200,
-   "link_checked_at": "2026-12-30T05:59:16+00:00"
+   "link_checked_at": "2026-12-31T09:56:32+00:00"
   },
   {
    "id": "lever:logrocket:992",
@@ -429247,7 +429286,7 @@
    "link_checked_at": "2026-12-31T03:59:19+00:00"
   },
   {
-   "id": "greenhouse:rocketfactoryaugsburgag:1100",
+   "id": "greenhouse:rocketfactoryaugsburgag:126",
    "title": "Senior Electrical Engineer - Launch (m/f/d)",
    "company": "Rocket Factory Augsburg AG",
    "location": "Augsburg, Bavaria, Germany",
@@ -429282,8 +429321,8 @@
    "employer_link": "https://job-boards.greenhouse.io/rocketfactoryaugsburgag",
    "employer_link_type": "employer_careers_board",
    "link_status": 200,
-   "employer_link_status": 403,
-   "link_checked_at": "2026-12-30T02:08:07+00:00"
+   "employer_link_status": 200,
+   "link_checked_at": "2026-12-31T09:56:32+00:00"
   },
   {
    "id": "ashby:iceye:1407",
@@ -430333,7 +430372,7 @@
    "link_checked_at": "2026-12-31T05:59:16+00:00"
   },
   {
-   "id": "greenhouse:securityscorecard:1106",
+   "id": "greenhouse:securityscorecard:125",
    "title": "Principal AI Architect",
    "company": "SecurityScorecard",
    "location": "Remote (US / CAN)",
@@ -430368,8 +430407,8 @@
    "employer_link": "https://job-boards.greenhouse.io/securityscorecard",
    "employer_link_type": "employer_careers_board",
    "link_status": 200,
-   "employer_link_status": 403,
-   "link_checked_at": "2026-12-30T05:59:16+00:00"
+   "employer_link_status": 200,
+   "link_checked_at": "2026-12-31T09:56:32+00:00"
   },
   {
    "id": "ashby:mistral.ai:1177",
@@ -434852,7 +434891,7 @@
    "link_checked_at": "2026-12-31T02:05:32+00:00"
   },
   {
-   "id": "lever:zoox:1115",
+   "id": "lever:zoox:127",
    "title": "Data Scientist - Perception Verification and Validation",
    "company": "Zoox",
    "location": "Boston, MA",
@@ -434894,7 +434933,7 @@
    "employer_link_type": "employer_careers_board",
    "link_status": 200,
    "employer_link_status": 200,
-   "link_checked_at": "2026-12-30T05:59:16+00:00"
+   "link_checked_at": "2026-12-31T09:56:32+00:00"
   },
   {
    "id": "ashby:whoop:1021",
@@ -437493,7 +437532,7 @@
    "link_checked_at": "2026-12-31T01:06:11+00:00"
   },
   {
-   "id": "lever:zoox:1122",
+   "id": "lever:zoox:128",
    "title": "Software Engineer - Robot Software Infrastructure",
    "company": "Zoox",
    "location": "Foster City, CA",
@@ -437535,10 +437574,10 @@
    "employer_link_type": "employer_careers_board",
    "link_status": 200,
    "employer_link_status": 200,
-   "link_checked_at": "2026-12-30T05:59:16+00:00"
+   "link_checked_at": "2026-12-31T09:56:32+00:00"
   },
   {
-   "id": "lever:zoox:1123",
+   "id": "lever:zoox:129",
    "title": "Software Engineer - Pipeline Infrastructure & Integration",
    "company": "Zoox",
    "location": "Foster City, CA",
@@ -437580,10 +437619,10 @@
    "employer_link_type": "employer_careers_board",
    "link_status": 200,
    "employer_link_status": 200,
-   "link_checked_at": "2026-12-30T05:59:16+00:00"
+   "link_checked_at": "2026-12-31T09:56:32+00:00"
   },
   {
-   "id": "lever:zoox:1124",
+   "id": "lever:zoox:130",
    "title": "Senior Software Engineer - Robot Software Infrastructure",
    "company": "Zoox",
    "location": "Foster City, CA",
@@ -437625,10 +437664,10 @@
    "employer_link_type": "employer_careers_board",
    "link_status": 200,
    "employer_link_status": 200,
-   "link_checked_at": "2026-12-30T05:59:16+00:00"
+   "link_checked_at": "2026-12-31T09:56:32+00:00"
   },
   {
-   "id": "lever:zoox:1125",
+   "id": "lever:zoox:131",
    "title": "Senior Software Engineer - Pipeline Infrastructure & Integration",
    "company": "Zoox",
    "location": "Foster City, CA",
@@ -437670,7 +437709,7 @@
    "employer_link_type": "employer_careers_board",
    "link_status": 200,
    "employer_link_status": 200,
-   "link_checked_at": "2026-12-30T05:59:16+00:00"
+   "link_checked_at": "2026-12-31T09:56:32+00:00"
   },
   {
    "id": "greenhouse:veracode:1330",
@@ -440917,7 +440956,7 @@
    "link_checked_at": "2026-12-31T05:03:43+00:00"
   },
   {
-   "id": "greenhouse:garnerhealth:1146",
+   "id": "greenhouse:garnerhealth:132",
    "title": "Senior Software Engineer",
    "company": "Garner Health",
    "location": "New York City, New York",
@@ -440952,8 +440991,8 @@
    "employer_link": "https://job-boards.greenhouse.io/garnerhealth",
    "employer_link_type": "employer_careers_board",
    "link_status": 200,
-   "employer_link_status": 403,
-   "link_checked_at": "2026-12-30T05:59:16+00:00"
+   "employer_link_status": 200,
+   "link_checked_at": "2026-12-31T09:56:32+00:00"
   },
   {
    "id": "lever:verygoodsecurity:1153",
@@ -447931,7 +447970,7 @@
    "link_checked_at": "2026-12-22T07:16:12+00:00"
   },
   {
-   "id": "rippling:aalyria-careers:1142",
+   "id": "rippling:aalyria-careers:133",
    "title": "Senior Software Engineer, Backend",
    "company": "Aalyria",
    "location": "Remote (United States)",
@@ -447973,10 +448012,10 @@
    "employer_link_type": "employer_careers_board",
    "link_status": 200,
    "employer_link_status": 200,
-   "link_checked_at": "2026-12-30T02:08:07+00:00"
+   "link_checked_at": "2026-12-31T09:56:32+00:00"
   },
   {
-   "id": "rippling:aalyria-careers:1143",
+   "id": "rippling:aalyria-careers:134",
    "title": "Senior Software Engineer, API & Data Modeling",
    "company": "Aalyria",
    "location": "Remote (United States)",
@@ -448012,7 +448051,7 @@
    "employer_link_type": "employer_careers_board",
    "link_status": 200,
    "employer_link_status": 200,
-   "link_checked_at": "2026-12-30T02:08:07+00:00"
+   "link_checked_at": "2026-12-31T09:56:32+00:00"
   },
   {
    "id": "ashby:teton:1063",
@@ -451568,7 +451607,7 @@
    "link_checked_at": "2026-12-31T02:58:12+00:00"
   },
   {
-   "id": "rippling:aalyria-careers:1157",
+   "id": "rippling:aalyria-careers:135",
    "title": "Software Engineer, Optimization Systems",
    "company": "Aalyria",
    "location": "Remote (United States)",
@@ -451610,10 +451649,10 @@
    "employer_link_type": "employer_careers_board",
    "link_status": 200,
    "employer_link_status": 200,
-   "link_checked_at": "2026-12-30T02:08:07+00:00"
+   "link_checked_at": "2026-12-31T09:56:32+00:00"
   },
   {
-   "id": "rippling:aalyria-careers:1158",
+   "id": "rippling:aalyria-careers:136",
    "title": "Senior Software Engineer, Optimization Systems",
    "company": "Aalyria",
    "location": "Remote (United States)",
@@ -451655,7 +451694,7 @@
    "employer_link_type": "employer_careers_board",
    "link_status": 200,
    "employer_link_status": 200,
-   "link_checked_at": "2026-12-30T02:08:07+00:00"
+   "link_checked_at": "2026-12-31T09:56:32+00:00"
   },
   {
    "id": "personio:real-digital:1227",
@@ -453587,7 +453626,7 @@
    "link_checked_at": "2026-12-31T08:56:43+00:00"
   },
   {
-   "id": "lever:zoox:1173",
+   "id": "lever:zoox:137",
    "title": "Senior Staff / Principal Software Engineer - Freeway Autonomy",
    "company": "Zoox",
    "location": "Foster City, CA",
@@ -453629,10 +453668,10 @@
    "employer_link_type": "employer_careers_board",
    "link_status": 200,
    "employer_link_status": 200,
-   "link_checked_at": "2026-12-30T05:59:16+00:00"
+   "link_checked_at": "2026-12-31T09:56:32+00:00"
   },
   {
-   "id": "lever:zoox:1174",
+   "id": "lever:zoox:138",
    "title": "Embedded Software Engineer",
    "company": "Zoox",
    "location": "Foster City, CA",
@@ -453674,7 +453713,7 @@
    "employer_link_type": "employer_careers_board",
    "link_status": 200,
    "employer_link_status": 200,
-   "link_checked_at": "2026-12-30T05:59:16+00:00"
+   "link_checked_at": "2026-12-31T09:56:32+00:00"
   },
   {
    "id": "ashby:valon:1070",
@@ -455918,7 +455957,7 @@
    "link_checked_at": "2026-12-31T01:06:11+00:00"
   },
   {
-   "id": "lever:zoox:1184",
+   "id": "lever:zoox:139",
    "title": "Senior Software Engineer - Mapping Web",
    "company": "Zoox",
    "location": "Foster City, CA",
@@ -455960,7 +455999,7 @@
    "employer_link_type": "employer_careers_board",
    "link_status": 200,
    "employer_link_status": 200,
-   "link_checked_at": "2026-12-30T05:59:16+00:00"
+   "link_checked_at": "2026-12-31T09:56:32+00:00"
   },
   {
    "id": "lever:xcimer:1472",
@@ -456572,7 +456611,7 @@
    "link_checked_at": "2026-12-31T02:58:12+00:00"
   },
   {
-   "id": "greenhouse:powerx:1105",
+   "id": "greenhouse:powerx:140",
    "title": "P&C Senior Test Engineer",
    "company": "POWERX",
    "location": "Midland, Texas",
@@ -456607,11 +456646,11 @@
    "employer_link": "https://job-boards.greenhouse.io/powerx",
    "employer_link_type": "employer_careers_board",
    "link_status": 200,
-   "employer_link_status": 403,
-   "link_checked_at": "2026-12-30T08:21:41+00:00"
+   "employer_link_status": 200,
+   "link_checked_at": "2026-12-31T09:56:32+00:00"
   },
   {
-   "id": "greenhouse:powerx:1107",
+   "id": "greenhouse:powerx:141",
    "title": "P&C Senior Test Engineer",
    "company": "POWERX",
    "location": "Waco, Texas",
@@ -456646,11 +456685,11 @@
    "employer_link": "https://job-boards.greenhouse.io/powerx",
    "employer_link_type": "employer_careers_board",
    "link_status": 200,
-   "employer_link_status": 403,
-   "link_checked_at": "2026-12-30T08:21:41+00:00"
+   "employer_link_status": 200,
+   "link_checked_at": "2026-12-31T09:56:32+00:00"
   },
   {
-   "id": "greenhouse:powerx:1106",
+   "id": "greenhouse:powerx:142",
    "title": "P&C Senior Test Engineer",
    "company": "POWERX",
    "location": "Tyler, Texas",
@@ -456685,8 +456724,8 @@
    "employer_link": "https://job-boards.greenhouse.io/powerx",
    "employer_link_type": "employer_careers_board",
    "link_status": 200,
-   "employer_link_status": 403,
-   "link_checked_at": "2026-12-30T08:21:41+00:00"
+   "employer_link_status": 200,
+   "link_checked_at": "2026-12-31T09:56:32+00:00"
   },
   {
    "id": "greenhouse:muonspace:1399",
@@ -458885,7 +458924,7 @@
    "link_checked_at": "2026-12-31T02:58:12+00:00"
   },
   {
-   "id": "rippling:aalyria-careers:1187",
+   "id": "rippling:aalyria-careers:143",
    "title": "Site Reliability Engineer, USG",
    "company": "Aalyria",
    "location": "Remote (United States)",
@@ -458927,10 +458966,10 @@
    "employer_link_type": "employer_careers_board",
    "link_status": 200,
    "employer_link_status": 200,
-   "link_checked_at": "2026-12-30T02:08:07+00:00"
+   "link_checked_at": "2026-12-31T09:56:32+00:00"
   },
   {
-   "id": "rippling:aalyria-careers:1188",
+   "id": "rippling:aalyria-careers:144",
    "title": "Senior Solutions Architect, USG",
    "company": "Aalyria",
    "location": "Remote (Washington, District of Columbia, US)",
@@ -458972,10 +459011,10 @@
    "employer_link_type": "employer_careers_board",
    "link_status": 200,
    "employer_link_status": 200,
-   "link_checked_at": "2026-12-30T02:08:07+00:00"
+   "link_checked_at": "2026-12-31T09:56:32+00:00"
   },
   {
-   "id": "rippling:aalyria-careers:1189",
+   "id": "rippling:aalyria-careers:145",
    "title": "Senior Solutions Architect, 5G NTN",
    "company": "Aalyria",
    "location": "Remote (United States)",
@@ -459017,7 +459056,7 @@
    "employer_link_type": "employer_careers_board",
    "link_status": 200,
    "employer_link_status": 200,
-   "link_checked_at": "2026-12-30T02:08:07+00:00"
+   "link_checked_at": "2026-12-31T09:56:32+00:00"
   },
   {
    "id": "smartrecruiters:Schrder:1225",
@@ -460263,7 +460302,7 @@
    "link_checked_at": "2026-12-31T02:05:32+00:00"
   },
   {
-   "id": "ashby:enode:1199",
+   "id": "ashby:enode:148",
    "title": "Engineering Manager",
    "company": "Enode",
    "location": "Remote - Europe",
@@ -460299,7 +460338,7 @@
    "employer_link_type": "employer_careers_board",
    "link_status": 200,
    "employer_link_status": 200,
-   "link_checked_at": "2026-12-30T05:59:16+00:00"
+   "link_checked_at": "2026-12-31T09:56:32+00:00"
   },
   {
    "id": "greenhouse:cognite:1243",
@@ -460458,7 +460497,7 @@
    "link_checked_at": "2026-12-31T02:58:12+00:00"
   },
   {
-   "id": "ashby:trm-labs:1196",
+   "id": "ashby:trm-labs:147",
    "title": "Backend Engineer, Agent Tools",
    "company": "TRM Labs",
    "location": "United States",
@@ -460500,7 +460539,7 @@
    "employer_link_type": "employer_careers_board",
    "link_status": 200,
    "employer_link_status": 200,
-   "link_checked_at": "2026-12-30T05:59:16+00:00"
+   "link_checked_at": "2026-12-31T09:56:32+00:00"
   },
   {
    "id": "greenhouse:stripe:1132",
@@ -461214,7 +461253,7 @@
    "link_checked_at": "2026-12-31T05:03:43+00:00"
   },
   {
-   "id": "lever:zoox:1195",
+   "id": "lever:zoox:146",
    "title": "Wireless Firmware Validation Engineer",
    "company": "Zoox",
    "location": "Foster City, CA",
@@ -461256,7 +461295,7 @@
    "employer_link_type": "employer_careers_board",
    "link_status": 200,
    "employer_link_status": 200,
-   "link_checked_at": "2026-12-30T05:59:16+00:00"
+   "link_checked_at": "2026-12-31T09:56:32+00:00"
   },
   {
    "id": "greenhouse:trace3:1406",
@@ -462603,7 +462642,7 @@
    "link_checked_at": "2026-12-31T08:56:43+00:00"
   },
   {
-   "id": "lever:zoox:1202",
+   "id": "lever:zoox:149",
    "title": "Software Engineer - C++ On-Vehicle Data",
    "company": "Zoox",
    "location": "Foster City, CA",
@@ -462645,7 +462684,7 @@
    "employer_link_type": "employer_careers_board",
    "link_status": 200,
    "employer_link_status": 200,
-   "link_checked_at": "2026-12-30T05:59:16+00:00"
+   "link_checked_at": "2026-12-31T09:56:32+00:00"
   },
   {
    "id": "greenhouse:d2consulting:1092",
@@ -466615,7 +466654,7 @@
    "link_checked_at": "2026-12-31T07:20:13+00:00"
   },
   {
-   "id": "greenhouse:powerx:1135",
+   "id": "greenhouse:powerx:150",
    "title": "P&C Senior Test Engineer",
    "company": "POWERX",
    "location": "Athens, Ohio",
@@ -466650,11 +466689,11 @@
    "employer_link": "https://job-boards.greenhouse.io/powerx",
    "employer_link_type": "employer_careers_board",
    "link_status": 200,
-   "employer_link_status": 403,
-   "link_checked_at": "2026-12-30T08:21:41+00:00"
+   "employer_link_status": 200,
+   "link_checked_at": "2026-12-31T09:56:32+00:00"
   },
   {
-   "id": "greenhouse:powerx:1134",
+   "id": "greenhouse:powerx:151",
    "title": "P&C Senior Test Engineer",
    "company": "POWERX",
    "location": "Charleston, West Virginia",
@@ -466689,11 +466728,11 @@
    "employer_link": "https://job-boards.greenhouse.io/powerx",
    "employer_link_type": "employer_careers_board",
    "link_status": 200,
-   "employer_link_status": 403,
-   "link_checked_at": "2026-12-30T08:21:41+00:00"
+   "employer_link_status": 200,
+   "link_checked_at": "2026-12-31T09:56:32+00:00"
   },
   {
-   "id": "greenhouse:powerx:1136",
+   "id": "greenhouse:powerx:152",
    "title": "P&C Senior Test Engineer",
    "company": "POWERX",
    "location": "Kalamazoo, Michigan",
@@ -466728,8 +466767,8 @@
    "employer_link": "https://job-boards.greenhouse.io/powerx",
    "employer_link_type": "employer_careers_board",
    "link_status": 200,
-   "employer_link_status": 403,
-   "link_checked_at": "2026-12-30T08:21:41+00:00"
+   "employer_link_status": 200,
+   "link_checked_at": "2026-12-31T09:56:32+00:00"
   },
   {
    "id": "greenhouse:sonyinteractiveentertainmentglobal:1150",
@@ -474822,7 +474861,7 @@
    "link_checked_at": "2026-12-31T03:59:19+00:00"
   },
   {
-   "id": "personio:einhundert-energie-gmbh:1548",
+   "id": "personio:einhundert-energie-gmbh:153",
    "title": "Senior IT Administrator:in (m/w/d) - Compliance",
    "company": "einhundert Energie GmbH",
    "location": "K\u00f6ln",
@@ -474858,7 +474897,7 @@
    "employer_link_type": "employer_careers_board",
    "link_status": 200,
    "employer_link_status": 200,
-   "link_checked_at": "2026-12-30T02:58:03+00:00"
+   "link_checked_at": "2026-12-31T09:56:32+00:00"
   },
   {
    "id": "greenhouse:affirm:1276",
@@ -478738,7 +478777,7 @@
    "link_checked_at": "2026-12-31T05:03:43+00:00"
   },
   {
-   "id": "greenhouse:gleanwork:1174",
+   "id": "greenhouse:gleanwork:154",
    "title": "Senior Data Scientist, Growth",
    "company": "Glean",
    "location": "Mountain View, CA; San Francisco, CA",
@@ -478773,8 +478812,8 @@
    "employer_link": "https://job-boards.greenhouse.io/gleanwork",
    "employer_link_type": "employer_careers_board",
    "link_status": 200,
-   "employer_link_status": 403,
-   "link_checked_at": "2026-12-30T08:21:41+00:00"
+   "employer_link_status": 200,
+   "link_checked_at": "2026-12-31T09:56:32+00:00"
   },
   {
    "id": "greenhouse:fivetran:1848",
@@ -481150,7 +481189,7 @@
    "link_checked_at": "2026-12-31T05:03:43+00:00"
   },
   {
-   "id": "greenhouse:powerx:1180",
+   "id": "greenhouse:powerx:155",
    "title": "P&C Lead Test Engineer",
    "company": "POWERX",
    "location": "Atlanta, Georgia",
@@ -481185,8 +481224,8 @@
    "employer_link": "https://job-boards.greenhouse.io/powerx",
    "employer_link_type": "employer_careers_board",
    "link_status": 200,
-   "employer_link_status": 403,
-   "link_checked_at": "2026-12-30T08:21:41+00:00"
+   "employer_link_status": 200,
+   "link_checked_at": "2026-12-31T09:56:32+00:00"
   },
   {
    "id": "greenhouse:84674th44metrea9999:1281",
@@ -482428,7 +482467,7 @@
    "link_checked_at": "2026-12-31T03:59:19+00:00"
   },
   {
-   "id": "rippling:aalyria-careers:1274",
+   "id": "rippling:aalyria-careers:156",
    "title": "Senior Field Network Engineer, Cleared",
    "company": "Aalyria",
    "location": "Hybrid (District of Columbia, US)",
@@ -482464,7 +482503,7 @@
    "employer_link_type": "employer_careers_board",
    "link_status": 200,
    "employer_link_status": 200,
-   "link_checked_at": "2026-12-30T02:08:07+00:00"
+   "link_checked_at": "2026-12-31T09:56:32+00:00"
   },
   {
    "id": "greenhouse:smartlyio:1192",
@@ -484021,7 +484060,7 @@
    "link_checked_at": "2026-12-31T02:58:12+00:00"
   },
   {
-   "id": "lever:zoox:1260",
+   "id": "lever:zoox:157",
    "title": "Senior/Staff Software Engineer, HPC",
    "company": "Zoox",
    "location": "Foster City, CA",
@@ -484063,7 +484102,7 @@
    "employer_link_type": "employer_careers_board",
    "link_status": 200,
    "employer_link_status": 200,
-   "link_checked_at": "2026-12-30T05:59:16+00:00"
+   "link_checked_at": "2026-12-31T09:56:32+00:00"
   },
   {
    "id": "ashby:traversal:1125",
@@ -488296,7 +488335,7 @@
    "link_checked_at": "2026-12-31T02:05:32+00:00"
   },
   {
-   "id": "lever:zoox:1269",
+   "id": "lever:zoox:158",
    "title": "Embedded Software Engineer - Body Systems",
    "company": "Zoox",
    "location": "Foster City, CA",
@@ -488338,10 +488377,10 @@
    "employer_link_type": "employer_careers_board",
    "link_status": 200,
    "employer_link_status": 200,
-   "link_checked_at": "2026-12-30T05:59:16+00:00"
+   "link_checked_at": "2026-12-31T09:56:32+00:00"
   },
   {
-   "id": "lever:zoox:1270",
+   "id": "lever:zoox:159",
    "title": "Embedded Software Engineer - Battery Management Systems",
    "company": "Zoox",
    "location": "San Diego, CA",
@@ -488383,7 +488422,7 @@
    "employer_link_type": "employer_careers_board",
    "link_status": 200,
    "employer_link_status": 200,
-   "link_checked_at": "2026-12-30T05:59:16+00:00"
+   "link_checked_at": "2026-12-31T09:56:32+00:00"
   },
   {
    "id": "greenhouse:datacamp:1596",
@@ -490249,7 +490288,7 @@
    "link_checked_at": "2026-12-31T02:05:32+00:00"
   },
   {
-   "id": "lever:zoox:1278",
+   "id": "lever:zoox:160",
    "title": "Systems Security Engineer - Quantitative Risk Assessment",
    "company": "Zoox",
    "location": "Foster City, CA",
@@ -490291,10 +490330,10 @@
    "employer_link_type": "employer_careers_board",
    "link_status": 200,
    "employer_link_status": 200,
-   "link_checked_at": "2026-12-30T05:59:16+00:00"
+   "link_checked_at": "2026-12-31T09:56:32+00:00"
   },
   {
-   "id": "lever:zoox:1279",
+   "id": "lever:zoox:161",
    "title": "Senior Software Systems Engineer - Security",
    "company": "Zoox",
    "location": "Foster City, CA",
@@ -490336,7 +490375,7 @@
    "employer_link_type": "employer_careers_board",
    "link_status": 200,
    "employer_link_status": 200,
-   "link_checked_at": "2026-12-30T05:59:16+00:00"
+   "link_checked_at": "2026-12-31T09:56:32+00:00"
   },
   {
    "id": "personio:ohpen:1149",
@@ -491005,7 +491044,7 @@
    "link_checked_at": "2026-12-31T01:06:11+00:00"
   },
   {
-   "id": "greenhouse:powerx:1218",
+   "id": "greenhouse:powerx:162",
    "title": "P&C Senior Test Engineer",
    "company": "POWERX",
    "location": "Fort Wayne, Indiana",
@@ -491040,11 +491079,11 @@
    "employer_link": "https://job-boards.greenhouse.io/powerx",
    "employer_link_type": "employer_careers_board",
    "link_status": 200,
-   "employer_link_status": 403,
-   "link_checked_at": "2026-12-30T08:21:41+00:00"
+   "employer_link_status": 200,
+   "link_checked_at": "2026-12-31T09:56:32+00:00"
   },
   {
-   "id": "greenhouse:powerx:1219",
+   "id": "greenhouse:powerx:163",
    "title": "P&C Senior Test Engineer",
    "company": "POWERX",
    "location": "Louisville, Kentucky",
@@ -491079,11 +491118,11 @@
    "employer_link": "https://job-boards.greenhouse.io/powerx",
    "employer_link_type": "employer_careers_board",
    "link_status": 200,
-   "employer_link_status": 403,
-   "link_checked_at": "2026-12-30T08:21:41+00:00"
+   "employer_link_status": 200,
+   "link_checked_at": "2026-12-31T09:56:32+00:00"
   },
   {
-   "id": "greenhouse:powerx:1217",
+   "id": "greenhouse:powerx:164",
    "title": "P&C Senior Test Engineer",
    "company": "POWERX",
    "location": "Dallas, Texas",
@@ -491118,11 +491157,11 @@
    "employer_link": "https://job-boards.greenhouse.io/powerx",
    "employer_link_type": "employer_careers_board",
    "link_status": 200,
-   "employer_link_status": 403,
-   "link_checked_at": "2026-12-30T08:21:41+00:00"
+   "employer_link_status": 200,
+   "link_checked_at": "2026-12-31T09:56:32+00:00"
   },
   {
-   "id": "greenhouse:powerx:1220",
+   "id": "greenhouse:powerx:165",
    "title": "P&C Lead Test Engineer",
    "company": "POWERX",
    "location": "Charleston, West Virginia",
@@ -491157,11 +491196,11 @@
    "employer_link": "https://job-boards.greenhouse.io/powerx",
    "employer_link_type": "employer_careers_board",
    "link_status": 200,
-   "employer_link_status": 403,
-   "link_checked_at": "2026-12-30T08:21:41+00:00"
+   "employer_link_status": 200,
+   "link_checked_at": "2026-12-31T09:56:32+00:00"
   },
   {
-   "id": "greenhouse:powerx:1221",
+   "id": "greenhouse:powerx:166",
    "title": "P&C Lead Test Engineer",
    "company": "POWERX",
    "location": "Kalamazoo, Michigan",
@@ -491196,11 +491235,11 @@
    "employer_link": "https://job-boards.greenhouse.io/powerx",
    "employer_link_type": "employer_careers_board",
    "link_status": 200,
-   "employer_link_status": 403,
-   "link_checked_at": "2026-12-30T08:21:41+00:00"
+   "employer_link_status": 200,
+   "link_checked_at": "2026-12-31T09:56:32+00:00"
   },
   {
-   "id": "greenhouse:powerx:1222",
+   "id": "greenhouse:powerx:167",
    "title": "P&C Lead Test Engineer",
    "company": "POWERX",
    "location": "Fort Wayne, Indiana",
@@ -491235,11 +491274,11 @@
    "employer_link": "https://job-boards.greenhouse.io/powerx",
    "employer_link_type": "employer_careers_board",
    "link_status": 200,
-   "employer_link_status": 403,
-   "link_checked_at": "2026-12-30T08:21:41+00:00"
+   "employer_link_status": 200,
+   "link_checked_at": "2026-12-31T09:56:32+00:00"
   },
   {
-   "id": "greenhouse:powerx:1223",
+   "id": "greenhouse:powerx:168",
    "title": "P&C Lead Test Engineer",
    "company": "POWERX",
    "location": "Athens, Ohio",
@@ -491274,11 +491313,11 @@
    "employer_link": "https://job-boards.greenhouse.io/powerx",
    "employer_link_type": "employer_careers_board",
    "link_status": 200,
-   "employer_link_status": 403,
-   "link_checked_at": "2026-12-30T08:21:41+00:00"
+   "employer_link_status": 200,
+   "link_checked_at": "2026-12-31T09:56:32+00:00"
   },
   {
-   "id": "greenhouse:powerx:1224",
+   "id": "greenhouse:powerx:169",
    "title": "P&C Lead Test Engineer",
    "company": "POWERX",
    "location": "Louisville, Kentucky",
@@ -491313,8 +491352,8 @@
    "employer_link": "https://job-boards.greenhouse.io/powerx",
    "employer_link_type": "employer_careers_board",
    "link_status": 200,
-   "employer_link_status": 403,
-   "link_checked_at": "2026-12-30T08:21:41+00:00"
+   "employer_link_status": 200,
+   "link_checked_at": "2026-12-31T09:56:32+00:00"
   },
   {
    "id": "greenhouse:harbingermotors:1156",
@@ -493411,7 +493450,7 @@
    "link_checked_at": "2026-12-31T02:05:32+00:00"
   },
   {
-   "id": "lever:zoox:1290",
+   "id": "lever:zoox:170",
    "title": "Senior/Staff Software Engineer - Embedded Linux Operating Systems",
    "company": "Zoox",
    "location": "Foster City, CA",
@@ -493453,7 +493492,7 @@
    "employer_link_type": "employer_careers_board",
    "link_status": 200,
    "employer_link_status": 200,
-   "link_checked_at": "2026-12-30T05:59:16+00:00"
+   "link_checked_at": "2026-12-31T09:56:32+00:00"
   },
   {
    "id": "rippling:positron:1346",
@@ -494536,7 +494575,7 @@
    "link_checked_at": "2026-12-31T08:56:43+00:00"
   },
   {
-   "id": "ashby:techtorch:1230",
+   "id": "ashby:techtorch:171",
    "title": "AI Architect/AI Subject Matter Expert",
    "company": "TechTorch",
    "location": "United States",
@@ -494572,7 +494611,7 @@
    "employer_link_type": "employer_careers_board",
    "link_status": 200,
    "employer_link_status": 200,
-   "link_checked_at": "2026-12-30T08:21:41+00:00"
+   "link_checked_at": "2026-12-31T09:56:32+00:00"
   },
   {
    "id": "rippling:invita-healthcare-technologies:1217",
@@ -498787,7 +498826,7 @@
    "link_checked_at": "2026-12-31T05:59:16+00:00"
   },
   {
-   "id": "ashby:kontakt:1626",
+   "id": "ashby:kontakt:172",
    "title": "Senior Software Engineer",
    "company": "Kontakt",
    "location": "New York City",
@@ -498823,7 +498862,7 @@
    "employer_link_type": "employer_careers_board",
    "link_status": 200,
    "employer_link_status": 200,
-   "link_checked_at": "2026-12-30T02:58:03+00:00"
+   "link_checked_at": "2026-12-31T09:56:32+00:00"
   },
   {
    "id": "personio:digitalchargingsolutions-gmbh:1361",
@@ -501682,7 +501721,7 @@
    "link_checked_at": "2026-12-31T02:05:32+00:00"
   },
   {
-   "id": "lever:zoox:1309",
+   "id": "lever:zoox:173",
    "title": "Senior Manager, Software Tools Development",
    "company": "Zoox",
    "location": "Foster City, CA",
@@ -501724,7 +501763,7 @@
    "employer_link_type": "employer_careers_board",
    "link_status": 200,
    "employer_link_status": 200,
-   "link_checked_at": "2026-12-30T05:59:16+00:00"
+   "link_checked_at": "2026-12-31T09:56:32+00:00"
   },
   {
    "id": "ashby:medraai:1363",
@@ -503542,7 +503581,7 @@
    "link_checked_at": "2026-12-31T05:03:43+00:00"
   },
   {
-   "id": "ashby:enode:1316",
+   "id": "ashby:enode:174",
    "title": "Senior Software Engineer (Home Energy)",
    "company": "Enode",
    "location": "Remote - Europe",
@@ -503578,7 +503617,7 @@
    "employer_link_type": "employer_careers_board",
    "link_status": 200,
    "employer_link_status": 200,
-   "link_checked_at": "2026-12-30T05:59:16+00:00"
+   "link_checked_at": "2026-12-31T09:56:32+00:00"
   },
   {
    "id": "greenhouse:charliehealth:1182",
@@ -505324,7 +505363,7 @@
    "link_checked_at": "2026-12-31T01:06:11+00:00"
   },
   {
-   "id": "greenhouse:gleanwork:1260",
+   "id": "greenhouse:gleanwork:175",
    "title": "Resident Solutions Architect",
    "company": "Glean",
    "location": "Remote - US",
@@ -505359,8 +505398,8 @@
    "employer_link": "https://job-boards.greenhouse.io/gleanwork",
    "employer_link_type": "employer_careers_board",
    "link_status": 200,
-   "employer_link_status": 403,
-   "link_checked_at": "2026-12-30T08:21:41+00:00"
+   "employer_link_status": 200,
+   "link_checked_at": "2026-12-31T09:56:32+00:00"
   },
   {
    "id": "greenhouse:coreweave:1656",
@@ -507841,7 +507880,7 @@
    "link_checked_at": "2026-12-31T07:20:13+00:00"
   },
   {
-   "id": "greenhouse:garnerhealth:1326",
+   "id": "greenhouse:garnerhealth:176",
    "title": "Senior Data Analyst, Business Insights",
    "company": "Garner Health",
    "location": "New York City, New York",
@@ -507876,8 +507915,8 @@
    "employer_link": "https://job-boards.greenhouse.io/garnerhealth",
    "employer_link_type": "employer_careers_board",
    "link_status": 200,
-   "employer_link_status": 403,
-   "link_checked_at": "2026-12-30T05:59:16+00:00"
+   "employer_link_status": 200,
+   "link_checked_at": "2026-12-31T09:56:32+00:00"
   },
   {
    "id": "greenhouse:urbancompass:1387",
@@ -508405,7 +508444,7 @@
    "link_checked_at": "2026-12-31T02:05:32+00:00"
   },
   {
-   "id": "rippling:aalyria-careers:1339",
+   "id": "rippling:aalyria-careers:177",
    "title": "Embedded Real-Time Controls Engineer, Free-Space Optical Communications",
    "company": "Aalyria",
    "location": "Livermore, CA",
@@ -508447,7 +508486,7 @@
    "employer_link_type": "employer_careers_board",
    "link_status": 200,
    "employer_link_status": 200,
-   "link_checked_at": "2026-12-30T02:08:07+00:00"
+   "link_checked_at": "2026-12-31T09:56:32+00:00"
   },
   {
    "id": "ashby:rho:1547",
@@ -512029,7 +512068,7 @@
    "link_checked_at": "2026-12-31T08:56:43+00:00"
   },
   {
-   "id": "lever:zoox:1330",
+   "id": "lever:zoox:178",
    "title": "Senior Machine Learning Engineer - Perception 3D Segmentation",
    "company": "Zoox",
    "location": "Foster City, CA",
@@ -512071,7 +512110,7 @@
    "employer_link_type": "employer_careers_board",
    "link_status": 200,
    "employer_link_status": 200,
-   "link_checked_at": "2026-12-30T05:59:16+00:00"
+   "link_checked_at": "2026-12-31T09:56:32+00:00"
   },
   {
    "id": "ashby:xona-space:1183",
@@ -519280,7 +519319,7 @@
    "link_checked_at": "2026-12-31T02:05:32+00:00"
   },
   {
-   "id": "lever:zoox:1344",
+   "id": "lever:zoox:179",
    "title": "Senior Software Engineer, Build Infrastructure",
    "company": "Zoox",
    "location": "Foster City, CA",
@@ -519322,10 +519361,10 @@
    "employer_link_type": "employer_careers_board",
    "link_status": 200,
    "employer_link_status": 200,
-   "link_checked_at": "2026-12-30T05:59:16+00:00"
+   "link_checked_at": "2026-12-31T09:56:32+00:00"
   },
   {
-   "id": "lever:zoox:1345",
+   "id": "lever:zoox:180",
    "title": "Lead Analytics Engineer \u2013 Enterprise Data (Finance)",
    "company": "Zoox",
    "location": "Foster City, CA",
@@ -519367,7 +519406,7 @@
    "employer_link_type": "employer_careers_board",
    "link_status": 200,
    "employer_link_status": 200,
-   "link_checked_at": "2026-12-30T05:59:16+00:00"
+   "link_checked_at": "2026-12-31T09:56:32+00:00"
   },
   {
    "id": "greenhouse:wrike:1419",
@@ -522446,7 +522485,7 @@
    "link_checked_at": "2026-12-31T03:59:19+00:00"
   },
   {
-   "id": "lever:zoox:1360",
+   "id": "lever:zoox:181",
    "title": "Senior Software Engineer, Vehicle Deployment",
    "company": "Zoox",
    "location": "Foster City, CA",
@@ -522488,7 +522527,7 @@
    "employer_link_type": "employer_careers_board",
    "link_status": 200,
    "employer_link_status": 200,
-   "link_checked_at": "2026-12-30T05:59:16+00:00"
+   "link_checked_at": "2026-12-31T09:56:32+00:00"
   },
   {
    "id": "ashby:xona-space:1205",
