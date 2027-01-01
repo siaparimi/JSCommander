@@ -1,7 +1,7 @@
 {
  "meta": {
-  "count": 12586,
-  "updated_at": "2027-01-01T09:57:49+00:00",
+  "count": 12587,
+  "updated_at": "2027-01-01T10:55:31+00:00",
   "scope_label": "EU+US employer-direct + aggregator tech/QA jobs; salary only if disclosed; visa only if explicitly stated."
  },
  "jobs": [
@@ -3043,6 +3043,45 @@
    "link_status": 200,
    "employer_link_status": 200,
    "link_checked_at": "2027-01-01T09:56:28+00:00"
+  },
+  {
+   "id": "ashby:mistral.ai:1",
+   "title": "Infrastructure Solution Architect, Amsterdam",
+   "company": "Mistral AI",
+   "location": "Amsterdam",
+   "remote": null,
+   "department": "Solutions",
+   "employment_type": "FullTime",
+   "date_posted": "2026-12-31",
+   "date_field": "publishedAt",
+   "category": "engineering_tech",
+   "ats": "ashby",
+   "eu_country": "Netherlands",
+   "location_scope": "eu_location",
+   "region": "EU",
+   "country": "Netherlands",
+   "source_type": "employer_career_site",
+   "source_board": "mistral.ai",
+   "salary": null,
+   "salary_text": null,
+   "salary_label": "salary not disclosed",
+   "pay_basis": "undisclosed_senior_highpay_eu_market",
+   "salary_min_eur_annual": null,
+   "salary_max_eur_annual": null,
+   "linkedin_status": "not checked",
+   "visa_sponsorship": "not stated",
+   "visa_evidence": null,
+   "visa_evidence_type": "none",
+   "visa_evidence_source": null,
+   "job_url": "https://jobs.ashbyhq.com/mistral.ai/905b0c5d-9016-445e-8786-5fa0e28d03cd",
+   "apply_url": "https://jobs.ashbyhq.com/mistral.ai/905b0c5d-9016-445e-8786-5fa0e28d03cd/application",
+   "employer_website_url": null,
+   "employer_careers_url": "https://jobs.ashbyhq.com/mistral.ai",
+   "employer_link": "https://jobs.ashbyhq.com/mistral.ai",
+   "employer_link_type": "employer_careers_board",
+   "link_status": 200,
+   "employer_link_status": 200,
+   "link_checked_at": "2027-01-01T10:55:01+00:00"
   },
   {
    "id": "breezy:fairsquare:10",
@@ -6531,7 +6570,7 @@
    "link_checked_at": "2027-01-01T01:16:22+00:00"
   },
   {
-   "id": "ashby:opengov:14",
+   "id": "ashby:opengov:5",
    "title": "Solutions Architect",
    "company": "OpenGov",
    "location": "US | Illinois | Chicago",
@@ -6573,7 +6612,7 @@
    "employer_link_type": "employer_careers_board",
    "link_status": 200,
    "employer_link_status": 200,
-   "link_checked_at": "2026-12-31T03:59:19+00:00"
+   "link_checked_at": "2027-01-01T10:55:01+00:00"
   },
   {
    "id": "ashby:stream:10",
@@ -8574,7 +8613,7 @@
    "link_checked_at": "2027-01-01T02:18:24+00:00"
   },
   {
-   "id": "smartrecruiters:softwaremind:7",
+   "id": "smartrecruiters:softwaremind:3",
    "title": "[MSO] Senior Python Developer (Infrastructure)",
    "company": "Software Mind",
    "location": "Warsaw, Masovian Voivodeship, Poland",
@@ -8610,10 +8649,10 @@
    "employer_link_type": "employer_website",
    "link_status": 200,
    "employer_link_status": 200,
-   "link_checked_at": "2026-12-31T01:06:11+00:00"
+   "link_checked_at": "2027-01-01T10:55:01+00:00"
   },
   {
-   "id": "smartrecruiters:softwaremind:8",
+   "id": "smartrecruiters:softwaremind:4",
    "title": "[MSO] Senior Go Developer (Hybrid Cloud) \u2013 6-Month Contract",
    "company": "Software Mind",
    "location": "Warsaw, Masovian Voivodeship, Poland",
@@ -8649,7 +8688,7 @@
    "employer_link_type": "employer_website",
    "link_status": 200,
    "employer_link_status": 200,
-   "link_checked_at": "2026-12-31T01:06:11+00:00"
+   "link_checked_at": "2027-01-01T10:55:01+00:00"
   },
   {
    "id": "greenhouse:rtbhouse:64",
@@ -10674,7 +10713,7 @@
    "link_checked_at": "2027-01-01T08:57:27+00:00"
   },
   {
-   "id": "greenhouse:stitchfix:21",
+   "id": "greenhouse:stitchfix:2",
    "title": "Principal Full-Stack Data Scientist - Foundational Models",
    "company": "Stitch Fix",
    "location": "Remote, USA",
@@ -10716,7 +10755,7 @@
    "employer_link_type": "employer_website",
    "link_status": 202,
    "employer_link_status": 202,
-   "link_checked_at": "2026-12-31T08:56:43+00:00"
+   "link_checked_at": "2027-01-01T10:55:01+00:00"
   },
   {
    "id": "greenhouse:shipbobinc:37",
@@ -11022,7 +11061,7 @@
    "link_checked_at": "2027-01-01T04:00:27+00:00"
   },
   {
-   "id": "greenhouse:echodynecorp:16",
+   "id": "greenhouse:echodynecorp:6",
    "title": "Principal Software Developer in Test",
    "company": "Echodyne Corp",
    "location": "Kirkland, WA",
@@ -11063,11 +11102,11 @@
    "employer_link": "https://job-boards.greenhouse.io/echodynecorp",
    "employer_link_type": "employer_careers_board",
    "link_status": 200,
-   "employer_link_status": 403,
-   "link_checked_at": "2026-12-31T03:59:19+00:00"
+   "employer_link_status": 200,
+   "link_checked_at": "2027-01-01T10:55:01+00:00"
   },
   {
-   "id": "greenhouse:echodynecorp:17",
+   "id": "greenhouse:echodynecorp:7",
    "title": "Principal Firmware Test Engineer",
    "company": "Echodyne Corp",
    "location": "Kirkland, WA",
@@ -11108,11 +11147,11 @@
    "employer_link": "https://job-boards.greenhouse.io/echodynecorp",
    "employer_link_type": "employer_careers_board",
    "link_status": 200,
-   "employer_link_status": 403,
-   "link_checked_at": "2026-12-31T03:59:19+00:00"
+   "employer_link_status": 200,
+   "link_checked_at": "2027-01-01T10:55:01+00:00"
   },
   {
-   "id": "greenhouse:echodynecorp:18",
+   "id": "greenhouse:echodynecorp:8",
    "title": "Principal DevOps Engineer",
    "company": "Echodyne Corp",
    "location": "Kirkland, WA \u2013 Hybrid",
@@ -11153,11 +11192,11 @@
    "employer_link": "https://job-boards.greenhouse.io/echodynecorp",
    "employer_link_type": "employer_careers_board",
    "link_status": 200,
-   "employer_link_status": 403,
-   "link_checked_at": "2026-12-31T03:59:19+00:00"
+   "employer_link_status": 200,
+   "link_checked_at": "2027-01-01T10:55:01+00:00"
   },
   {
-   "id": "greenhouse:echodynecorp:19",
+   "id": "greenhouse:echodynecorp:9",
    "title": "Principal Application Test Engineer",
    "company": "Echodyne Corp",
    "location": "Kirkland, WA \u2013 Hybrid",
@@ -11198,8 +11237,8 @@
    "employer_link": "https://job-boards.greenhouse.io/echodynecorp",
    "employer_link_type": "employer_careers_board",
    "link_status": 200,
-   "employer_link_status": 403,
-   "link_checked_at": "2026-12-31T03:59:19+00:00"
+   "employer_link_status": 200,
+   "link_checked_at": "2027-01-01T10:55:01+00:00"
   },
   {
    "id": "lever:ana-corp:29",
@@ -12693,7 +12732,7 @@
    "link_checked_at": "2026-12-29T05:56:32+00:00"
   },
   {
-   "id": "greenhouse:omadahealth:26",
+   "id": "greenhouse:omadahealth:11",
    "title": "Senior Data Analyst, Clinical Outcomes & Value",
    "company": "Omada Health",
    "location": "Remote, USA",
@@ -12728,8 +12767,8 @@
    "employer_link": "https://job-boards.greenhouse.io/omadahealth",
    "employer_link_type": "employer_careers_board",
    "link_status": 200,
-   "employer_link_status": 403,
-   "link_checked_at": "2026-12-31T07:20:13+00:00"
+   "employer_link_status": 200,
+   "link_checked_at": "2027-01-01T10:55:01+00:00"
   },
   {
    "id": "ashby:manychat:36",
@@ -13815,7 +13854,7 @@
    "link_checked_at": "2027-01-01T01:16:22+00:00"
   },
   {
-   "id": "ashby:opengov:23",
+   "id": "ashby:opengov:10",
    "title": "Staff Solutions Architect",
    "company": "OpenGov",
    "location": "US | Illinois | Chicago",
@@ -13857,7 +13896,7 @@
    "employer_link_type": "employer_careers_board",
    "link_status": 200,
    "employer_link_status": 200,
-   "link_checked_at": "2026-12-31T03:59:19+00:00"
+   "link_checked_at": "2027-01-01T10:55:01+00:00"
   },
   {
    "id": "personio:ohpen:24",
@@ -21186,7 +21225,7 @@
    "link_checked_at": "2027-01-01T01:16:22+00:00"
   },
   {
-   "id": "ashby:mistral.ai:39",
+   "id": "ashby:mistral.ai:12",
    "title": "Senior Applied Scientist, EMEA",
    "company": "Mistral AI",
    "location": "Paris",
@@ -21222,10 +21261,10 @@
    "employer_link_type": "employer_careers_board",
    "link_status": 200,
    "employer_link_status": 200,
-   "link_checked_at": "2026-12-31T07:20:13+00:00"
+   "link_checked_at": "2027-01-01T10:55:01+00:00"
   },
   {
-   "id": "ashby:mistral.ai:40",
+   "id": "ashby:mistral.ai:13",
    "title": "Partner Solution Architect - Paris",
    "company": "Mistral AI",
    "location": "Paris",
@@ -21261,7 +21300,7 @@
    "employer_link_type": "employer_careers_board",
    "link_status": 200,
    "employer_link_status": 200,
-   "link_checked_at": "2026-12-31T07:20:13+00:00"
+   "link_checked_at": "2027-01-01T10:55:01+00:00"
   },
   {
    "id": "ashby:Mimica:81",
@@ -25956,7 +25995,7 @@
    "link_checked_at": "2027-01-01T09:56:28+00:00"
   },
   {
-   "id": "greenhouse:formlabs:37",
+   "id": "greenhouse:formlabs:14",
    "title": "Senior DevOps Engineer",
    "company": "Formlabs",
    "location": "Budapest, Hungary",
@@ -25992,7 +26031,7 @@
    "employer_link_type": "employer_website",
    "link_status": 200,
    "employer_link_status": 200,
-   "link_checked_at": "2026-12-31T03:59:19+00:00"
+   "link_checked_at": "2027-01-01T10:55:01+00:00"
   },
   {
    "id": "greenhouse:fanaticscollectibles:46",
@@ -29064,7 +29103,7 @@
    "link_checked_at": "2027-01-01T04:00:27+00:00"
   },
   {
-   "id": "ashby:wispr-flow:96",
+   "id": "ashby:wispr-flow:15",
    "title": "Mobile Product Engineer, Android",
    "company": "Wispr Flow",
    "location": "San Francisco",
@@ -29106,7 +29145,7 @@
    "employer_link_type": "employer_careers_board",
    "link_status": 200,
    "employer_link_status": 200,
-   "link_checked_at": "2026-12-31T05:59:16+00:00"
+   "link_checked_at": "2027-01-01T10:55:01+00:00"
   },
   {
    "id": "lever:ttecdigital:23",
@@ -31734,7 +31773,7 @@
    "link_checked_at": "2027-01-01T09:56:28+00:00"
   },
   {
-   "id": "greenhouse:formlabs:56",
+   "id": "greenhouse:formlabs:16",
    "title": "Senior Cybersecurity Engineer",
    "company": "Formlabs",
    "location": "Somerville, MA",
@@ -31776,10 +31815,10 @@
    "employer_link_type": "employer_website",
    "link_status": 200,
    "employer_link_status": 200,
-   "link_checked_at": "2026-12-31T03:59:19+00:00"
+   "link_checked_at": "2027-01-01T10:55:01+00:00"
   },
   {
-   "id": "greenhouse:formlabs:57",
+   "id": "greenhouse:formlabs:17",
    "title": "Cybersecurity Engineer",
    "company": "Formlabs",
    "location": "Somerville, MA",
@@ -31821,7 +31860,7 @@
    "employer_link_type": "employer_website",
    "link_status": 200,
    "employer_link_status": 200,
-   "link_checked_at": "2026-12-31T03:59:19+00:00"
+   "link_checked_at": "2027-01-01T10:55:01+00:00"
   },
   {
    "id": "teamtailor:flower:81",
@@ -35559,7 +35598,7 @@
    "link_checked_at": "2027-01-01T04:00:27+00:00"
   },
   {
-   "id": "greenhouse:fivetran:101",
+   "id": "greenhouse:fivetran:18",
    "title": "Senior Systems Engineer",
    "company": "Fivetran",
    "location": "USA - New York",
@@ -35601,7 +35640,7 @@
    "employer_link_type": "employer_website",
    "link_status": 200,
    "employer_link_status": 200,
-   "link_checked_at": "2026-12-31T05:59:16+00:00"
+   "link_checked_at": "2027-01-01T10:55:01+00:00"
   },
   {
    "id": "lever:coupa:64",
@@ -38160,7 +38199,7 @@
    "link_checked_at": "2027-01-01T02:18:24+00:00"
   },
   {
-   "id": "greenhouse:formlabs:71",
+   "id": "greenhouse:formlabs:21",
    "title": "Senior Full Stack Software Engineer",
    "company": "Formlabs",
    "location": "Budapest",
@@ -38196,7 +38235,7 @@
    "employer_link_type": "employer_website",
    "link_status": 200,
    "employer_link_status": 200,
-   "link_checked_at": "2026-12-31T03:59:19+00:00"
+   "link_checked_at": "2027-01-01T10:55:01+00:00"
   },
   {
    "id": "greenhouse:coinbase:90",
@@ -41106,7 +41145,7 @@
    "link_checked_at": "2027-01-01T05:07:50+00:00"
   },
   {
-   "id": "ashby:mistral.ai:74",
+   "id": "ashby:mistral.ai:20",
    "title": "AI Scientist - Discovery (Computational Chemistry stream Lead)",
    "company": "Mistral AI",
    "location": "Paris",
@@ -41142,7 +41181,7 @@
    "employer_link_type": "employer_careers_board",
    "link_status": 200,
    "employer_link_status": 200,
-   "link_checked_at": "2026-12-31T07:20:13+00:00"
+   "link_checked_at": "2027-01-01T10:55:01+00:00"
   },
   {
    "id": "smartrecruiters:MissionCriticalGroup:71",
@@ -41637,7 +41676,7 @@
    "link_checked_at": "2027-01-01T04:00:27+00:00"
   },
   {
-   "id": "smartrecruiters:softwaremind:128",
+   "id": "smartrecruiters:softwaremind:19",
    "title": "[MES] Senior AI Engineer - AI Tools for L3 Support",
    "company": "Software Mind",
    "location": "Krak\u00f3w, Lesser Poland Voivodeship, Poland",
@@ -41673,7 +41712,7 @@
    "employer_link_type": "employer_website",
    "link_status": 200,
    "employer_link_status": 200,
-   "link_checked_at": "2026-12-31T01:06:11+00:00"
+   "link_checked_at": "2027-01-01T10:55:01+00:00"
   },
   {
    "id": "greenhouse:robinhood:76",
@@ -48340,7 +48379,7 @@
    "link_checked_at": "2027-01-01T02:18:24+00:00"
   },
   {
-   "id": "smartrecruiters:softwaremind:164",
+   "id": "smartrecruiters:softwaremind:22",
    "title": "[VKS] Data Engineer (Mid/Senior)",
    "company": "Software Mind",
    "location": "Warsaw, Masovian Voivodeship, Poland",
@@ -48376,10 +48415,10 @@
    "employer_link_type": "employer_website",
    "link_status": 200,
    "employer_link_status": 200,
-   "link_checked_at": "2026-12-31T01:06:11+00:00"
+   "link_checked_at": "2027-01-01T10:55:01+00:00"
   },
   {
-   "id": "smartrecruiters:softwaremind:165",
+   "id": "smartrecruiters:softwaremind:23",
    "title": "[GRE] Senior Full-Stack Engineer (.NET/C#, Vue.js, AWS)",
    "company": "Software Mind",
    "location": "Krak\u00f3w, Lesser Poland Voivodeship, Poland",
@@ -48415,10 +48454,10 @@
    "employer_link_type": "employer_website",
    "link_status": 200,
    "employer_link_status": 200,
-   "link_checked_at": "2026-12-31T01:06:11+00:00"
+   "link_checked_at": "2027-01-01T10:55:01+00:00"
   },
   {
-   "id": "smartrecruiters:softwaremind:166",
+   "id": "smartrecruiters:softwaremind:24",
    "title": "[BFS] Senior Software Engineer (Python+React)",
    "company": "Software Mind",
    "location": "Krak\u00f3w, Lesser Poland Voivodeship, Poland",
@@ -48454,7 +48493,7 @@
    "employer_link_type": "employer_website",
    "link_status": 200,
    "employer_link_status": 200,
-   "link_checked_at": "2026-12-31T01:06:11+00:00"
+   "link_checked_at": "2027-01-01T10:55:01+00:00"
   },
   {
    "id": "greenhouse:rocketlab:193",
@@ -57112,7 +57151,7 @@
    "link_checked_at": "2027-01-01T01:16:22+00:00"
   },
   {
-   "id": "smartrecruiters:softwaremind:197",
+   "id": "smartrecruiters:softwaremind:26",
    "title": "[GJA] Senior .NET Developer (L3 Support)",
    "company": "Software Mind",
    "location": "Krak\u00f3w, Lesser Poland Voivodeship, Poland",
@@ -57148,7 +57187,7 @@
    "employer_link_type": "employer_website",
    "link_status": 200,
    "employer_link_status": 200,
-   "link_checked_at": "2026-12-31T01:06:11+00:00"
+   "link_checked_at": "2027-01-01T10:55:01+00:00"
   },
   {
    "id": "greenhouse:skhynixmemorysolutionsamericainc:68",
@@ -58393,7 +58432,7 @@
    "link_checked_at": "2027-01-01T02:18:24+00:00"
   },
   {
-   "id": "ashby:tensorwave:125",
+   "id": "ashby:tensorwave:25",
    "title": "Senior Data Analyst, Recruiting Analytics",
    "company": "Tensorwave",
    "location": "Las Vegas, Nevada",
@@ -58429,7 +58468,7 @@
    "employer_link_type": "employer_careers_board",
    "link_status": 200,
    "employer_link_status": 200,
-   "link_checked_at": "2026-12-31T03:59:19+00:00"
+   "link_checked_at": "2027-01-01T10:55:01+00:00"
   },
   {
    "id": "ashby:rivianvw.tech:127",
@@ -61318,7 +61357,7 @@
    "link_checked_at": "2026-12-29T07:29:41+00:00"
   },
   {
-   "id": "greenhouse:fivetran:157",
+   "id": "greenhouse:fivetran:27",
    "title": "Director, Systems Engineering",
    "company": "Fivetran",
    "location": "Oakland, California, United States, AMER",
@@ -61360,7 +61399,7 @@
    "employer_link_type": "employer_website",
    "link_status": 200,
    "employer_link_status": 200,
-   "link_checked_at": "2026-12-31T05:59:16+00:00"
+   "link_checked_at": "2027-01-01T10:55:01+00:00"
   },
   {
    "id": "greenhouse:fastly:136",
@@ -66209,7 +66248,7 @@
    "link_checked_at": "2027-01-01T05:07:50+00:00"
   },
   {
-   "id": "smartrecruiters:softwaremind:224",
+   "id": "smartrecruiters:softwaremind:28",
    "title": "[MES] Senior Software Engineer - HRSD L3 Support",
    "company": "Software Mind",
    "location": "Warsaw, Masovian Voivodeship, Poland",
@@ -66245,10 +66284,10 @@
    "employer_link_type": "employer_website",
    "link_status": 200,
    "employer_link_status": 200,
-   "link_checked_at": "2026-12-31T01:06:11+00:00"
+   "link_checked_at": "2027-01-01T10:55:01+00:00"
   },
   {
-   "id": "smartrecruiters:softwaremind:225",
+   "id": "smartrecruiters:softwaremind:29",
    "title": "[BSP] Senior Backend Developer (Java/Kotlin, AWS)",
    "company": "Software Mind",
    "location": "Warsaw, Masovian Voivodeship, Poland",
@@ -66284,7 +66323,7 @@
    "employer_link_type": "employer_website",
    "link_status": 200,
    "employer_link_status": 200,
-   "link_checked_at": "2026-12-31T01:06:11+00:00"
+   "link_checked_at": "2027-01-01T10:55:01+00:00"
   },
   {
    "id": "greenhouse:skhynixmemorysolutionsamericainc:83",
@@ -69869,7 +69908,7 @@
    "link_checked_at": "2026-12-22T05:56:30+00:00"
   },
   {
-   "id": "greenhouse:fivetran:168",
+   "id": "greenhouse:fivetran:30",
    "title": "Developer Experience Program Manager",
    "company": "Fivetran",
    "location": "Remote, Any, United States, AMER",
@@ -69905,7 +69944,7 @@
    "employer_link_type": "employer_website",
    "link_status": 200,
    "employer_link_status": 200,
-   "link_checked_at": "2026-12-31T05:59:16+00:00"
+   "link_checked_at": "2027-01-01T10:55:01+00:00"
   },
   {
    "id": "breezy:expression-networks:241",
@@ -75503,7 +75542,7 @@
    "link_checked_at": "2027-01-01T04:00:27+00:00"
   },
   {
-   "id": "smartrecruiters:softwaremind:254",
+   "id": "smartrecruiters:softwaremind:31",
    "title": "[FNG] Lead Front-end Software Engineer (React)",
    "company": "Software Mind",
    "location": "Bucharest, Bucharest, Romania",
@@ -75539,7 +75578,7 @@
    "employer_link_type": "employer_website",
    "link_status": 200,
    "employer_link_status": 200,
-   "link_checked_at": "2026-12-31T01:06:11+00:00"
+   "link_checked_at": "2027-01-01T10:55:01+00:00"
   },
   {
    "id": "greenhouse:samsungsemiconductor:161",
@@ -84750,7 +84789,7 @@
    "link_checked_at": "2027-01-01T01:16:22+00:00"
   },
   {
-   "id": "smartrecruiters:softwaremind:275",
+   "id": "smartrecruiters:softwaremind:32",
    "title": "[ISO] Senior Test Automation Engineer (.NET / C#, Playwright)",
    "company": "Software Mind",
    "location": "Krak\u00f3w, Lesser Poland Voivodeship, Poland",
@@ -84786,10 +84825,10 @@
    "employer_link_type": "employer_website",
    "link_status": 200,
    "employer_link_status": 200,
-   "link_checked_at": "2026-12-31T01:06:11+00:00"
+   "link_checked_at": "2027-01-01T10:55:01+00:00"
   },
   {
-   "id": "smartrecruiters:softwaremind:276",
+   "id": "smartrecruiters:softwaremind:33",
    "title": "[ISO] Senior Software Engineer with AI experience (.NET+ React)",
    "company": "Software Mind",
    "location": "Krak\u00f3w, Lesser Poland Voivodeship, Poland",
@@ -84825,10 +84864,10 @@
    "employer_link_type": "employer_website",
    "link_status": 200,
    "employer_link_status": 200,
-   "link_checked_at": "2026-12-31T01:06:11+00:00"
+   "link_checked_at": "2027-01-01T10:55:01+00:00"
   },
   {
-   "id": "smartrecruiters:softwaremind:277",
+   "id": "smartrecruiters:softwaremind:34",
    "title": "[ISO] Senior Back-end Software Engineer (.NET + AI)",
    "company": "Software Mind",
    "location": "Krak\u00f3w, Lesser Poland Voivodeship, Poland",
@@ -84864,7 +84903,7 @@
    "employer_link_type": "employer_website",
    "link_status": 200,
    "employer_link_status": 200,
-   "link_checked_at": "2026-12-31T01:06:11+00:00"
+   "link_checked_at": "2027-01-01T10:55:01+00:00"
   },
   {
    "id": "ashby:socket:197",
@@ -93234,7 +93273,7 @@
    "link_checked_at": "2027-01-01T07:21:27+00:00"
   },
   {
-   "id": "greenhouse:nttdatausa:225",
+   "id": "greenhouse:nttdatausa:35",
    "title": "Senior Network Security Engineer",
    "company": "NTT DATA, Europe & LATAM, Branch in USA, Inc.",
    "location": "Manhattan, New York, United States",
@@ -93269,8 +93308,8 @@
    "employer_link": "https://job-boards.greenhouse.io/nttdatausa",
    "employer_link_type": "employer_careers_board",
    "link_status": 200,
-   "employer_link_status": 403,
-   "link_checked_at": "2026-12-31T03:59:19+00:00"
+   "employer_link_status": 200,
+   "link_checked_at": "2027-01-01T10:55:01+00:00"
   },
   {
    "id": "greenhouse:harbingermotors:143",
@@ -100983,7 +101022,7 @@
    "link_checked_at": "2027-01-01T08:57:27+00:00"
   },
   {
-   "id": "greenhouse:nttdatausa:248",
+   "id": "greenhouse:nttdatausa:37",
    "title": "PolyPaths Consultant \u2013 Technical Lead",
    "company": "NTT DATA, Europe & LATAM, Branch in USA, Inc.",
    "location": "New York, NY",
@@ -101018,8 +101057,8 @@
    "employer_link": "https://job-boards.greenhouse.io/nttdatausa",
    "employer_link_type": "employer_careers_board",
    "link_status": 200,
-   "employer_link_status": 403,
-   "link_checked_at": "2026-12-31T03:59:19+00:00"
+   "employer_link_status": 200,
+   "link_checked_at": "2027-01-01T10:55:01+00:00"
   },
   {
    "id": "rippling:mytra:227",
@@ -101733,7 +101772,7 @@
    "link_checked_at": "2027-01-01T04:00:27+00:00"
   },
   {
-   "id": "ashby:mistral.ai:255",
+   "id": "ashby:mistral.ai:38",
    "title": "Engineering Manager, Serverless Containers",
    "company": "Mistral AI",
    "location": "Paris",
@@ -101769,10 +101808,10 @@
    "employer_link_type": "employer_careers_board",
    "link_status": 200,
    "employer_link_status": 200,
-   "link_checked_at": "2026-12-31T07:20:13+00:00"
+   "link_checked_at": "2027-01-01T10:55:01+00:00"
   },
   {
-   "id": "ashby:mistral.ai:256",
+   "id": "ashby:mistral.ai:39",
    "title": "Engineering Manager, Sandbox",
    "company": "Mistral AI",
    "location": "Paris",
@@ -101808,10 +101847,10 @@
    "employer_link_type": "employer_careers_board",
    "link_status": 200,
    "employer_link_status": 200,
-   "link_checked_at": "2026-12-31T07:20:13+00:00"
+   "link_checked_at": "2027-01-01T10:55:01+00:00"
   },
   {
-   "id": "ashby:mistral.ai:257",
+   "id": "ashby:mistral.ai:40",
    "title": "Engineering Manager, Fleet Delivery",
    "company": "Mistral AI",
    "location": "Paris",
@@ -101847,7 +101886,7 @@
    "employer_link_type": "employer_careers_board",
    "link_status": 200,
    "employer_link_status": 200,
-   "link_checked_at": "2026-12-31T07:20:13+00:00"
+   "link_checked_at": "2027-01-01T10:55:01+00:00"
   },
   {
    "id": "greenhouse:metropolis:243",
@@ -104454,7 +104493,7 @@
    "link_checked_at": "2027-01-01T04:00:27+00:00"
   },
   {
-   "id": "greenhouse:omadahealth:254",
+   "id": "greenhouse:omadahealth:36",
    "title": "Senior Engineering Manager, Data Engineering",
    "company": "Omada Health",
    "location": "Remote, USA",
@@ -104489,8 +104528,8 @@
    "employer_link": "https://job-boards.greenhouse.io/omadahealth",
    "employer_link_type": "employer_careers_board",
    "link_status": 200,
-   "employer_link_status": 403,
-   "link_checked_at": "2026-12-31T07:20:13+00:00"
+   "employer_link_status": 200,
+   "link_checked_at": "2027-01-01T10:55:01+00:00"
   },
   {
    "id": "breezy:nationsbenefits:240",
@@ -107713,7 +107752,7 @@
    "link_checked_at": "2027-01-01T06:03:16+00:00"
   },
   {
-   "id": "greenhouse:formlabs:270",
+   "id": "greenhouse:formlabs:42",
    "title": "Senior R&D Reliability/Test Engineer",
    "company": "Formlabs",
    "location": "Boston, MA",
@@ -107755,10 +107794,10 @@
    "employer_link_type": "employer_website",
    "link_status": 200,
    "employer_link_status": 200,
-   "link_checked_at": "2026-12-31T03:59:19+00:00"
+   "link_checked_at": "2027-01-01T10:55:01+00:00"
   },
   {
-   "id": "greenhouse:formlabs:271",
+   "id": "greenhouse:formlabs:43",
    "title": "Senior C++ Software Engineer, 3D Desktop Application",
    "company": "Formlabs",
    "location": "Budapest, Hungary",
@@ -107794,10 +107833,10 @@
    "employer_link_type": "employer_website",
    "link_status": 200,
    "employer_link_status": 200,
-   "link_checked_at": "2026-12-31T03:59:19+00:00"
+   "link_checked_at": "2027-01-01T10:55:01+00:00"
   },
   {
-   "id": "greenhouse:formlabs:272",
+   "id": "greenhouse:formlabs:44",
    "title": "Senior C++ Software Engineer (Relocation to Budapest, HU)",
    "company": "Formlabs",
    "location": "Prague, Czechia",
@@ -107833,7 +107872,7 @@
    "employer_link_type": "employer_website",
    "link_status": 200,
    "employer_link_status": 200,
-   "link_checked_at": "2026-12-31T03:59:19+00:00"
+   "link_checked_at": "2027-01-01T10:55:01+00:00"
   },
   {
    "id": "greenhouse:dropbox:269",
@@ -108373,7 +108412,7 @@
    "link_checked_at": "2027-01-01T06:03:16+00:00"
   },
   {
-   "id": "greenhouse:nttdatausa:267",
+   "id": "greenhouse:nttdatausa:41",
    "title": "Senior Network Security Analyst",
    "company": "NTT DATA, Europe & LATAM, Branch in USA, Inc.",
    "location": "Manhattan, New York, United States",
@@ -108408,8 +108447,8 @@
    "employer_link": "https://job-boards.greenhouse.io/nttdatausa",
    "employer_link_type": "employer_careers_board",
    "link_status": 200,
-   "employer_link_status": 403,
-   "link_checked_at": "2026-12-31T03:59:19+00:00"
+   "employer_link_status": 200,
+   "link_checked_at": "2027-01-01T10:55:01+00:00"
   },
   {
    "id": "greenhouse:lunarenergy:269",
@@ -118114,7 +118153,7 @@
    "link_checked_at": "2027-01-01T02:18:24+00:00"
   },
   {
-   "id": "smartrecruiters:softwaremind:395",
+   "id": "smartrecruiters:softwaremind:45",
    "title": "[WUI] Senior Full-Stack Engineer (.Net, React, AI)",
    "company": "Software Mind",
    "location": "Warsaw, Masovian Voivodeship, Poland",
@@ -118150,10 +118189,10 @@
    "employer_link_type": "employer_website",
    "link_status": 200,
    "employer_link_status": 200,
-   "link_checked_at": "2026-12-31T01:06:11+00:00"
+   "link_checked_at": "2027-01-01T10:55:01+00:00"
   },
   {
-   "id": "smartrecruiters:softwaremind:396",
+   "id": "smartrecruiters:softwaremind:46",
    "title": "[FNG] Senior Test Engineer",
    "company": "Software Mind",
    "location": "Bucharest, Bucharest, Romania",
@@ -118189,7 +118228,7 @@
    "employer_link_type": "employer_website",
    "link_status": 200,
    "employer_link_status": 200,
-   "link_checked_at": "2026-12-31T01:06:11+00:00"
+   "link_checked_at": "2027-01-01T10:55:01+00:00"
   },
   {
    "id": "smartrecruiters:softwaremind:315",
@@ -118231,7 +118270,7 @@
    "link_checked_at": "2026-12-30T02:58:03+00:00"
   },
   {
-   "id": "smartrecruiters:softwaremind:397",
+   "id": "smartrecruiters:softwaremind:47",
    "title": "[FNG] Senior Front-end Software Engineer (React)",
    "company": "Software Mind",
    "location": "Bucharest, Bucharest, Romania",
@@ -118267,10 +118306,10 @@
    "employer_link_type": "employer_website",
    "link_status": 200,
    "employer_link_status": 200,
-   "link_checked_at": "2026-12-31T01:06:11+00:00"
+   "link_checked_at": "2027-01-01T10:55:01+00:00"
   },
   {
-   "id": "smartrecruiters:softwaremind:398",
+   "id": "smartrecruiters:softwaremind:48",
    "title": "[FNG] Senior Android Software Engineer (Kotlin)",
    "company": "Software Mind",
    "location": "Bucharest, Bucharest, Romania",
@@ -118306,7 +118345,7 @@
    "employer_link_type": "employer_website",
    "link_status": 200,
    "employer_link_status": 200,
-   "link_checked_at": "2026-12-31T01:06:11+00:00"
+   "link_checked_at": "2027-01-01T10:55:01+00:00"
   },
   {
    "id": "greenhouse:rocketlab:279",
@@ -118993,7 +119032,7 @@
    "link_checked_at": "2027-01-01T06:03:16+00:00"
   },
   {
-   "id": "lever:cloudinary:267",
+   "id": "lever:cloudinary:49",
    "title": "Senior Full-Stack Engineer (Backend Focus) - Product Growth",
    "company": "Cloudinary",
    "location": "Krak\u00f3w",
@@ -119029,7 +119068,7 @@
    "employer_link_type": "employer_careers_board",
    "link_status": 200,
    "employer_link_status": 200,
-   "link_checked_at": "2026-12-31T05:59:16+00:00"
+   "link_checked_at": "2027-01-01T10:55:01+00:00"
   },
   {
    "id": "ashby:arrive:417",
@@ -123058,7 +123097,7 @@
    "link_checked_at": "2027-01-01T06:03:16+00:00"
   },
   {
-   "id": "greenhouse:formlabs:321",
+   "id": "greenhouse:formlabs:52",
    "title": "R+D Reliability/Test Engineer - Entry level",
    "company": "Formlabs",
    "location": "Somerville, MA",
@@ -123100,7 +123139,7 @@
    "employer_link_type": "employer_website",
    "link_status": 200,
    "employer_link_status": 200,
-   "link_checked_at": "2026-12-31T03:59:19+00:00"
+   "link_checked_at": "2027-01-01T10:55:01+00:00"
   },
   {
    "id": "greenhouse:faire:301",
@@ -124105,7 +124144,7 @@
    "link_checked_at": "2027-01-01T08:57:27+00:00"
   },
   {
-   "id": "ashby:frec:319",
+   "id": "ashby:frec:50",
    "title": "Senior Infrastructure Engineer",
    "company": "Frec",
    "location": "San Francisco",
@@ -124147,10 +124186,10 @@
    "employer_link_type": "employer_careers_board",
    "link_status": 200,
    "employer_link_status": 200,
-   "link_checked_at": "2026-12-31T02:05:32+00:00"
+   "link_checked_at": "2027-01-01T10:55:01+00:00"
   },
   {
-   "id": "ashby:frec:320",
+   "id": "ashby:frec:51",
    "title": "Senior Backend Engineer",
    "company": "Frec",
    "location": "San Francisco",
@@ -124192,7 +124231,7 @@
    "employer_link_type": "employer_careers_board",
    "link_status": 200,
    "employer_link_status": 200,
-   "link_checked_at": "2026-12-31T02:05:32+00:00"
+   "link_checked_at": "2027-01-01T10:55:01+00:00"
   },
   {
    "id": "greenhouse:anthropic:325",
@@ -132664,7 +132703,7 @@
    "link_checked_at": "2027-01-01T08:57:27+00:00"
   },
   {
-   "id": "smartrecruiters:softwaremind:439",
+   "id": "smartrecruiters:softwaremind:53",
    "title": "[ISO] Software Development Team Lead (.NET+ React + AI)",
    "company": "Software Mind",
    "location": "Krak\u00f3w, Lesser Poland Voivodeship, Poland",
@@ -132700,7 +132739,7 @@
    "employer_link_type": "employer_website",
    "link_status": 200,
    "employer_link_status": 200,
-   "link_checked_at": "2026-12-31T01:06:11+00:00"
+   "link_checked_at": "2027-01-01T10:55:01+00:00"
   },
   {
    "id": "greenhouse:rocketlab:446",
@@ -136189,7 +136228,7 @@
    "link_checked_at": "2027-01-01T05:07:50+00:00"
   },
   {
-   "id": "greenhouse:fivetran:301",
+   "id": "greenhouse:fivetran:54",
    "title": "Senior Staff Software Engineer",
    "company": "Fivetran",
    "location": "Oakland, California, United States, AMER",
@@ -136231,7 +136270,7 @@
    "employer_link_type": "employer_website",
    "link_status": 200,
    "employer_link_status": 200,
-   "link_checked_at": "2026-12-31T05:59:16+00:00"
+   "link_checked_at": "2027-01-01T10:55:01+00:00"
   },
   {
    "id": "breezy:expression-networks:462",
@@ -138949,7 +138988,7 @@
    "link_checked_at": "2027-01-01T01:16:22+00:00"
   },
   {
-   "id": "greenhouse:atricure:495",
+   "id": "greenhouse:atricure:56",
    "title": "Senior Systems Engineer",
    "company": "AtriCure",
    "location": "Mason, OH",
@@ -138984,11 +139023,11 @@
    "employer_link": "https://job-boards.greenhouse.io/atricure",
    "employer_link_type": "employer_careers_board",
    "link_status": 200,
-   "employer_link_status": 403,
-   "link_checked_at": "2026-12-31T01:06:11+00:00"
+   "employer_link_status": 200,
+   "link_checked_at": "2027-01-01T10:55:01+00:00"
   },
   {
-   "id": "greenhouse:atricure:496",
+   "id": "greenhouse:atricure:57",
    "title": "Senior Software Engineer",
    "company": "AtriCure",
    "location": "Mason, OH",
@@ -139023,8 +139062,8 @@
    "employer_link": "https://job-boards.greenhouse.io/atricure",
    "employer_link_type": "employer_careers_board",
    "link_status": 200,
-   "employer_link_status": 403,
-   "link_checked_at": "2026-12-31T01:06:11+00:00"
+   "employer_link_status": 200,
+   "link_checked_at": "2027-01-01T10:55:01+00:00"
   },
   {
    "id": "greenhouse:atoms:349",
@@ -144400,7 +144439,7 @@
    "link_checked_at": "2027-01-01T05:07:50+00:00"
   },
   {
-   "id": "greenhouse:fivetran:318",
+   "id": "greenhouse:fivetran:55",
    "title": "Principal Software Engineer",
    "company": "Fivetran",
    "location": "Remote, Arizona, United States, AMER",
@@ -144442,7 +144481,7 @@
    "employer_link_type": "employer_website",
    "link_status": 200,
    "employer_link_status": 200,
-   "link_checked_at": "2026-12-31T05:59:16+00:00"
+   "link_checked_at": "2027-01-01T10:55:01+00:00"
   },
   {
    "id": "greenhouse:fastly:340",
@@ -147861,7 +147900,7 @@
    "link_checked_at": "2027-01-01T01:16:22+00:00"
   },
   {
-   "id": "greenhouse:echodynecorp:361",
+   "id": "greenhouse:echodynecorp:58",
    "title": "Senior Analog and Mixed Signal Electrical Engineer",
    "company": "Echodyne Corp",
    "location": "Kirkland, WA",
@@ -147902,8 +147941,8 @@
    "employer_link": "https://job-boards.greenhouse.io/echodynecorp",
    "employer_link_type": "employer_careers_board",
    "link_status": 200,
-   "employer_link_status": 403,
-   "link_checked_at": "2026-12-31T03:59:19+00:00"
+   "employer_link_status": 200,
+   "link_checked_at": "2027-01-01T10:55:01+00:00"
   },
   {
    "id": "greenhouse:ebury:363",
@@ -152843,7 +152882,7 @@
    "link_checked_at": "2027-01-01T05:07:50+00:00"
   },
   {
-   "id": "greenhouse:formlabs:379",
+   "id": "greenhouse:formlabs:62",
    "title": "Senior C++ Software Engineer (Relocation to Budapest, HU)",
    "company": "Formlabs",
    "location": "Vienna, Austria",
@@ -152879,7 +152918,7 @@
    "employer_link_type": "employer_website",
    "link_status": 200,
    "employer_link_status": 200,
-   "link_checked_at": "2026-12-31T03:59:19+00:00"
+   "link_checked_at": "2027-01-01T10:55:01+00:00"
   },
   {
    "id": "ashby:epidemic-sound:431",
@@ -154055,7 +154094,7 @@
    "link_checked_at": "2027-01-01T09:56:28+00:00"
   },
   {
-   "id": "greenhouse:formlabs:380",
+   "id": "greenhouse:formlabs:63",
    "title": "Senior C++ Software Engineer (Relocation to Budapest, HU)",
    "company": "Formlabs",
    "location": "Bucharest, Romania",
@@ -154091,10 +154130,10 @@
    "employer_link_type": "employer_website",
    "link_status": 200,
    "employer_link_status": 200,
-   "link_checked_at": "2026-12-31T03:59:19+00:00"
+   "link_checked_at": "2027-01-01T10:55:01+00:00"
   },
   {
-   "id": "greenhouse:formlabs:381",
+   "id": "greenhouse:formlabs:64",
    "title": "Senior C++ Software Engineer (Relocation to Budapest, HU)",
    "company": "Formlabs",
    "location": "Bratislava, Slovakia",
@@ -154130,7 +154169,7 @@
    "employer_link_type": "employer_website",
    "link_status": 200,
    "employer_link_status": 200,
-   "link_checked_at": "2026-12-31T03:59:19+00:00"
+   "link_checked_at": "2027-01-01T10:55:01+00:00"
   },
   {
    "id": "lever:everbridge:471",
@@ -156134,7 +156173,7 @@
    "link_checked_at": "2027-01-01T02:18:24+00:00"
   },
   {
-   "id": "ashby:mistral.ai:436",
+   "id": "ashby:mistral.ai:60",
    "title": "Senior Applied AI Engineer",
    "company": "Mistral AI",
    "location": "Munich",
@@ -156170,7 +156209,7 @@
    "employer_link_type": "employer_careers_board",
    "link_status": 200,
    "employer_link_status": 200,
-   "link_checked_at": "2026-12-31T07:20:13+00:00"
+   "link_checked_at": "2027-01-01T10:55:01+00:00"
   },
   {
    "id": "ashby:inductive-automation-llc:527",
@@ -157058,7 +157097,7 @@
    "link_checked_at": "2026-12-22T01:11:35+00:00"
   },
   {
-   "id": "workable:languagewire:539",
+   "id": "workable:languagewire:61",
    "title": "Senior Full Stack Engineer",
    "company": "LanguageWire",
    "location": "Spain",
@@ -157094,7 +157133,7 @@
    "employer_link_type": "employer_careers_board",
    "link_status": 200,
    "employer_link_status": 200,
-   "link_checked_at": "2026-12-31T01:06:11+00:00"
+   "link_checked_at": "2027-01-01T10:55:01+00:00"
   },
   {
    "id": "ashby:inovalon:396",
@@ -159056,7 +159095,7 @@
    "link_checked_at": "2027-01-01T02:18:24+00:00"
   },
   {
-   "id": "ashby:opengov:376",
+   "id": "ashby:opengov:59",
    "title": "Staff Software Engineer",
    "company": "OpenGov",
    "location": "US | Massachusetts | Boston",
@@ -159098,7 +159137,7 @@
    "employer_link_type": "employer_careers_board",
    "link_status": 200,
    "employer_link_status": 200,
-   "link_checked_at": "2026-12-31T03:59:19+00:00"
+   "link_checked_at": "2027-01-01T10:55:01+00:00"
   },
   {
    "id": "greenhouse:m9solutions:427",
@@ -164324,7 +164363,7 @@
    "link_checked_at": "2027-01-01T07:21:27+00:00"
   },
   {
-   "id": "greenhouse:echodynecorp:404",
+   "id": "greenhouse:echodynecorp:68",
    "title": "Senior Commercial Regulatory and Compliance Test Engineer",
    "company": "Echodyne Corp",
    "location": "Kirkland, WA",
@@ -164365,8 +164404,8 @@
    "employer_link": "https://job-boards.greenhouse.io/echodynecorp",
    "employer_link_type": "employer_careers_board",
    "link_status": 200,
-   "employer_link_status": 403,
-   "link_checked_at": "2026-12-31T03:59:19+00:00"
+   "employer_link_status": 200,
+   "link_checked_at": "2027-01-01T10:55:01+00:00"
   },
   {
    "id": "greenhouse:chainguard:399",
@@ -165161,7 +165200,7 @@
    "link_checked_at": "2027-01-01T06:03:16+00:00"
   },
   {
-   "id": "rippling:mission-underwriting-services:397",
+   "id": "rippling:mission-underwriting-services:65",
    "title": "Senior Data Engineer",
    "company": "Mission Underwriting Services",
    "location": "Remote (United States)",
@@ -165197,7 +165236,7 @@
    "employer_link_type": "employer_careers_board",
    "link_status": 200,
    "employer_link_status": 200,
-   "link_checked_at": "2026-12-31T03:59:19+00:00"
+   "link_checked_at": "2027-01-01T10:55:01+00:00"
   },
   {
    "id": "greenhouse:ironmountainsolutions:496",
@@ -169709,7 +169748,7 @@
    "link_checked_at": "2027-01-01T04:00:27+00:00"
   },
   {
-   "id": "greenhouse:fivetran:373",
+   "id": "greenhouse:fivetran:67",
    "title": "Staff Software Engineer, Backend",
    "company": "Fivetran",
    "location": "USA - New York",
@@ -169751,10 +169790,10 @@
    "employer_link_type": "employer_website",
    "link_status": 200,
    "employer_link_status": 200,
-   "link_checked_at": "2026-12-31T05:59:16+00:00"
+   "link_checked_at": "2027-01-01T10:55:01+00:00"
   },
   {
-   "id": "greenhouse:fivetran:372",
+   "id": "greenhouse:fivetran:66",
    "title": "Staff Software Engineer, Backend",
    "company": "Fivetran",
    "location": "Oakland, California, United States, AMER",
@@ -169796,7 +169835,7 @@
    "employer_link_type": "employer_website",
    "link_status": 200,
    "employer_link_status": 200,
-   "link_checked_at": "2026-12-31T05:59:16+00:00"
+   "link_checked_at": "2027-01-01T10:55:01+00:00"
   },
   {
    "id": "ashby:docplanner:395",
@@ -172280,7 +172319,7 @@
    "link_checked_at": "2027-01-01T08:57:27+00:00"
   },
   {
-   "id": "ashby:lemon-markets:475",
+   "id": "ashby:lemon-markets:69",
    "title": "Engineering Manager - Customer Lifecycle (f/m/x)",
    "company": "lemon.markets",
    "location": "Berlin (Hybrid)",
@@ -172316,7 +172355,7 @@
    "employer_link_type": "employer_careers_board",
    "link_status": 200,
    "employer_link_status": 200,
-   "link_checked_at": "2026-12-31T07:20:13+00:00"
+   "link_checked_at": "2027-01-01T10:55:01+00:00"
   },
   {
    "id": "personio:exmox-gmbh:557",
@@ -172637,7 +172676,7 @@
    "link_checked_at": "2027-01-01T05:07:50+00:00"
   },
   {
-   "id": "greenhouse:caronsale:412",
+   "id": "greenhouse:caronsale:70",
    "title": "Engineering Manager \u2013 Auctions (m/w/d)",
    "company": "CarOnSale",
    "location": "Munich, Germany",
@@ -172672,8 +172711,8 @@
    "employer_link": "https://job-boards.greenhouse.io/caronsale",
    "employer_link_type": "employer_careers_board",
    "link_status": 200,
-   "employer_link_status": 403,
-   "link_checked_at": "2026-12-31T03:59:19+00:00"
+   "employer_link_status": 200,
+   "link_checked_at": "2027-01-01T10:55:01+00:00"
   },
   {
    "id": "lever:weloglobal:433",
@@ -175136,7 +175175,7 @@
    "link_checked_at": "2027-01-01T04:00:27+00:00"
   },
   {
-   "id": "smartrecruiters:softwaremind:590",
+   "id": "smartrecruiters:softwaremind:71",
    "title": "[GFA] Senior Full-stack Software Engineer (Angular + Nest.js)",
    "company": "Software Mind",
    "location": "Krak\u00f3w, Lesser Poland Voivodeship, Poland",
@@ -175172,7 +175211,7 @@
    "employer_link_type": "employer_website",
    "link_status": 200,
    "employer_link_status": 200,
-   "link_checked_at": "2026-12-31T01:06:11+00:00"
+   "link_checked_at": "2027-01-01T10:55:01+00:00"
   },
   {
    "id": "greenhouse:scaleai:474",
@@ -179309,7 +179348,7 @@
    "link_checked_at": "2027-01-01T06:03:16+00:00"
   },
   {
-   "id": "greenhouse:formlabs:428",
+   "id": "greenhouse:formlabs:73",
    "title": "Head of Software Product Management",
    "company": "Formlabs",
    "location": "Somerville, MA",
@@ -179351,10 +179390,10 @@
    "employer_link_type": "employer_website",
    "link_status": 200,
    "employer_link_status": 200,
-   "link_checked_at": "2026-12-31T03:59:19+00:00"
+   "link_checked_at": "2027-01-01T10:55:01+00:00"
   },
   {
-   "id": "greenhouse:densityai:506",
+   "id": "greenhouse:densityai:74",
    "title": "Member of Technical Staff, Software",
    "company": "DensityAI",
    "location": "Mountain View, CA",
@@ -179395,8 +179434,8 @@
    "employer_link": "https://job-boards.greenhouse.io/densityai",
    "employer_link_type": "employer_careers_board",
    "link_status": 200,
-   "employer_link_status": 403,
-   "link_checked_at": "2026-12-31T07:20:13+00:00"
+   "employer_link_status": 200,
+   "link_checked_at": "2027-01-01T10:55:01+00:00"
   },
   {
    "id": "bamboohr:berkshiregrey:504",
@@ -180569,7 +180608,7 @@
    "link_checked_at": "2027-01-01T05:07:50+00:00"
   },
   {
-   "id": "ashby:mistral.ai:498",
+   "id": "ashby:mistral.ai:72",
    "title": "Senior AI Deployment Strategist, Robotics - EMEA",
    "company": "Mistral AI",
    "location": "Paris",
@@ -180605,7 +180644,7 @@
    "employer_link_type": "employer_careers_board",
    "link_status": 200,
    "employer_link_status": 200,
-   "link_checked_at": "2026-12-31T07:20:13+00:00"
+   "link_checked_at": "2027-01-01T10:55:01+00:00"
   },
   {
    "id": "greenhouse:hp:448",
@@ -187875,7 +187914,7 @@
    "link_checked_at": "2026-12-21T09:09:55+00:00"
   },
   {
-   "id": "greenhouse:echodynecorp:444",
+   "id": "greenhouse:echodynecorp:75",
    "title": "Senior Embedded Software Engineering Manager",
    "company": "Echodyne Corp",
    "location": "Kirkland, WA",
@@ -187910,11 +187949,11 @@
    "employer_link": "https://job-boards.greenhouse.io/echodynecorp",
    "employer_link_type": "employer_careers_board",
    "link_status": 200,
-   "employer_link_status": 403,
-   "link_checked_at": "2026-12-31T03:59:19+00:00"
+   "employer_link_status": 200,
+   "link_checked_at": "2027-01-01T10:55:01+00:00"
   },
   {
-   "id": "greenhouse:echodynecorp:445",
+   "id": "greenhouse:echodynecorp:76",
    "title": "Embedded Software Engineering Manager",
    "company": "Echodyne Corp",
    "location": "Kirkland, WA",
@@ -187949,8 +187988,8 @@
    "employer_link": "https://job-boards.greenhouse.io/echodynecorp",
    "employer_link_type": "employer_careers_board",
    "link_status": 200,
-   "employer_link_status": 403,
-   "link_checked_at": "2026-12-31T03:59:19+00:00"
+   "employer_link_status": 200,
+   "link_checked_at": "2027-01-01T10:55:01+00:00"
   },
   {
    "id": "ashby:decagon:314",
@@ -194008,7 +194047,7 @@
    "link_checked_at": "2027-01-01T08:57:27+00:00"
   },
   {
-   "id": "greenhouse:formlabs:462",
+   "id": "greenhouse:formlabs:80",
    "title": "Senior Electrical Engineer",
    "company": "Formlabs",
    "location": "Somerville, MA",
@@ -194050,10 +194089,10 @@
    "employer_link_type": "employer_website",
    "link_status": 200,
    "employer_link_status": 200,
-   "link_checked_at": "2026-12-31T03:59:19+00:00"
+   "link_checked_at": "2027-01-01T10:55:01+00:00"
   },
   {
-   "id": "greenhouse:formlabs:463",
+   "id": "greenhouse:formlabs:81",
    "title": "Electrical Engineer",
    "company": "Formlabs",
    "location": "Somerville, MA",
@@ -194095,7 +194134,7 @@
    "employer_link_type": "employer_website",
    "link_status": 200,
    "employer_link_status": 200,
-   "link_checked_at": "2026-12-31T03:59:19+00:00"
+   "link_checked_at": "2027-01-01T10:55:01+00:00"
   },
   {
    "id": "workable:exotec:573",
@@ -195499,7 +195538,7 @@
    "link_checked_at": "2027-01-01T07:21:27+00:00"
   },
   {
-   "id": "greenhouse:echodynecorp:464",
+   "id": "greenhouse:echodynecorp:82",
    "title": "Senior Electrical Engineer",
    "company": "Echodyne Corp",
    "location": "Kirkland, WA",
@@ -195540,8 +195579,8 @@
    "employer_link": "https://job-boards.greenhouse.io/echodynecorp",
    "employer_link_type": "employer_careers_board",
    "link_status": 200,
-   "employer_link_status": 403,
-   "link_checked_at": "2026-12-31T03:59:19+00:00"
+   "employer_link_status": 200,
+   "link_checked_at": "2027-01-01T10:55:01+00:00"
   },
   {
    "id": "ashby:cribl:503",
@@ -195892,7 +195931,7 @@
    "link_checked_at": "2027-01-01T02:18:24+00:00"
   },
   {
-   "id": "greenhouse:stitchfix:433",
+   "id": "greenhouse:stitchfix:77",
    "title": "Data Scientist",
    "company": "Stitch Fix",
    "location": "Remote, USA",
@@ -195934,7 +195973,7 @@
    "employer_link_type": "employer_website",
    "link_status": 202,
    "employer_link_status": 202,
-   "link_checked_at": "2026-12-31T08:56:43+00:00"
+   "link_checked_at": "2027-01-01T10:55:01+00:00"
   },
   {
    "id": "greenhouse:rocketlab:602",
@@ -197488,7 +197527,7 @@
    "link_checked_at": "2027-01-01T02:18:24+00:00"
   },
   {
-   "id": "rippling:nikohealth:55",
+   "id": "rippling:nikohealth:78",
    "title": "Staff Platform Engineer",
    "company": "NikoHealth",
    "location": "United States",
@@ -197530,10 +197569,10 @@
    "employer_link_type": "employer_careers_board",
    "link_status": 200,
    "employer_link_status": 200,
-   "link_checked_at": "2026-12-31T09:56:32+00:00"
+   "link_checked_at": "2027-01-01T10:55:01+00:00"
   },
   {
-   "id": "rippling:nikohealth:56",
+   "id": "rippling:nikohealth:79",
    "title": "Staff Data Platform Engineer",
    "company": "NikoHealth",
    "location": "Remote (United States)",
@@ -197575,7 +197614,7 @@
    "employer_link_type": "employer_careers_board",
    "link_status": 200,
    "employer_link_status": 200,
-   "link_checked_at": "2026-12-31T09:56:32+00:00"
+   "link_checked_at": "2027-01-01T10:55:01+00:00"
   },
   {
    "id": "greenhouse:grvty:560",
@@ -197998,7 +198037,7 @@
    "link_checked_at": "2027-01-01T06:03:16+00:00"
   },
   {
-   "id": "lever:circadiahealth:441",
+   "id": "lever:circadiahealth:83",
    "title": "Forward Deployed AI Engineer",
    "company": "Circadia Health",
    "location": "Salt Lake City, UT",
@@ -198040,7 +198079,7 @@
    "employer_link_type": "employer_careers_board",
    "link_status": 200,
    "employer_link_status": 200,
-   "link_checked_at": "2026-12-31T02:58:12+00:00"
+   "link_checked_at": "2027-01-01T10:55:01+00:00"
   },
   {
    "id": "greenhouse:billcom:534",
@@ -201172,7 +201211,7 @@
    "link_checked_at": "2027-01-01T06:03:16+00:00"
   },
   {
-   "id": "greenhouse:formlabs:483",
+   "id": "greenhouse:formlabs:84",
    "title": "Embedded Software Engineer - Entry Level",
    "company": "Formlabs",
    "location": "Boston, MA",
@@ -201214,7 +201253,7 @@
    "employer_link_type": "employer_website",
    "link_status": 200,
    "employer_link_status": 200,
-   "link_checked_at": "2026-12-31T03:59:19+00:00"
+   "link_checked_at": "2027-01-01T10:55:01+00:00"
   },
   {
    "id": "ashby:citizen:526",
@@ -210367,7 +210406,7 @@
    "link_checked_at": "2027-01-01T06:03:16+00:00"
   },
   {
-   "id": "recruitee:deephealth:501",
+   "id": "recruitee:deephealth:86",
    "title": "QA Automation Manager",
    "company": "DeepHealth",
    "location": "Amsterdam / Rotterdam, Noord-Holland, Netherlands",
@@ -210409,7 +210448,7 @@
    "employer_link_type": "employer_careers_board",
    "link_status": 200,
    "employer_link_status": 200,
-   "link_checked_at": "2026-12-31T03:59:19+00:00"
+   "link_checked_at": "2027-01-01T10:55:01+00:00"
   },
   {
    "id": "smartrecruiters:CapTechConsulting:536",
@@ -213388,7 +213427,7 @@
    "link_checked_at": "2027-01-01T08:57:27+00:00"
   },
   {
-   "id": "greenhouse:fivetran:482",
+   "id": "greenhouse:fivetran:85",
    "title": "Senior People Systems Engineer",
    "company": "Fivetran",
    "location": "Oakland, California, United States",
@@ -213430,7 +213469,7 @@
    "employer_link_type": "employer_website",
    "link_status": 200,
    "employer_link_status": 200,
-   "link_checked_at": "2026-12-31T05:59:16+00:00"
+   "link_checked_at": "2027-01-01T10:55:01+00:00"
   },
   {
    "id": "greenhouse:d2consulting:576",
@@ -221932,7 +221971,7 @@
    "link_checked_at": "2027-01-01T09:56:28+00:00"
   },
   {
-   "id": "greenhouse:densityai:612",
+   "id": "greenhouse:densityai:89",
    "title": "Silicon & Systems Engineering Lab Lead",
    "company": "DensityAI",
    "location": "Mountain View, CA",
@@ -221973,8 +222012,8 @@
    "employer_link": "https://job-boards.greenhouse.io/densityai",
    "employer_link_type": "employer_careers_board",
    "link_status": 200,
-   "employer_link_status": 403,
-   "link_checked_at": "2026-12-31T07:20:13+00:00"
+   "employer_link_status": 200,
+   "link_checked_at": "2027-01-01T10:55:01+00:00"
   },
   {
    "id": "ashby:coder:635",
@@ -223108,7 +223147,7 @@
    "link_checked_at": "2027-01-01T07:21:27+00:00"
   },
   {
-   "id": "ashby:mistral.ai:604",
+   "id": "ashby:mistral.ai:87",
    "title": "Senior Developer Community Manager",
    "company": "Mistral AI",
    "location": "Paris",
@@ -223144,7 +223183,7 @@
    "employer_link_type": "employer_careers_board",
    "link_status": 200,
    "employer_link_status": 200,
-   "link_checked_at": "2026-12-31T07:20:13+00:00"
+   "link_checked_at": "2027-01-01T10:55:01+00:00"
   },
   {
    "id": "greenhouse:metropolis:610",
@@ -223315,7 +223354,7 @@
    "link_checked_at": "2027-01-01T04:00:27+00:00"
   },
   {
-   "id": "greenhouse:echodynecorp:535",
+   "id": "greenhouse:echodynecorp:88",
    "title": "Senior Data Engineer",
    "company": "Echodyne Corp",
    "location": "Kirkland, WA",
@@ -223356,8 +223395,8 @@
    "employer_link": "https://job-boards.greenhouse.io/echodynecorp",
    "employer_link_type": "employer_careers_board",
    "link_status": 200,
-   "employer_link_status": 403,
-   "link_checked_at": "2026-12-31T03:59:19+00:00"
+   "employer_link_status": 200,
+   "link_checked_at": "2027-01-01T10:55:01+00:00"
   },
   {
    "id": "greenhouse:datagrail:645",
@@ -230282,7 +230321,7 @@
    "link_checked_at": "2027-01-01T07:21:27+00:00"
   },
   {
-   "id": "greenhouse:stitchfix:522",
+   "id": "greenhouse:stitchfix:90",
    "title": "Lead Platform Engineer",
    "company": "Stitch Fix",
    "location": "Remote, USA",
@@ -230324,7 +230363,7 @@
    "employer_link_type": "employer_website",
    "link_status": 202,
    "employer_link_status": 202,
-   "link_checked_at": "2026-12-31T08:56:43+00:00"
+   "link_checked_at": "2027-01-01T10:55:01+00:00"
   },
   {
    "id": "greenhouse:sproutsocial:647",
@@ -238442,7 +238481,7 @@
    "link_checked_at": "2027-01-01T02:18:24+00:00"
   },
   {
-   "id": "smartrecruiters:Hiflylabs:666",
+   "id": "smartrecruiters:Hiflylabs:91",
    "title": "Senior Data Scientist with AI product mindset",
    "company": "Hiflylabs",
    "location": "Budapest, , Hungary",
@@ -238478,7 +238517,7 @@
    "employer_link_type": "employer_careers_board",
    "link_status": 200,
    "employer_link_status": 200,
-   "link_checked_at": "2026-12-31T07:20:13+00:00"
+   "link_checked_at": "2027-01-01T10:55:01+00:00"
   },
   {
    "id": "greenhouse:grvty:688",
@@ -242498,7 +242537,7 @@
    "link_checked_at": "2027-01-01T04:00:27+00:00"
   },
   {
-   "id": "greenhouse:echodynecorp:590",
+   "id": "greenhouse:echodynecorp:93",
    "title": "Senior Front-End Engineer",
    "company": "Echodyne Corp",
    "location": "Kirkland, WA",
@@ -242533,8 +242572,8 @@
    "employer_link": "https://job-boards.greenhouse.io/echodynecorp",
    "employer_link_type": "employer_careers_board",
    "link_status": 200,
-   "employer_link_status": 403,
-   "link_checked_at": "2026-12-31T03:59:19+00:00"
+   "employer_link_status": 200,
+   "link_checked_at": "2027-01-01T10:55:01+00:00"
   },
   {
    "id": "greenhouse:ebury:643",
@@ -243938,7 +243977,7 @@
    "link_checked_at": "2026-12-20T06:59:20+00:00"
   },
   {
-   "id": "ashby:opengov:584",
+   "id": "ashby:opengov:92",
    "title": "Sr Software Engineer - Full Stack",
    "company": "OpenGov",
    "location": "US | Massachusetts | Boston",
@@ -243980,7 +244019,7 @@
    "employer_link_type": "employer_careers_board",
    "link_status": 200,
    "employer_link_status": 200,
-   "link_checked_at": "2026-12-31T03:59:19+00:00"
+   "link_checked_at": "2027-01-01T10:55:01+00:00"
   },
   {
    "id": "greenhouse:intercom:705",
@@ -246342,7 +246381,7 @@
    "link_checked_at": "2027-01-01T04:00:27+00:00"
   },
   {
-   "id": "ashby:wispr-flow:558",
+   "id": "ashby:wispr-flow:94",
    "title": "Mobile Product Engineer, iOS++",
    "company": "Wispr Flow",
    "location": "San Francisco",
@@ -246384,7 +246423,7 @@
    "employer_link_type": "employer_careers_board",
    "link_status": 200,
    "employer_link_status": 200,
-   "link_checked_at": "2026-12-31T05:59:16+00:00"
+   "link_checked_at": "2027-01-01T10:55:01+00:00"
   },
   {
    "id": "ashby:wayve:614",
@@ -249048,7 +249087,7 @@
    "link_checked_at": "2027-01-01T01:16:22+00:00"
   },
   {
-   "id": "smartrecruiters:Hiflylabs:699",
+   "id": "smartrecruiters:Hiflylabs:95",
    "title": "Solution Architect/Forward Deployed Engineer (AI & Data Web Applications)_Contractor",
    "company": "Hiflylabs",
    "location": "Blumenau, SC, Brazil",
@@ -249084,10 +249123,10 @@
    "employer_link_type": "employer_careers_board",
    "link_status": 200,
    "employer_link_status": 200,
-   "link_checked_at": "2026-12-31T07:20:13+00:00"
+   "link_checked_at": "2027-01-01T10:55:01+00:00"
   },
   {
-   "id": "smartrecruiters:Hiflylabs:700",
+   "id": "smartrecruiters:Hiflylabs:96",
    "title": "Solution Architect/Forward Deployed Engineer (AI & Data Web Applications)_Contractor",
    "company": "Hiflylabs",
    "location": "Jersey City, NJ, United States",
@@ -249123,7 +249162,7 @@
    "employer_link_type": "employer_careers_board",
    "link_status": 200,
    "employer_link_status": 200,
-   "link_checked_at": "2026-12-31T07:20:13+00:00"
+   "link_checked_at": "2027-01-01T10:55:01+00:00"
   },
   {
    "id": "greenhouse:grvty:718",
@@ -259240,7 +259279,7 @@
    "link_checked_at": "2026-12-21T01:36:39+00:00"
   },
   {
-   "id": "ashby:mistral.ai:729",
+   "id": "ashby:mistral.ai:97",
    "title": "Applied AI, Frontier Data Engineering, Staff",
    "company": "Mistral AI",
    "location": "Paris",
@@ -259276,7 +259315,7 @@
    "employer_link_type": "employer_careers_board",
    "link_status": 200,
    "employer_link_status": 200,
-   "link_checked_at": "2026-12-31T07:20:13+00:00"
+   "link_checked_at": "2027-01-01T10:55:01+00:00"
   },
   {
    "id": "ashby:heirloomcarbon:723",
@@ -265328,7 +265367,7 @@
    "link_checked_at": "2027-01-01T05:07:50+00:00"
   },
   {
-   "id": "recruitee:deephealth:661",
+   "id": "recruitee:deephealth:98",
    "title": "Engineering Manager, Mammography",
    "company": "DeepHealth",
    "location": "Amsterdam / Rotterdam, Noord-Holland, Netherlands",
@@ -265370,7 +265409,7 @@
    "employer_link_type": "employer_careers_board",
    "link_status": 200,
    "employer_link_status": 200,
-   "link_checked_at": "2026-12-31T03:59:19+00:00"
+   "link_checked_at": "2027-01-01T10:55:01+00:00"
   },
   {
    "id": "ashby:datasnipper:775",
@@ -278114,7 +278153,7 @@
    "link_checked_at": "2027-01-01T02:18:24+00:00"
   },
   {
-   "id": "greenhouse:omadahealth:774",
+   "id": "greenhouse:omadahealth:99",
    "title": "Senior Engineering Manager, Co-Intelligent Coaching",
    "company": "Omada Health",
    "location": "Remote, USA",
@@ -278149,8 +278188,8 @@
    "employer_link": "https://job-boards.greenhouse.io/omadahealth",
    "employer_link_type": "employer_careers_board",
    "link_status": 200,
-   "employer_link_status": 403,
-   "link_checked_at": "2026-12-31T07:20:13+00:00"
+   "employer_link_status": 200,
+   "link_checked_at": "2027-01-01T10:55:01+00:00"
   },
   {
    "id": "teamtailor:multiversecomputing:510",
@@ -294570,7 +294609,7 @@
    "link_checked_at": "2027-01-01T08:57:27+00:00"
   },
   {
-   "id": "greenhouse:fivetran:675",
+   "id": "greenhouse:fivetran:100",
    "title": "Staff Product Manager, Databases",
    "company": "Fivetran",
    "location": "Remote, Any, United States, AMER",
@@ -294612,7 +294651,7 @@
    "employer_link_type": "employer_website",
    "link_status": 200,
    "employer_link_status": 200,
-   "link_checked_at": "2026-12-31T05:59:16+00:00"
+   "link_checked_at": "2027-01-01T10:55:01+00:00"
   },
   {
    "id": "ashby:exa:734",
@@ -295800,7 +295839,7 @@
    "link_checked_at": "2026-12-28T04:05:22+00:00"
   },
   {
-   "id": "greenhouse:formlabs:733",
+   "id": "greenhouse:formlabs:101",
    "title": "Senior Product Manager, Software",
    "company": "Formlabs",
    "location": "Somerville, MA",
@@ -295842,10 +295881,10 @@
    "employer_link_type": "employer_website",
    "link_status": 200,
    "employer_link_status": 200,
-   "link_checked_at": "2026-12-31T03:59:19+00:00"
+   "link_checked_at": "2027-01-01T10:55:01+00:00"
   },
   {
-   "id": "greenhouse:formlabs:734",
+   "id": "greenhouse:formlabs:102",
    "title": "Product Manager, Software",
    "company": "Formlabs",
    "location": "Somerville, MA",
@@ -295887,7 +295926,7 @@
    "employer_link_type": "employer_website",
    "link_status": 200,
    "employer_link_status": 200,
-   "link_checked_at": "2026-12-31T03:59:19+00:00"
+   "link_checked_at": "2027-01-01T10:55:01+00:00"
   },
   {
    "id": "greenhouse:axon:905",
@@ -300231,7 +300270,7 @@
    "link_checked_at": "2027-01-01T02:18:24+00:00"
   },
   {
-   "id": "greenhouse:fivetran:690",
+   "id": "greenhouse:fivetran:103",
    "title": "Customer Solutions Architect (NYC)",
    "company": "Fivetran",
    "location": "USA - New York (dbt)",
@@ -300273,10 +300312,10 @@
    "employer_link_type": "employer_website",
    "link_status": 200,
    "employer_link_status": 200,
-   "link_checked_at": "2026-12-31T05:59:16+00:00"
+   "link_checked_at": "2027-01-01T10:55:01+00:00"
   },
   {
-   "id": "greenhouse:fivetran:691",
+   "id": "greenhouse:fivetran:104",
    "title": "Customer Solutions Architect (Denver)",
    "company": "Fivetran",
    "location": "Denver, Colorado, United States, AMER",
@@ -300318,7 +300357,7 @@
    "employer_link_type": "employer_website",
    "link_status": 200,
    "employer_link_status": 200,
-   "link_checked_at": "2026-12-31T05:59:16+00:00"
+   "link_checked_at": "2027-01-01T10:55:01+00:00"
   },
   {
    "id": "teamtailor:bunnynet:791",
@@ -301792,7 +301831,7 @@
    "link_checked_at": "2027-01-01T09:56:28+00:00"
   },
   {
-   "id": "smartrecruiters:KohrConsulting:699",
+   "id": "smartrecruiters:KohrConsulting:106",
    "title": "Senior Data Analyst",
    "company": "Kohr Consulting",
    "location": "Bellevue, WA, United States",
@@ -301828,7 +301867,7 @@
    "employer_link_type": "employer_careers_board",
    "link_status": 200,
    "employer_link_status": 200,
-   "link_checked_at": "2026-12-31T05:59:16+00:00"
+   "link_checked_at": "2027-01-01T10:55:01+00:00"
   },
   {
    "id": "ashby:hadrian-automation:569",
@@ -302620,7 +302659,7 @@
    "link_checked_at": "2027-01-01T06:03:16+00:00"
   },
   {
-   "id": "greenhouse:echodynecorp:756",
+   "id": "greenhouse:echodynecorp:107",
    "title": "Senior Systems Architect",
    "company": "Echodyne Corp",
    "location": "Kirkland, WA",
@@ -302661,8 +302700,8 @@
    "employer_link": "https://job-boards.greenhouse.io/echodynecorp",
    "employer_link_type": "employer_careers_board",
    "link_status": 200,
-   "employer_link_status": 403,
-   "link_checked_at": "2026-12-31T03:59:19+00:00"
+   "employer_link_status": 200,
+   "link_checked_at": "2027-01-01T10:55:01+00:00"
   },
   {
    "id": "greenhouse:ebury:810",
@@ -305560,7 +305599,7 @@
    "link_checked_at": "2027-01-01T01:16:22+00:00"
   },
   {
-   "id": "ashby:thread-ai:785",
+   "id": "ashby:thread-ai:105",
    "title": "Senior Applied AI Engineer, Federal",
    "company": "Thread AI",
    "location": "New York Office",
@@ -305596,7 +305635,7 @@
    "employer_link_type": "employer_careers_board",
    "link_status": 200,
    "employer_link_status": 200,
-   "link_checked_at": "2026-12-31T05:03:43+00:00"
+   "link_checked_at": "2027-01-01T10:55:01+00:00"
   },
   {
    "id": "greenhouse:rubrik:940",
@@ -310738,7 +310777,7 @@
    "link_checked_at": "2027-01-01T04:00:27+00:00"
   },
   {
-   "id": "greenhouse:fivetran:715",
+   "id": "greenhouse:fivetran:108",
    "title": "Senior Solutions Architect",
    "company": "Fivetran",
    "location": "Remote, New York, United States, AMER",
@@ -310780,7 +310819,7 @@
    "employer_link_type": "employer_website",
    "link_status": 200,
    "employer_link_status": 200,
-   "link_checked_at": "2026-12-31T05:59:16+00:00"
+   "link_checked_at": "2027-01-01T10:55:01+00:00"
   },
   {
    "id": "ashby:eye-security:581",
@@ -316357,7 +316396,7 @@
    "link_checked_at": "2027-01-01T05:07:50+00:00"
   },
   {
-   "id": "greenhouse:formlabs:788",
+   "id": "greenhouse:formlabs:112",
    "title": "Software Engineer, API & Automation",
    "company": "Formlabs",
    "location": "Somerville, MA",
@@ -316399,10 +316438,10 @@
    "employer_link_type": "employer_website",
    "link_status": 200,
    "employer_link_status": 200,
-   "link_checked_at": "2026-12-31T03:59:19+00:00"
+   "link_checked_at": "2027-01-01T10:55:01+00:00"
   },
   {
-   "id": "greenhouse:formlabs:789",
+   "id": "greenhouse:formlabs:113",
    "title": "Senior Software Engineer, API & Automation",
    "company": "Formlabs",
    "location": "Somerville, MA",
@@ -316444,10 +316483,10 @@
    "employer_link_type": "employer_website",
    "link_status": 200,
    "employer_link_status": 200,
-   "link_checked_at": "2026-12-31T03:59:19+00:00"
+   "link_checked_at": "2027-01-01T10:55:01+00:00"
   },
   {
-   "id": "greenhouse:formlabs:790",
+   "id": "greenhouse:formlabs:114",
    "title": "Embedded Software Engineering Manager",
    "company": "Formlabs",
    "location": "Somerville, MA",
@@ -316489,10 +316528,10 @@
    "employer_link_type": "employer_website",
    "link_status": 200,
    "employer_link_status": 200,
-   "link_checked_at": "2026-12-31T03:59:19+00:00"
+   "link_checked_at": "2027-01-01T10:55:01+00:00"
   },
   {
-   "id": "greenhouse:formlabs:791",
+   "id": "greenhouse:formlabs:115",
    "title": "Director, Embedded Systems",
    "company": "Formlabs",
    "location": "Somerville, MA",
@@ -316534,7 +316573,7 @@
    "employer_link_type": "employer_website",
    "link_status": 200,
    "employer_link_status": 200,
-   "link_checked_at": "2026-12-31T03:59:19+00:00"
+   "link_checked_at": "2027-01-01T10:55:01+00:00"
   },
   {
    "id": "lever:finix:953",
@@ -319132,7 +319171,7 @@
    "link_checked_at": "2027-01-01T01:16:22+00:00"
   },
   {
-   "id": "smartrecruiters:Hiflylabs:884",
+   "id": "smartrecruiters:Hiflylabs:109",
    "title": "Senior Databricks Data Engineer",
    "company": "Hiflylabs",
    "location": "Budapest, , Hungary",
@@ -319168,10 +319207,10 @@
    "employer_link_type": "employer_careers_board",
    "link_status": 200,
    "employer_link_status": 200,
-   "link_checked_at": "2026-12-31T07:20:13+00:00"
+   "link_checked_at": "2027-01-01T10:55:01+00:00"
   },
   {
-   "id": "smartrecruiters:Hiflylabs:885",
+   "id": "smartrecruiters:Hiflylabs:110",
    "title": "Senior Data Engineer (Contract)",
    "company": "Hiflylabs",
    "location": "Budapest, , Hungary",
@@ -319207,10 +319246,10 @@
    "employer_link_type": "employer_careers_board",
    "link_status": 200,
    "employer_link_status": 200,
-   "link_checked_at": "2026-12-31T07:20:13+00:00"
+   "link_checked_at": "2027-01-01T10:55:01+00:00"
   },
   {
-   "id": "smartrecruiters:Hiflylabs:886",
+   "id": "smartrecruiters:Hiflylabs:111",
    "title": "Senior AI Engineer with Databricks experience_Europe_Contractor",
    "company": "Hiflylabs",
    "location": "Budapest, , Hungary",
@@ -319246,7 +319285,7 @@
    "employer_link_type": "employer_careers_board",
    "link_status": 200,
    "employer_link_status": 200,
-   "link_checked_at": "2026-12-31T07:20:13+00:00"
+   "link_checked_at": "2027-01-01T10:55:01+00:00"
   },
   {
    "id": "greenhouse:grvty:903",
@@ -323988,7 +324027,7 @@
    "link_checked_at": "2027-01-01T01:16:22+00:00"
   },
   {
-   "id": "greenhouse:echodynecorp:807",
+   "id": "greenhouse:echodynecorp:116",
    "title": "Principal Analog and Mixed Signal Electrical Engineer",
    "company": "Echodyne Corp",
    "location": "Kirkland, WA",
@@ -324029,8 +324068,8 @@
    "employer_link": "https://job-boards.greenhouse.io/echodynecorp",
    "employer_link_type": "employer_careers_board",
    "link_status": 200,
-   "employer_link_status": 403,
-   "link_checked_at": "2026-12-31T03:59:19+00:00"
+   "employer_link_status": 200,
+   "link_checked_at": "2027-01-01T10:55:01+00:00"
   },
   {
    "id": "greenhouse:divergent:612",
@@ -327687,7 +327726,7 @@
    "link_checked_at": "2027-01-01T05:07:50+00:00"
   },
   {
-   "id": "greenhouse:formlabs:820",
+   "id": "greenhouse:formlabs:117",
    "title": "Senior DevOps Engineer",
    "company": "Formlabs",
    "location": "Somerville, MA",
@@ -327729,7 +327768,7 @@
    "employer_link_type": "employer_website",
    "link_status": 200,
    "employer_link_status": 200,
-   "link_checked_at": "2026-12-31T03:59:19+00:00"
+   "link_checked_at": "2027-01-01T10:55:01+00:00"
   },
   {
    "id": "greenhouse:betsson:927",
@@ -336625,7 +336664,7 @@
    "link_checked_at": "2027-01-01T05:07:50+00:00"
   },
   {
-   "id": "ashby:wispr-flow:781",
+   "id": "ashby:wispr-flow:118",
    "title": "Platform Engineer, Developer Experience",
    "company": "Wispr Flow",
    "location": "San Francisco",
@@ -336667,7 +336706,7 @@
    "employer_link_type": "employer_careers_board",
    "link_status": 200,
    "employer_link_status": 200,
-   "link_checked_at": "2026-12-31T05:59:16+00:00"
+   "link_checked_at": "2027-01-01T10:55:01+00:00"
   },
   {
    "id": "ashby:specter:996",
@@ -337489,7 +337528,7 @@
    "link_checked_at": "2027-01-01T04:00:27+00:00"
   },
   {
-   "id": "greenhouse:echodynecorp:851",
+   "id": "greenhouse:echodynecorp:122",
    "title": "Senior Machine Learning Engineer",
    "company": "Echodyne Corp",
    "location": "Kirkland, WA",
@@ -337530,8 +337569,8 @@
    "employer_link": "https://job-boards.greenhouse.io/echodynecorp",
    "employer_link_type": "employer_careers_board",
    "link_status": 200,
-   "employer_link_status": 403,
-   "link_checked_at": "2026-12-31T03:59:19+00:00"
+   "employer_link_status": 200,
+   "link_checked_at": "2027-01-01T10:55:01+00:00"
   },
   {
    "id": "ashby:decagon:643",
@@ -337843,7 +337882,7 @@
    "link_checked_at": "2027-01-01T01:16:22+00:00"
   },
   {
-   "id": "greenhouse:caronsale:856",
+   "id": "greenhouse:caronsale:123",
    "title": "Engineering Manager \u2013 Auctions (m/w/d)",
    "company": "CarOnSale",
    "location": "Berlin, Germany",
@@ -337878,8 +337917,8 @@
    "employer_link": "https://job-boards.greenhouse.io/caronsale",
    "employer_link_type": "employer_careers_board",
    "link_status": 200,
-   "employer_link_status": 403,
-   "link_checked_at": "2026-12-31T03:59:19+00:00"
+   "employer_link_status": 200,
+   "link_checked_at": "2027-01-01T10:55:01+00:00"
   },
   {
    "id": "greenhouse:block:957",
@@ -338011,7 +338050,7 @@
    "link_checked_at": "2027-01-01T01:16:22+00:00"
   },
   {
-   "id": "smartrecruiters:softwaremind:1100",
+   "id": "smartrecruiters:softwaremind:119",
    "title": "[MWE] Senior WEBCON BPS Developer",
    "company": "Software Mind",
    "location": "Warsaw, Masovian Voivodeship, Poland",
@@ -338047,10 +338086,10 @@
    "employer_link_type": "employer_website",
    "link_status": 200,
    "employer_link_status": 200,
-   "link_checked_at": "2026-12-31T01:06:11+00:00"
+   "link_checked_at": "2027-01-01T10:55:01+00:00"
   },
   {
-   "id": "smartrecruiters:softwaremind:1101",
+   "id": "smartrecruiters:softwaremind:120",
    "title": "[CMI] Senior AI Engineer",
    "company": "Software Mind",
    "location": "Krak\u00f3w, Lesser Poland Voivodeship, Poland",
@@ -338086,7 +338125,7 @@
    "employer_link_type": "employer_website",
    "link_status": 200,
    "employer_link_status": 200,
-   "link_checked_at": "2026-12-31T01:06:11+00:00"
+   "link_checked_at": "2027-01-01T10:55:01+00:00"
   },
   {
    "id": "greenhouse:roblox:903",
@@ -340189,7 +340228,7 @@
    "link_checked_at": "2027-01-01T04:00:27+00:00"
   },
   {
-   "id": "greenhouse:fivetran:794",
+   "id": "greenhouse:fivetran:121",
    "title": "Manager Software Engineering",
    "company": "Fivetran",
    "location": "Oakland, California, United States, AMER",
@@ -340231,7 +340270,7 @@
    "employer_link_type": "employer_website",
    "link_status": 200,
    "employer_link_status": 200,
-   "link_checked_at": "2026-12-31T05:59:16+00:00"
+   "link_checked_at": "2027-01-01T10:55:01+00:00"
   },
   {
    "id": "greenhouse:datasystemsanalystsinc:907",
@@ -343375,7 +343414,7 @@
    "link_checked_at": "2027-01-01T01:16:22+00:00"
   },
   {
-   "id": "smartrecruiters:Hiflylabs:942",
+   "id": "smartrecruiters:Hiflylabs:124",
    "title": "Senior Data Engineer",
    "company": "Hiflylabs",
    "location": "Budapest, , Hungary",
@@ -343411,7 +343450,7 @@
    "employer_link_type": "employer_careers_board",
    "link_status": 200,
    "employer_link_status": 200,
-   "link_checked_at": "2026-12-31T07:20:13+00:00"
+   "link_checked_at": "2027-01-01T10:55:01+00:00"
   },
   {
    "id": "teamtailor:bearingpointromania:857",
@@ -346834,7 +346873,7 @@
    "link_checked_at": "2027-01-01T02:18:24+00:00"
   },
   {
-   "id": "ashby:somana.tech:869",
+   "id": "ashby:somana.tech:125",
    "title": "Senior Forward Deployed Hardware Engineer",
    "company": "Somana",
    "location": "New York City",
@@ -346870,7 +346909,7 @@
    "employer_link_type": "employer_careers_board",
    "link_status": 200,
    "employer_link_status": 200,
-   "link_checked_at": "2026-12-31T03:59:19+00:00"
+   "link_checked_at": "2027-01-01T10:55:01+00:00"
   },
   {
    "id": "greenhouse:scoutmotors:978",
@@ -348313,7 +348352,7 @@
    "link_checked_at": "2027-01-01T01:16:22+00:00"
   },
   {
-   "id": "smartrecruiters:Hiflylabs:955",
+   "id": "smartrecruiters:Hiflylabs:126",
    "title": "Databricks Senior Solutions Architect - Benelux + Nordics-Based | Contractor",
    "company": "Hiflylabs",
    "location": "Amsterdam, NH, Netherlands",
@@ -348349,7 +348388,7 @@
    "employer_link_type": "employer_careers_board",
    "link_status": 200,
    "employer_link_status": 200,
-   "link_checked_at": "2026-12-31T07:20:13+00:00"
+   "link_checked_at": "2027-01-01T10:55:01+00:00"
   },
   {
    "id": "recruitee:eraneos:867",
@@ -352861,7 +352900,7 @@
    "link_checked_at": "2027-01-01T05:07:50+00:00"
   },
   {
-   "id": "greenhouse:echodynecorp:887",
+   "id": "greenhouse:echodynecorp:127",
    "title": "Senior Software Engineering Manager, Data Platform",
    "company": "Echodyne Corp",
    "location": "Kirkland, WA",
@@ -352902,8 +352941,8 @@
    "employer_link": "https://job-boards.greenhouse.io/echodynecorp",
    "employer_link_type": "employer_careers_board",
    "link_status": 200,
-   "employer_link_status": 403,
-   "link_checked_at": "2026-12-31T03:59:19+00:00"
+   "employer_link_status": 200,
+   "link_checked_at": "2027-01-01T10:55:01+00:00"
   },
   {
    "id": "greenhouse:coinbase:1319",
@@ -355975,7 +356014,7 @@
    "link_checked_at": "2027-01-01T04:00:27+00:00"
   },
   {
-   "id": "greenhouse:formlabs:894",
+   "id": "greenhouse:formlabs:129",
    "title": "Lead Embedded Software Engineer",
    "company": "Formlabs",
    "location": "Somerville, MA",
@@ -356017,7 +356056,7 @@
    "employer_link_type": "employer_website",
    "link_status": 200,
    "employer_link_status": 200,
-   "link_checked_at": "2026-12-31T03:59:19+00:00"
+   "link_checked_at": "2027-01-01T10:55:01+00:00"
   },
   {
    "id": "ashby:temporal:1324",
@@ -358900,7 +358939,7 @@
    "link_checked_at": "2027-01-01T01:16:22+00:00"
   },
   {
-   "id": "ashby:foundry-robotics:1063",
+   "id": "ashby:foundry-robotics:128",
    "title": "Senior Quality Engineer",
    "company": "Foundry Robotics",
    "location": "Emeryville, CA",
@@ -358942,7 +358981,7 @@
    "employer_link_type": "employer_careers_board",
    "link_status": 200,
    "employer_link_status": 200,
-   "link_checked_at": "2026-12-31T02:05:32+00:00"
+   "link_checked_at": "2027-01-01T10:55:01+00:00"
   },
   {
    "id": "ashby:whoop:940",
@@ -360592,7 +360631,7 @@
    "link_checked_at": "2027-01-01T04:00:27+00:00"
   },
   {
-   "id": "ashby:mistral.ai:986",
+   "id": "ashby:mistral.ai:130",
    "title": "Engineering Manager, Partnerships",
    "company": "Mistral AI",
    "location": "New York",
@@ -360628,7 +360667,7 @@
    "employer_link_type": "employer_careers_board",
    "link_status": 200,
    "employer_link_status": 200,
-   "link_checked_at": "2026-12-31T07:20:13+00:00"
+   "link_checked_at": "2027-01-01T10:55:01+00:00"
   },
   {
    "id": "greenhouse:hp:901",
@@ -360793,7 +360832,7 @@
    "link_checked_at": "2027-01-01T02:18:24+00:00"
   },
   {
-   "id": "greenhouse:echodynecorp:907",
+   "id": "greenhouse:echodynecorp:132",
    "title": "Product Manager \u2013 Software",
    "company": "Echodyne Corp",
    "location": "Kirkland, WA",
@@ -360834,8 +360873,8 @@
    "employer_link": "https://job-boards.greenhouse.io/echodynecorp",
    "employer_link_type": "employer_careers_board",
    "link_status": 200,
-   "employer_link_status": 403,
-   "link_checked_at": "2026-12-31T03:59:19+00:00"
+   "employer_link_status": 200,
+   "link_checked_at": "2027-01-01T10:55:01+00:00"
   },
   {
    "id": "ashby:cortea:1056",
@@ -361690,7 +361729,7 @@
    "link_checked_at": "2027-01-01T01:16:22+00:00"
   },
   {
-   "id": "recruitee:deephealth:908",
+   "id": "recruitee:deephealth:133",
    "title": "Senior Machine Learning Engineer, ML Platform",
    "company": "DeepHealth",
    "location": "Paris, \u00cele-de-France, France",
@@ -361732,7 +361771,7 @@
    "employer_link_type": "employer_careers_board",
    "link_status": 200,
    "employer_link_status": 200,
-   "link_checked_at": "2026-12-31T03:59:19+00:00"
+   "link_checked_at": "2027-01-01T10:55:01+00:00"
   },
   {
    "id": "greenhouse:asana:905",
@@ -362833,7 +362872,7 @@
    "link_checked_at": "2027-01-01T09:56:28+00:00"
   },
   {
-   "id": "greenhouse:fivetran:849",
+   "id": "greenhouse:fivetran:131",
    "title": "Senior Software Engineer, Orchestration",
    "company": "Fivetran",
    "location": "Austin, Texas, United States, AMER",
@@ -362875,7 +362914,7 @@
    "employer_link_type": "employer_website",
    "link_status": 200,
    "employer_link_status": 200,
-   "link_checked_at": "2026-12-31T05:59:16+00:00"
+   "link_checked_at": "2027-01-01T10:55:01+00:00"
   },
   {
    "id": "greenhouse:fastly:962",
@@ -367957,7 +367996,7 @@
    "link_checked_at": "2027-01-01T05:07:50+00:00"
   },
   {
-   "id": "greenhouse:densityai:1016",
+   "id": "greenhouse:densityai:135",
    "title": "PCB Quality Engineer",
    "company": "DensityAI",
    "location": "Mountain View, CA",
@@ -367998,8 +368037,8 @@
    "employer_link": "https://job-boards.greenhouse.io/densityai",
    "employer_link_type": "employer_careers_board",
    "link_status": 200,
-   "employer_link_status": 403,
-   "link_checked_at": "2026-12-31T07:20:13+00:00"
+   "employer_link_status": 200,
+   "link_checked_at": "2027-01-01T10:55:01+00:00"
   },
   {
    "id": "ashby:wayve:916",
@@ -369988,7 +370027,7 @@
    "link_checked_at": "2027-01-01T06:03:16+00:00"
   },
   {
-   "id": "recruitee:deephealth:927",
+   "id": "recruitee:deephealth:136",
    "title": "Senior Site Reliability Engineer",
    "company": "DeepHealth",
    "location": "Amsterdam / Rotterdam, Noord-Holland, Netherlands",
@@ -370030,7 +370069,7 @@
    "employer_link_type": "employer_careers_board",
    "link_status": 200,
    "employer_link_status": 200,
-   "link_checked_at": "2026-12-31T03:59:19+00:00"
+   "link_checked_at": "2027-01-01T10:55:01+00:00"
   },
   {
    "id": "ashby:1password:1103",
@@ -371737,7 +371776,7 @@
    "link_checked_at": "2027-01-01T08:57:27+00:00"
   },
   {
-   "id": "greenhouse:fivetran:876",
+   "id": "greenhouse:fivetran:134",
    "title": "Senior Staff Systems Engineer, Data & Integrations",
    "company": "Fivetran",
    "location": "Oakland, California, United States, AMER",
@@ -371779,7 +371818,7 @@
    "employer_link_type": "employer_website",
    "link_status": 200,
    "employer_link_status": 200,
-   "link_checked_at": "2026-12-31T05:59:16+00:00"
+   "link_checked_at": "2027-01-01T10:55:01+00:00"
   },
   {
    "id": "smartrecruiters:DeutscheTelekomITSolutionsSlovakia:1083",
@@ -372124,7 +372163,7 @@
    "link_checked_at": "2027-01-01T01:16:22+00:00"
   },
   {
-   "id": "greenhouse:poppulo:894",
+   "id": "greenhouse:poppulo:137",
    "title": "Senior DevOps Engineer (Azure)",
    "company": "Poppulo",
    "location": "Cork, Ireland - Remote",
@@ -372159,8 +372198,8 @@
    "employer_link": "https://job-boards.greenhouse.io/poppulo",
    "employer_link_type": "employer_careers_board",
    "link_status": 200,
-   "employer_link_status": 403,
-   "link_checked_at": "2026-12-31T08:56:43+00:00"
+   "employer_link_status": 200,
+   "link_checked_at": "2027-01-01T10:55:01+00:00"
   },
   {
    "id": "ashby:lexroom:1106",
@@ -373723,7 +373762,7 @@
    "link_checked_at": "2027-01-01T01:16:22+00:00"
   },
   {
-   "id": "ashby:mistral.ai:1021",
+   "id": "ashby:mistral.ai:138",
    "title": "Senior Data Center Hardware Engineer",
    "company": "Mistral AI",
    "location": "Paris",
@@ -373759,7 +373798,7 @@
    "employer_link_type": "employer_careers_board",
    "link_status": 200,
    "employer_link_status": 200,
-   "link_checked_at": "2026-12-31T07:20:13+00:00"
+   "link_checked_at": "2027-01-01T10:55:01+00:00"
   },
   {
    "id": "ashby:baseten:1109",
@@ -375661,7 +375700,7 @@
    "link_checked_at": "2027-01-01T04:00:27+00:00"
   },
   {
-   "id": "greenhouse:fivetran:899",
+   "id": "greenhouse:fivetran:139",
    "title": "Senior Engineering Manager, dbt Engine",
    "company": "Fivetran",
    "location": "Denver, Colorado, United States, AMER",
@@ -375703,10 +375742,10 @@
    "employer_link_type": "employer_website",
    "link_status": 200,
    "employer_link_status": 200,
-   "link_checked_at": "2026-12-31T05:59:16+00:00"
+   "link_checked_at": "2027-01-01T10:55:01+00:00"
   },
   {
-   "id": "greenhouse:fivetran:898",
+   "id": "greenhouse:fivetran:140",
    "title": "Senior Engineering Manager, dbt Engine",
    "company": "Fivetran",
    "location": "Oakland, California, United States, AMER",
@@ -375748,7 +375787,7 @@
    "employer_link_type": "employer_website",
    "link_status": 200,
    "employer_link_status": 200,
-   "link_checked_at": "2026-12-31T05:59:16+00:00"
+   "link_checked_at": "2027-01-01T10:55:01+00:00"
   },
   {
    "id": "ashby:endurance-energy:1092",
@@ -379612,7 +379651,7 @@
    "link_checked_at": "2027-01-01T01:16:22+00:00"
   },
   {
-   "id": "greenhouse:burnsengineeringinc:991",
+   "id": "greenhouse:burnsengineeringinc:141",
    "title": "Senior Electrical Engineer - Rail & Transit, Right of Way & Facilities",
    "company": "Burns Engineering, Inc.",
    "location": "Philadelphia, PA, New York, D.C, Boston",
@@ -379648,7 +379687,7 @@
    "employer_link_type": "employer_website",
    "link_status": 200,
    "employer_link_status": 200,
-   "link_checked_at": "2026-12-31T05:03:43+00:00"
+   "link_checked_at": "2027-01-01T10:55:01+00:00"
   },
   {
    "id": "greenhouse:apptronik:1121",
@@ -381122,7 +381161,7 @@
    "link_checked_at": "2026-12-21T06:06:42+00:00"
   },
   {
-   "id": "greenhouse:formlabs:948",
+   "id": "greenhouse:formlabs:143",
    "title": "Finance Systems Engineer",
    "company": "Formlabs",
    "location": "Somerville, MA",
@@ -381164,7 +381203,7 @@
    "employer_link_type": "employer_website",
    "link_status": 200,
    "employer_link_status": 200,
-   "link_checked_at": "2026-12-31T03:59:19+00:00"
+   "link_checked_at": "2027-01-01T10:55:01+00:00"
   },
   {
    "id": "greenhouse:axon:1132",
@@ -381212,7 +381251,7 @@
    "link_checked_at": "2027-01-01T04:00:27+00:00"
   },
   {
-   "id": "ashby:wispr-flow:924",
+   "id": "ashby:wispr-flow:142",
    "title": "System Architect, New Products",
    "company": "Wispr Flow",
    "location": "San Francisco",
@@ -381254,7 +381293,7 @@
    "employer_link_type": "employer_careers_board",
    "link_status": 200,
    "employer_link_status": 200,
-   "link_checked_at": "2026-12-31T05:59:16+00:00"
+   "link_checked_at": "2027-01-01T10:55:01+00:00"
   },
   {
    "id": "greenhouse:sonyinteractiveentertainmentglobal:1005",
@@ -388100,7 +388139,7 @@
    "link_checked_at": "2027-01-01T06:03:16+00:00"
   },
   {
-   "id": "greenhouse:formlabs:965",
+   "id": "greenhouse:formlabs:144",
    "title": "Robotic Systems Integration Engineering Manager",
    "company": "Formlabs",
    "location": "Somerville, MA",
@@ -388142,10 +388181,10 @@
    "employer_link_type": "employer_website",
    "link_status": 200,
    "employer_link_status": 200,
-   "link_checked_at": "2026-12-31T03:59:19+00:00"
+   "link_checked_at": "2027-01-01T10:55:01+00:00"
   },
   {
-   "id": "greenhouse:formlabs:966",
+   "id": "greenhouse:formlabs:145",
    "title": "Electrical Engineering Manager",
    "company": "Formlabs",
    "location": "Somerville, MA",
@@ -388187,7 +388226,7 @@
    "employer_link_type": "employer_website",
    "link_status": 200,
    "employer_link_status": 200,
-   "link_checked_at": "2026-12-31T03:59:19+00:00"
+   "link_checked_at": "2027-01-01T10:55:01+00:00"
   },
   {
    "id": "greenhouse:zocdoc:1135",
@@ -391811,7 +391850,7 @@
    "link_checked_at": "2027-01-01T09:56:28+00:00"
   },
   {
-   "id": "greenhouse:formlabs:977",
+   "id": "greenhouse:formlabs:146",
    "title": "Mechanical Engineering Manager",
    "company": "Formlabs",
    "location": "Somerville, MA",
@@ -391853,7 +391892,7 @@
    "employer_link_type": "employer_website",
    "link_status": 200,
    "employer_link_status": 200,
-   "link_checked_at": "2026-12-31T03:59:19+00:00"
+   "link_checked_at": "2027-01-01T10:55:01+00:00"
   },
   {
    "id": "lever:viome:942",
@@ -396821,7 +396860,7 @@
    "link_checked_at": "2026-12-22T01:11:35+00:00"
   },
   {
-   "id": "greenhouse:blackcanyonconsulting:926",
+   "id": "greenhouse:blackcanyonconsulting:147",
    "title": "Solutions Architect",
    "company": "Black Canyon Consulting",
    "location": "Bethesda, MD",
@@ -396856,11 +396895,11 @@
    "employer_link": "https://job-boards.greenhouse.io/blackcanyonconsulting",
    "employer_link_type": "employer_careers_board",
    "link_status": 200,
-   "employer_link_status": 403,
-   "link_checked_at": "2026-12-31T02:58:12+00:00"
+   "employer_link_status": 200,
+   "link_checked_at": "2027-01-01T10:55:01+00:00"
   },
   {
-   "id": "greenhouse:blackcanyonconsulting:927",
+   "id": "greenhouse:blackcanyonconsulting:148",
    "title": "Lead Data Engineer",
    "company": "Black Canyon Consulting",
    "location": "Bethesda, MD",
@@ -396895,11 +396934,11 @@
    "employer_link": "https://job-boards.greenhouse.io/blackcanyonconsulting",
    "employer_link_type": "employer_careers_board",
    "link_status": 200,
-   "employer_link_status": 403,
-   "link_checked_at": "2026-12-31T02:58:12+00:00"
+   "employer_link_status": 200,
+   "link_checked_at": "2027-01-01T10:55:01+00:00"
   },
   {
-   "id": "greenhouse:blackcanyonconsulting:928",
+   "id": "greenhouse:blackcanyonconsulting:149",
    "title": "Data Architect",
    "company": "Black Canyon Consulting",
    "location": "Bethesda, MD",
@@ -396934,8 +396973,8 @@
    "employer_link": "https://job-boards.greenhouse.io/blackcanyonconsulting",
    "employer_link_type": "employer_careers_board",
    "link_status": 200,
-   "employer_link_status": 403,
-   "link_checked_at": "2026-12-31T02:58:12+00:00"
+   "employer_link_status": 200,
+   "link_checked_at": "2027-01-01T10:55:01+00:00"
   },
   {
    "id": "lever:anybotics:953",
@@ -398594,7 +398633,7 @@
    "link_checked_at": "2027-01-01T01:16:22+00:00"
   },
   {
-   "id": "smartrecruiters:Hiflylabs:1084",
+   "id": "smartrecruiters:Hiflylabs:150",
    "title": "Expression of Interest - Databricks Senior Solutions Architect _ DACH-Based Contractor",
    "company": "Hiflylabs",
    "location": "Wien, Wien, Austria",
@@ -398630,7 +398669,7 @@
    "employer_link_type": "employer_careers_board",
    "link_status": 200,
    "employer_link_status": 200,
-   "link_checked_at": "2026-12-31T07:20:13+00:00"
+   "link_checked_at": "2027-01-01T10:55:01+00:00"
   },
   {
    "id": "ashby:egym:786",
@@ -403337,7 +403376,7 @@
    "link_checked_at": "2027-01-01T07:21:27+00:00"
   },
   {
-   "id": "ashby:mistral.ai:1095",
+   "id": "ashby:mistral.ai:151",
    "title": "Partner Solution Architect, USA",
    "company": "Mistral AI",
    "location": "Palo Alto",
@@ -403373,7 +403412,7 @@
    "employer_link_type": "employer_careers_board",
    "link_status": 200,
    "employer_link_status": 200,
-   "link_checked_at": "2026-12-31T07:20:13+00:00"
+   "link_checked_at": "2027-01-01T10:55:01+00:00"
   },
   {
    "id": "ashby:helion:964",
@@ -405170,7 +405209,7 @@
    "link_checked_at": "2027-01-01T01:16:22+00:00"
   },
   {
-   "id": "greenhouse:fivetran:993",
+   "id": "greenhouse:fivetran:153",
    "title": "Senior Software Engineer, Orchestration",
    "company": "Fivetran",
    "location": "Denver, Colorado, United States, AMER",
@@ -405212,10 +405251,10 @@
    "employer_link_type": "employer_website",
    "link_status": 200,
    "employer_link_status": 200,
-   "link_checked_at": "2026-12-31T05:59:16+00:00"
+   "link_checked_at": "2027-01-01T10:55:01+00:00"
   },
   {
-   "id": "greenhouse:fivetran:992",
+   "id": "greenhouse:fivetran:152",
    "title": "Senior Software Engineer, Orchestration",
    "company": "Fivetran",
    "location": "Oakland, California, United States",
@@ -405257,7 +405296,7 @@
    "employer_link_type": "employer_website",
    "link_status": 200,
    "employer_link_status": 200,
-   "link_checked_at": "2026-12-31T05:59:16+00:00"
+   "link_checked_at": "2027-01-01T10:55:01+00:00"
   },
   {
    "id": "ashby:binti:1095",
@@ -406907,7 +406946,7 @@
    "link_checked_at": "2027-01-01T05:07:50+00:00"
   },
   {
-   "id": "greenhouse:echodynecorp:1019",
+   "id": "greenhouse:echodynecorp:154",
    "title": "Software Engineer II, Manufacturing Test",
    "company": "Echodyne Corp",
    "location": "Kirkland, WA \u2013 Hybrid",
@@ -406948,8 +406987,8 @@
    "employer_link": "https://job-boards.greenhouse.io/echodynecorp",
    "employer_link_type": "employer_careers_board",
    "link_status": 200,
-   "employer_link_status": 403,
-   "link_checked_at": "2026-12-31T03:59:19+00:00"
+   "employer_link_status": 200,
+   "link_checked_at": "2027-01-01T10:55:01+00:00"
   },
   {
    "id": "greenhouse:divergent:803",
@@ -420249,7 +420288,7 @@
    "link_checked_at": "2027-01-01T08:57:27+00:00"
   },
   {
-   "id": "greenhouse:formlabs:1042",
+   "id": "greenhouse:formlabs:156",
    "title": "Senior Software Engineer",
    "company": "Formlabs",
    "location": "Budapest, Hungary",
@@ -420285,7 +420324,7 @@
    "employer_link_type": "employer_website",
    "link_status": 200,
    "employer_link_status": 200,
-   "link_checked_at": "2026-12-31T03:59:19+00:00"
+   "link_checked_at": "2027-01-01T10:55:01+00:00"
   },
   {
    "id": "lever:finix:1230",
@@ -420423,7 +420462,7 @@
    "link_checked_at": "2027-01-01T05:07:50+00:00"
   },
   {
-   "id": "ashby:wispr-flow:1030",
+   "id": "ashby:wispr-flow:155",
    "title": "Lead SDET",
    "company": "Wispr Flow",
    "location": "San Francisco",
@@ -420465,7 +420504,7 @@
    "employer_link_type": "employer_careers_board",
    "link_status": 200,
    "employer_link_status": 200,
-   "link_checked_at": "2026-12-31T05:59:16+00:00"
+   "link_checked_at": "2027-01-01T10:55:01+00:00"
   },
   {
    "id": "breezy:next-generation-inc:1228",
@@ -420810,7 +420849,7 @@
    "link_checked_at": "2026-12-21T02:59:00+00:00"
   },
   {
-   "id": "greenhouse:echodynecorp:1044",
+   "id": "greenhouse:echodynecorp:157",
    "title": "Principal Electrical Engineer, Accessories",
    "company": "Echodyne Corp",
    "location": "Kirkland, WA",
@@ -420851,8 +420890,8 @@
    "employer_link": "https://job-boards.greenhouse.io/echodynecorp",
    "employer_link_type": "employer_careers_board",
    "link_status": 200,
-   "employer_link_status": 403,
-   "link_checked_at": "2026-12-31T03:59:19+00:00"
+   "employer_link_status": 200,
+   "link_checked_at": "2027-01-01T10:55:01+00:00"
   },
   {
    "id": "greenhouse:brex:1135",
@@ -425223,7 +425262,7 @@
    "link_checked_at": "2027-01-01T01:16:22+00:00"
   },
   {
-   "id": "ashby:foundry-robotics:1286",
+   "id": "ashby:foundry-robotics:158",
    "title": "Staff Full-Stack Software Engineer",
    "company": "Foundry Robotics",
    "location": "Emeryville, CA",
@@ -425265,7 +425304,7 @@
    "employer_link_type": "employer_careers_board",
    "link_status": 200,
    "employer_link_status": 200,
-   "link_checked_at": "2026-12-31T02:05:32+00:00"
+   "link_checked_at": "2027-01-01T10:55:01+00:00"
   },
   {
    "id": "lever:zoox:1254",
@@ -428454,7 +428493,7 @@
    "link_checked_at": "2027-01-01T07:21:27+00:00"
   },
   {
-   "id": "ashby:wispr-flow:1054",
+   "id": "ashby:wispr-flow:159",
    "title": "Product Engineer, Systems Architect",
    "company": "Wispr Flow",
    "location": "San Francisco",
@@ -428496,10 +428535,10 @@
    "employer_link_type": "employer_careers_board",
    "link_status": 200,
    "employer_link_status": 200,
-   "link_checked_at": "2026-12-31T05:59:16+00:00"
+   "link_checked_at": "2027-01-01T10:55:01+00:00"
   },
   {
-   "id": "ashby:wispr-flow:1055",
+   "id": "ashby:wispr-flow:160",
    "title": "Platform Engineer, Enterprise",
    "company": "Wispr Flow",
    "location": "San Francisco",
@@ -428541,10 +428580,10 @@
    "employer_link_type": "employer_careers_board",
    "link_status": 200,
    "employer_link_status": 200,
-   "link_checked_at": "2026-12-31T05:59:16+00:00"
+   "link_checked_at": "2027-01-01T10:55:01+00:00"
   },
   {
-   "id": "ashby:wispr-flow:1056",
+   "id": "ashby:wispr-flow:161",
    "title": "AI Engineer, Internal Systems",
    "company": "Wispr Flow",
    "location": "San Francisco",
@@ -428586,7 +428625,7 @@
    "employer_link_type": "employer_careers_board",
    "link_status": 200,
    "employer_link_status": 200,
-   "link_checked_at": "2026-12-31T05:59:16+00:00"
+   "link_checked_at": "2027-01-01T10:55:01+00:00"
   },
   {
    "id": "ashby:langchain:1036",
@@ -430972,7 +431011,7 @@
    "link_checked_at": "2027-01-01T01:16:22+00:00"
   },
   {
-   "id": "greenhouse:fivetran:1062",
+   "id": "greenhouse:fivetran:162",
    "title": "Senior Staff Site Reliability Engineer",
    "company": "Fivetran",
    "location": "Oakland, California, United States, AMER",
@@ -431014,7 +431053,7 @@
    "employer_link_type": "employer_website",
    "link_status": 200,
    "employer_link_status": 200,
-   "link_checked_at": "2026-12-31T05:59:16+00:00"
+   "link_checked_at": "2027-01-01T10:55:01+00:00"
   },
   {
    "id": "greenhouse:datasystemsanalystsinc:1164",
@@ -432349,7 +432388,7 @@
    "link_checked_at": "2027-01-01T01:16:22+00:00"
   },
   {
-   "id": "ashby:mistral.ai:1177",
+   "id": "ashby:mistral.ai:163",
    "title": "Compute Solution Architect",
    "company": "Mistral AI",
    "location": "New York",
@@ -432385,7 +432424,7 @@
    "employer_link_type": "employer_careers_board",
    "link_status": 200,
    "employer_link_status": 200,
-   "link_checked_at": "2026-12-31T07:20:13+00:00"
+   "link_checked_at": "2027-01-01T10:55:01+00:00"
   },
   {
    "id": "greenhouse:coinbase:1170",
@@ -433084,7 +433123,7 @@
    "link_checked_at": "2027-01-01T07:21:27+00:00"
   },
   {
-   "id": "greenhouse:blackcanyonconsulting:1020",
+   "id": "greenhouse:blackcanyonconsulting:164",
    "title": "Senior Data Analyst",
    "company": "Black Canyon Consulting",
    "location": "Bethesda, Maryland",
@@ -433119,8 +433158,8 @@
    "employer_link": "https://job-boards.greenhouse.io/blackcanyonconsulting",
    "employer_link_type": "employer_careers_board",
    "link_status": 200,
-   "employer_link_status": 403,
-   "link_checked_at": "2026-12-31T02:58:12+00:00"
+   "employer_link_status": 200,
+   "link_checked_at": "2027-01-01T10:55:01+00:00"
   },
   {
    "id": "greenhouse:spacex:1220",
@@ -439734,7 +439773,7 @@
    "link_checked_at": "2027-01-01T07:21:27+00:00"
   },
   {
-   "id": "greenhouse:fivetran:1087",
+   "id": "greenhouse:fivetran:165",
    "title": "Senior Staff Software Engineer",
    "company": "Fivetran",
    "location": "Oakland, California, United States",
@@ -439776,7 +439815,7 @@
    "employer_link_type": "employer_website",
    "link_status": 200,
    "employer_link_status": 200,
-   "link_checked_at": "2026-12-31T05:59:16+00:00"
+   "link_checked_at": "2027-01-01T10:55:01+00:00"
   },
   {
    "id": "greenhouse:fastly:1188",
@@ -443494,7 +443533,7 @@
    "link_checked_at": "2027-01-01T04:00:27+00:00"
   },
   {
-   "id": "ashby:foundry-robotics:1346",
+   "id": "ashby:foundry-robotics:166",
    "title": "Network Engineer, Autonomous Factory",
    "company": "Foundry Robotics",
    "location": "Emeryville, CA",
@@ -443536,10 +443575,10 @@
    "employer_link_type": "employer_careers_board",
    "link_status": 200,
    "employer_link_status": 200,
-   "link_checked_at": "2026-12-31T02:05:32+00:00"
+   "link_checked_at": "2027-01-01T10:55:01+00:00"
   },
   {
-   "id": "ashby:foundry-robotics:1347",
+   "id": "ashby:foundry-robotics:167",
    "title": "Infrastructure Engineer",
    "company": "Foundry Robotics",
    "location": "Emeryville, CA",
@@ -443581,7 +443620,7 @@
    "employer_link_type": "employer_careers_board",
    "link_status": 200,
    "employer_link_status": 200,
-   "link_checked_at": "2026-12-31T02:05:32+00:00"
+   "link_checked_at": "2027-01-01T10:55:01+00:00"
   },
   {
    "id": "teamtailor:dcubed:1253",
@@ -445303,7 +445342,7 @@
    "link_checked_at": "2027-01-01T05:07:50+00:00"
   },
   {
-   "id": "ashby:mistral.ai:1203",
+   "id": "ashby:mistral.ai:168",
    "title": "Engineering Team Lead, Backend",
    "company": "Mistral AI",
    "location": "Paris",
@@ -445339,7 +445378,7 @@
    "employer_link_type": "employer_careers_board",
    "link_status": 200,
    "employer_link_status": 200,
-   "link_checked_at": "2026-12-31T07:20:13+00:00"
+   "link_checked_at": "2027-01-01T10:55:01+00:00"
   },
   {
    "id": "greenhouse:mediaalpha:1254",
@@ -451241,7 +451280,7 @@
    "link_checked_at": "2027-01-01T01:16:22+00:00"
   },
   {
-   "id": "greenhouse:echodynecorp:1124",
+   "id": "greenhouse:echodynecorp:169",
    "title": "Security Engineer II",
    "company": "Echodyne Corp",
    "location": "Kirkland, WA",
@@ -451282,11 +451321,11 @@
    "employer_link": "https://job-boards.greenhouse.io/echodynecorp",
    "employer_link_type": "employer_careers_board",
    "link_status": 200,
-   "employer_link_status": 403,
-   "link_checked_at": "2026-12-31T03:59:19+00:00"
+   "employer_link_status": 200,
+   "link_checked_at": "2027-01-01T10:55:01+00:00"
   },
   {
-   "id": "greenhouse:echodynecorp:1125",
+   "id": "greenhouse:echodynecorp:170",
    "title": "Security Architect",
    "company": "Echodyne Corp",
    "location": "Kirkland, WA",
@@ -451327,8 +451366,8 @@
    "employer_link": "https://job-boards.greenhouse.io/echodynecorp",
    "employer_link_type": "employer_careers_board",
    "link_status": 200,
-   "employer_link_status": 403,
-   "link_checked_at": "2026-12-31T03:59:19+00:00"
+   "employer_link_status": 200,
+   "link_checked_at": "2027-01-01T10:55:01+00:00"
   },
   {
    "id": "greenhouse:samsungsemiconductor:1467",
@@ -454571,7 +454610,7 @@
    "link_checked_at": "2027-01-01T04:00:27+00:00"
   },
   {
-   "id": "greenhouse:caronsale:1131",
+   "id": "greenhouse:caronsale:171",
    "title": "Senior Salesforce Developer (m/w/d)",
    "company": "CarOnSale",
    "location": "Munich, Germany",
@@ -454606,11 +454645,11 @@
    "employer_link": "https://job-boards.greenhouse.io/caronsale",
    "employer_link_type": "employer_careers_board",
    "link_status": 200,
-   "employer_link_status": 403,
-   "link_checked_at": "2026-12-31T03:59:19+00:00"
+   "employer_link_status": 200,
+   "link_checked_at": "2027-01-01T10:55:01+00:00"
   },
   {
-   "id": "greenhouse:caronsale:1132",
+   "id": "greenhouse:caronsale:172",
    "title": "Senior Salesforce Developer (m/w/d)",
    "company": "CarOnSale",
    "location": "Berlin, Germany",
@@ -454645,8 +454684,8 @@
    "employer_link": "https://job-boards.greenhouse.io/caronsale",
    "employer_link_type": "employer_careers_board",
    "link_status": 200,
-   "employer_link_status": 403,
-   "link_checked_at": "2026-12-31T03:59:19+00:00"
+   "employer_link_status": 200,
+   "link_checked_at": "2027-01-01T10:55:01+00:00"
   },
   {
    "id": "ashby:suno:1276",
@@ -463818,7 +463857,7 @@
    "link_checked_at": "2027-01-01T01:16:22+00:00"
   },
   {
-   "id": "greenhouse:echodynecorp:1153",
+   "id": "greenhouse:echodynecorp:173",
    "title": "Software Engineer II, Embedded",
    "company": "Echodyne Corp",
    "location": "Kirkland, WA \u2013 Hybrid",
@@ -463859,8 +463898,8 @@
    "employer_link": "https://job-boards.greenhouse.io/echodynecorp",
    "employer_link_type": "employer_careers_board",
    "link_status": 200,
-   "employer_link_status": 403,
-   "link_checked_at": "2026-12-31T03:59:19+00:00"
+   "employer_link_status": 200,
+   "link_checked_at": "2027-01-01T10:55:01+00:00"
   },
   {
    "id": "greenhouse:chainguard:1195",
@@ -475089,7 +475128,7 @@
    "link_checked_at": "2027-01-01T08:57:27+00:00"
   },
   {
-   "id": "greenhouse:caronsale:1179",
+   "id": "greenhouse:caronsale:174",
    "title": "Senior Backend Engineer (m/w/d)",
    "company": "CarOnSale",
    "location": "Munich, Germany",
@@ -475124,8 +475163,8 @@
    "employer_link": "https://job-boards.greenhouse.io/caronsale",
    "employer_link_type": "employer_careers_board",
    "link_status": 200,
-   "employer_link_status": 403,
-   "link_checked_at": "2026-12-31T03:59:19+00:00"
+   "employer_link_status": 200,
+   "link_checked_at": "2027-01-01T10:55:01+00:00"
   },
   {
    "id": "greenhouse:turing:1339",
@@ -479893,7 +479932,7 @@
    "link_checked_at": "2027-01-01T09:56:28+00:00"
   },
   {
-   "id": "greenhouse:caronsale:1184",
+   "id": "greenhouse:caronsale:175",
    "title": "Senior Backend Engineer (m/w/d)",
    "company": "CarOnSale",
    "location": "Berlin, Germany",
@@ -479928,8 +479967,8 @@
    "employer_link": "https://job-boards.greenhouse.io/caronsale",
    "employer_link_type": "employer_careers_board",
    "link_status": 200,
-   "employer_link_status": 403,
-   "link_checked_at": "2026-12-31T03:59:19+00:00"
+   "employer_link_status": 200,
+   "link_checked_at": "2027-01-01T10:55:01+00:00"
   },
   {
    "id": "greenhouse:applovin:1357",
@@ -488845,7 +488884,7 @@
    "link_checked_at": "2027-01-01T06:03:16+00:00"
   },
   {
-   "id": "lever:circadiahealth:1137",
+   "id": "lever:circadiahealth:176",
    "title": "Senior Design Quality Engineer",
    "company": "Circadia Health",
    "location": "Los Angeles, CA",
@@ -488887,7 +488926,7 @@
    "employer_link_type": "employer_careers_board",
    "link_status": 200,
    "employer_link_status": 200,
-   "link_checked_at": "2026-12-31T02:58:12+00:00"
+   "link_checked_at": "2027-01-01T10:55:01+00:00"
   },
   {
    "id": "greenhouse:alloy:1226",
@@ -489226,7 +489265,7 @@
    "link_checked_at": "2027-01-01T07:21:27+00:00"
   },
   {
-   "id": "greenhouse:formlabs:1200",
+   "id": "greenhouse:formlabs:178",
    "title": "Director of Embedded Systems",
    "company": "Formlabs",
    "location": "Boston, MA",
@@ -489268,7 +489307,7 @@
    "employer_link_type": "employer_website",
    "link_status": 200,
    "employer_link_status": 200,
-   "link_checked_at": "2026-12-31T03:59:19+00:00"
+   "link_checked_at": "2027-01-01T10:55:01+00:00"
   },
   {
    "id": "greenhouse:faradayfuture:1497",
@@ -489523,7 +489562,7 @@
    "link_checked_at": "2027-01-01T04:00:27+00:00"
   },
   {
-   "id": "ashby:mistral.ai:1336",
+   "id": "ashby:mistral.ai:177",
    "title": "Engineering Manager, Inference",
    "company": "Mistral AI",
    "location": "New York",
@@ -489559,7 +489598,7 @@
    "employer_link_type": "employer_careers_board",
    "link_status": 200,
    "employer_link_status": 200,
-   "link_checked_at": "2026-12-31T07:20:13+00:00"
+   "link_checked_at": "2027-01-01T10:55:01+00:00"
   },
   {
    "id": "greenhouse:ebury:1346",
@@ -491896,7 +491935,7 @@
    "link_checked_at": "2027-01-01T09:56:28+00:00"
   },
   {
-   "id": "smartrecruiters:Hiflylabs:1338",
+   "id": "smartrecruiters:Hiflylabs:179",
    "title": "Databricks Senior Solutions Architect _ Brazil_ Contractor",
    "company": "Hiflylabs",
    "location": "Blumenau, SC, Brazil",
@@ -491932,7 +491971,7 @@
    "employer_link_type": "employer_careers_board",
    "link_status": 200,
    "employer_link_status": 200,
-   "link_checked_at": "2026-12-31T07:20:13+00:00"
+   "link_checked_at": "2027-01-01T10:55:01+00:00"
   },
   {
    "id": "ashby:apollo:1244",
@@ -495298,7 +495337,7 @@
    "link_checked_at": "2027-01-01T02:18:24+00:00"
   },
   {
-   "id": "ashby:foundry-robotics:1523",
+   "id": "ashby:foundry-robotics:180",
    "title": "Senior Robotics Control Engineer",
    "company": "Foundry Robotics",
    "location": "Emeryville, CA",
@@ -495340,7 +495379,7 @@
    "employer_link_type": "employer_careers_board",
    "link_status": 200,
    "employer_link_status": 200,
-   "link_checked_at": "2026-12-31T02:05:32+00:00"
+   "link_checked_at": "2027-01-01T10:55:01+00:00"
   },
   {
    "id": "greenhouse:dlrgroup:1252",
@@ -498481,7 +498520,7 @@
    "link_checked_at": "2027-01-01T07:21:27+00:00"
   },
   {
-   "id": "ashby:foundry-robotics:1537",
+   "id": "ashby:foundry-robotics:181",
    "title": "Lead Robotics Platform Engineer",
    "company": "Foundry Robotics",
    "location": "Emeryville, CA",
@@ -498523,7 +498562,7 @@
    "employer_link_type": "employer_careers_board",
    "link_status": 200,
    "employer_link_status": 200,
-   "link_checked_at": "2026-12-31T02:05:32+00:00"
+   "link_checked_at": "2027-01-01T10:55:01+00:00"
   },
   {
    "id": "greenhouse:wrike:1259",
@@ -499510,7 +499549,7 @@
    "link_checked_at": "2027-01-01T01:16:22+00:00"
   },
   {
-   "id": "greenhouse:echodynecorp:1225",
+   "id": "greenhouse:echodynecorp:182",
    "title": "Senior Systems Architect, Radar Development",
    "company": "Echodyne Corp",
    "location": "Kirkland, WA",
@@ -499551,11 +499590,11 @@
    "employer_link": "https://job-boards.greenhouse.io/echodynecorp",
    "employer_link_type": "employer_careers_board",
    "link_status": 200,
-   "employer_link_status": 403,
-   "link_checked_at": "2026-12-31T03:59:19+00:00"
+   "employer_link_status": 200,
+   "link_checked_at": "2027-01-01T10:55:01+00:00"
   },
   {
-   "id": "greenhouse:echodynecorp:1226",
+   "id": "greenhouse:echodynecorp:183",
    "title": "Principal Systems Architect, Radar Development",
    "company": "Echodyne Corp",
    "location": "Kirkland, WA",
@@ -499596,8 +499635,8 @@
    "employer_link": "https://job-boards.greenhouse.io/echodynecorp",
    "employer_link_type": "employer_careers_board",
    "link_status": 200,
-   "employer_link_status": 403,
-   "link_checked_at": "2026-12-31T03:59:19+00:00"
+   "employer_link_status": 200,
+   "link_checked_at": "2027-01-01T10:55:01+00:00"
   },
   {
    "id": "greenhouse:airbnb:1007",
@@ -502348,7 +502387,7 @@
    "link_checked_at": "2027-01-01T09:56:28+00:00"
   },
   {
-   "id": "ashby:wispr-flow:1231",
+   "id": "ashby:wispr-flow:184",
    "title": "Platform Engineer, Product Security",
    "company": "Wispr Flow",
    "location": "San Francisco",
@@ -502390,10 +502429,10 @@
    "employer_link_type": "employer_careers_board",
    "link_status": 200,
    "employer_link_status": 200,
-   "link_checked_at": "2026-12-31T05:59:16+00:00"
+   "link_checked_at": "2027-01-01T10:55:01+00:00"
   },
   {
-   "id": "ashby:wispr-flow:1232",
+   "id": "ashby:wispr-flow:185",
    "title": "Platform Engineer, Infrastructure",
    "company": "Wispr Flow",
    "location": "San Francisco",
@@ -502435,10 +502474,10 @@
    "employer_link_type": "employer_careers_board",
    "link_status": 200,
    "employer_link_status": 200,
-   "link_checked_at": "2026-12-31T05:59:16+00:00"
+   "link_checked_at": "2027-01-01T10:55:01+00:00"
   },
   {
-   "id": "ashby:wispr-flow:1233",
+   "id": "ashby:wispr-flow:186",
    "title": "Platform Engineer, Billing Systems",
    "company": "Wispr Flow",
    "location": "San Francisco",
@@ -502480,10 +502519,10 @@
    "employer_link_type": "employer_careers_board",
    "link_status": 200,
    "employer_link_status": 200,
-   "link_checked_at": "2026-12-31T05:59:16+00:00"
+   "link_checked_at": "2027-01-01T10:55:01+00:00"
   },
   {
-   "id": "ashby:wispr-flow:1234",
+   "id": "ashby:wispr-flow:187",
    "title": "Design Engineer, Mobile",
    "company": "Wispr Flow",
    "location": "San Francisco",
@@ -502525,7 +502564,7 @@
    "employer_link_type": "employer_careers_board",
    "link_status": 200,
    "employer_link_status": 200,
-   "link_checked_at": "2026-12-31T05:59:16+00:00"
+   "link_checked_at": "2027-01-01T10:55:01+00:00"
   },
   {
    "id": "ashby:sauna.ai:1430",
@@ -506572,7 +506611,7 @@
    "link_checked_at": "2027-01-01T01:16:22+00:00"
   },
   {
-   "id": "greenhouse:echodynecorp:1246",
+   "id": "greenhouse:echodynecorp:188",
    "title": "Test Engineer II, Software",
    "company": "Echodyne Corp",
    "location": "Kirkland, WA",
@@ -506613,11 +506652,11 @@
    "employer_link": "https://job-boards.greenhouse.io/echodynecorp",
    "employer_link_type": "employer_careers_board",
    "link_status": 200,
-   "employer_link_status": 403,
-   "link_checked_at": "2026-12-31T03:59:19+00:00"
+   "employer_link_status": 200,
+   "link_checked_at": "2027-01-01T10:55:01+00:00"
   },
   {
-   "id": "greenhouse:echodynecorp:1247",
+   "id": "greenhouse:echodynecorp:189",
    "title": "Senior Test Engineer, Embedded Firmware",
    "company": "Echodyne Corp",
    "location": "Kirkland, WA",
@@ -506658,8 +506697,8 @@
    "employer_link": "https://job-boards.greenhouse.io/echodynecorp",
    "employer_link_type": "employer_careers_board",
    "link_status": 200,
-   "employer_link_status": 403,
-   "link_checked_at": "2026-12-31T03:59:19+00:00"
+   "employer_link_status": 200,
+   "link_checked_at": "2027-01-01T10:55:01+00:00"
   },
   {
    "id": "greenhouse:nerostechnologies:1019",
@@ -509740,7 +509779,7 @@
    "link_checked_at": "2027-01-01T01:16:22+00:00"
   },
   {
-   "id": "greenhouse:blackcanyonconsulting:1181",
+   "id": "greenhouse:blackcanyonconsulting:190",
    "title": "Front-End Technical Lead \u2013 Wagtail CMS",
    "company": "Black Canyon Consulting",
    "location": "Bethesda, Maryland",
@@ -509775,8 +509814,8 @@
    "employer_link": "https://job-boards.greenhouse.io/blackcanyonconsulting",
    "employer_link_type": "employer_careers_board",
    "link_status": 200,
-   "employer_link_status": 403,
-   "link_checked_at": "2026-12-31T02:58:12+00:00"
+   "employer_link_status": 200,
+   "link_checked_at": "2027-01-01T10:55:01+00:00"
   },
   {
    "id": "greenhouse:beyondtrust:1567",
@@ -513547,7 +513586,7 @@
    "link_checked_at": "2027-01-01T05:07:50+00:00"
   },
   {
-   "id": "smartrecruiters:Hiflylabs:1394",
+   "id": "smartrecruiters:Hiflylabs:191",
    "title": "Databricks Senior Solutions Architect _ Europe-Based Contractor",
    "company": "Hiflylabs",
    "location": "Budapest, , Hungary",
@@ -513583,7 +513622,7 @@
    "employer_link_type": "employer_careers_board",
    "link_status": 200,
    "employer_link_status": 200,
-   "link_checked_at": "2026-12-31T07:20:13+00:00"
+   "link_checked_at": "2027-01-01T10:55:01+00:00"
   },
   {
    "id": "smartrecruiters:KOSTALGroup:1269",
@@ -514387,7 +514426,7 @@
    "link_checked_at": "2027-01-01T04:00:27+00:00"
   },
   {
-   "id": "greenhouse:fivetran:1263",
+   "id": "greenhouse:fivetran:192",
    "title": "Customer Solutions Architect (Austin)",
    "company": "Fivetran",
    "location": "Austin, Texas, United States, AMER",
@@ -514429,7 +514468,7 @@
    "employer_link_type": "employer_website",
    "link_status": 200,
    "employer_link_status": 200,
-   "link_checked_at": "2026-12-31T05:59:16+00:00"
+   "link_checked_at": "2027-01-01T10:55:01+00:00"
   },
   {
    "id": "greenhouse:twilio:1457",
@@ -516541,7 +516580,7 @@
    "link_checked_at": "2026-12-28T07:37:46+00:00"
   },
   {
-   "id": "greenhouse:omadahealth:1404",
+   "id": "greenhouse:omadahealth:193",
    "title": "Senior Software Engineer, Data Platform",
    "company": "Omada Health",
    "location": "Remote, USA",
@@ -516576,8 +516615,8 @@
    "employer_link": "https://job-boards.greenhouse.io/omadahealth",
    "employer_link_type": "employer_careers_board",
    "link_status": 200,
-   "employer_link_status": 403,
-   "link_checked_at": "2026-12-31T07:20:13+00:00"
+   "employer_link_status": 200,
+   "link_checked_at": "2027-01-01T10:55:01+00:00"
   },
   {
    "id": "greenhouse:lightmatter:1687",
@@ -517213,7 +517252,7 @@
    "link_checked_at": "2027-01-01T09:56:28+00:00"
   },
   {
-   "id": "greenhouse:echodynecorp:1266",
+   "id": "greenhouse:echodynecorp:195",
    "title": "Senior Software Engineer - IoT Platform",
    "company": "Echodyne Corp",
    "location": "Kirkland, WA",
@@ -517253,9 +517292,9 @@
    "employer_careers_url": "https://job-boards.greenhouse.io/echodynecorp",
    "employer_link": "https://job-boards.greenhouse.io/echodynecorp",
    "employer_link_type": "employer_careers_board",
-   "link_status": 403,
-   "employer_link_status": 403,
-   "link_checked_at": "2026-12-31T03:59:19+00:00"
+   "link_status": 200,
+   "employer_link_status": 200,
+   "link_checked_at": "2027-01-01T10:55:01+00:00"
   },
   {
    "id": "greenhouse:airbnb:1048",
@@ -518350,7 +518389,7 @@
    "link_checked_at": "2027-01-01T05:07:50+00:00"
   },
   {
-   "id": "greenhouse:fivetran:1275",
+   "id": "greenhouse:fivetran:194",
    "title": "Senior Solutions Architect, Enterprise",
    "company": "Fivetran",
    "location": "Remote, Washington, United States, AMER",
@@ -518392,7 +518431,7 @@
    "employer_link_type": "employer_website",
    "link_status": 200,
    "employer_link_status": 200,
-   "link_checked_at": "2026-12-31T05:59:16+00:00"
+   "link_checked_at": "2027-01-01T10:55:01+00:00"
   },
   {
    "id": "greenhouse:coreweave:1431",
@@ -518641,7 +518680,7 @@
    "link_checked_at": "2027-01-01T07:21:27+00:00"
   },
   {
-   "id": "greenhouse:formlabs:1268",
+   "id": "greenhouse:formlabs:196",
    "title": "Software Engineer, Form Now",
    "company": "Formlabs",
    "location": "Billerica, Massachusetts, United States",
@@ -518683,10 +518722,10 @@
    "employer_link_type": "employer_website",
    "link_status": 200,
    "employer_link_status": 200,
-   "link_checked_at": "2026-12-31T03:59:19+00:00"
+   "link_checked_at": "2027-01-01T10:55:01+00:00"
   },
   {
-   "id": "greenhouse:formlabs:1269",
+   "id": "greenhouse:formlabs:197",
    "title": "Lead Full Stack Software Engineer",
    "company": "Formlabs",
    "location": "Budapest",
@@ -518722,7 +518761,7 @@
    "employer_link_type": "employer_website",
    "link_status": 200,
    "employer_link_status": 200,
-   "link_checked_at": "2026-12-31T03:59:19+00:00"
+   "link_checked_at": "2027-01-01T10:55:01+00:00"
   },
   {
    "id": "greenhouse:eplusinc:1049",
@@ -520321,7 +520360,7 @@
    "link_checked_at": "2026-12-29T07:29:41+00:00"
   },
   {
-   "id": "greenhouse:echodynecorp:1279",
+   "id": "greenhouse:echodynecorp:198",
    "title": "Principal Software Engineer, Cloud Platform",
    "company": "Echodyne Corp",
    "location": "Kirkland, WA",
@@ -520361,9 +520400,9 @@
    "employer_careers_url": "https://job-boards.greenhouse.io/echodynecorp",
    "employer_link": "https://job-boards.greenhouse.io/echodynecorp",
    "employer_link_type": "employer_careers_board",
-   "link_status": 403,
-   "employer_link_status": 403,
-   "link_checked_at": "2026-12-31T03:59:19+00:00"
+   "link_status": 200,
+   "employer_link_status": 200,
+   "link_checked_at": "2027-01-01T10:55:01+00:00"
   },
   {
    "id": "ashby:suno:1460",
@@ -522064,7 +522103,7 @@
    "link_checked_at": "2026-12-22T04:58:12+00:00"
   },
   {
-   "id": "ashby:mistral.ai:1417",
+   "id": "ashby:mistral.ai:199",
    "title": "Infrastructure Solution Architect",
    "company": "Mistral AI",
    "location": "Paris",
@@ -522100,7 +522139,7 @@
    "employer_link_type": "employer_careers_board",
    "link_status": 200,
    "employer_link_status": 200,
-   "link_checked_at": "2026-12-31T07:20:13+00:00"
+   "link_checked_at": "2027-01-01T10:55:01+00:00"
   },
   {
    "id": "greenhouse:scaleai:1602",
@@ -523562,7 +523601,7 @@
    "link_checked_at": "2027-01-01T02:18:24+00:00"
   },
   {
-   "id": "ashby:mistral.ai:1421",
+   "id": "ashby:mistral.ai:200",
    "title": "Partner Solution Architect - Munich",
    "company": "Mistral AI",
    "location": "Munich",
@@ -523598,7 +523637,7 @@
    "employer_link_type": "employer_careers_board",
    "link_status": 200,
    "employer_link_status": 200,
-   "link_checked_at": "2026-12-31T07:20:13+00:00"
+   "link_checked_at": "2027-01-01T10:55:01+00:00"
   },
   {
    "id": "ashby:envoy:1474",
