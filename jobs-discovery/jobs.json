@@ -1,7 +1,7 @@
 {
  "meta": {
   "count": 12593,
-  "updated_at": "2027-01-02T07:59:50+00:00",
+  "updated_at": "2027-01-02T08:51:39+00:00",
   "scope_label": "EU+US employer-direct + aggregator tech/QA jobs; salary only if disclosed; visa only if explicitly stated."
  },
  "jobs": [
@@ -792,7 +792,7 @@
    "link_checked_at": "2027-01-02T07:03:03+00:00"
   },
   {
-   "id": "ashby:tutor-intelligence:7",
+   "id": "ashby:tutor-intelligence:1",
    "title": "Mechanical Engineer, Robotics (Early Career)",
    "company": "Tutor Intelligence",
    "location": "Watertown, MA",
@@ -834,10 +834,10 @@
    "employer_link_type": "employer_careers_board",
    "link_status": 200,
    "employer_link_status": 200,
-   "link_checked_at": "2027-01-01T08:57:27+00:00"
+   "link_checked_at": "2027-01-02T08:51:30+00:00"
   },
   {
-   "id": "ashby:tutor-intelligence:8",
+   "id": "ashby:tutor-intelligence:2",
    "title": "Mechanical Engineer, Robotics",
    "company": "Tutor Intelligence",
    "location": "Watertown, MA",
@@ -879,10 +879,10 @@
    "employer_link_type": "employer_careers_board",
    "link_status": 200,
    "employer_link_status": 200,
-   "link_checked_at": "2027-01-01T08:57:27+00:00"
+   "link_checked_at": "2027-01-02T08:51:30+00:00"
   },
   {
-   "id": "ashby:tutor-intelligence:9",
+   "id": "ashby:tutor-intelligence:3",
    "title": "Electrical Engineer, Robotics (Early Career)",
    "company": "Tutor Intelligence",
    "location": "Watertown, MA",
@@ -924,10 +924,10 @@
    "employer_link_type": "employer_careers_board",
    "link_status": 200,
    "employer_link_status": 200,
-   "link_checked_at": "2027-01-01T08:57:27+00:00"
+   "link_checked_at": "2027-01-02T08:51:30+00:00"
   },
   {
-   "id": "ashby:tutor-intelligence:10",
+   "id": "ashby:tutor-intelligence:4",
    "title": "Electrical Engineer, Robotics",
    "company": "Tutor Intelligence",
    "location": "Watertown, MA",
@@ -969,7 +969,7 @@
    "employer_link_type": "employer_careers_board",
    "link_status": 200,
    "employer_link_status": 200,
-   "link_checked_at": "2027-01-01T08:57:27+00:00"
+   "link_checked_at": "2027-01-02T08:51:30+00:00"
   },
   {
    "id": "smartrecruiters:SopraSteria1:3",
@@ -1011,7 +1011,7 @@
    "link_checked_at": "2027-01-02T04:54:31+00:00"
   },
   {
-   "id": "greenhouse:justworks:1",
+   "id": "greenhouse:justworks:6",
    "title": "Senior IT Support Engineer",
    "company": "Justworks",
    "location": "New York, New York",
@@ -1046,8 +1046,8 @@
    "employer_link": "https://job-boards.greenhouse.io/justworks",
    "employer_link_type": "employer_careers_board",
    "link_status": 200,
-   "employer_link_status": 403,
-   "link_checked_at": "2027-01-01T01:16:22+00:00"
+   "employer_link_status": 200,
+   "link_checked_at": "2027-01-02T08:51:30+00:00"
   },
   {
    "id": "ashby:endurance-energy:9",
@@ -3462,7 +3462,7 @@
    "link_checked_at": "2027-01-02T07:59:00+00:00"
   },
   {
-   "id": "bamboohr:lunaroutpost:1",
+   "id": "bamboohr:lunaroutpost:5",
    "title": "Senior Space Robotics Engineer \u2013 Swarm Perception",
    "company": "Lunaroutpost",
    "location": "Golden, Colorado, United States",
@@ -3504,7 +3504,7 @@
    "employer_link_type": "employer_careers_board",
    "link_status": 200,
    "employer_link_status": 200,
-   "link_checked_at": "2027-01-01T09:56:28+00:00"
+   "link_checked_at": "2027-01-02T08:51:30+00:00"
   },
   {
    "id": "ashby:lumin-digital:2",
@@ -6903,7 +6903,7 @@
    "link_checked_at": "2027-01-02T07:03:03+00:00"
   },
   {
-   "id": "greenhouse:alpineeagle:89",
+   "id": "greenhouse:alpineeagle:9",
    "title": "IT Lead (m/f/d)",
    "company": "Alpine Eagle GmbH",
    "location": "Munich or Karlsruhe, Germany",
@@ -6938,8 +6938,8 @@
    "employer_link": "https://job-boards.greenhouse.io/alpineeagle",
    "employer_link_type": "employer_careers_board",
    "link_status": 200,
-   "employer_link_status": 403,
-   "link_checked_at": "2027-01-01T04:00:27+00:00"
+   "employer_link_status": 200,
+   "link_checked_at": "2027-01-02T08:51:30+00:00"
   },
   {
    "id": "ashby:collective:43",
@@ -6987,7 +6987,7 @@
    "link_checked_at": "2027-01-02T07:59:00+00:00"
   },
   {
-   "id": "ashby:perplexity:23",
+   "id": "ashby:perplexity:7",
    "title": "Member of Technical Staff (AI Software Engineer, Agent Engine)",
    "company": "Perplexity",
    "location": "San Francisco",
@@ -7029,10 +7029,10 @@
    "employer_link_type": "employer_careers_board",
    "link_status": 200,
    "employer_link_status": 200,
-   "link_checked_at": "2027-01-01T01:16:22+00:00"
+   "link_checked_at": "2027-01-02T08:51:30+00:00"
   },
   {
-   "id": "ashby:perplexity:24",
+   "id": "ashby:perplexity:8",
    "title": "Engineering Manager (Agent Engine)",
    "company": "Perplexity",
    "location": "San Francisco",
@@ -7074,7 +7074,7 @@
    "employer_link_type": "employer_careers_board",
    "link_status": 200,
    "employer_link_status": 200,
-   "link_checked_at": "2027-01-01T01:16:22+00:00"
+   "link_checked_at": "2027-01-02T08:51:30+00:00"
   },
   {
    "id": "ashby:opengov:27",
@@ -14277,7 +14277,7 @@
    "link_checked_at": "2027-01-02T07:59:00+00:00"
   },
   {
-   "id": "ashby:perplexity:35",
+   "id": "ashby:perplexity:10",
    "title": "Member of Technical Staff (Software Engineer, AI Policy and Strategic Initiatives)",
    "company": "Perplexity",
    "location": "San Francisco",
@@ -14319,7 +14319,7 @@
    "employer_link_type": "employer_careers_board",
    "link_status": 200,
    "employer_link_status": 200,
-   "link_checked_at": "2027-01-01T01:16:22+00:00"
+   "link_checked_at": "2027-01-02T08:51:30+00:00"
   },
   {
    "id": "ashby:opengov:38",
@@ -26037,7 +26037,7 @@
    "link_checked_at": "2027-01-02T02:54:12+00:00"
   },
   {
-   "id": "recruitee:technicaengineeringgmbh:41",
+   "id": "recruitee:technicaengineeringgmbh:11",
    "title": "Test Engineer f\u00fcr automatisiertes Testing - Digital Key (m/w/d) in Ingolstadt",
    "company": "Technica Engineering GmbH",
    "location": "Gaimersheim, Bayern, Germany",
@@ -26079,7 +26079,7 @@
    "employer_link_type": "employer_careers_board",
    "link_status": 200,
    "employer_link_status": 200,
-   "link_checked_at": "2027-01-01T09:56:28+00:00"
+   "link_checked_at": "2027-01-02T08:51:30+00:00"
   },
   {
    "id": "greenhouse:ultimagenomics:26",
@@ -31161,7 +31161,7 @@
    "link_checked_at": "2027-01-02T03:54:42+00:00"
   },
   {
-   "id": "breezy:reveleer:53",
+   "id": "breezy:reveleer:12",
    "title": "Solutions Architect",
    "company": "Reveleer",
    "location": "United States Remote",
@@ -31203,7 +31203,7 @@
    "employer_link_type": "employer_careers_board",
    "link_status": 200,
    "employer_link_status": 200,
-   "link_checked_at": "2027-01-01T02:18:24+00:00"
+   "link_checked_at": "2027-01-02T08:51:30+00:00"
   },
   {
    "id": "personio:proliance:100",
@@ -84507,7 +84507,7 @@
    "link_checked_at": "2027-01-02T07:03:03+00:00"
   },
   {
-   "id": "teamtailor:itracing-1749199701:176",
+   "id": "teamtailor:itracing-1749199701:13",
    "title": "IAM Technical Lead F/H/X",
    "company": "I-TRACING",
    "location": "Courbevoie, France, FR",
@@ -84543,7 +84543,7 @@
    "employer_link_type": "employer_careers_board",
    "link_status": 200,
    "employer_link_status": 200,
-   "link_checked_at": "2027-01-01T07:21:27+00:00"
+   "link_checked_at": "2027-01-02T08:51:30+00:00"
   },
   {
    "id": "ashby:Foundational Industries:191",
@@ -90822,7 +90822,7 @@
    "link_checked_at": "2027-01-02T02:54:12+00:00"
   },
   {
-   "id": "ashby:perplexity:215",
+   "id": "ashby:perplexity:14",
    "title": "Member of Technical Staff (Application Security Engineer)",
    "company": "Perplexity",
    "location": "San Francisco",
@@ -90864,7 +90864,7 @@
    "employer_link_type": "employer_careers_board",
    "link_status": 200,
    "employer_link_status": 200,
-   "link_checked_at": "2027-01-01T01:16:22+00:00"
+   "link_checked_at": "2027-01-02T08:51:30+00:00"
   },
   {
    "id": "ashby:apex-technology-inc:170",
@@ -99093,7 +99093,7 @@
    "link_checked_at": "2027-01-02T05:50:12+00:00"
   },
   {
-   "id": "recruitee:gridscale:156",
+   "id": "recruitee:gridscale:17",
    "title": "Senior SRE \u2013 OpenStack & Bare Metal (m/f/d)",
    "company": "gridscale GmbH",
    "location": "K\u00f6ln, Nordrhein-Westfalen, Deutschland",
@@ -99129,7 +99129,7 @@
    "employer_link_type": "employer_website",
    "link_status": 200,
    "employer_link_status": 200,
-   "link_checked_at": "2027-01-01T06:03:16+00:00"
+   "link_checked_at": "2027-01-02T08:51:30+00:00"
   },
   {
    "id": "smartrecruiters:DeltaElectronics:232",
@@ -103719,7 +103719,7 @@
    "link_checked_at": "2027-01-02T04:54:31+00:00"
   },
   {
-   "id": "greenhouse:justworks:244",
+   "id": "greenhouse:justworks:15",
    "title": "Senior Customer Support Systems Administrator",
    "company": "Justworks",
    "location": "Phoenix, Arizona",
@@ -103754,11 +103754,11 @@
    "employer_link": "https://job-boards.greenhouse.io/justworks",
    "employer_link_type": "employer_careers_board",
    "link_status": 200,
-   "employer_link_status": 403,
-   "link_checked_at": "2027-01-01T01:16:22+00:00"
+   "employer_link_status": 200,
+   "link_checked_at": "2027-01-02T08:51:30+00:00"
   },
   {
-   "id": "greenhouse:justworks:245",
+   "id": "greenhouse:justworks:16",
    "title": "Senior Customer Support Systems Administrator",
    "company": "Justworks",
    "location": "Tampa, Florida",
@@ -103793,8 +103793,8 @@
    "employer_link": "https://job-boards.greenhouse.io/justworks",
    "employer_link_type": "employer_careers_board",
    "link_status": 200,
-   "employer_link_status": 403,
-   "link_checked_at": "2027-01-01T01:16:22+00:00"
+   "employer_link_status": 200,
+   "link_checked_at": "2027-01-02T08:51:30+00:00"
   },
   {
    "id": "ashby:haydenai:189",
@@ -109546,7 +109546,7 @@
    "link_checked_at": "2027-01-02T03:54:42+00:00"
   },
   {
-   "id": "ashby:tutor-intelligence:256",
+   "id": "ashby:tutor-intelligence:18",
    "title": "Senior Robotics Deployment Manager",
    "company": "Tutor Intelligence",
    "location": "Watertown, MA",
@@ -109588,7 +109588,7 @@
    "employer_link_type": "employer_careers_board",
    "link_status": 200,
    "employer_link_status": 200,
-   "link_checked_at": "2027-01-01T08:57:27+00:00"
+   "link_checked_at": "2027-01-02T08:51:30+00:00"
   },
   {
    "id": "greenhouse:torq:248",
@@ -127210,7 +127210,7 @@
    "link_checked_at": "2027-01-02T05:50:12+00:00"
   },
   {
-   "id": "greenhouse:justworks:321",
+   "id": "greenhouse:justworks:20",
    "title": "Senior Customer Support Systems Administrator",
    "company": "Justworks",
    "location": "New York, New York",
@@ -127245,8 +127245,8 @@
    "employer_link": "https://job-boards.greenhouse.io/justworks",
    "employer_link_type": "employer_careers_board",
    "link_status": 200,
-   "employer_link_status": 403,
-   "link_checked_at": "2027-01-01T01:16:22+00:00"
+   "employer_link_status": 200,
+   "link_checked_at": "2027-01-02T08:51:30+00:00"
   },
   {
    "id": "greenhouse:instacart:178",
@@ -127786,7 +127786,7 @@
    "link_checked_at": "2027-01-02T02:00:16+00:00"
   },
   {
-   "id": "ashby:perplexity:320",
+   "id": "ashby:perplexity:19",
    "title": "Member of Technical Staff (Software Engineer, Voice Products)",
    "company": "Perplexity",
    "location": "San Francisco",
@@ -127828,7 +127828,7 @@
    "employer_link_type": "employer_careers_board",
    "link_status": 200,
    "employer_link_status": 200,
-   "link_checked_at": "2027-01-01T01:16:22+00:00"
+   "link_checked_at": "2027-01-02T08:51:30+00:00"
   },
   {
    "id": "bamboohr:pemcco:336",
@@ -139333,7 +139333,7 @@
    "link_checked_at": "2027-01-02T04:54:31+00:00"
   },
   {
-   "id": "greenhouse:cloverhealth:247",
+   "id": "greenhouse:cloverhealth:22",
    "title": "QA Analyst",
    "company": "Clover Health",
    "location": "Houston, Texas, United States",
@@ -139374,8 +139374,8 @@
    "employer_link": "https://job-boards.greenhouse.io/cloverhealth",
    "employer_link_type": "employer_careers_board",
    "link_status": 200,
-   "employer_link_status": 403,
-   "link_checked_at": "2027-01-01T06:03:16+00:00"
+   "employer_link_status": 200,
+   "link_checked_at": "2027-01-02T08:51:30+00:00"
   },
   {
    "id": "greenhouse:betsson:377",
@@ -143248,7 +143248,7 @@
    "link_checked_at": "2027-01-02T03:54:42+00:00"
   },
   {
-   "id": "ashby:perplexity:369",
+   "id": "ashby:perplexity:21",
    "title": "Member of Technical Staff (Software Engineer, Privacy)",
    "company": "Perplexity",
    "location": "Remote (United States)",
@@ -143290,7 +143290,7 @@
    "employer_link_type": "employer_careers_board",
    "link_status": 200,
    "employer_link_status": 200,
-   "link_checked_at": "2027-01-01T01:16:22+00:00"
+   "link_checked_at": "2027-01-02T08:51:30+00:00"
   },
   {
    "id": "breezy:global-infotek-inc:378",
@@ -168245,7 +168245,7 @@
    "link_checked_at": "2027-01-02T02:54:12+00:00"
   },
   {
-   "id": "ashby:perplexity:453",
+   "id": "ashby:perplexity:23",
    "title": "Member of Technical Staff (Software Engineer, Training Infrastructure)",
    "company": "Perplexity",
    "location": "San Francisco",
@@ -168287,7 +168287,7 @@
    "employer_link_type": "employer_careers_board",
    "link_status": 200,
    "employer_link_status": 200,
-   "link_checked_at": "2027-01-01T01:16:22+00:00"
+   "link_checked_at": "2027-01-02T08:51:30+00:00"
   },
   {
    "id": "smartrecruiters:netcompany1:381",
@@ -174206,7 +174206,7 @@
    "link_checked_at": "2027-01-02T04:54:31+00:00"
   },
   {
-   "id": "recruitee:gridscale:298",
+   "id": "recruitee:gridscale:26",
    "title": "Senior Software Engineer- IAM & Billing (m/f/d)",
    "company": "gridscale GmbH",
    "location": "K\u00f6ln, Nordrhein-Westfalen, Deutschland",
@@ -174242,7 +174242,7 @@
    "employer_link_type": "employer_website",
    "link_status": 200,
    "employer_link_status": 200,
-   "link_checked_at": "2027-01-01T06:03:16+00:00"
+   "link_checked_at": "2027-01-02T08:51:30+00:00"
   },
   {
    "id": "greenhouse:fiskaly:410",
@@ -176771,7 +176771,7 @@
    "link_checked_at": "2027-01-02T07:59:00+00:00"
   },
   {
-   "id": "ashby:raintree-systems:293",
+   "id": "ashby:raintree-systems:24",
    "title": "Engineering Manager",
    "company": "Raintree Systems",
    "location": "Tartu, Estonia - On Site",
@@ -176807,7 +176807,7 @@
    "employer_link_type": "employer_careers_board",
    "link_status": 200,
    "employer_link_status": 200,
-   "link_checked_at": "2027-01-01T06:03:16+00:00"
+   "link_checked_at": "2027-01-02T08:51:30+00:00"
   },
   {
    "id": "ashby:quantexa:407",
@@ -177248,7 +177248,7 @@
    "link_checked_at": "2027-01-02T04:54:31+00:00"
   },
   {
-   "id": "ashby:perplexity:476",
+   "id": "ashby:perplexity:25",
    "title": "Member of Technical Staff (AI Researcher)",
    "company": "Perplexity",
    "location": "San Francisco",
@@ -177290,7 +177290,7 @@
    "employer_link_type": "employer_careers_board",
    "link_status": 200,
    "employer_link_status": 200,
-   "link_checked_at": "2027-01-01T01:16:22+00:00"
+   "link_checked_at": "2027-01-02T08:51:30+00:00"
   },
   {
    "id": "personio:netcom-connected-services-gmbh:537",
@@ -180740,7 +180740,7 @@
    "link_checked_at": "2027-01-02T05:50:12+00:00"
   },
   {
-   "id": "ashby:tutor-intelligence:452",
+   "id": "ashby:tutor-intelligence:27",
    "title": "Robotics Maintenance & Field Service Technician II / III - Detroit, MI",
    "company": "Tutor Intelligence",
    "location": "Detroit, MI",
@@ -180782,10 +180782,10 @@
    "employer_link_type": "employer_careers_board",
    "link_status": 200,
    "employer_link_status": 200,
-   "link_checked_at": "2027-01-01T08:57:27+00:00"
+   "link_checked_at": "2027-01-02T08:51:30+00:00"
   },
   {
-   "id": "ashby:tutor-intelligence:453",
+   "id": "ashby:tutor-intelligence:28",
    "title": "Robotics Maintenance & Field Service Technician II / III - Allentown, PA",
    "company": "Tutor Intelligence",
    "location": "Allentown, PA",
@@ -180827,7 +180827,7 @@
    "employer_link_type": "employer_careers_board",
    "link_status": 200,
    "employer_link_status": 200,
-   "link_checked_at": "2027-01-01T08:57:27+00:00"
+   "link_checked_at": "2027-01-02T08:51:30+00:00"
   },
   {
    "id": "ashby:thndr:506",
@@ -182453,7 +182453,7 @@
    "link_checked_at": "2027-01-02T04:54:31+00:00"
   },
   {
-   "id": "greenhouse:justworks:496",
+   "id": "greenhouse:justworks:32",
    "title": "Senior Database Reliability Engineer",
    "company": "Justworks",
    "location": "New York, New York",
@@ -182488,8 +182488,8 @@
    "employer_link": "https://job-boards.greenhouse.io/justworks",
    "employer_link_type": "employer_careers_board",
    "link_status": 200,
-   "employer_link_status": 403,
-   "link_checked_at": "2027-01-01T01:16:22+00:00"
+   "employer_link_status": 200,
+   "link_checked_at": "2027-01-02T08:51:30+00:00"
   },
   {
    "id": "greenhouse:instacart:566",
@@ -182783,7 +182783,7 @@
    "link_checked_at": "2026-12-28T02:57:27+00:00"
   },
   {
-   "id": "ashby:swarmaero:434",
+   "id": "ashby:swarmaero:29",
    "title": "Staff Software Engineer, Real-Time Systems",
    "company": "Swarm Aero",
    "location": "San Francisco",
@@ -182825,10 +182825,10 @@
    "employer_link_type": "employer_careers_board",
    "link_status": 200,
    "employer_link_status": 200,
-   "link_checked_at": "2027-01-01T07:21:27+00:00"
+   "link_checked_at": "2027-01-02T08:51:30+00:00"
   },
   {
-   "id": "ashby:swarmaero:435",
+   "id": "ashby:swarmaero:30",
    "title": "Software Engineer, Real-Time Systems (Early Career)",
    "company": "Swarm Aero",
    "location": "San Francisco",
@@ -182870,10 +182870,10 @@
    "employer_link_type": "employer_careers_board",
    "link_status": 200,
    "employer_link_status": 200,
-   "link_checked_at": "2027-01-01T07:21:27+00:00"
+   "link_checked_at": "2027-01-02T08:51:30+00:00"
   },
   {
-   "id": "ashby:swarmaero:436",
+   "id": "ashby:swarmaero:31",
    "title": "Software Engineer, Real-Time Generalist",
    "company": "Swarm Aero",
    "location": "San Francisco",
@@ -182915,7 +182915,7 @@
    "employer_link_type": "employer_careers_board",
    "link_status": 200,
    "employer_link_status": 200,
-   "link_checked_at": "2027-01-01T07:21:27+00:00"
+   "link_checked_at": "2027-01-02T08:51:30+00:00"
   },
   {
    "id": "ashby:slash-financial:368",
@@ -189885,7 +189885,7 @@
    "link_checked_at": "2027-01-02T02:00:16+00:00"
   },
   {
-   "id": "ashby:perplexity:512",
+   "id": "ashby:perplexity:33",
    "title": "Member of Technical Staff (Software Engineer, SPACE - Sandbox Platform)",
    "company": "Perplexity",
    "location": "San Francisco",
@@ -189927,10 +189927,10 @@
    "employer_link_type": "employer_careers_board",
    "link_status": 200,
    "employer_link_status": 200,
-   "link_checked_at": "2027-01-01T01:16:22+00:00"
+   "link_checked_at": "2027-01-02T08:51:30+00:00"
   },
   {
-   "id": "ashby:perplexity:513",
+   "id": "ashby:perplexity:34",
    "title": "Engineering Manager (Agent Verticals)",
    "company": "Perplexity",
    "location": "San Francisco",
@@ -189972,7 +189972,7 @@
    "employer_link_type": "employer_careers_board",
    "link_status": 200,
    "employer_link_status": 200,
-   "link_checked_at": "2027-01-01T01:16:22+00:00"
+   "link_checked_at": "2027-01-02T08:51:30+00:00"
   },
   {
    "id": "teamtailor:orisha:419",
@@ -212053,7 +212053,7 @@
    "link_checked_at": "2027-01-02T04:54:31+00:00"
   },
   {
-   "id": "breezy:reveleer:588",
+   "id": "breezy:reveleer:35",
    "title": "Sr. Information Security Engineer",
    "company": "Reveleer",
    "location": "United States Remote",
@@ -212095,7 +212095,7 @@
    "employer_link_type": "employer_careers_board",
    "link_status": 200,
    "employer_link_status": 200,
-   "link_checked_at": "2027-01-01T02:18:24+00:00"
+   "link_checked_at": "2027-01-02T08:51:30+00:00"
   },
   {
    "id": "ashby:lambda:522",
@@ -214930,7 +214930,7 @@
    "link_checked_at": "2026-12-23T04:59:11+00:00"
   },
   {
-   "id": "greenhouse:cloverhealth:399",
+   "id": "greenhouse:cloverhealth:36",
    "title": "Senior Software Engineer, Agentic AI",
    "company": "Clover Health",
    "location": "Remote - USA",
@@ -214971,8 +214971,8 @@
    "employer_link": "https://job-boards.greenhouse.io/cloverhealth",
    "employer_link_type": "employer_careers_board",
    "link_status": 200,
-   "employer_link_status": 403,
-   "link_checked_at": "2027-01-01T06:03:16+00:00"
+   "employer_link_status": 200,
+   "link_checked_at": "2027-01-02T08:51:30+00:00"
   },
   {
    "id": "teamtailor:axiansgroup:672",
@@ -226228,7 +226228,7 @@
    "link_checked_at": "2027-01-02T01:06:45+00:00"
   },
   {
-   "id": "ashby:perplexity:607",
+   "id": "ashby:perplexity:37",
    "title": "Member of Technical Staff (Enterprise Security Engineer)",
    "company": "Perplexity",
    "location": "San Francisco",
@@ -226270,10 +226270,10 @@
    "employer_link_type": "employer_careers_board",
    "link_status": 200,
    "employer_link_status": 200,
-   "link_checked_at": "2027-01-01T01:16:22+00:00"
+   "link_checked_at": "2027-01-02T08:51:30+00:00"
   },
   {
-   "id": "ashby:perplexity:608",
+   "id": "ashby:perplexity:38",
    "title": "Member of Technical Staff (Cybersecurity Solutions Architect)",
    "company": "Perplexity",
    "location": "San Francisco",
@@ -226315,7 +226315,7 @@
    "employer_link_type": "employer_careers_board",
    "link_status": 200,
    "employer_link_status": 200,
-   "link_checked_at": "2027-01-01T01:16:22+00:00"
+   "link_checked_at": "2027-01-02T08:51:30+00:00"
   },
   {
    "id": "ashby:lambda:548",
@@ -232475,7 +232475,7 @@
    "link_checked_at": "2027-01-02T02:00:16+00:00"
   },
   {
-   "id": "ashby:perplexity:628",
+   "id": "ashby:perplexity:39",
    "title": "Member of Technical Staff (Software Engineer, Cybersecurity Products)",
    "company": "Perplexity",
    "location": "San Francisco",
@@ -232517,7 +232517,7 @@
    "employer_link_type": "employer_careers_board",
    "link_status": 200,
    "employer_link_status": 200,
-   "link_checked_at": "2027-01-01T01:16:22+00:00"
+   "link_checked_at": "2027-01-02T08:51:30+00:00"
   },
   {
    "id": "ashby:overjet:533",
@@ -235646,7 +235646,7 @@
    "link_checked_at": "2026-12-21T04:00:34+00:00"
   },
   {
-   "id": "greenhouse:cloverhealth:432",
+   "id": "greenhouse:cloverhealth:43",
    "title": "Engineering Lead, Clinical Operations",
    "company": "Clover Health",
    "location": "Remote - USA",
@@ -235687,8 +235687,8 @@
    "employer_link": "https://job-boards.greenhouse.io/cloverhealth",
    "employer_link_type": "employer_careers_board",
    "link_status": 200,
-   "employer_link_status": 403,
-   "link_checked_at": "2027-01-01T06:03:16+00:00"
+   "employer_link_status": 200,
+   "link_checked_at": "2027-01-02T08:51:30+00:00"
   },
   {
    "id": "lever:bluesight:642",
@@ -238787,7 +238787,7 @@
    "link_checked_at": "2027-01-02T07:03:03+00:00"
   },
   {
-   "id": "greenhouse:justworks:654",
+   "id": "greenhouse:justworks:42",
    "title": "Senior AI Engineer, People",
    "company": "Justworks",
    "location": "New York, New York",
@@ -238822,8 +238822,8 @@
    "employer_link": "https://job-boards.greenhouse.io/justworks",
    "employer_link_type": "employer_careers_board",
    "link_status": 200,
-   "employer_link_status": 403,
-   "link_checked_at": "2027-01-01T01:16:22+00:00"
+   "employer_link_status": 200,
+   "link_checked_at": "2027-01-02T08:51:30+00:00"
   },
   {
    "id": "rippling:invita-healthcare-technologies:634",
@@ -239315,7 +239315,7 @@
    "link_checked_at": "2027-01-02T07:59:00+00:00"
   },
   {
-   "id": "ashby:perplexity:649",
+   "id": "ashby:perplexity:40",
    "title": "Lead Product Designer, Mobile (Native & Mobile)",
    "company": "Perplexity",
    "location": "San Francisco",
@@ -239357,10 +239357,10 @@
    "employer_link_type": "employer_careers_board",
    "link_status": 200,
    "employer_link_status": 200,
-   "link_checked_at": "2027-01-01T01:16:22+00:00"
+   "link_checked_at": "2027-01-02T08:51:30+00:00"
   },
   {
-   "id": "ashby:perplexity:650",
+   "id": "ashby:perplexity:41",
    "title": "Lead Product Designer, Growth (Mobile)",
    "company": "Perplexity",
    "location": "San Francisco",
@@ -239402,7 +239402,7 @@
    "employer_link_type": "employer_careers_board",
    "link_status": 200,
    "employer_link_status": 200,
-   "link_checked_at": "2027-01-01T01:16:22+00:00"
+   "link_checked_at": "2027-01-02T08:51:30+00:00"
   },
   {
    "id": "rippling:harborcompliance:640",
@@ -242120,7 +242120,7 @@
    "link_checked_at": "2027-01-02T03:54:42+00:00"
   },
   {
-   "id": "greenhouse:cloverhealth:442",
+   "id": "greenhouse:cloverhealth:44",
    "title": "Senior Software Engineer (R&D)",
    "company": "Clover Health",
    "location": "Remote - USA",
@@ -242161,8 +242161,8 @@
    "employer_link": "https://job-boards.greenhouse.io/cloverhealth",
    "employer_link_type": "employer_careers_board",
    "link_status": 200,
-   "employer_link_status": 403,
-   "link_checked_at": "2027-01-01T06:03:16+00:00"
+   "employer_link_status": 200,
+   "link_checked_at": "2027-01-02T08:51:30+00:00"
   },
   {
    "id": "greenhouse:bgeinc:735",
@@ -252744,7 +252744,7 @@
    "link_checked_at": "2026-12-28T07:37:46+00:00"
   },
   {
-   "id": "greenhouse:cloverhealth:467",
+   "id": "greenhouse:cloverhealth:46",
    "title": "Senior Software Engineer",
    "company": "Clover Health",
    "location": "Remote - USA",
@@ -252785,11 +252785,11 @@
    "employer_link": "https://job-boards.greenhouse.io/cloverhealth",
    "employer_link_type": "employer_careers_board",
    "link_status": 200,
-   "employer_link_status": 403,
-   "link_checked_at": "2027-01-01T06:03:16+00:00"
+   "employer_link_status": 200,
+   "link_checked_at": "2027-01-02T08:51:30+00:00"
   },
   {
-   "id": "greenhouse:cloverhealth:468",
+   "id": "greenhouse:cloverhealth:47",
    "title": "Engineering Manager",
    "company": "Clover Health",
    "location": "Remote - USA",
@@ -252830,8 +252830,8 @@
    "employer_link": "https://job-boards.greenhouse.io/cloverhealth",
    "employer_link_type": "employer_careers_board",
    "link_status": 200,
-   "employer_link_status": 403,
-   "link_checked_at": "2027-01-01T06:03:16+00:00"
+   "employer_link_status": 200,
+   "link_checked_at": "2027-01-02T08:51:30+00:00"
   },
   {
    "id": "personio:autonomous-teaming:679",
@@ -255120,7 +255120,7 @@
    "link_checked_at": "2027-01-02T05:50:12+00:00"
   },
   {
-   "id": "bamboohr:lunaroutpost:673",
+   "id": "bamboohr:lunaroutpost:45",
    "title": "Full Stack AI Engineer",
    "company": "Lunaroutpost",
    "location": "Golden, Colorado, United States",
@@ -255162,7 +255162,7 @@
    "employer_link_type": "employer_careers_board",
    "link_status": 200,
    "employer_link_status": 200,
-   "link_checked_at": "2027-01-01T09:56:28+00:00"
+   "link_checked_at": "2027-01-02T08:51:30+00:00"
   },
   {
    "id": "greenhouse:gofundme:677",
@@ -257478,7 +257478,7 @@
    "link_checked_at": "2026-12-20T02:49:32+00:00"
   },
   {
-   "id": "ashby:tutor-intelligence:646",
+   "id": "ashby:tutor-intelligence:49",
    "title": "Senior Software Engineer, Robotics",
    "company": "Tutor Intelligence",
    "location": "Watertown, MA",
@@ -257520,7 +257520,7 @@
    "employer_link_type": "employer_careers_board",
    "link_status": 200,
    "employer_link_status": 200,
-   "link_checked_at": "2027-01-01T08:57:27+00:00"
+   "link_checked_at": "2027-01-02T08:51:30+00:00"
   },
   {
    "id": "ashby:tutor-intelligence:768",
@@ -257568,7 +257568,7 @@
    "link_checked_at": "2026-12-20T02:49:32+00:00"
   },
   {
-   "id": "ashby:tutor-intelligence:645",
+   "id": "ashby:tutor-intelligence:48",
    "title": "Senior/Staff Software Engineer, Platform",
    "company": "Tutor Intelligence",
    "location": "Watertown, MA",
@@ -257610,10 +257610,10 @@
    "employer_link_type": "employer_careers_board",
    "link_status": 200,
    "employer_link_status": 200,
-   "link_checked_at": "2027-01-01T08:57:27+00:00"
+   "link_checked_at": "2027-01-02T08:51:30+00:00"
   },
   {
-   "id": "ashby:tutor-intelligence:647",
+   "id": "ashby:tutor-intelligence:50",
    "title": "Senior Research Engineer, Robotics",
    "company": "Tutor Intelligence",
    "location": "Watertown, MA",
@@ -257655,10 +257655,10 @@
    "employer_link_type": "employer_careers_board",
    "link_status": 200,
    "employer_link_status": 200,
-   "link_checked_at": "2027-01-01T08:57:27+00:00"
+   "link_checked_at": "2027-01-02T08:51:30+00:00"
   },
   {
-   "id": "ashby:tutor-intelligence:648",
+   "id": "ashby:tutor-intelligence:51",
    "title": "Senior Research Engineer, Infrastructure",
    "company": "Tutor Intelligence",
    "location": "Watertown, MA",
@@ -257700,10 +257700,10 @@
    "employer_link_type": "employer_careers_board",
    "link_status": 200,
    "employer_link_status": 200,
-   "link_checked_at": "2027-01-01T08:57:27+00:00"
+   "link_checked_at": "2027-01-02T08:51:30+00:00"
   },
   {
-   "id": "ashby:tutor-intelligence:649",
+   "id": "ashby:tutor-intelligence:52",
    "title": "Senior Research Engineer, Computer Vision",
    "company": "Tutor Intelligence",
    "location": "Watertown, MA",
@@ -257745,10 +257745,10 @@
    "employer_link_type": "employer_careers_board",
    "link_status": 200,
    "employer_link_status": 200,
-   "link_checked_at": "2027-01-01T08:57:27+00:00"
+   "link_checked_at": "2027-01-02T08:51:30+00:00"
   },
   {
-   "id": "ashby:tutor-intelligence:650",
+   "id": "ashby:tutor-intelligence:53",
    "title": "Senior Electrical Engineer, Research Hardware",
    "company": "Tutor Intelligence",
    "location": "Watertown, MA",
@@ -257790,10 +257790,10 @@
    "employer_link_type": "employer_careers_board",
    "link_status": 200,
    "employer_link_status": 200,
-   "link_checked_at": "2027-01-01T08:57:27+00:00"
+   "link_checked_at": "2027-01-02T08:51:30+00:00"
   },
   {
-   "id": "ashby:tutor-intelligence:651",
+   "id": "ashby:tutor-intelligence:54",
    "title": "Research Scientist, Robotics",
    "company": "Tutor Intelligence",
    "location": "Watertown, MA",
@@ -257835,7 +257835,7 @@
    "employer_link_type": "employer_careers_board",
    "link_status": 200,
    "employer_link_status": 200,
-   "link_checked_at": "2027-01-01T08:57:27+00:00"
+   "link_checked_at": "2027-01-02T08:51:30+00:00"
   },
   {
    "id": "ashby:tutor-intelligence:775",
@@ -281420,7 +281420,7 @@
    "link_checked_at": "2026-12-20T02:49:32+00:00"
   },
   {
-   "id": "ashby:tutor-intelligence:695",
+   "id": "ashby:tutor-intelligence:56",
    "title": "Software Engineer, Robotics Infrastructure",
    "company": "Tutor Intelligence",
    "location": "Watertown, MA",
@@ -281462,7 +281462,7 @@
    "employer_link_type": "employer_careers_board",
    "link_status": 200,
    "employer_link_status": 200,
-   "link_checked_at": "2027-01-01T08:57:27+00:00"
+   "link_checked_at": "2027-01-02T08:51:30+00:00"
   },
   {
    "id": "ashby:tutor-intelligence:861",
@@ -281555,7 +281555,7 @@
    "link_checked_at": "2026-12-20T02:49:32+00:00"
   },
   {
-   "id": "ashby:tutor-intelligence:697",
+   "id": "ashby:tutor-intelligence:58",
    "title": "Senior IT & Security Engineer",
    "company": "Tutor Intelligence",
    "location": "Watertown, MA",
@@ -281597,7 +281597,7 @@
    "employer_link_type": "employer_careers_board",
    "link_status": 200,
    "employer_link_status": 200,
-   "link_checked_at": "2027-01-01T08:57:27+00:00"
+   "link_checked_at": "2027-01-02T08:51:30+00:00"
   },
   {
    "id": "ashby:tutor-intelligence:867",
@@ -281645,7 +281645,7 @@
    "link_checked_at": "2026-12-20T02:49:32+00:00"
   },
   {
-   "id": "ashby:tutor-intelligence:698",
+   "id": "ashby:tutor-intelligence:59",
    "title": "Controls Engineer, Robotics",
    "company": "Tutor Intelligence",
    "location": "Watertown, MA",
@@ -281687,7 +281687,7 @@
    "employer_link_type": "employer_careers_board",
    "link_status": 200,
    "employer_link_status": 200,
-   "link_checked_at": "2027-01-01T08:57:27+00:00"
+   "link_checked_at": "2027-01-02T08:51:30+00:00"
   },
   {
    "id": "greenhouse:syskahennessy:747",
@@ -283010,7 +283010,7 @@
    "link_checked_at": "2027-01-02T03:54:42+00:00"
   },
   {
-   "id": "greenhouse:virtru:810",
+   "id": "greenhouse:virtru:55",
    "title": "Senior Software Engineer",
    "company": "Virtru",
    "location": "Washington, DC - Hybrid",
@@ -283045,8 +283045,8 @@
    "employer_link": "https://job-boards.greenhouse.io/virtru",
    "employer_link_type": "employer_careers_board",
    "link_status": 200,
-   "employer_link_status": 403,
-   "link_checked_at": "2027-01-01T05:07:50+00:00"
+   "employer_link_status": 200,
+   "link_checked_at": "2027-01-02T08:51:30+00:00"
   },
   {
    "id": "greenhouse:stripe:599",
@@ -284642,7 +284642,7 @@
    "link_checked_at": "2027-01-02T04:54:31+00:00"
   },
   {
-   "id": "ashby:perplexity:793",
+   "id": "ashby:perplexity:60",
    "title": "Member of Technical Staff (Software Engineer, API Platform)",
    "company": "Perplexity",
    "location": "San Francisco",
@@ -284684,10 +284684,10 @@
    "employer_link_type": "employer_careers_board",
    "link_status": 200,
    "employer_link_status": 200,
-   "link_checked_at": "2027-01-01T01:16:22+00:00"
+   "link_checked_at": "2027-01-02T08:51:30+00:00"
   },
   {
-   "id": "ashby:perplexity:794",
+   "id": "ashby:perplexity:61",
    "title": "Member of Technical Staff (Software Engineer, Acceleration)",
    "company": "Perplexity",
    "location": "San Francisco",
@@ -284729,7 +284729,7 @@
    "employer_link_type": "employer_careers_board",
    "link_status": 200,
    "employer_link_status": 200,
-   "link_checked_at": "2027-01-01T01:16:22+00:00"
+   "link_checked_at": "2027-01-02T08:51:30+00:00"
   },
   {
    "id": "greenhouse:oura:670",
@@ -286667,7 +286667,7 @@
    "link_checked_at": "2027-01-02T03:54:42+00:00"
   },
   {
-   "id": "teamtailor:itracing-1749199701:713",
+   "id": "teamtailor:itracing-1749199701:64",
    "title": "Head of Engineering Cybersecurity - H/F/X",
    "company": "I-TRACING",
    "location": "Courbevoie, France, FR",
@@ -286703,7 +286703,7 @@
    "employer_link_type": "employer_careers_board",
    "link_status": 200,
    "employer_link_status": 200,
-   "link_checked_at": "2027-01-01T07:21:27+00:00"
+   "link_checked_at": "2027-01-02T08:51:30+00:00"
   },
   {
    "id": "ashby:fluidstack:890",
@@ -288047,7 +288047,7 @@
    "link_checked_at": "2027-01-02T05:50:12+00:00"
   },
   {
-   "id": "greenhouse:justworks:808",
+   "id": "greenhouse:justworks:63",
    "title": "Senior Software Engineer, Shared Services",
    "company": "Justworks",
    "location": "New York, New York",
@@ -288082,8 +288082,8 @@
    "employer_link": "https://job-boards.greenhouse.io/justworks",
    "employer_link_type": "employer_careers_board",
    "link_status": 200,
-   "employer_link_status": 403,
-   "link_checked_at": "2027-01-01T01:16:22+00:00"
+   "employer_link_status": 200,
+   "link_checked_at": "2027-01-02T08:51:30+00:00"
   },
   {
    "id": "greenhouse:instacart:829",
@@ -288758,7 +288758,7 @@
    "link_checked_at": "2027-01-02T07:59:00+00:00"
   },
   {
-   "id": "ashby:perplexity:805",
+   "id": "ashby:perplexity:62",
    "title": "IT Engineer",
    "company": "Perplexity",
    "location": "San Francisco",
@@ -288800,7 +288800,7 @@
    "employer_link_type": "employer_careers_board",
    "link_status": 200,
    "employer_link_status": 200,
-   "link_checked_at": "2027-01-01T01:16:22+00:00"
+   "link_checked_at": "2027-01-02T08:51:30+00:00"
   },
   {
    "id": "greenhouse:momentous:702",
@@ -296862,7 +296862,7 @@
    "link_checked_at": "2027-01-02T03:54:42+00:00"
   },
   {
-   "id": "ashby:tutor-intelligence:734",
+   "id": "ashby:tutor-intelligence:65",
    "title": "Robotics Product Marketing Lead",
    "company": "Tutor Intelligence",
    "location": "Watertown, MA",
@@ -296904,10 +296904,10 @@
    "employer_link_type": "employer_careers_board",
    "link_status": 200,
    "employer_link_status": 200,
-   "link_checked_at": "2027-01-01T08:57:27+00:00"
+   "link_checked_at": "2027-01-02T08:51:30+00:00"
   },
   {
-   "id": "ashby:tutor-intelligence:735",
+   "id": "ashby:tutor-intelligence:66",
    "title": "Robotics Maintenance & Field Service Technician II / III - South East",
    "company": "Tutor Intelligence",
    "location": "Atlanta, GA",
@@ -296949,10 +296949,10 @@
    "employer_link_type": "employer_careers_board",
    "link_status": 200,
    "employer_link_status": 200,
-   "link_checked_at": "2027-01-01T08:57:27+00:00"
+   "link_checked_at": "2027-01-02T08:51:30+00:00"
   },
   {
-   "id": "ashby:tutor-intelligence:736",
+   "id": "ashby:tutor-intelligence:67",
    "title": "Robotics Maintenance & Field Service Technician II / III - South",
    "company": "Tutor Intelligence",
    "location": "Dallas\u2013Fort Worth, TX",
@@ -296994,10 +296994,10 @@
    "employer_link_type": "employer_careers_board",
    "link_status": 200,
    "employer_link_status": 200,
-   "link_checked_at": "2027-01-01T08:57:27+00:00"
+   "link_checked_at": "2027-01-02T08:51:30+00:00"
   },
   {
-   "id": "ashby:tutor-intelligence:737",
+   "id": "ashby:tutor-intelligence:68",
    "title": "Robotics Maintenance & Field Service Technician II / III - MidWest",
    "company": "Tutor Intelligence",
    "location": "Chicago, IL",
@@ -297039,10 +297039,10 @@
    "employer_link_type": "employer_careers_board",
    "link_status": 200,
    "employer_link_status": 200,
-   "link_checked_at": "2027-01-01T08:57:27+00:00"
+   "link_checked_at": "2027-01-02T08:51:30+00:00"
   },
   {
-   "id": "ashby:tutor-intelligence:738",
+   "id": "ashby:tutor-intelligence:69",
    "title": "Robotics Maintenance & Field Service Technician II / III - Mid Atlantic",
    "company": "Tutor Intelligence",
    "location": "Philadelphia, PA",
@@ -297084,10 +297084,10 @@
    "employer_link_type": "employer_careers_board",
    "link_status": 200,
    "employer_link_status": 200,
-   "link_checked_at": "2027-01-01T08:57:27+00:00"
+   "link_checked_at": "2027-01-02T08:51:30+00:00"
   },
   {
-   "id": "ashby:tutor-intelligence:739",
+   "id": "ashby:tutor-intelligence:70",
    "title": "Robotics Deployment Manager",
    "company": "Tutor Intelligence",
    "location": "Watertown, MA",
@@ -297129,7 +297129,7 @@
    "employer_link_type": "employer_careers_board",
    "link_status": 200,
    "employer_link_status": 200,
-   "link_checked_at": "2027-01-01T08:57:27+00:00"
+   "link_checked_at": "2027-01-02T08:51:30+00:00"
   },
   {
    "id": "personio:steadforce:897",
@@ -299409,7 +299409,7 @@
    "link_checked_at": "2027-01-02T01:06:45+00:00"
   },
   {
-   "id": "ashby:perplexity:828",
+   "id": "ashby:perplexity:71",
    "title": "Member of Technical Staff (Software Engineer, GPU Cluster Infrastructure)",
    "company": "Perplexity",
    "location": "San Francisco",
@@ -299451,10 +299451,10 @@
    "employer_link_type": "employer_careers_board",
    "link_status": 200,
    "employer_link_status": 200,
-   "link_checked_at": "2027-01-01T01:16:22+00:00"
+   "link_checked_at": "2027-01-02T08:51:30+00:00"
   },
   {
-   "id": "ashby:perplexity:829",
+   "id": "ashby:perplexity:72",
    "title": "Member of Technical Staff (Site Reliability Engineer, Cloud Infrastructure)",
    "company": "Perplexity",
    "location": "San Francisco",
@@ -299496,7 +299496,7 @@
    "employer_link_type": "employer_careers_board",
    "link_status": 200,
    "employer_link_status": 200,
-   "link_checked_at": "2027-01-01T01:16:22+00:00"
+   "link_checked_at": "2027-01-02T08:51:30+00:00"
   },
   {
    "id": "greenhouse:gitlab:652",
@@ -304225,7 +304225,7 @@
    "link_checked_at": "2027-01-02T04:54:31+00:00"
   },
   {
-   "id": "ashby:landfall:567",
+   "id": "ashby:landfall:75",
    "title": "Sr Hardware Development Electrical Engineer",
    "company": "Landfall",
    "location": "Austin",
@@ -304261,7 +304261,7 @@
    "employer_link_type": "employer_careers_board",
    "link_status": 200,
    "employer_link_status": 200,
-   "link_checked_at": "2027-01-01T06:03:16+00:00"
+   "link_checked_at": "2027-01-02T08:51:30+00:00"
   },
   {
    "id": "ashby:horizon3ai:816",
@@ -304942,7 +304942,7 @@
    "link_checked_at": "2027-01-02T02:54:12+00:00"
   },
   {
-   "id": "greenhouse:justworks:847",
+   "id": "greenhouse:justworks:76",
    "title": "Senior Software Engineer, Workforce Payments",
    "company": "Justworks",
    "location": "New York, New York",
@@ -304977,11 +304977,11 @@
    "employer_link": "https://job-boards.greenhouse.io/justworks",
    "employer_link_type": "employer_careers_board",
    "link_status": 200,
-   "employer_link_status": 403,
-   "link_checked_at": "2027-01-01T01:16:22+00:00"
+   "employer_link_status": 200,
+   "link_checked_at": "2027-01-02T08:51:30+00:00"
   },
   {
-   "id": "greenhouse:justworks:848",
+   "id": "greenhouse:justworks:77",
    "title": "Senior Software Engineer, Product Foundations",
    "company": "Justworks",
    "location": "New York, New York",
@@ -305016,8 +305016,8 @@
    "employer_link": "https://job-boards.greenhouse.io/justworks",
    "employer_link_type": "employer_careers_board",
    "link_status": 200,
-   "employer_link_status": 403,
-   "link_checked_at": "2027-01-01T01:16:22+00:00"
+   "employer_link_status": 200,
+   "link_checked_at": "2027-01-02T08:51:30+00:00"
   },
   {
    "id": "greenhouse:infuse:815",
@@ -305401,7 +305401,7 @@
    "link_checked_at": "2027-01-02T03:54:42+00:00"
   },
   {
-   "id": "greenhouse:virtru:882",
+   "id": "greenhouse:virtru:73",
    "title": "Staff Site Reliability Engineer (SRE)",
    "company": "Virtru",
    "location": "Washington, DC - Remote",
@@ -305436,8 +305436,8 @@
    "employer_link": "https://job-boards.greenhouse.io/virtru",
    "employer_link_type": "employer_careers_board",
    "link_status": 200,
-   "employer_link_status": 403,
-   "link_checked_at": "2027-01-01T05:07:50+00:00"
+   "employer_link_status": 200,
+   "link_checked_at": "2027-01-02T08:51:30+00:00"
   },
   {
    "id": "greenhouse:sambanovasystems:913",
@@ -305950,7 +305950,7 @@
    "link_checked_at": "2027-01-02T04:54:31+00:00"
   },
   {
-   "id": "ashby:thread-ai:105",
+   "id": "ashby:thread-ai:74",
    "title": "Senior Applied AI Engineer, Federal",
    "company": "Thread AI",
    "location": "New York Office",
@@ -305986,7 +305986,7 @@
    "employer_link_type": "employer_careers_board",
    "link_status": 200,
    "employer_link_status": 200,
-   "link_checked_at": "2027-01-01T10:55:01+00:00"
+   "link_checked_at": "2027-01-02T08:51:30+00:00"
   },
   {
    "id": "greenhouse:rubrik:940",
@@ -309709,7 +309709,7 @@
    "link_checked_at": "2027-01-02T05:50:12+00:00"
   },
   {
-   "id": "bamboohr:lunaroutpost:833",
+   "id": "bamboohr:lunaroutpost:78",
    "title": "Senior Site Reliability Engineer",
    "company": "Lunaroutpost",
    "location": "Golden, Colorado, United States",
@@ -309751,7 +309751,7 @@
    "employer_link_type": "employer_careers_board",
    "link_status": 200,
    "employer_link_status": 200,
-   "link_checked_at": "2027-01-01T09:56:28+00:00"
+   "link_checked_at": "2027-01-02T08:51:30+00:00"
   },
   {
    "id": "greenhouse:grvty:672",
@@ -320263,7 +320263,7 @@
    "link_checked_at": "2027-01-02T02:54:12+00:00"
   },
   {
-   "id": "ashby:perplexity:882",
+   "id": "ashby:perplexity:79",
    "title": "Member of Technical Staff, (Software Engineer, Experience)",
    "company": "Perplexity",
    "location": "San Francisco",
@@ -320305,7 +320305,7 @@
    "employer_link_type": "employer_careers_board",
    "link_status": 200,
    "employer_link_status": 200,
-   "link_checked_at": "2027-01-01T01:16:22+00:00"
+   "link_checked_at": "2027-01-02T08:51:30+00:00"
   },
   {
    "id": "breezy:newhouse-project-consulting:666",
@@ -330195,7 +330195,7 @@
    "link_checked_at": "2027-01-02T07:59:00+00:00"
   },
   {
-   "id": "greenhouse:justworks:916",
+   "id": "greenhouse:justworks:80",
    "title": "Senior Software Engineer, Backend",
    "company": "Justworks",
    "location": "New York, New York",
@@ -330230,8 +330230,8 @@
    "employer_link": "https://job-boards.greenhouse.io/justworks",
    "employer_link_type": "employer_careers_board",
    "link_status": 200,
-   "employer_link_status": 403,
-   "link_checked_at": "2027-01-01T01:16:22+00:00"
+   "employer_link_status": 200,
+   "link_checked_at": "2027-01-02T08:51:30+00:00"
   },
   {
    "id": "greenhouse:grvty:724",
@@ -334782,7 +334782,7 @@
    "link_checked_at": "2027-01-02T01:06:45+00:00"
   },
   {
-   "id": "ashby:perplexity:936",
+   "id": "ashby:perplexity:81",
    "title": "Member of Technical Staff (Software Engineer, Enterprise Agent Evals & Efficiency)",
    "company": "Perplexity",
    "location": "San Francisco",
@@ -334824,7 +334824,7 @@
    "employer_link_type": "employer_careers_board",
    "link_status": 200,
    "employer_link_status": 200,
-   "link_checked_at": "2027-01-01T01:16:22+00:00"
+   "link_checked_at": "2027-01-02T08:51:30+00:00"
   },
   {
    "id": "teamtailor:infotreeglobalsolutions:988",
@@ -339397,7 +339397,7 @@
    "link_checked_at": "2027-01-02T04:54:31+00:00"
   },
   {
-   "id": "ashby:perplexity:950",
+   "id": "ashby:perplexity:82",
    "title": "Member of Technical Staff (Software Engineer, Enterprise Trust & Governance)",
    "company": "Perplexity",
    "location": "San Francisco",
@@ -339439,10 +339439,10 @@
    "employer_link_type": "employer_careers_board",
    "link_status": 200,
    "employer_link_status": 200,
-   "link_checked_at": "2027-01-01T01:16:22+00:00"
+   "link_checked_at": "2027-01-02T08:51:30+00:00"
   },
   {
-   "id": "ashby:perplexity:951",
+   "id": "ashby:perplexity:83",
    "title": "Member of Technical Staff (iOS Engineer, Computer Growth)",
    "company": "Perplexity",
    "location": "San Francisco",
@@ -339484,10 +339484,10 @@
    "employer_link_type": "employer_careers_board",
    "link_status": 200,
    "employer_link_status": 200,
-   "link_checked_at": "2027-01-01T01:16:22+00:00"
+   "link_checked_at": "2027-01-02T08:51:30+00:00"
   },
   {
-   "id": "ashby:perplexity:952",
+   "id": "ashby:perplexity:84",
    "title": "Member of Technical Staff (Android Engineer, Computer Growth)",
    "company": "Perplexity",
    "location": "San Francisco",
@@ -339529,7 +339529,7 @@
    "employer_link_type": "employer_careers_board",
    "link_status": 200,
    "employer_link_status": 200,
-   "link_checked_at": "2027-01-01T01:16:22+00:00"
+   "link_checked_at": "2027-01-02T08:51:30+00:00"
   },
   {
    "id": "ashby:overjet:796",
@@ -343570,7 +343570,7 @@
    "link_checked_at": "2027-01-02T02:00:16+00:00"
   },
   {
-   "id": "greenhouse:justworks:963",
+   "id": "greenhouse:justworks:85",
    "title": "Senior Software Engineer, Front End - NY",
    "company": "Justworks",
    "location": "New York, New York",
@@ -343605,11 +343605,11 @@
    "employer_link": "https://job-boards.greenhouse.io/justworks",
    "employer_link_type": "employer_careers_board",
    "link_status": 200,
-   "employer_link_status": 403,
-   "link_checked_at": "2027-01-01T01:16:22+00:00"
+   "employer_link_status": 200,
+   "link_checked_at": "2027-01-02T08:51:30+00:00"
   },
   {
-   "id": "greenhouse:justworks:964",
+   "id": "greenhouse:justworks:86",
    "title": "Engineering Manager, Tax Compliance",
    "company": "Justworks",
    "location": "New York, New York",
@@ -343644,11 +343644,11 @@
    "employer_link": "https://job-boards.greenhouse.io/justworks",
    "employer_link_type": "employer_careers_board",
    "link_status": 200,
-   "employer_link_status": 403,
-   "link_checked_at": "2027-01-01T01:16:22+00:00"
+   "employer_link_status": 200,
+   "link_checked_at": "2027-01-02T08:51:30+00:00"
   },
   {
-   "id": "greenhouse:justworks:965",
+   "id": "greenhouse:justworks:87",
    "title": "Engineering Manager, Product Foundations",
    "company": "Justworks",
    "location": "New York, New York",
@@ -343683,11 +343683,11 @@
    "employer_link": "https://job-boards.greenhouse.io/justworks",
    "employer_link_type": "employer_careers_board",
    "link_status": 200,
-   "employer_link_status": 403,
-   "link_checked_at": "2027-01-01T01:16:22+00:00"
+   "employer_link_status": 200,
+   "link_checked_at": "2027-01-02T08:51:30+00:00"
   },
   {
-   "id": "greenhouse:justworks:966",
+   "id": "greenhouse:justworks:88",
    "title": "Engineering Manager, Growth Expansion",
    "company": "Justworks",
    "location": "New York, New York",
@@ -343722,11 +343722,11 @@
    "employer_link": "https://job-boards.greenhouse.io/justworks",
    "employer_link_type": "employer_careers_board",
    "link_status": 200,
-   "employer_link_status": 403,
-   "link_checked_at": "2027-01-01T01:16:22+00:00"
+   "employer_link_status": 200,
+   "link_checked_at": "2027-01-02T08:51:30+00:00"
   },
   {
-   "id": "greenhouse:justworks:967",
+   "id": "greenhouse:justworks:89",
    "title": "Engineering Manager, Benefits",
    "company": "Justworks",
    "location": "New York, New York",
@@ -343761,8 +343761,8 @@
    "employer_link": "https://job-boards.greenhouse.io/justworks",
    "employer_link_type": "employer_careers_board",
    "link_status": 200,
-   "employer_link_status": 403,
-   "link_checked_at": "2027-01-01T01:16:22+00:00"
+   "employer_link_status": 200,
+   "link_checked_at": "2027-01-02T08:51:30+00:00"
   },
   {
    "id": "smartrecruiters:Hiflylabs:807",
@@ -375313,7 +375313,7 @@
    "link_checked_at": "2027-01-02T01:06:45+00:00"
   },
   {
-   "id": "ashby:perplexity:1091",
+   "id": "ashby:perplexity:90",
    "title": "Member of Data Staff (Analytics Engineer)",
    "company": "Perplexity",
    "location": "San Francisco",
@@ -375355,7 +375355,7 @@
    "employer_link_type": "employer_careers_board",
    "link_status": 200,
    "employer_link_status": 200,
-   "link_checked_at": "2027-01-01T01:16:22+00:00"
+   "link_checked_at": "2027-01-02T08:51:30+00:00"
   },
   {
    "id": "greenhouse:parametrix:1083",
@@ -383471,7 +383471,7 @@
    "link_checked_at": "2027-01-02T05:50:12+00:00"
   },
   {
-   "id": "ashby:perplexity:1113",
+   "id": "ashby:perplexity:91",
    "title": "Engineering Manager (Enterprise)",
    "company": "Perplexity",
    "location": "San Francisco",
@@ -383513,7 +383513,7 @@
    "employer_link_type": "employer_careers_board",
    "link_status": 200,
    "employer_link_status": 200,
-   "link_checked_at": "2027-01-01T01:16:22+00:00"
+   "link_checked_at": "2027-01-02T08:51:30+00:00"
   },
   {
    "id": "greenhouse:m9solutions:1065",
@@ -386576,7 +386576,7 @@
    "link_checked_at": "2027-01-02T03:54:42+00:00"
   },
   {
-   "id": "greenhouse:justworks:1126",
+   "id": "greenhouse:justworks:92",
    "title": "Senior Data Scientist - Applied ML",
    "company": "Justworks",
    "location": "New York, New York",
@@ -386611,8 +386611,8 @@
    "employer_link": "https://job-boards.greenhouse.io/justworks",
    "employer_link_type": "employer_careers_board",
    "link_status": 200,
-   "employer_link_status": 403,
-   "link_checked_at": "2027-01-01T01:16:22+00:00"
+   "employer_link_status": 200,
+   "link_checked_at": "2027-01-02T08:51:30+00:00"
   },
   {
    "id": "greenhouse:urbancompass:1050",
@@ -417900,7 +417900,7 @@
    "link_checked_at": "2027-01-02T01:06:45+00:00"
   },
   {
-   "id": "greenhouse:seranking:1008",
+   "id": "greenhouse:seranking:93",
    "title": "Lead Applied Scientist - AI Search & Brand Intelligence",
    "company": "SE Ranking",
    "location": "Europe - Remote",
@@ -417936,7 +417936,7 @@
    "employer_link_type": "employer_website",
    "link_status": 200,
    "employer_link_status": 200,
-   "link_checked_at": "2027-01-01T08:57:27+00:00"
+   "link_checked_at": "2027-01-02T08:51:30+00:00"
   },
   {
    "id": "smartrecruiters:CapTechConsulting:1116",
@@ -433591,7 +433591,7 @@
    "link_checked_at": "2027-01-02T04:54:31+00:00"
   },
   {
-   "id": "ashby:raintree-systems:853",
+   "id": "ashby:raintree-systems:94",
    "title": "Software Architect",
    "company": "Raintree Systems",
    "location": "United States - Remote",
@@ -433627,10 +433627,10 @@
    "employer_link_type": "employer_careers_board",
    "link_status": 200,
    "employer_link_status": 200,
-   "link_checked_at": "2027-01-01T06:03:16+00:00"
+   "link_checked_at": "2027-01-02T08:51:30+00:00"
   },
   {
-   "id": "ashby:raintree-systems:854",
+   "id": "ashby:raintree-systems:95",
    "title": "Senior Backend Engineer",
    "company": "Raintree Systems",
    "location": "Vilnius, Lithuania",
@@ -433666,10 +433666,10 @@
    "employer_link_type": "employer_careers_board",
    "link_status": 200,
    "employer_link_status": 200,
-   "link_checked_at": "2027-01-01T06:03:16+00:00"
+   "link_checked_at": "2027-01-02T08:51:30+00:00"
   },
   {
-   "id": "ashby:raintree-systems:855",
+   "id": "ashby:raintree-systems:96",
    "title": "Senior AI Engineer",
    "company": "Raintree Systems",
    "location": "Vilnius, Lithuania",
@@ -433705,10 +433705,10 @@
    "employer_link_type": "employer_careers_board",
    "link_status": 200,
    "employer_link_status": 200,
-   "link_checked_at": "2027-01-01T06:03:16+00:00"
+   "link_checked_at": "2027-01-02T08:51:30+00:00"
   },
   {
-   "id": "ashby:raintree-systems:856",
+   "id": "ashby:raintree-systems:97",
    "title": "Data Architect",
    "company": "Raintree Systems",
    "location": "United States - Remote",
@@ -433744,7 +433744,7 @@
    "employer_link_type": "employer_careers_board",
    "link_status": 200,
    "employer_link_status": 200,
-   "link_checked_at": "2027-01-01T06:03:16+00:00"
+   "link_checked_at": "2027-01-02T08:51:30+00:00"
   },
   {
    "id": "ashby:notable:1168",
@@ -434056,7 +434056,7 @@
    "link_checked_at": "2027-01-02T01:06:45+00:00"
   },
   {
-   "id": "ashby:perplexity:1285",
+   "id": "ashby:perplexity:98",
    "title": "Member of Technical Staff (Applied AI Engineer, Agent Capabilities)",
    "company": "Perplexity",
    "location": "San Francisco",
@@ -434098,7 +434098,7 @@
    "employer_link_type": "employer_careers_board",
    "link_status": 200,
    "employer_link_status": 200,
-   "link_checked_at": "2027-01-01T01:16:22+00:00"
+   "link_checked_at": "2027-01-02T08:51:30+00:00"
   },
   {
    "id": "ashby:kira:1311",
@@ -441456,7 +441456,7 @@
    "link_checked_at": "2027-01-02T02:00:16+00:00"
   },
   {
-   "id": "ashby:perplexity:1306",
+   "id": "ashby:perplexity:99",
    "title": "Member of Technical Staff (Software Engineer, Infrastructure & Platform)",
    "company": "Perplexity",
    "location": "San Francisco",
@@ -441498,7 +441498,7 @@
    "employer_link_type": "employer_careers_board",
    "link_status": 200,
    "employer_link_status": 200,
-   "link_checked_at": "2027-01-01T01:16:22+00:00"
+   "link_checked_at": "2027-01-02T08:51:30+00:00"
   },
   {
    "id": "greenhouse:bespoketechnologies:1072",
@@ -449827,7 +449827,7 @@
    "link_checked_at": "2027-01-02T05:50:12+00:00"
   },
   {
-   "id": "ashby:perplexity:1328",
+   "id": "ashby:perplexity:100",
    "title": "Product Manager, Mobile Apps",
    "company": "Perplexity",
    "location": "San Francisco",
@@ -449869,7 +449869,7 @@
    "employer_link_type": "employer_careers_board",
    "link_status": 200,
    "employer_link_status": 200,
-   "link_checked_at": "2027-01-01T01:16:22+00:00"
+   "link_checked_at": "2027-01-02T08:51:30+00:00"
   },
   {
    "id": "ashby:socure:1205",
@@ -453527,7 +453527,7 @@
    "link_checked_at": "2027-01-02T05:50:12+00:00"
   },
   {
-   "id": "greenhouse:neweratech:1339",
+   "id": "greenhouse:neweratech:101",
    "title": "Senior .NET Full Stack Developer",
    "company": "New Era Technology",
    "location": "Indianapolis, IN",
@@ -453562,8 +453562,8 @@
    "employer_link": "https://job-boards.greenhouse.io/neweratech",
    "employer_link_type": "employer_careers_board",
    "link_status": 200,
-   "employer_link_status": 403,
-   "link_checked_at": "2027-01-01T01:16:22+00:00"
+   "employer_link_status": 200,
+   "link_checked_at": "2027-01-02T08:51:30+00:00"
   },
   {
    "id": "lever:logrocket:1391",
@@ -458939,7 +458939,7 @@
    "link_checked_at": "2027-01-02T07:59:00+00:00"
   },
   {
-   "id": "greenhouse:powerx:1253",
+   "id": "greenhouse:powerx:102",
    "title": "P&C Senior Test Engineer",
    "company": "POWERX",
    "location": "Midland, Texas",
@@ -458974,11 +458974,11 @@
    "employer_link": "https://job-boards.greenhouse.io/powerx",
    "employer_link_type": "employer_careers_board",
    "link_status": 200,
-   "employer_link_status": 403,
-   "link_checked_at": "2027-01-01T09:56:28+00:00"
+   "employer_link_status": 200,
+   "link_checked_at": "2027-01-02T08:51:30+00:00"
   },
   {
-   "id": "greenhouse:powerx:1254",
+   "id": "greenhouse:powerx:103",
    "title": "P&C Senior Test Engineer",
    "company": "POWERX",
    "location": "Waco, Texas",
@@ -459013,11 +459013,11 @@
    "employer_link": "https://job-boards.greenhouse.io/powerx",
    "employer_link_type": "employer_careers_board",
    "link_status": 200,
-   "employer_link_status": 403,
-   "link_checked_at": "2027-01-01T09:56:28+00:00"
+   "employer_link_status": 200,
+   "link_checked_at": "2027-01-02T08:51:30+00:00"
   },
   {
-   "id": "greenhouse:powerx:1252",
+   "id": "greenhouse:powerx:104",
    "title": "P&C Senior Test Engineer",
    "company": "POWERX",
    "location": "Tyler, Texas",
@@ -459052,8 +459052,8 @@
    "employer_link": "https://job-boards.greenhouse.io/powerx",
    "employer_link_type": "employer_careers_board",
    "link_status": 200,
-   "employer_link_status": 403,
-   "link_checked_at": "2027-01-01T09:56:28+00:00"
+   "employer_link_status": 200,
+   "link_checked_at": "2027-01-02T08:51:30+00:00"
   },
   {
    "id": "greenhouse:muonspace:1044",
@@ -460037,7 +460037,7 @@
    "link_checked_at": "2027-01-02T05:50:12+00:00"
   },
   {
-   "id": "ashby:perplexity:1364",
+   "id": "ashby:perplexity:105",
    "title": "Member of Technical Staff (Software Engineer, Multimodal)",
    "company": "Perplexity",
    "location": "San Francisco",
@@ -460079,7 +460079,7 @@
    "employer_link_type": "employer_careers_board",
    "link_status": 200,
    "employer_link_status": 200,
-   "link_checked_at": "2027-01-01T01:16:22+00:00"
+   "link_checked_at": "2027-01-02T08:51:30+00:00"
   },
   {
    "id": "greenhouse:generalmatter:1113",
@@ -461847,7 +461847,7 @@
    "link_checked_at": "2027-01-02T05:50:12+00:00"
   },
   {
-   "id": "teamtailor:justergroupab:1141",
+   "id": "teamtailor:justergroupab:107",
    "title": "Senior Data Engineer",
    "company": "Justera Group",
    "location": "Gothenburg, SE",
@@ -461883,7 +461883,7 @@
    "employer_link_type": "employer_careers_board",
    "link_status": 200,
    "employer_link_status": 200,
-   "link_checked_at": "2027-01-01T08:57:27+00:00"
+   "link_checked_at": "2027-01-02T08:51:30+00:00"
   },
   {
    "id": "greenhouse:anthropic:1301",
@@ -463005,7 +463005,7 @@
    "link_checked_at": "2026-12-21T02:59:00+00:00"
   },
   {
-   "id": "ashby:perplexity:1383",
+   "id": "ashby:perplexity:106",
    "title": "Applied AI Architect, Perplexity Computer",
    "company": "Perplexity",
    "location": "New York City",
@@ -463047,7 +463047,7 @@
    "employer_link_type": "employer_careers_board",
    "link_status": 200,
    "employer_link_status": 200,
-   "link_checked_at": "2027-01-01T01:16:22+00:00"
+   "link_checked_at": "2027-01-02T08:51:30+00:00"
   },
   {
    "id": "smartrecruiters:INFICON2:1422",
@@ -463503,7 +463503,7 @@
    "link_checked_at": "2027-01-02T01:06:45+00:00"
   },
   {
-   "id": "ashby:fonoa:915",
+   "id": "ashby:fonoa:108",
    "title": "Senior Software Engineer",
    "company": "Fonoa",
    "location": "Zagreb, Croatia",
@@ -463539,7 +463539,7 @@
    "employer_link_type": "employer_careers_board",
    "link_status": 200,
    "employer_link_status": 200,
-   "link_checked_at": "2027-01-01T06:03:16+00:00"
+   "link_checked_at": "2027-01-02T08:51:30+00:00"
   },
   {
    "id": "lever:zoox:1049",
@@ -468343,7 +468343,7 @@
    "link_checked_at": "2027-01-02T07:03:03+00:00"
   },
   {
-   "id": "recruitee:technicaengineeringgmbh:1272",
+   "id": "recruitee:technicaengineeringgmbh:109",
    "title": "Test Engineer \u2013 Automotive Digital Key (Mountain View, CA)",
    "company": "Technica Engineering GmbH",
    "location": "Mountain View, California, United States",
@@ -468385,7 +468385,7 @@
    "employer_link_type": "employer_careers_board",
    "link_status": 200,
    "employer_link_status": 200,
-   "link_checked_at": "2027-01-01T09:56:28+00:00"
+   "link_checked_at": "2027-01-02T08:51:30+00:00"
   },
   {
    "id": "greenhouse:taketwo:1263",
@@ -468982,7 +468982,7 @@
    "link_checked_at": "2027-01-02T05:50:12+00:00"
   },
   {
-   "id": "greenhouse:powerx:1281",
+   "id": "greenhouse:powerx:110",
    "title": "P&C Senior Test Engineer",
    "company": "POWERX",
    "location": "Athens, Ohio",
@@ -469017,11 +469017,11 @@
    "employer_link": "https://job-boards.greenhouse.io/powerx",
    "employer_link_type": "employer_careers_board",
    "link_status": 200,
-   "employer_link_status": 403,
-   "link_checked_at": "2027-01-01T09:56:28+00:00"
+   "employer_link_status": 200,
+   "link_checked_at": "2027-01-02T08:51:30+00:00"
   },
   {
-   "id": "greenhouse:powerx:1280",
+   "id": "greenhouse:powerx:111",
    "title": "P&C Senior Test Engineer",
    "company": "POWERX",
    "location": "Charleston, West Virginia",
@@ -469056,11 +469056,11 @@
    "employer_link": "https://job-boards.greenhouse.io/powerx",
    "employer_link_type": "employer_careers_board",
    "link_status": 200,
-   "employer_link_status": 403,
-   "link_checked_at": "2027-01-01T09:56:28+00:00"
+   "employer_link_status": 200,
+   "link_checked_at": "2027-01-02T08:51:30+00:00"
   },
   {
-   "id": "greenhouse:powerx:1279",
+   "id": "greenhouse:powerx:112",
    "title": "P&C Senior Test Engineer",
    "company": "POWERX",
    "location": "Kalamazoo, Michigan",
@@ -469095,8 +469095,8 @@
    "employer_link": "https://job-boards.greenhouse.io/powerx",
    "employer_link_type": "employer_careers_board",
    "link_status": 200,
-   "employer_link_status": 403,
-   "link_checked_at": "2027-01-01T09:56:28+00:00"
+   "employer_link_status": 200,
+   "link_checked_at": "2027-01-02T08:51:30+00:00"
   },
   {
    "id": "greenhouse:sonyinteractiveentertainmentglobal:1269",
@@ -483517,7 +483517,7 @@
    "link_checked_at": "2027-01-02T01:06:45+00:00"
   },
   {
-   "id": "greenhouse:powerx:1332",
+   "id": "greenhouse:powerx:113",
    "title": "P&C Lead Test Engineer",
    "company": "POWERX",
    "location": "Atlanta, Georgia",
@@ -483552,8 +483552,8 @@
    "employer_link": "https://job-boards.greenhouse.io/powerx",
    "employer_link_type": "employer_careers_board",
    "link_status": 200,
-   "employer_link_status": 403,
-   "link_checked_at": "2027-01-01T09:56:28+00:00"
+   "employer_link_status": 200,
+   "link_checked_at": "2027-01-02T08:51:30+00:00"
   },
   {
    "id": "greenhouse:84674th44metrea9999:1281",
@@ -484117,7 +484117,7 @@
    "link_checked_at": "2027-01-02T07:03:03+00:00"
   },
   {
-   "id": "ashby:perplexity:1455",
+   "id": "ashby:perplexity:114",
    "title": "Member of Technical Staff (Software Engineer, Design System)",
    "company": "Perplexity",
    "location": "San Francisco",
@@ -484159,7 +484159,7 @@
    "employer_link_type": "employer_careers_board",
    "link_status": 200,
    "employer_link_status": 200,
-   "link_checked_at": "2027-01-01T01:16:22+00:00"
+   "link_checked_at": "2027-01-02T08:51:30+00:00"
   },
   {
    "id": "greenhouse:nanit:1113",
@@ -492196,7 +492196,7 @@
    "link_checked_at": "2027-01-02T04:54:31+00:00"
   },
   {
-   "id": "bamboohr:lunaroutpost:1350",
+   "id": "bamboohr:lunaroutpost:115",
    "title": "Space Robotics & Autonomy Engineer",
    "company": "Lunaroutpost",
    "location": "Golden, Colorado, United States",
@@ -492238,10 +492238,10 @@
    "employer_link_type": "employer_careers_board",
    "link_status": 200,
    "employer_link_status": 200,
-   "link_checked_at": "2027-01-01T09:56:28+00:00"
+   "link_checked_at": "2027-01-02T08:51:30+00:00"
   },
   {
-   "id": "bamboohr:lunaroutpost:1351",
+   "id": "bamboohr:lunaroutpost:116",
    "title": "Senior Assembly, Integration, and Test Engineer",
    "company": "Lunaroutpost",
    "location": "Golden, Colorado, United States",
@@ -492283,7 +492283,7 @@
    "employer_link_type": "employer_careers_board",
    "link_status": 200,
    "employer_link_status": 200,
-   "link_checked_at": "2027-01-01T09:56:28+00:00"
+   "link_checked_at": "2027-01-02T08:51:30+00:00"
   },
   {
    "id": "smartrecruiters:Hiflylabs:1168",
@@ -493372,7 +493372,7 @@
    "link_checked_at": "2027-01-02T03:54:42+00:00"
   },
   {
-   "id": "greenhouse:powerx:1359",
+   "id": "greenhouse:powerx:117",
    "title": "P&C Senior Test Engineer",
    "company": "POWERX",
    "location": "Fort Wayne, Indiana",
@@ -493407,11 +493407,11 @@
    "employer_link": "https://job-boards.greenhouse.io/powerx",
    "employer_link_type": "employer_careers_board",
    "link_status": 200,
-   "employer_link_status": 403,
-   "link_checked_at": "2027-01-01T09:56:28+00:00"
+   "employer_link_status": 200,
+   "link_checked_at": "2027-01-02T08:51:30+00:00"
   },
   {
-   "id": "greenhouse:powerx:1358",
+   "id": "greenhouse:powerx:118",
    "title": "P&C Senior Test Engineer",
    "company": "POWERX",
    "location": "Louisville, Kentucky",
@@ -493446,11 +493446,11 @@
    "employer_link": "https://job-boards.greenhouse.io/powerx",
    "employer_link_type": "employer_careers_board",
    "link_status": 200,
-   "employer_link_status": 403,
-   "link_checked_at": "2027-01-01T09:56:28+00:00"
+   "employer_link_status": 200,
+   "link_checked_at": "2027-01-02T08:51:30+00:00"
   },
   {
-   "id": "greenhouse:powerx:1360",
+   "id": "greenhouse:powerx:119",
    "title": "P&C Senior Test Engineer",
    "company": "POWERX",
    "location": "Dallas, Texas",
@@ -493485,11 +493485,11 @@
    "employer_link": "https://job-boards.greenhouse.io/powerx",
    "employer_link_type": "employer_careers_board",
    "link_status": 200,
-   "employer_link_status": 403,
-   "link_checked_at": "2027-01-01T09:56:28+00:00"
+   "employer_link_status": 200,
+   "link_checked_at": "2027-01-02T08:51:30+00:00"
   },
   {
-   "id": "greenhouse:powerx:1361",
+   "id": "greenhouse:powerx:120",
    "title": "P&C Lead Test Engineer",
    "company": "POWERX",
    "location": "Charleston, West Virginia",
@@ -493524,11 +493524,11 @@
    "employer_link": "https://job-boards.greenhouse.io/powerx",
    "employer_link_type": "employer_careers_board",
    "link_status": 200,
-   "employer_link_status": 403,
-   "link_checked_at": "2027-01-01T09:56:28+00:00"
+   "employer_link_status": 200,
+   "link_checked_at": "2027-01-02T08:51:30+00:00"
   },
   {
-   "id": "greenhouse:powerx:1362",
+   "id": "greenhouse:powerx:121",
    "title": "P&C Lead Test Engineer",
    "company": "POWERX",
    "location": "Kalamazoo, Michigan",
@@ -493563,11 +493563,11 @@
    "employer_link": "https://job-boards.greenhouse.io/powerx",
    "employer_link_type": "employer_careers_board",
    "link_status": 200,
-   "employer_link_status": 403,
-   "link_checked_at": "2027-01-01T09:56:28+00:00"
+   "employer_link_status": 200,
+   "link_checked_at": "2027-01-02T08:51:30+00:00"
   },
   {
-   "id": "greenhouse:powerx:1363",
+   "id": "greenhouse:powerx:122",
    "title": "P&C Lead Test Engineer",
    "company": "POWERX",
    "location": "Fort Wayne, Indiana",
@@ -493602,11 +493602,11 @@
    "employer_link": "https://job-boards.greenhouse.io/powerx",
    "employer_link_type": "employer_careers_board",
    "link_status": 200,
-   "employer_link_status": 403,
-   "link_checked_at": "2027-01-01T09:56:28+00:00"
+   "employer_link_status": 200,
+   "link_checked_at": "2027-01-02T08:51:30+00:00"
   },
   {
-   "id": "greenhouse:powerx:1364",
+   "id": "greenhouse:powerx:123",
    "title": "P&C Lead Test Engineer",
    "company": "POWERX",
    "location": "Athens, Ohio",
@@ -493641,11 +493641,11 @@
    "employer_link": "https://job-boards.greenhouse.io/powerx",
    "employer_link_type": "employer_careers_board",
    "link_status": 200,
-   "employer_link_status": 403,
-   "link_checked_at": "2027-01-01T09:56:28+00:00"
+   "employer_link_status": 200,
+   "link_checked_at": "2027-01-02T08:51:30+00:00"
   },
   {
-   "id": "greenhouse:powerx:1365",
+   "id": "greenhouse:powerx:124",
    "title": "P&C Lead Test Engineer",
    "company": "POWERX",
    "location": "Louisville, Kentucky",
@@ -493680,8 +493680,8 @@
    "employer_link": "https://job-boards.greenhouse.io/powerx",
    "employer_link_type": "employer_careers_board",
    "link_status": 200,
-   "employer_link_status": 403,
-   "link_checked_at": "2027-01-01T09:56:28+00:00"
+   "employer_link_status": 200,
+   "link_checked_at": "2027-01-02T08:51:30+00:00"
   },
   {
    "id": "greenhouse:harbingermotors:1352",
@@ -500416,7 +500416,7 @@
    "link_checked_at": "2027-01-02T07:03:03+00:00"
   },
   {
-   "id": "greenhouse:launchdarkly:1240",
+   "id": "greenhouse:launchdarkly:125",
    "title": "Engineering Manager, Experimentation",
    "company": "LaunchDarkly",
    "location": "Remote - US",
@@ -500451,8 +500451,8 @@
    "employer_link": "https://job-boards.greenhouse.io/launchdarkly",
    "employer_link_type": "employer_careers_board",
    "link_status": 200,
-   "employer_link_status": 403,
-   "link_checked_at": "2027-01-01T08:57:27+00:00"
+   "employer_link_status": 200,
+   "link_checked_at": "2027-01-02T08:51:30+00:00"
   },
   {
    "id": "ashby:kira:1521",
@@ -501703,7 +501703,7 @@
    "link_checked_at": "2027-01-02T02:54:12+00:00"
   },
   {
-   "id": "ashby:landfall:1009",
+   "id": "ashby:landfall:126",
    "title": "Electrical Engineer: Power Distribution & Controls",
    "company": "Landfall",
    "location": "Austin",
@@ -501745,10 +501745,10 @@
    "employer_link_type": "employer_careers_board",
    "link_status": 200,
    "employer_link_status": 200,
-   "link_checked_at": "2027-01-01T06:03:16+00:00"
+   "link_checked_at": "2027-01-02T08:51:30+00:00"
   },
   {
-   "id": "ashby:landfall:1010",
+   "id": "ashby:landfall:127",
    "title": "Electrical Engineer (Battery Systems & BMS)",
    "company": "Landfall",
    "location": "Austin",
@@ -501790,7 +501790,7 @@
    "employer_link_type": "employer_careers_board",
    "link_status": 200,
    "employer_link_status": 200,
-   "link_checked_at": "2027-01-01T06:03:16+00:00"
+   "link_checked_at": "2027-01-02T08:51:30+00:00"
   },
   {
    "id": "greenhouse:twosixtechnologies:1572",
@@ -515941,7 +515941,7 @@
    "link_checked_at": "2027-01-02T07:59:00+00:00"
   },
   {
-   "id": "teamtailor:justergroupab:1276",
+   "id": "teamtailor:justergroupab:128",
    "title": "Senior Data Platform Engineer (Software & DevOps)",
    "company": "Justera Group",
    "location": "Malm\u00f6, SE",
@@ -515977,7 +515977,7 @@
    "employer_link_type": "employer_careers_board",
    "link_status": 200,
    "employer_link_status": 200,
-   "link_checked_at": "2027-01-01T08:57:27+00:00"
+   "link_checked_at": "2027-01-02T08:51:30+00:00"
   },
   {
    "id": "ashby:cerebras:1229",
@@ -518908,7 +518908,7 @@
    "link_checked_at": "2027-01-02T07:59:00+00:00"
   },
   {
-   "id": "ashby:surge-ai:1282",
+   "id": "ashby:surge-ai:129",
    "title": "Staff Fullstack Engineer",
    "company": "Surge AI",
    "location": "United States - Remote",
@@ -518944,10 +518944,10 @@
    "employer_link_type": "employer_careers_board",
    "link_status": 200,
    "employer_link_status": 200,
-   "link_checked_at": "2027-01-01T08:57:27+00:00"
+   "link_checked_at": "2027-01-02T08:51:30+00:00"
   },
   {
-   "id": "ashby:surge-ai:1283",
+   "id": "ashby:surge-ai:130",
    "title": "Human Data Architect",
    "company": "Surge AI",
    "location": "United States - Remote",
@@ -518983,7 +518983,7 @@
    "employer_link_type": "employer_careers_board",
    "link_status": 200,
    "employer_link_status": 200,
-   "link_checked_at": "2027-01-01T08:57:27+00:00"
+   "link_checked_at": "2027-01-02T08:51:30+00:00"
   },
   {
    "id": "ashby:openai:1629",
@@ -520492,7 +520492,7 @@
    "link_checked_at": "2027-01-02T04:54:31+00:00"
   },
   {
-   "id": "teamtailor:justergroupab:1288",
+   "id": "teamtailor:justergroupab:131",
    "title": "System Architect Senior Expert",
    "company": "Justera Group",
    "location": "Gothenburg, SE",
@@ -520528,7 +520528,7 @@
    "employer_link_type": "employer_careers_board",
    "link_status": 200,
    "employer_link_status": 200,
-   "link_checked_at": "2027-01-01T08:57:27+00:00"
+   "link_checked_at": "2027-01-02T08:51:30+00:00"
   },
   {
    "id": "greenhouse:anthropic:1478",
@@ -522901,7 +522901,7 @@
    "link_checked_at": "2026-12-23T07:16:38+00:00"
   },
   {
-   "id": "ashby:perplexity:1603",
+   "id": "ashby:perplexity:132",
    "title": "Member of Technical Staff (Software Engineer, Enterprise AI Products)",
    "company": "Perplexity",
    "location": "San Francisco",
@@ -522943,10 +522943,10 @@
    "employer_link_type": "employer_careers_board",
    "link_status": 200,
    "employer_link_status": 200,
-   "link_checked_at": "2027-01-01T01:16:22+00:00"
+   "link_checked_at": "2027-01-02T08:51:30+00:00"
   },
   {
-   "id": "ashby:perplexity:1604",
+   "id": "ashby:perplexity:133",
    "title": "Member of Technical Staff (Software Engineer, Agent Verticals)",
    "company": "Perplexity",
    "location": "San Francisco",
@@ -522988,7 +522988,7 @@
    "employer_link_type": "employer_careers_board",
    "link_status": 200,
    "employer_link_status": 200,
-   "link_checked_at": "2027-01-01T01:16:22+00:00"
+   "link_checked_at": "2027-01-02T08:51:30+00:00"
   },
   {
    "id": "greenhouse:alloy:1357",
